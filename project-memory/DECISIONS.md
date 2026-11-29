@@ -2413,6 +2413,15 @@
 - **Gotcha:** `LoadImage`'s live combo has **no `empty` option** (v0.46.4 = files only) — dormant ref slots = `mode: 2` (bypass) + disconnected, not a fake filename (an invalid filename errors on load).
 - **Status:** active — awaiting author queue.
 
+## D289 — Ground truth = red/orange laterite, MUD KEYWORD BANNED + movie refs = prompt-crafting only (2026-11-29, author: "the image models are literally placing the ground right in the middle of mud… the ground soil will be red / orange soil… we have our reference of the movie, dont give movie reference in identity workflow, you are a vision model right, analyze and prepare prompt out of those images properly")
+- **Vision-verified ground truth** (agent read the author's 4 movie frames `ref_ground_soil.png` / `ref_ground_main.png` / `ref_ground_side.png` / `ref_training_ground.png` from the ComfyUI input dir): the film's ground = **dry red-orange laterite (Kerala red earth)**, well-trodden and dusty, **white chalk lines visible**, footprints, NO standing water, NO swamp. Night frames = floodlit; day frame = hard sun + sparse grass patches.
+- **Decision: MUD KEYWORD BANNED** in all env prompts — "mud / muddy / swamp / standing water" purged (27 rewrites across 6 files: `env_batch_nodepaste.txt` 34-row, `krea2_t2i_env_cine.json` node 200 blob, `env_v2_nodepaste.txt` draft, `ep1_env_prompts_paste.txt`, `h3image_pilot5_prompts_paste.txt` + `h3image_t2i_env_pilot_vyrekai.json` node 200 blob). Replacement wording = firm/churned **red-orange laterite / red soil**, white chalk lines, footprints, dust. Rain scenes keep rain in the sky but the ground stays firm red earth.
+- **Decision: movie reference frames (the `ref_*.png` set) are for VISION ANALYSIS / PROMPT CRAFTING ONLY — never feed them into the Krea2 identity-edit workflow** (they would contaminate the character identity with movie content). The identity workflow takes CHARACTER FACE references only.
+- **Bonus fix found while rewriting:** `krea2_t2i_env_cine.json` node 200 (PixaromaPromptEach) had the state blob **empty in BOTH widget keys** (the known UI re-save clobber) — that's why the author had to paste. Now the full **34-row de-mud blob is embedded in both `widgets_values[0]` and `widgets_values_named.prompteach`** — the node should show all 34 rows on open (hand-paste remains the runtime fallback).
+- **Both workflows re-validated 0/0 after the rewrite** (cine 13/13 · vyrekai 28/28 · spends_credits false).
+- **Author's standing offer:** he will correct prompts one-by-one — apply each correction to `env_batch_nodepaste.txt` AND the embedded cine blob AND (if an anchor) the H3 pilot blob in the same turn, keeping all three in sync.
+- **Status:** active.
+
 
 
 
