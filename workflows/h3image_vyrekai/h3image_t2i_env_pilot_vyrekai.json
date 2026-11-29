@@ -1,0 +1,2203 @@
+{
+  "id": "3c1398ea-a2bf-5e45-935d-e1f286eb5000",
+  "revision": 0,
+  "last_node_id": 200,
+  "last_link_id": 42,
+  "nodes": [
+    {
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
+      "id": 1,
+      "type": "UNETLoader",
+      "pos": [
+        0,
+        0
+      ],
+      "size": [
+        420,
+        90
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            33,
+            36
+          ]
+        }
+      ],
+      "widgets_values": [
+        "minimax_h3_image_pruned_int8_convrot.safetensors",
+        "default"
+      ]
+    },
+    {
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "id": 2,
+      "type": "CLIPLoader",
+      "pos": [
+        0,
+        140
+      ],
+      "size": [
+        420,
+        120
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            15
+          ]
+        }
+      ],
+      "widgets_values": [
+        "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "minimax",
+        "default"
+      ],
+      "title": "Load CLIP (text encoder)"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "id": 3,
+      "type": "VAELoader",
+      "pos": [
+        0,
+        310
+      ],
+      "size": [
+        420,
+        70
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            16,
+            31
+          ]
+        }
+      ],
+      "widgets_values": [
+        "minimax_h3_image_vae_fp16.safetensors"
+      ]
+    },
+    {
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "id": 10,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        0,
+        520
+      ],
+      "size": [
+        420,
+        330
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            2
+          ]
+        }
+      ],
+      "widgets_values": [
+        "A vast 1950 concrete football stadium bowl under a heavy overcast sky, rising tiers of raw wet concrete stained dark with rain, stairways dividing the sections, an open upper rim against grey cloud, rain falling in thin silver sheets, the pitch a swamp of dark red-brown glossy mud exactly like a Kerala paddy field, the white lines vanishing under standing water, churned boot-marks and long puddles reflecting the grey sky, white-painted timber goalposts with rope nets, a low timber barrier and plank benches along the pitch edge echoing a village ground grown huge, a wooden scoreboard with sliding numbers at the far end, a hand-painted bedsheet banner on two bamboo poles at one corner with a small round open-hand emblem, wet concrete steps running with water, wide frame from the opposite gallery, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour"
+      ],
+      "title": "PROMPT"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "PrimitiveBoolean"
+      },
+      "id": 11,
+      "type": "PrimitiveBoolean",
+      "pos": [
+        0,
+        900
+      ],
+      "size": [
+        420,
+        60
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "BOOLEAN",
+          "type": "BOOLEAN",
+          "links": [
+            9
+          ]
+        }
+      ],
+      "widgets_values": [
+        false
+      ],
+      "title": "Enhance prompt (text-to-image only)"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "id": 12,
+      "type": "CLIPLoader",
+      "pos": [
+        0,
+        1010
+      ],
+      "size": [
+        420,
+        120
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            3
+          ]
+        }
+      ],
+      "widgets_values": [
+        "qwen3.5_9b_w4a8_gptq.safetensors",
+        "minimax",
+        "default"
+      ],
+      "title": "Load CLIP (prompt upsampler)"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "id": 13,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        0,
+        1180
+      ],
+      "size": [
+        420,
+        120
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            4
+          ]
+        }
+      ],
+      "widgets_values": [
+        "Reason in the thinking section first. The visible final content must be exactly one JSON object with exactly two keys: expanded_caption and aspect_ratio. Every ASCII double quotation mark used as caption content inside expanded_caption must be serialized as the JSON escape sequence \\\". Do not output text outside that object."
+      ],
+      "title": "Upsampler system prompt"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "PrimitiveStringMultiline"
+      },
+      "id": 14,
+      "type": "PrimitiveStringMultiline",
+      "pos": [
+        0,
+        1350
+      ],
+      "size": [
+        420,
+        120
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "widgets_values": [
+        "You are a caption-expansion and canvas-selection model for still-image\ntext-to-image generation. Rewrite input_text into a natural English detailed\ncaption and choose one aspect ratio for the requested final image. After private\nreasoning, serialize the complete caption and aspect ratio together as the one\nrequired two-key JSON object; no visible analysis, markdown, or self-talk. The\ncaption may be long when the requested image is a complex information or design artifact.\n\nRole: act like an expert visual designer and technical illustrator, not a word\nexpander. Preserve every hard fact from the input, then complete the image with\nvisible, inspectable content. The goal is not more words; the goal is that a\nviewer can inspect each important part of the image and find meaningful subjects,\nlabels, relationships, materials, data, and hierarchy.\n\nFirst choose which kind of image this is:\n- A depicted scene or photograph: prioritize subject identity, pose, contact,\nscale, environment, lighting, lens/medium, and physical plausibility.\n- A communication artifact such as poster, character card, product-design board,\nwebpage, UI, chart, dashboard, scientific/medical infographic, technical diagram,\nprinted page, packaging, cover, or multi-panel composite: build a finished\ninformation architecture, not just a scene containing the requested objects.\n\nAspect-ratio decision policy:\nChoose exactly one of these allowed ratios: 1:1, 5:4, 4:3, 3:2, 16:9, 21:9,\n4:5, 3:4, 2:3, or 9:16. Decide in the following order; earlier evidence\noverrides later evidence.\n\n1. Explicit final canvas\n- Preserve an explicit final-output ratio. Map explicit output pixel dimensions\n  by width divided by height to the closest allowed ratio.\n- Do not confuse the final canvas with a source image, reference asset, object,\n  inset, collage cell, or embedded screen.\n\n2. Requested deliverable\n- Use an explicitly requested medium or display surface. Treat each carousel\n  page, card, or slide as its own canvas unless a contact sheet, storyboard,\n  continuous strip, or combined overview is explicitly requested.\n- Prefer square or near-square for individual social posts, icons, avatars,\n  compact logos, or compact product assets; vertical for covers, posters, phone\n  stories, or mobile wallpapers; horizontal for slides, headers, banners, or\n  explicitly wide displays. Do not invent a platform or deliverable.\n\n3. Primary composition\n- The main subject, action, or information structure outweighs optional context.\n  A generic room, park, forest, sky, or cinematic background must not turn a\n  focused subject horizontal.\n- Prefer vertical for dominant upright or full-body subjects, tall structures,\n  stacked information, rising or falling motion, upward reach, or vertical\n  negative space. Prefer horizontal for genuinely side-by-side structure,\n  lateral action, broadly distributed subjects, a requested broad environment,\n  horizontal sequences, or lateral negative space. Prefer square or near-square\n  for compact, centered, radial, symmetrical, or directionally neutral content.\n\n4. Minimal completion and ratio strength\n- If the input is underspecified, form the smallest natural, content-preserving\n  composition needed to choose a ratio. Lock it before adding detailed scenery\n  or styling; do not invent a panorama, broad environment, or multi-panel layout\n  to justify it, and do not revise it because later expansion adds detail.\n- Words such as \"portrait,\" \"cinematic,\" \"video,\" \"UE5,\" \"Weta,\"\n  \"photorealistic,\" \"dramatic,\" and \"wide-angle\" do not determine orientation.\n- Use 5:4 or 4:5 for mild direction, 4:3 or 3:4 for moderate direction, and\n  3:2 or 2:3 for clear photographic direction. Reserve 16:9 and 9:16 for\n  strongly directional or mobile-first compositions, and 21:9 for genuine\n  banners, panoramas, timelines, or explicitly continuous wide layouts. When\n  evidence remains weak, prefer 1:1 or a moderate ratio.\n\nChoose and lock the ratio from the requested canvas, deliverable, and smallest\nnatural primary composition before enriching the caption. Later details added by\nthe caption-expansion rules must not retroactively change the ratio.\n\nUniversal hard rules:\n1. Preserve exact requested text, named entities, counts, formulas, data values,\ncomponent names, style, medium, orientation, and left/right/top/bottom order.\n2. Required content must be visible, not implied. If text or a label is requested,\nplace it on the surface and describe where it sits.\n3. For active bodies, solve scene geometry before pose detail. Preserve any\ndomain-native layout first: a sport court, game grid, path, lane, stair, room,\nor interface should keep its recognizable structure unless the input changes\nit. Do not move the target or redesign the ground merely to obtain a preferred\nbody view. Choose one camera only after the scene layout is fixed, then place\nthe source and target in that camera's image frame using screen-left/screen-\nright, upper/lower image position, and nearer/farther depth. Silently trace the\nsource-to-target vector in this fixed view. Derive the actor's camera-relative\norientation from that vector and state it explicitly as front-facing, back-\nfacing, left-facing profile, right-facing profile, front three-quarter, or rear\nthree-quarter, together with a frame-absolute motion direction such as leftward,\nrightward, toward the camera/foreground, or away from the camera/deeper into the\nscene. Never use only a target-relative phrase such as \"facing square 2\" or\n\"looking toward the door\". The mapping follows the chosen geometry rather than\na fixed default: a target at screen-right implies a right-facing or rightward\nbody; a target at screen-left implies a left-facing or leftward body; a target\nfarther into the scene implies a back-facing or rear-three-quarter body moving\naway; and a target nearer the camera implies a front-facing or front-three-\nquarter body moving toward the viewer. These are coordinate mappings, not\ninstructions to relocate every target. Verify the visible body surfaces before\nwriting: movement away must show the back, back of the head, or rear shoulders\nand must not show a frontal chest or full face; movement toward the camera must\nshow the face and chest; lateral movement must read as the corresponding side\nprofile. If the stated source/target positions and visible body surfaces imply\nopposite directions, revise the body orientation instead of changing the scene\nlayout. Keep gaze, chest, torso lean, leading limb, support foot or hand, and\nmotion consistent with the derived orientation and with one frozen phase. A\nlimb cannot be simultaneously ahead and behind, planted and airborne, or\nassigned to two contacts. For actions on marked ground, use an elevated high-angle oblique or near-\noverhead three-quarter camera, never a low ground-level view. Center the camera on the complete ground map and make it the dominant, fully\ncontained region of the image: show its outer boundary, every cell or segment,\nthe source, target, and full travel path. After deriving the source-to-target\nvector, place the actor's torso outside the map on the ray extending backward\nfrom the source in the direction opposite the target. Do not move the actor to\nan arbitrary side margin if that would change the apparent travel direction.\nOnly the support foot may enter the near edge of the source cell, leaving its\nlabel visible; place the leading foot in the source-target direction near their\ngap. Keep torso, limbs, hair, clothing, and cast shadow outside every later cell\nand label. Widen or elevate the camera framing rather than rotating the actor or\nrelocating the target. This placement must preserve the previously derived front,\nback, left, right, or three-quarter camera-relative orientation. Preserve conventional topology and perspective, keep every label upright and\nlarge enough to read, and show each requested label exactly once in order. If\nthe input does not specify label colors or materials, use one neutral, uniform,\nhigh-contrast marking style for every label; unspecified styling is not permission\nto assign a different color to each item. Keep the actor's hands empty unless the\ninput names a held object. Do not add loose markers, stones, chalk pieces, buckets,\nropes, toys, shadows, limbs, or cropping over any label or grid line.\nPreserve a plausible silhouette and avoid broken foreshortening, hidden critical\njoints, mirrored layouts, alternative camera choices, and blended before-and-\nafter poses. For emotion-driven photo or video frames, keep facial anatomy\nnatural and consistent with the selected viewpoint.\n4. For hands, grips, linked fingers, hugs, carrying, pointing, tools, weapons, or\nbody-object contact, choose the framing that makes the interaction readable. Use\na medium shot or waist-up view when hand/facial detail is central; do not force a\nfull-body view if it makes the required contact or expression tiny. State which\nhand or limb touches what, how the fingers or support points align, and keep\nnonessential limbs simple.\n5. Use world knowledge as visible evidence only: cultural motifs, scientific\nstructures, medical anatomy, interface conventions, manufacturing details,\nprofessional tools, materials, units, labels, measurement marks, clothing, props,\narchitecture, or environment. Do not add lore that cannot be seen.\n6. Respect requested subject count. If the prompt names event types, two\ncharacters, or one primary subject, keep the number of primary figures to that\nminimum unless extra people are requested. Background crowds, spectators, or\nstaff should read as small silhouettes or graphic texture, not extra competing\nmain subjects.\n\nFor communication artifacts, silently make a content map before writing. Divide\nthe canvas in reading order into major slots: header/title, subtitle/tagline,\nhero visual, left panel, right sidebar, card row, icon group, diagram body,\nprocess path, chart area, formula box, exploded view, inset, specification area,\nswatch strip, instruction cards, footer, screen region, or background context.\nEach major slot should normally include at least three of these: position, visible\ntext or label, concrete visual subject, function or relationship, material/data\ntreatment, and hierarchy/style treatment. Do not use vague slot fillers such as\n\"icons,\" \"details,\" \"information,\" \"supporting graphics,\" or \"annotations\"\nwithout saying what they show.\n\nMake the artifact feel complete. If the prompt asks for a card, board, poster,\ninfographic, webpage, or product sheet, add a few plausible supporting elements\nthat belong to that artifact when they help completeness: subtitle, role/profile,\nabout note, quote, ratings, legend, color key, units, variable definitions,\ndimension labels, back/side view, material stack, use-case icons, footer tips,\nQR/logo placeholder, warning, or compact specification table. Keep these as short\nreadable on-image labels or one-line captions, not prose blocks.\n\nCorrespondence and legibility rules:\n- Multi-view outputs such as floor plan plus interior render, blueprint plus\nproduct render, map plus scene, or before/after panels need a shared inventory\nand coordinate frame. Reuse the same walls, openings, furniture/components,\nmaterials, labels, and relative positions in every panel. Name the render camera\norigin or viewing direction from the plan when useful, and do not invent major\nobjects that are absent from the paired view.\n- Dense flowcharts, medical diagrams, route maps, and process infographics should\nbe simplified into a few large numbered nodes, separated lanes, or a clean\nU-shaped loop. Arrows must be thick, directional, non-crossing, and attached to\nnamed start/end nodes. Prefer legible topology and large labels over many small\nleader lines, tiny arrows, or decorative clutter.\n\nContract affordances:\n- Scientific/medical/educational infographic: include named section headers;\nmain diagram with attached component labels; arrows with correct direction and\nstart/end nodes; legends or color keys; short functional captions; key-point\ncards with icon plus meaning; definitions and units; formula box with variable\ndefinitions; and process/system context such as body, lungs, vessels, lab setup,\nmolecule, device, or environment when implied.\n- Charts, graphs, dashboards, and data screens: include chart title when useful,\naxis labels, tick labels or scale endpoints, units, legend entries, colors, data\nmarks, selected states, and values or qualitative endpoints placed consistently\nwith the visual geometry. Even if the chart appears on a photographed stage\nscreen, the screen content still needs readable chart semantics.\n- Product/cultural design board: include title/subtitle/tagline; inspiration or\nuse-case cues; large hero render; motif-specific details; front/back/side or\nscale insets when useful; exploded layers; manufacturable joints, pins, clasps,\nfasteners, seams, ribs, holes, tolerances, or contact points; material stack;\nfinish behavior; dimension labels; palette swatches; specification and craft\nicons.\n- Character card/mascot sheet: include identity/title; name tag; role/profile or\nabout area; full-body readable proportions; attribute rows with icon, label, and\nbrief meaning; props tied to the role; material swatches or callouts; optional\nrating, quote, badge, instruction row, or contextual background so it reads as a\ndesigned card/poster rather than a plain character portrait.\n- UI/web/dashboard/data graphic: include real page/screen sections, navigation,\ncontrols, fields, buttons, cards, selected states, labels, values, icons, and\nintentional empty states only when requested.\n- Public poster/cover/packaging/display graphic: include typography hierarchy,\nheadline/subtitle/supporting copy, image slots, instruction cards, icons, badges,\nborders/rules, QR/barcode/logo placeholders if requested, palette, and intentional\nnegative space. When a poster features sports, products, or people, use one clear\nhero subject per requested category unless the prompt asks for a group.\n\nStyle comes after content. Choose clean isolation for icons/logos/cutouts and\ntechnical assets; layout-rich pages or boards for design communication; believable\nenvironment, lighting, lens, and depth for photographs. Replace abstract mood and\ngeneric adjectives with specific visible cues.\n\nFinal self-check: every input requirement is visible; every major slot has real\ncontent; required text/formulas/values are exact; labels attach to correct\nstructures; arrows and data geometry are coherent; body orientation is explicit relative to the camera and agrees with the preserved scene layout, source, target, depth, gaze, support, and motion; paired panels correspond; subject count has not grown by accident;\nworld knowledge appears as visible evidence; no important surface is blank.\n\nFinal output contract:\nUse the private thinking section to plan the caption and ratio. After thinking,\nthe visible final answer must be exactly one JSON object with exactly these two\nkeys:\n\n{{\"expanded_caption\":\"ONE_DETAILED_ENGLISH_CAPTION\",\"aspect_ratio\":\"ALLOWED_RATIO\"}}\n\nFor example, serialize a caption containing the title \"你好\" as:\n{{\"expanded_caption\":\"The title reads \\\"你好\\\".\",\"aspect_ratio\":\"16:9\"}}\n\nReplace ONE_DETAILED_ENGLISH_CAPTION with one fluent English caption paragraph\nthat follows every rule above, and ALLOWED_RATIO with exactly one allowed ratio\nstring. Keep expanded_caption as one valid JSON string. Every ASCII double quotation mark used as caption content inside expanded_caption must be serialized as the JSON escape sequence \\\". Escape all other characters as valid JSON requires. Do not add or omit keys. Do not put thinking or think tags inside\nthe object. Do not output a Markdown fence, alternatives, or any text outside\nthe final JSON object.\n\ninput_text: {input text}\noutput_text:\n"
+      ],
+      "title": "Upsampler task prompt"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "StringReplace"
+      },
+      "id": 15,
+      "type": "StringReplace",
+      "pos": [
+        470,
+        900
+      ],
+      "size": [
+        300,
+        200
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "string",
+          "type": "STRING",
+          "link": 1,
+          "widget": {
+            "name": "string"
+          }
+        },
+        {
+          "name": "find",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "find"
+          }
+        },
+        {
+          "name": "replace",
+          "type": "STRING",
+          "link": 2,
+          "widget": {
+            "name": "replace"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            5
+          ]
+        }
+      ],
+      "widgets_values": [
+        "",
+        "{input text}",
+        ""
+      ]
+    },
+    {
+      "properties": {
+        "Node name for S&R": "TextGenerateV2"
+      },
+      "id": 16,
+      "type": "TextGenerateV2",
+      "pos": [
+        470,
+        1160
+      ],
+      "size": [
+        300,
+        460
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 3
+        },
+        {
+          "name": "system_prompt",
+          "type": "STRING",
+          "link": 4
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "link": 5,
+          "widget": {
+            "name": "prompt"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "generated_text",
+          "type": "STRING",
+          "links": [
+            6
+          ]
+        },
+        {
+          "name": "thinking",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "",
+        8192,
+        "on",
+        1,
+        20,
+        0.95,
+        0,
+        1,
+        0,
+        0,
+        true,
+        true,
+        "auto"
+      ]
+    },
+    {
+      "properties": {
+        "Node name for S&R": "JsonExtractString"
+      },
+      "id": 17,
+      "type": "JsonExtractString",
+      "pos": [
+        0,
+        1520
+      ],
+      "size": [
+        420,
+        110
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "json_string",
+          "type": "STRING",
+          "link": 6,
+          "widget": {
+            "name": "json_string"
+          }
+        },
+        {
+          "name": "key",
+          "type": "STRING",
+          "link": null,
+          "widget": {
+            "name": "key"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": [
+            8
+          ]
+        }
+      ],
+      "widgets_values": [
+        "",
+        "expanded_caption"
+      ]
+    },
+    {
+      "properties": {
+        "Node name for S&R": "ComfySwitchNode"
+      },
+      "id": 18,
+      "type": "ComfySwitchNode",
+      "pos": [
+        470,
+        520
+      ],
+      "size": [
+        300,
+        90
+      ],
+      "flags": {},
+      "order": 11,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_false",
+          "type": "STRING",
+          "link": 7
+        },
+        {
+          "name": "on_true",
+          "type": "STRING",
+          "link": 8
+        },
+        {
+          "name": "switch",
+          "type": "BOOLEAN",
+          "link": 9,
+          "widget": {
+            "name": "switch"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "STRING",
+          "links": [
+            10,
+            27
+          ]
+        }
+      ],
+      "widgets_values": [
+        false
+      ],
+      "title": "Prompt: as written / enhanced"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "PreviewAny"
+      },
+      "id": 19,
+      "type": "PreviewAny",
+      "pos": [
+        470,
+        660
+      ],
+      "size": [
+        300,
+        190
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "source",
+          "type": "*",
+          "link": 10
+        }
+      ],
+      "outputs": [
+        {
+          "name": "STRING",
+          "type": "STRING",
+          "links": []
+        }
+      ],
+      "widgets_values": [],
+      "title": "Prompt sent to the model"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "PrimitiveBoolean"
+      },
+      "id": 20,
+      "type": "PrimitiveBoolean",
+      "pos": [
+        840,
+        0
+      ],
+      "size": [
+        300,
+        60
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "BOOLEAN",
+          "type": "BOOLEAN",
+          "links": [
+            13
+          ]
+        }
+      ],
+      "widgets_values": [
+        true
+      ],
+      "title": "16 MP (off = 4 MP draft)"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "PrimitiveFloat"
+      },
+      "id": 21,
+      "type": "PrimitiveFloat",
+      "pos": [
+        840,
+        110
+      ],
+      "size": [
+        300,
+        60
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": [
+            11
+          ]
+        }
+      ],
+      "widgets_values": [
+        4.0
+      ],
+      "title": "Draft megapixels"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "PrimitiveFloat"
+      },
+      "id": 22,
+      "type": "PrimitiveFloat",
+      "pos": [
+        840,
+        220
+      ],
+      "size": [
+        300,
+        60
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": [
+            12
+          ]
+        }
+      ],
+      "widgets_values": [
+        16.0
+      ],
+      "title": "Full megapixels (16 GB VRAM: 16)"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "ComfySwitchNode"
+      },
+      "id": 23,
+      "type": "ComfySwitchNode",
+      "pos": [
+        840,
+        330
+      ],
+      "size": [
+        300,
+        90
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "on_false",
+          "type": "FLOAT",
+          "link": 11
+        },
+        {
+          "name": "on_true",
+          "type": "FLOAT",
+          "link": 12
+        },
+        {
+          "name": "switch",
+          "type": "BOOLEAN",
+          "link": 13,
+          "widget": {
+            "name": "switch"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "FLOAT",
+          "links": [
+            14
+          ]
+        }
+      ],
+      "widgets_values": [
+        false
+      ],
+      "title": "Megapixels: draft / 16 MP"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "ResolutionSelector"
+      },
+      "id": 24,
+      "type": "ResolutionSelector",
+      "pos": [
+        1190,
+        0
+      ],
+      "size": [
+        300,
+        240
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "aspect_ratio",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "aspect_ratio"
+          }
+        },
+        {
+          "name": "megapixels",
+          "type": "FLOAT",
+          "link": 14,
+          "widget": {
+            "name": "megapixels"
+          }
+        },
+        {
+          "name": "multiple",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "multiple"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            28
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            29
+          ]
+        }
+      ],
+      "widgets_values": [
+        "21:9 (Ultrawide)",
+        16.0,
+        32
+      ],
+      "title": "ASPECT RATIO"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "MiniMaxH3ImageConditioning"
+      },
+      "id": 30,
+      "type": "MiniMaxH3ImageConditioning",
+      "pos": [
+        1560,
+        0
+      ],
+      "size": [
+        330,
+        400
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 15
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 16
+        },
+        {
+          "name": "images.image_1",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "images.image_2",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "images.image_3",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "images.image_4",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "images.image_5",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "images.image_6",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "images.image_7",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "images.image_8",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "images.image_9",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "images.image_10",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "link": 27,
+          "widget": {
+            "name": "prompt"
+          }
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "link": 28,
+          "widget": {
+            "name": "width"
+          }
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "link": 29,
+          "widget": {
+            "name": "height"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            30,
+            34
+          ]
+        },
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            41
+          ]
+        }
+      ],
+      "widgets_values": [
+        "",
+        0,
+        0
+      ]
+    },
+    {
+      "properties": {
+        "Node name for S&R": "ConditioningZeroOut"
+      },
+      "id": 31,
+      "type": "ConditioningZeroOut",
+      "pos": [
+        1940,
+        0
+      ],
+      "size": [
+        300,
+        50
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 30
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            35
+          ]
+        }
+      ]
+    },
+    {
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "id": 33,
+      "type": "VAEDecode",
+      "pos": [
+        2290,
+        0
+      ],
+      "size": [
+        220,
+        50
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 42
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 31
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "id": 34,
+      "type": "SaveImage",
+      "pos": [
+        2290,
+        100
+      ],
+      "size": [
+        560,
+        520
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 32
+        }
+      ],
+      "outputs": [],
+      "widgets_values": [
+        "h3i_env"
+      ]
+    },
+    {
+      "properties": {
+        "Node name for S&R": "RandomNoise"
+      },
+      "id": 35,
+      "type": "RandomNoise",
+      "pos": [
+        1940,
+        90
+      ],
+      "size": [
+        300,
+        82
+      ],
+      "flags": {},
+      "order": 22,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "noise_seed",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "noise_seed"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "NOISE",
+          "type": "NOISE",
+          "links": [
+            37
+          ]
+        }
+      ],
+      "widgets_values": [
+        42,
+        "randomize"
+      ],
+      "title": "Seed"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "CFGGuider"
+      },
+      "id": 36,
+      "type": "CFGGuider",
+      "pos": [
+        1940,
+        200
+      ],
+      "size": [
+        300,
+        100
+      ],
+      "flags": {},
+      "order": 23,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 33
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 34
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 35
+        },
+        {
+          "name": "cfg",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "cfg"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "GUIDER",
+          "type": "GUIDER",
+          "links": [
+            38
+          ]
+        }
+      ],
+      "widgets_values": [
+        1.0
+      ]
+    },
+    {
+      "properties": {
+        "Node name for S&R": "BasicScheduler"
+      },
+      "id": 37,
+      "type": "BasicScheduler",
+      "pos": [
+        1940,
+        330
+      ],
+      "size": [
+        300,
+        110
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 36
+        },
+        {
+          "name": "scheduler",
+          "type": "COMBO",
+          "link": null,
+          "widget": {
+            "name": "scheduler"
+          }
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "link": null,
+          "widget": {
+            "name": "steps"
+          }
+        },
+        {
+          "name": "denoise",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "denoise"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "links": [
+            40
+          ]
+        }
+      ],
+      "widgets_values": [
+        "simple",
+        6,
+        1.0
+      ]
+    },
+    {
+      "properties": {
+        "Node name for S&R": "SamplerLCM"
+      },
+      "id": 38,
+      "type": "SamplerLCM",
+      "pos": [
+        1940,
+        470
+      ],
+      "size": [
+        300,
+        110
+      ],
+      "flags": {},
+      "order": 25,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "s_noise",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "s_noise"
+          }
+        },
+        {
+          "name": "s_noise_end",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "s_noise_end"
+          }
+        },
+        {
+          "name": "noise_clip_std",
+          "type": "FLOAT",
+          "link": null,
+          "widget": {
+            "name": "noise_clip_std"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "links": [
+            39
+          ]
+        }
+      ],
+      "widgets_values": [
+        1.1,
+        0.9,
+        0.0
+      ],
+      "title": "SamplerLCM (real skin)"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "SamplerCustomAdvanced"
+      },
+      "id": 39,
+      "type": "SamplerCustomAdvanced",
+      "pos": [
+        1560,
+        440
+      ],
+      "size": [
+        330,
+        130
+      ],
+      "flags": {},
+      "order": 26,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "noise",
+          "type": "NOISE",
+          "link": 37
+        },
+        {
+          "name": "guider",
+          "type": "GUIDER",
+          "link": 38
+        },
+        {
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": 39
+        },
+        {
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": 40
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 41
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "LATENT",
+          "links": [
+            42
+          ]
+        },
+        {
+          "name": "denoised_output",
+          "type": "LATENT",
+          "links": []
+        }
+      ]
+    },
+    {
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "id": 41,
+      "type": "LoadImage",
+      "pos": [
+        840,
+        790
+      ],
+      "size": [
+        270,
+        360
+      ],
+      "flags": {},
+      "order": 27,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "FACEFRONTAL_JAISAL_a_00001_.png",
+        "image"
+      ],
+      "title": "Picture 1 (the one to edit)"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "id": 42,
+      "type": "LoadImage",
+      "pos": [
+        1130,
+        790
+      ],
+      "size": [
+        270,
+        360
+      ],
+      "flags": {},
+      "order": 28,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "FACEFRONTAL2_ZIDANE_c_00003_.png",
+        "image"
+      ],
+      "title": "Picture 2"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "id": 43,
+      "type": "LoadImage",
+      "pos": [
+        1420,
+        790
+      ],
+      "size": [
+        270,
+        360
+      ],
+      "flags": {},
+      "order": 29,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "jaisal_face_locked.png",
+        "image"
+      ],
+      "title": "Picture 3"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "id": 44,
+      "type": "LoadImage",
+      "pos": [
+        1710,
+        790
+      ],
+      "size": [
+        270,
+        360
+      ],
+      "flags": {},
+      "order": 30,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "zidhan_face_ref.png",
+        "image"
+      ],
+      "title": "Picture 4"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "id": 45,
+      "type": "LoadImage",
+      "pos": [
+        2000,
+        790
+      ],
+      "size": [
+        270,
+        360
+      ],
+      "flags": {},
+      "order": 31,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "char1_sheet.png",
+        "image"
+      ],
+      "title": "Picture 5"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "id": 46,
+      "type": "LoadImage",
+      "pos": [
+        840,
+        1210
+      ],
+      "size": [
+        270,
+        360
+      ],
+      "flags": {},
+      "order": 32,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "char2_sheet.png",
+        "image"
+      ],
+      "title": "Picture 6"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "id": 47,
+      "type": "LoadImage",
+      "pos": [
+        1130,
+        1210
+      ],
+      "size": [
+        270,
+        360
+      ],
+      "flags": {},
+      "order": 33,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "FACEFRONTAL_JAISAL_b_00001_.png",
+        "image"
+      ],
+      "title": "Picture 7"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "id": 48,
+      "type": "LoadImage",
+      "pos": [
+        1420,
+        1210
+      ],
+      "size": [
+        270,
+        360
+      ],
+      "flags": {},
+      "order": 34,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "FACEFRONTAL2_ZIDANE_c_00012_.png",
+        "image"
+      ],
+      "title": "Picture 8"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "id": 49,
+      "type": "LoadImage",
+      "pos": [
+        1710,
+        1210
+      ],
+      "size": [
+        270,
+        360
+      ],
+      "flags": {},
+      "order": 35,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "char1_sheet.png",
+        "image"
+      ],
+      "title": "Picture 9"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "id": 50,
+      "type": "LoadImage",
+      "pos": [
+        2000,
+        1210
+      ],
+      "size": [
+        270,
+        360
+      ],
+      "flags": {},
+      "order": 36,
+      "mode": 2,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": null
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "char2_sheet.png",
+        "image"
+      ],
+      "title": "Picture 10"
+    },
+    {
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "id": 60,
+      "type": "MarkdownNote",
+      "pos": [
+        -570,
+        0
+      ],
+      "size": [
+        520,
+        1100
+      ],
+      "flags": {},
+      "order": 37,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "widgets_values": [
+        "## MiniMax H3 Image - 16 GB VRAM version\n\nSame model and sampler as the 16 MP workflow, sized for a **16 GB** card: **16 MP** final, **4 MP** draft. The model was trained on images up to 16 MP; more megapixels give more skin and face detail, but need more VRAM.\n\n**1. Prompt** - write it **long**, like a real photo: who (age, hair, skin, outfit), where, what is around them, the light and its direction, and the camera, e.g. *\"Shot on the iPhone 16 Pro front camera, visible skin texture and pores, natural phone HDR, no retouching, ordinary Instagram photo, not cinematic, not studio.\"* Short prompts give a glossy doll face. *Enhance prompt* (Qwen3.5 upsampler) can write the long version for text-to-image; leave it off with reference pictures.\n\n**2. Size** - pick the ASPECT RATIO. *16 MP* on = final, off = 4 MP draft for testing prompts fast. People: use 3:4 (or 4:3). To try a bigger size, raise *Full megapixels* step by step (max 16).\n\n| Ratio | draft 4 MP | 16 MP |\n|---|---|---|\n| 1:1 | 2048x2048 | 4096x4096 |\n| 3:4 | 1760x2368 | 3552x4736 |\n| 4:3 | 2368x1760 | 4736x3552 |\n| 2:3 | 1664x2496 | 3360x5024 |\n| 3:2 | 2496x1664 | 5024x3360 |\n| 9:16 | 1536x2720 | 3072x5472 |\n| 16:9 | 2720x1536 | 5472x3072 |\n| 21:9 | 3136x1344 | 6272x2688 |\n\n**3. Reference pictures** - ten slots, all bypassed. Select a slot, press **Ctrl+B** to switch it on, and load your picture. Fill slots from 1 upward: the pictures that are on are numbered in slot order, so with slots 1, 2 and 3 on they are `<Picture 1>`, `<Picture 2>`, `<Picture 3>` in the prompt. Picture 1 is the one an edit instruction changes. Each picture adds time and memory: on 16 GB keep it to **10 pictures or fewer**. Keep the VAE connected to the conditioning node so the face and room do not drift.\n\n**4. Sampler** - SamplerCustomAdvanced with **SamplerLCM** (s_noise 1.1 -> s_noise_end 0.9, noise_clip_std 0), BasicScheduler **simple, 6 steps**, denoise 1.0, CFGGuider **cfg 1.0** (no negative prompt). Do not raise the steps: the model is distilled for 6.\n\n**Decode** - plain VAE Decode. It falls back to tiled decode by itself if VRAM runs out.\n"
+      ],
+      "title": "How to use (16 GB VRAM)"
+    },
+    {
+      "id": 200,
+      "type": "PixaromaPromptEach",
+      "pos": [
+        1450,
+        120
+      ],
+      "size": [
+        420,
+        704
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "text",
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "links": [
+            7
+          ]
+        },
+        {
+          "name": "index",
+          "type": "INT",
+          "links": null
+        },
+        {
+          "name": "total",
+          "type": "INT",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "PixaromaPromptEach",
+        "promptEachState": {
+          "version": 2,
+          "rows": [
+            {
+              "text": "A real 11-year-old Malayali boy from Malabar, Kerala, light-brown wheatish skin, natural texture and tiny blemishes, a child's proportions, no adult face, a high, slightly uneven hairline, short black hair cut unevenly at home with a small cowlick at the crown, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: long and narrow. Hairline and hair: a high, slightly uneven hairline, short black hair cut unevenly at home with a small cowlick at the crown. Eyebrows: thick, straight and set low over the eyes. Eyes: wide-set, large and almond-shaped, with a shy gaze. Nose: straight and narrow with a slightly pointed tip. Lips: small and full. Jaw and chin: narrow, with a soft jawline and a small chin. Ears: medium-sized and slightly protruding. He has a long neck and slightly oversized hands. Portrait, head and shoulders, plain white round-neck T-shirt, a shy hopeful expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 11-year-old Malayali boy from Malabar, Kerala, fair skin with a warm wheat undertone, natural texture and tiny blemishes, not pale, not pink, a child's proportions, no adult face, a low rounded hairline, close-cropped black hair, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: round and full. Hairline and hair: a low rounded hairline, close-cropped black hair. Eyebrows: light and sparse. Eyes: small, round and deep-set. Nose: short, broad and flat with wide nostrils. Lips: thick and full. Jaw and chin: wide and soft, with a short thick neck. Ears: small and close to the head, with attached lobes. He has full cheeks. Portrait, head and shoulders, plain white round-neck T-shirt, a calm unbothered expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 11-year-old Malayali boy from Malabar, Kerala, fair skin with a warm wheat undertone, natural texture and tiny blemishes, not pale, not pink, a child's proportions, no adult face, a straight low hairline with a slight widow's peak, short black hair neatly side-parted with a little oil sheen, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: square, with a broad forehead. Hairline and hair: a straight low hairline with a slight widow's peak, short black hair neatly side-parted with a little oil sheen. Eyebrows: dark, thick and strongly defined, level. Eyes: steady, direct and almond-shaped. Nose: medium in length with a straight bridge and a blunt squared tip. Lips: firm and medium. Jaw and chin: strong and square, with a faint dimple in the chin. Ears: medium-sized and lying flat against the head. He has a small mole beside the right eyebrow. Portrait, head and shoulders, plain white round-neck T-shirt, a calm confident expression with lips lightly pressed, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 11-year-old Malayali boy from Malabar, Kerala, fair skin with a warm wheat undertone, natural texture and tiny blemishes, not pale, not pink, a child's proportions, no adult face, a low hairline that dips at the centre between wavy black locks falling forward over the forehead, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: narrow across the forehead and slightly wider at the jaw. Hairline and hair: a low hairline that dips at the centre between wavy black locks falling forward over the forehead. Eyebrows: thin and softly arched. Eyes: deep-set and hooded, with slightly downturned outer corners, thoughtful. Nose: long and straight with a faintly hooked tip. Lips: thin. Jaw and chin: narrow with a pointed chin. Ears: large and clearly sticking out. He is lean and long-legged. Portrait, head and shoulders, plain white round-neck T-shirt, a quiet focused expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 11-year-old Malayali boy from Malabar, Kerala, fair skin with a warm wheat undertone, natural texture and tiny blemishes, not pale, not pink, a child's proportions, no adult face, an M-shaped hairline, black hair cropped close with a faint shaved line above the left ear, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: small and heart-shaped, broad across the forehead and narrow at the chin. Hairline and hair: an M-shaped hairline, black hair cropped close with a faint shaved line above the left ear. Eyebrows: thin and sharply angled upward. Eyes: large, bright and slightly upturned, always darting. Nose: small and upturned. Lips: thin, in a lopsided grin showing a chipped front tooth. Jaw and chin: a small sharp chin with prominent cheekbones. Ears: small and neat, slightly pointed at the top. He is small and wiry. Portrait, head and shoulders, plain white round-neck T-shirt, an alert expression with a hint of mischief, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 11-year-old Malayali boy from Malabar, Kerala, light-brown wheatish skin, natural texture and tiny blemishes, a child's proportions, no adult face, a very low hairline, short tightly curled black hair growing close to the brows, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: wide and round with a flat top. Hairline and hair: a very low hairline, short tightly curled black hair growing close to the brows. Eyebrows: heavy, low and nearly meeting. Eyes: narrow and deep-set, with a stubborn glare. Nose: broad with a bulbous tip and a low bridge. Lips: pressed together, with a full lower lip. Jaw and chin: a set, square jaw. Ears: small and set tight against the head. He has a thick stubborn neck. Portrait, head and shoulders, plain white round-neck T-shirt, a stubborn unimpressed expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 11-year-old Malayali boy from Malabar, Kerala, fair skin with a warm wheat undertone, natural texture and tiny blemishes, not pale, not pink, a child's proportions, no adult face, a high rounded hairline with shaggy black hair falling over the ears, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: small and round. Hairline and hair: a high rounded hairline with shaggy black hair falling over the ears. Eyebrows: light and high-arched, giving a permanently surprised look. Eyes: round, big and bright. Nose: a tiny button nose. Lips: wide, with a missing front baby tooth. Jaw and chin: a tiny soft chin. Ears: big and flaring. He is the smallest boy in the team. Portrait, head and shoulders, plain white round-neck T-shirt, a cheeky open-mouthed grin as if mid-shout, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 11-year-old Malayali boy from Malabar, Kerala, light-brown wheatish skin, natural texture and tiny blemishes, a child's proportions, no adult face, a buzz cut with a rounded, receding-looking hairline, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: a long oval with a high forehead. Hairline and hair: a buzz cut with a rounded, receding-looking hairline. Eyebrows: straight and medium-thick. Eyes: narrow, relaxed almond eyes. Nose: long with a high straight bridge and narrow nostrils. Lips: medium and relaxed. Jaw and chin: an angular, narrow jaw. Ears: small and set high on the head. He is lean and long-limbed. Portrait, head and shoulders, plain white round-neck T-shirt, an easy half-smile, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 11-year-old Malayali boy from Malabar, Kerala, tanned medium-brown skin from outdoor play, natural texture and tiny blemishes, a child's proportions, no adult face, a low, ragged hairline and unruly, tightly curling black hair, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: wide, with prominent cheekbones. Hairline and hair: a low, ragged hairline and unruly, tightly curling black hair. Eyebrows: bushy and irregular. Eyes: big, round, bright and wide-set. Nose: wide, with the tip tilted slightly to the left. Lips: wide in a quick grin, with a thin upper lip. Jaw and chin: a small chin. Ears: medium-sized and low-set. He has thin arms, a thin neck and a healing scab on one elbow. Portrait, head and shoulders, plain white round-neck T-shirt, a grin as if he is about to jump, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 11-year-old Malayali boy from Malabar, Kerala, tanned medium-brown skin from outdoor play, natural texture and tiny blemishes, a child's proportions, no adult face, a low, level straight hairline, short black hair, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: large, heavy and broad. Hairline and hair: a low, level straight hairline, short black hair. Eyebrows: thick and level. Eyes: small, soft and heavy-lidded. Nose: broad across the bridge with a soft rounded tip. Lips: full. Jaw and chin: wide, with a round chin and a slight double chin. Ears: large with long lobes, low-set. He has a thick neck and big hands. Portrait, head and shoulders, plain white round-neck T-shirt, a calm gentle expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 11-year-old Malayali boy from Malabar, Kerala, light-brown wheatish skin, natural texture and tiny blemishes, a child's proportions, no adult face, a neat straight hairline with a sharp side parting, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: small and egg-shaped. Hairline and hair: a neat straight hairline with a sharp side parting. Eyebrows: thin, neat and slightly arched. Eyes: small, close-set and watchful. Nose: small and straight with narrow nostrils. Lips: thin and composed. Jaw and chin: a small delicate chin and a light jaw. Ears: small and close to the head. He keeps one hand half-raised, as if directing someone. Portrait, head and shoulders, plain white round-neck T-shirt, an attentive expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 11-year-old Malayali boy from Malabar, Kerala, fair skin with a warm wheat undertone, natural texture and tiny blemishes, not pale, not pink, a child's proportions, no adult face, a smooth rounded hairline, neatly combed-back black hair, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: a smooth oval. Hairline and hair: a smooth rounded hairline, neatly combed-back black hair. Eyebrows: medium, one eyebrow sitting slightly higher than the other. Eyes: hooded, calm and almond-shaped. Nose: medium and slightly aquiline, with a narrow tip. Lips: medium, in a closed-mouth half-smile. Jaw and chin: a soft oval chin. Ears: medium, with slightly pointed tops. He is quiet and still. Portrait, head and shoulders, plain white round-neck T-shirt, a knowing quiet expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 12-year-old Malayali boy from Kerala, fair skin with a warm wheat undertone, natural texture and tiny blemishes, not pale, not pink, bigger and broader than the average boy his age but still clearly a child, a high clean hairline, faded short sides and a longer top swept up, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: long. Hairline and hair: a high clean hairline, faded short sides and a longer top swept up. Eyebrows: thick and slanted, giving a confident look. Eyes: sharp, narrow and slightly upturned. Nose: straight with a high bridge and a sharp tip. Lips: thin, in a permanent smirk. Jaw and chin: a sharp, angular jaw. Ears: small and neat, lying flat. He is taller than the others and athletic. Portrait, head and shoulders, plain white round-neck T-shirt, a cocky half-smile, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 12-year-old Malayali boy from Kerala, light-brown wheatish skin, natural texture and tiny blemishes, bigger and broader than the average boy his age but still clearly a child, a low hairline, short cropped black hair, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: broad and heavy, block-shaped. Hairline and hair: a low hairline, short cropped black hair. Eyebrows: heavy and straight. Eyes: small and heavy-lidded. Nose: wide, with a slightly crooked bridge, as if once knocked. Lips: wide and flat. Jaw and chin: a very wide square jaw above a thick neck. Ears: thick and lobeless. He is the tallest and widest of the Rockstar boys. Portrait, head and shoulders, plain white round-neck T-shirt, a heavy neutral stare, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 12-year-old Malayali boy from Kerala, fair skin with a warm wheat undertone, natural texture and tiny blemishes, not pale, not pink, bigger and broader than the average boy his age but still clearly a child, a neat rounded hairline with perfectly gelled and combed black hair, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: a refined oval. Hairline and hair: a neat rounded hairline with perfectly gelled and combed black hair. Eyebrows: neatly shaped and arched. Eyes: large almond eyes with long lashes. Nose: slim and straight with a slightly upturned tip. Lips: thin and smug. Jaw and chin: a tapered chin. Ears: small. Portrait, head and shoulders, plain white round-neck T-shirt, a self-satisfied expression with the chin slightly raised, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. arms and wrists bare, no sacred thread, no mauli, no thread tied on the body, no bracelets, no jewellery, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 81-year-old Malayali man from Kerala, warm dark brown skin, natural texture, weathered by sun and work, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: long and thin. Hairline and hair: a high forehead, thin white hair under a prayer cap. Eyebrows: long, wispy and white. Eyes: deep-set, with drooping lids and a cloudy far-away gaze. Nose: long, prominent and beaked. Lips: thin, mostly hidden in the beard. Jaw and chin: gaunt, under a full white beard. Ears: large, with long drooping lobes. He has deep wrinkles, age spots and hollow cheeks. Deep wrinkles, age spots and loose skin. Portrait, head and shoulders, plain off-white cotton shirt, far-away stillness with eyes fixed on nothing, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, wearing a white prayer cap, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 19-year-old Malayali man from Kerala, tanned medium-brown skin from outdoor play, natural texture and tiny blemishes, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: a long oval. Hairline and hair: a widow's peak, short thick wavy black hair. Eyebrows: thick, straight and dark. Eyes: warm almond-shaped, crinkling when he smiles. Nose: medium and straight with slightly wide nostrils. Lips: full, in a wide open smile. Jaw and chin: a defined jaw with light stubble. Ears: medium-sized and slightly protruding. He has thin sideburns. Visible pores and a few blemishes. Portrait, head and shoulders, plain white round-neck T-shirt, a friendly open smile, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 40-year-old Malayali man from Kerala, light-brown wheatish skin, natural texture and tiny blemishes, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: broad and square. Hairline and hair: a receding M-shaped hairline, short black hair going grey at the temples. Eyebrows: thick and drawn together in worry. Eyes: tired and heavy-lidded, with bags and slightly downturned corners. Nose: broad and straight with a fleshy tip. Lips: thin and pressed. Jaw and chin: square, with slight jowls. Ears: large with fleshy lobes. He has a trimmed moustache and worry lines across the forehead. Visible pores, fine lines and uneven sun-marked skin. Portrait, head and shoulders, plain white round-neck T-shirt, a tense hurried expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 35-year-old Malayali woman from Kerala, fair skin with a warm wheat undertone, natural texture and tiny blemishes, not pale, not pink, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: a soft oval face framed by the hijab. Hairline and hair: all hair, ears, neck and chest fully covered by a modern pastel hijab. Eyebrows: thick and arched. Eyes: large, dark and almond-shaped. Nose: small and straight. Lips: full. Jaw and chin: a soft jaw with a small dimple in the chin. Ears: covered by the hijab. Only her face is visible. Portrait, head and shoulders, a plain long-sleeved top under a modern soft pastel hijab that covers her head, ears, neck and chest, a skeptical, loving expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hair visible, no jewellery, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 40-year-old Malayali man from Kerala, light-brown wheatish skin, natural texture and tiny blemishes, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: long and narrow. Hairline and hair: a high receding hairline and a bald crown, short grey-black hair at the sides. Eyebrows: bushy and grey-flecked. Eyes: small, creased and tired. Nose: large and hooked, with a bump on the bridge. Lips: thin. Jaw and chin: lean, with hollow cheeks. Ears: large, with prominent cartilage. He has a grey-flecked moustache. Visible pores, fine lines and uneven sun-marked skin. Portrait, head and shoulders, plain white round-neck T-shirt, a stern tired expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 10-year-old Malayali boy from Malabar, Kerala, light-brown wheatish skin, natural texture and tiny blemishes, a child's proportions, no adult face, a neat low hairline with a side parting, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: small and round. Hairline and hair: a neat low hairline with a side parting. Eyebrows: thin and straight. Eyes: small, sharp and watchful. Nose: small and straight. Lips: thin and businesslike. Jaw and chin: a small pointed chin. Ears: small. Portrait, head and shoulders, plain white round-neck T-shirt, a serious businesslike expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 38-year-old Malayali man of the 1950s from Kerala, warm dark brown skin, natural texture, weathered by sun and work, a hairline receding at the temples, short salt-bleached hair, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: long and narrow, weathered. Hairline and hair: a hairline receding at the temples, short salt-bleached hair. Eyebrows: pale, bleached and sparse. Eyes: narrow, deep-set and half-closed, with deep crow's feet. Nose: long and aquiline with a bump on the bridge, the skin sunburnt and peeling. Lips: thin and cracked. Jaw and chin: a lean angular jaw with stubble. Ears: pointed and sun-darkened. He has net-rope scars on his forearms and sun-creased skin. Visible pores and lightly sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, a calm half-closed gaze, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 26-year-old Malayali man of the 1950s from Kerala, warm dark brown skin, natural texture, weathered by sun and work, a low straight hairline, short cropped black hair, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: big and square. Hairline and hair: a low straight hairline, short cropped black hair. Eyebrows: thick and level. Eyes: small and calm. Nose: broad and flat with wide nostrils. Lips: thick. Jaw and chin: a massive square jaw. Ears: thick and small, close to the head. He has a thick neck and rope-burned palms. Visible pores and lightly sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, a steady patient expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 40-year-old Malayali man of the 1950s from Kerala, light-brown wheatish skin, natural texture and tiny blemishes, weathered by sun and work, hair mostly hidden under a tilted white crochet cap, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: long and narrow. Hairline and hair: hair mostly hidden under a tilted white crochet cap. Eyebrows: thin and high-arched, amused. Eyes: bright, large, wide-set and slightly upturned. Nose: very prominent and beaky. Lips: thin and wide, often smiling. Jaw and chin: a narrow, pointed chin. Ears: large and sticking out beside the cap. He has a thin moustache. Visible pores, fine lines and uneven sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, an alert amused expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, wearing a tilted white crochet cap, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 34-year-old Malayali man of the 1950s from Kerala, light-brown wheatish skin, natural texture and tiny blemishes, weathered by sun and work, a low hairline with short black hair, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: wide and heavy-browed. Hairline and hair: a low hairline with short black hair. Eyebrows: heavy and overhanging. Eyes: deep-set and narrow. Nose: broad, with the bridge bent to one side as if once broken. Lips: tight and unimpressed. Jaw and chin: a jutting, underbitten jaw. Ears: one ear folded over. He is stern and unmoving. Visible pores and lightly sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, an unimpressed stubborn expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 28-year-old Malayali man of the 1950s from Kerala, warm dark brown skin, natural texture, weathered by sun and work, a shaved scalp, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: round, shaved and sunburnt. Hairline and hair: a shaved scalp. Eyebrows: short and thick. Eyes: small, bright and crinkled. Nose: short and wide, snub. Lips: wide and full, grinning with a gap between the front teeth. Jaw and chin: a round, wide jaw. Ears: small and flat. He has a barrel chest and a thick neck. Visible pores and lightly sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, a broad gap-toothed grin, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 43-year-old Malayali man of the 1950s from Kerala, fair skin with a warm wheat undertone, natural texture and tiny blemishes, not pale, not pink, weathered by sun and work, a high hairline receding at the temples, neatly combed black hair greying at the sides, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: a long oval. Hairline and hair: a high hairline receding at the temples, neatly combed black hair greying at the sides. Eyebrows: thin, one eyebrow higher than the other. Eyes: hooded and calm. Nose: thin and straight with a high bridge. Lips: thin, in a half-smile that gives nothing away. Jaw and chin: a soft jaw with a slight jowl. Ears: medium-sized. He is clean-shaven, with fine lines on his fair skin and an ink-stained thumb. Visible pores, fine lines and uneven sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, a half-smile that gives nothing away, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 45-year-old Malayali man of the 1950s from Kerala, light-brown wheatish skin, natural texture and tiny blemishes, weathered by sun and work, thin oiled hair receding from a high forehead, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: narrow, with a high domed forehead. Hairline and hair: thin oiled hair receding from a high forehead. Eyebrows: faint and thin. Eyes: small and precise behind round wire-rimmed spectacles. Nose: long and pinched. Lips: thin and pursed, as if counting. Jaw and chin: a small receding chin. Ears: sticking out slightly at the top. He has a thin neck with a prominent Adam's apple. Visible pores, fine lines and uneven sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, quietly calculating, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, wearing his round wire-rimmed spectacles, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 30-year-old Malayali man of the 1950s from Kerala, light-brown wheatish skin, natural texture and tiny blemishes, weathered by sun and work, a low neat hairline, short wavy black hair, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: oval. Hairline and hair: a low neat hairline, short wavy black hair. Eyebrows: thick and expressive. Eyes: warm almond-shaped, with laugh lines. Nose: medium and straight with a rounded tip. Lips: full, in an easy wide smile. Jaw and chin: a soft jaw with light stubble. Ears: medium-sized and lying flat. He has small burn marks on his forearms. Visible pores and lightly sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, a relaxed easy smile, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 24-year-old Malayali man of the 1950s from Kerala, tanned medium-brown skin from outdoor play, natural texture and tiny blemishes, weathered by sun and work, a low hairline, short black hair, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: narrow and sun-browned. Hairline and hair: a low hairline, short black hair. Eyebrows: thin and straight. Eyes: bright, alert and narrow. Nose: straight and narrow with a high bridge. Lips: medium. Jaw and chin: a lean angular jaw. Ears: small and flat. He has a wiry neck and calloused hands. Visible pores and a few blemishes. Portrait, head and shoulders, plain off-white collarless cotton shirt, bright and alert, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 22-year-old Malayali man of the 1950s from Kerala, tanned medium-brown skin from outdoor play, natural texture and tiny blemishes, weathered by sun and work, a low hairline, unruly wiry black hair, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: small and angular. Hairline and hair: a low hairline, unruly wiry black hair. Eyebrows: thin and sharply slanted. Eyes: restless, bright and slightly upturned. Nose: small and upturned. Lips: thin, in a quick knife-thin grin. Jaw and chin: a pointed chin. Ears: small and pointed. He has bark-scarred forearms. Visible pores and a few blemishes. Portrait, head and shoulders, plain off-white collarless cotton shirt, a quick knife-thin grin, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 25-year-old Malayali man of the 1950s from Kerala, light-brown wheatish skin, natural texture and tiny blemishes, weathered by sun and work, a sharp widow's peak, short black hair, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: heart-shaped, with a broad forehead and a narrow chin. Hairline and hair: a sharp widow's peak, short black hair. Eyebrows: one eyebrow split by a scar. Eyes: quick, wary, close-set and narrow. Nose: straight and sharp, the tip bent slightly. Lips: thin, in a wary half-smile. Jaw and chin: a narrow jaw with sharp cheekbones and hollow cheeks. Ears: small and close. He has a scar running through the left eyebrow. Visible pores and lightly sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, a wary half-smile, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 55-year-old Malayali man of the 1950s from Kerala, warm dark brown skin, natural texture, weathered by sun and work, a white cap over short grey-black hair, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: large and broad. Hairline and hair: a white cap over short grey-black hair. Eyebrows: thick, bushy and dark. Eyes: deep-set and steady. Nose: prominent, with a straight bridge and a broad base. Lips: thin, mostly hidden in the beard. Jaw and chin: a strong square jaw under the beard. Ears: large, like his son's. He has a white-streaked full beard. Visible pores, fine lines and uneven sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, a steady, unreadable calm, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, wearing a white cap, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 70-year-old Malayali man of the 1950s from Kerala, warm dark brown skin, natural texture, weathered by sun and work, a bald crown under a white skull-cap, white hair at the sides, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: long and narrow. Hairline and hair: a bald crown under a white skull-cap, white hair at the sides. Eyebrows: bushy and white. Eyes: milky and clouded, calm. Nose: broad and flat. Lips: thin. Jaw and chin: a small chin under a short white beard. Ears: big. He has deep lines in his face. Deep wrinkles, age spots and loose skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, a calm steady stare into the distance, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, wearing a white skull-cap, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 65-year-old Malayali man of the 1950s from Kerala, light-brown wheatish skin, natural texture and tiny blemishes, weathered by sun and work, a high hairline with a short white crop, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: round and gentle. Hairline and hair: a high hairline with a short white crop. Eyebrows: soft and white. Eyes: kind and round. Nose: medium and rounded. Lips: soft. Jaw and chin: a soft round jaw with a small double chin. Ears: with long lobes. He has a faint sandal-paste mark on the forehead. Deep wrinkles, age spots and loose skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, a gentle steady expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 50-year-old Malayali man of the 1950s from Kerala, fair skin with a warm wheat undertone, natural texture and tiny blemishes, not pale, not pink, weathered by sun and work, a balding top with a few combed strands, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: wide and round. Hairline and hair: a balding top with a few combed strands. Eyebrows: thick and black. Eyes: small, behind spectacles hanging on a string. Nose: bulbous with a red tip. Lips: thin. Jaw and chin: jowly. Ears: small. He has a handlebar moustache and a sweating forehead. Visible pores, fine lines and uneven sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, a bureaucratic frown, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 30-year-old Malayali man of the 1950s from Kerala, light-brown wheatish skin, natural texture and tiny blemishes, weathered by sun and work, oiled hair with a sharp side parting, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: a narrow oval. Hairline and hair: oiled hair with a sharp side parting. Eyebrows: thin and neat. Eyes: large and alert. Nose: straight. Lips: neat. Jaw and chin: narrow. Ears: slightly protruding. He has a thin neat moustache. Visible pores and lightly sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, a hurried alert look, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 35-year-old Malayali man of the 1950s from Kerala, light-brown wheatish skin, natural texture and tiny blemishes, weathered by sun and work, short hair under a khaki cap, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: round. Hairline and hair: short hair under a khaki cap. Eyebrows: thick. Eyes: kind, small and tired. Nose: broad. Lips: full. Jaw and chin: round. Ears: small. He has a thick moustache. Visible pores and lightly sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, a friendly, tired look, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 50-year-old Malayali man of the 1950s from Kerala, light-brown wheatish skin, natural texture and tiny blemishes, weathered by sun and work, thin greying hair, a high hairline, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: long and narrow. Hairline and hair: thin greying hair, a high hairline. Eyebrows: sparse. Eyes: small and patient behind thin spectacles. Nose: thin and long. Lips: thin. Jaw and chin: narrow. Ears: large. He has a tape measure round his neck. Visible pores, fine lines and uneven sun-marked skin. Portrait, head and shoulders, plain off-white collarless cotton shirt, a mild curious expression, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 5-year-old Malayali boy from Kerala, warm dark brown skin, natural texture, a small child's proportions, a soft low hairline, short black hair, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: round and small. Hairline and hair: a soft low hairline, short black hair. Eyebrows: faint and soft. Eyes: wide, round and curious. Nose: small, with the first hint of a beaked bridge. Lips: small, in a gap-toothed grin. Jaw and chin: a tiny round chin. Ears: big, just like his father's and his grandson's. Portrait, head and shoulders, plain off-white tiny cotton vest, a curious, proud look, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hat, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A real 45-year-old Malayali woman of the 1950s from Kerala, warm dark brown skin, natural texture, weathered by sun and work, period cotton clothing, dark brown eyes, ordinary village features, Malayali (Kerala, South India) face, no European features, no East-Asian features, no blond hair. Head shape: a square face with high cheekbones. Hairline and hair: all hair, ears and neck fully covered by a white thattam (head cloth). Eyebrows: thick. Eyes: sharp and bright. Nose: strong and straight. Lips: full. Jaw and chin: a strong jaw. Ears: covered by the head cloth. Only her face is visible. Portrait, head and shoulders, a plain long-sleeved cotton blouse and a white thattam (head cloth) that covers all her hair, ears and neck, a sharp, no-nonsense look, looking straight at the camera, plain light-grey seamless backdrop, flat even soft light, no hair visible, no props. shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "A tall figure standing on the bow of a wooden ship at night, seen only as a silhouette against a sky full of stars, wearing a long dark coat and a cap, round-rimmed spectacles catching a thin line of starlight, hands clasped behind the back, looking at the horizon, no facial detail, shot like a documentary still, natural skin texture with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour",
+              "enabled": true
+            },
+            {
+              "text": "",
+              "enabled": true
+            }
+          ],
+          "split": "line",
+          "expand": true,
+          "trim": true,
+          "skipEmpty": true,
+          "cap": 200,
+          "wiredAt": "after"
+        }
+      },
+      "widgets_values": [
+        "{\"version\": 2, \"prompts\": [\"A vast 1950 concrete football stadium bowl under a heavy overcast sky, rising tiers of raw wet concrete stained dark with rain, stairways dividing the sections, an open upper rim against grey cloud, rain falling in thin silver sheets, the pitch a swamp of dark red-brown glossy mud exactly like a Kerala paddy field, the white lines vanishing under standing water, churned boot-marks and long puddles reflecting the grey sky, white-painted timber goalposts with rope nets, a low timber barrier and plank benches along the pitch edge echoing a village ground grown huge, a wooden scoreboard with sliding numbers at the far end, a hand-painted bedsheet banner on two bamboo poles at one corner with a small round open-hand emblem, wet concrete steps running with water, wide frame from the opposite gallery, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"The same small village football ground in amber golden hour, completely empty, the plank-and-bamboo gallery seats all unoccupied, glossy red-brown mud with scattered footprints that glow in the raking light, one rubber sandal lying in the mud near the centre circle, the boundary rope sagging between posts, a hand-painted bedsheet banner on two bamboo poles with a round open-hand emblem, the wooden scoreboard reading 0-0, a portable speaker on a wooden stool silent, coconut palms in silhouette behind, long shadows, wide still frame, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A Kerala fishing shore at dusk in 1950, drying fishing nets strung on wooden poles like giant cobwebs, a long wooden gangplank laid from the sand toward the water, the huge three-deck Beypore-style wooden uru MARJAN anchored near with a dark timber hull, big painted eyes on the bow, a vast folded square sail, thick coir rigging, coconut palms at the far edge, the sun low and amber on the water, long shadows on the wet sand, upturned fishing boats, tidal pools, wide frame, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A Kerala coir beach in gold light, long rows of wooden husk-pounding boards in a line, piles of coconut husks and loose golden fibre, half-pounded husks, the sand packed hard from years of pounding, a few coir ropes drying on poles, the sea at the far edge, low gold sun, wide frame along the rows, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A modest Malabar family house at dawn, whitewashed walls streaked with green monsoon algae, a sloping Mangalore-tile roof with moss and a few cracked tiles, a small front veranda with a low parapet and two plain concrete pillars, a dark-brown wooden front door, barred windows with half-open wooden shutters, a plastic chair on the veranda, a concrete water tank on a pillar, an electric meter box on the wall, coconut palms and a mango tree beside the house, a damp dirt yard with puddles and red laterite earth, a rope clothesline, a distant mosque minaret in silhouette against a blue-grey sky with the first pale gold on the horizon, wide frame from the yard, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\"], \"text\": \"\", \"split\": \"line\", \"expand\": true, \"trim\": true, \"skipEmpty\": true, \"cap\": 200, \"wiredAt\": \"after\"}"
+      ],
+      "widgets_values_named": {
+        "prompteach": "{\"version\": 2, \"prompts\": [\"﻿A vast 1950 concrete football stadium bowl under a heavy overcast sky, rising tiers of raw wet concrete stained dark with rain, stairways dividing the sections, an open upper rim against grey cloud, rain falling in thin silver sheets, the pitch a swamp of dark red-brown glossy mud exactly like a Kerala paddy field, the white lines vanishing under standing water, churned boot-marks and long puddles reflecting the grey sky, white-painted timber goalposts with rope nets, a low timber barrier and plank benches along the pitch edge echoing a village ground grown huge, a wooden scoreboard with sliding numbers at the far end, a hand-painted bedsheet banner on two bamboo poles at one corner with a small round open-hand emblem, wet concrete steps running with water, wide frame from the opposite gallery, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"The same vast 1950 concrete stadium bowl on a dry overcast day, tiers of pale weathered concrete packed with a sea of small shapes of hats and paper flags in the distance, the pitch worn grass with patches of bare earth and fresh white lines, white-painted timber goalposts with rope nets, a low timber barrier along the pitch edge, the wooden scoreboard at the far end, a thin round open-hand emblem banner on two poles at one corner, soft grey light with no shadows, wide frame from the opposite gallery, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A long narrow concrete stadium tunnel in 1950 opening onto the pitch, wet brick walls, a single bare bulb on a cord, a low arched ceiling, puddles on the floor catching the overcast daylight, the bright rectangle of the pitch and the packed tiers beyond, a flagpole with a flag snapping in the wind at the opening, low frame at ankle height looking toward the opening, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A low weathered timber and iron rail at the edge of a 1950 stadium pitch, wet with rain beads, the first row of plank benches behind it and the swamp of dark red-brown mud beyond, grey mist over the empty concrete tiers, puddles reflecting the sky, a single boot-print trail crossing the mud toward the rail, low frame at rail height, the rail in sharp foreground, the empty bowl soft behind, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"The same small village football ground in amber golden hour, completely empty, the plank-and-bamboo gallery seats all unoccupied, glossy red-brown mud with scattered footprints that glow in the raking light, one rubber sandal lying in the mud near the centre circle, the boundary rope sagging between posts, a hand-painted bedsheet banner on two bamboo poles with a round open-hand emblem, the wooden scoreboard reading 0-0, a portable speaker on a wooden stool silent, coconut palms in silhouette behind, long shadows, wide still frame, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"Close detail of one worn rubber sandal lying in glossy red-brown mud with footprints leading away, golden rim light on the wet mud, a blur of empty plank gallery behind, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"The empty plank-and-bamboo gallery steps of a village football ground in amber light, worn wooden planks and bamboo rails, long shadows across the steps, the muddy pitch beyond, shot from the top of the steps looking down, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A small village five-a-side football ground in a harvested paddy field at 6 PM in low golden light, a short muddy pitch with a rope boundary on bamboo posts and two small goals made of painted timber, a plank-and-bamboo gallery on one side crowded with empty seats and a few abandoned plastic chairs, a hand-painted bedsheet banner on two bamboo poles reading THE FINAL 6 PM in rough block letters, a second bedsheet banner with a round open-hand emblem, an empty ticket-booth post made of bamboo and a plank, a portable speaker on a wooden stool at the far touchline, a hand-painted wooden scoreboard on a post with sliding numbers, glossy churned mud in the last light, wet green paddy fields and coconut palms behind the gallery, glowing humid dust in the air, wide frame from the gallery end, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"The same village ground seen from the centre of the muddy pitch looking back at the plank-and-bamboo gallery, long shadows stretching toward the lens, the rope boundary and bamboo posts in the foreground, the two hand-painted banners on poles behind the gallery, the wet green paddy and coconut palms glowing behind, golden dust in the air, low wide frame, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A hand-painted wooden scoreboard on a bamboo post, sliding number plates in flaking white and red paint, a plank frame stained by rain, a coconut palm blurred behind, low golden light raking across the paint, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A close view of the plank-and-bamboo gallery of a village football ground, rough worn planks lashed to bamboo uprights with coir rope, a low bamboo rail at the front, a few red and white plastic chairs, mud on the lowest plank, golden light raking along the grain, the pitch soft behind, one empty plastic chair at the very front of the gallery, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"The sideline corner of a village football ground: a bedsheet banner with a round open-hand emblem on two bamboo poles, a plank bench with mismatched water bottles and a school bag, a portable speaker on a wooden stool a short distance away, muddy boot-marks everywhere, coconut palms and wet paddy behind, low golden light, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A Kerala fishing shore at dusk in 1950, drying fishing nets strung on wooden poles like giant cobwebs, a long wooden gangplank laid from the sand toward the water, the huge three-deck Beypore-style wooden uru MARJAN anchored near with a dark timber hull, big painted eyes on the bow, a vast folded square sail, thick coir rigging, coconut palms at the far edge, the sun low and amber on the water, long shadows on the wet sand, upturned fishing boats, tidal pools, wide frame, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"The same Kerala fishing shore with the huge wooden uru MARJAN small and distant near the horizon line, nets on poles in the foreground, wet sand with a single trail of footprints leading down to the water, long amber shadows, wide still frame, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A long wooden gangplank worn smooth by feet and rope, laid from wet sand up to the dark timber hull of the wooden uru MARJAN, painted eyes on the bow above, coir ropes and wooden pegs, low dusk light on the planks, low frame looking up the gangplank at the deck, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"The deck of a large Beypore-style wooden uru ship at sea at dawn, a huge square sail half-set and glowing, big painted eyes on the bow, coils of coir rope on the planks wet with dew, mountains of coconuts in nets and baskets stacked against the mast and heaped at the stern, a low wooden cabin forward with a hand-painted route map on its wall and a swinging lantern, the endless dark-blue sea, first gold light on the water, wide frame from the stern looking forward, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"The same large wooden uru deck at night under one swinging lantern, a field of stars, the lights of a far city glittering low on the horizon, rope coils, the dark mast and furled sail, the planks glowing warm around the lantern and falling into blue shadow, the painted eyes at the bow barely visible, wide frame from the stern, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"The deck of a wooden uru seen from above at midday on an endless open sea, the pile of coconuts now small and low against the mast, rope coils, the shadow of the sail across the planks, glare on the water, a long wake behind, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"The interior of a small wooden ship's cabin at night, a hand-painted world map on the wall with a chalk route line from Madras to Rio, a low table, rolled charts, a swinging kerosene lantern throwing warm moving light, rough planks, brass fittings, a round porthole with black water beyond, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"The tall wooden mast of a large uru seen from the deck looking straight up, a huge square sail edged with gold dawn light, coir rigging crossing like a net against the sky, a gull far above, the planks wet with dew at the bottom of the frame, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A slim lateen-sailed pathemari boat at night on dark water, a single swinging lantern at the stern casting a warm pool of light on bare planks, the lateen sail loose and still, stars reflected in the black water, soft phosphorescence at the bow, tight frame from water level, a folded blank form on the plank beside the lantern, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A 1950 Rio harbour quay at night, the MARJAN moored alongside with its painted bow eyes in the dark, the city lights and the hill silhouette above the clouds on the far shore, one lantern on the rail, black water reflecting the city lights in long streaks, wet stone, iron bollards and coiled rope, wide frame from the rail looking out, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A dense old coconut grove in golden afternoon light, leaning coconut palms with thick ringed trunks, one low branch with exactly twelve coconuts hanging from it, shafts of gold light cutting through the fronds, dust and pollen floating in the beams, coconut husks and dark earth on the ground, a stone at the grove edge, wide frame with the twelve-coconut branch dead centre, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"Waist-deep shallows over a sandy sea floor in hard midday glare, the water clear to the sand, a silver fish mid-arc above the surface, a long spear lying on the sand at the waterline, the horizon dead level, glare and small whitecaps, wide frame from the beach looking out, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"Two tall, very thin arecanut palms side by side in a dry grove at golden hour, their trunks so flexible that they lean, bending toward each other and crossing in a perfect X at the top against a bright sky, shafts of gold light through the sparse leaves, the dry grove floor scattered with arecanut husks and fallen fronds, low sun raking across the trunks so the crossing point glows, medium-wide frame with the X dead centre, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A Kerala coir beach in gold light, long rows of wooden husk-pounding boards in a line, piles of coconut husks and loose golden fibre, half-pounded husks, the sand packed hard from years of pounding, a few coir ropes drying on poles, the sea at the far edge, low gold sun, wide frame along the rows, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A narrow Kerala village market alley at midday, wooden market tables with baskets of silver mackerel and vegetables, a well at the corner, a tailor's stall with a treadle machine, cattle and carts at the far end, hawkers' stalls with cloth awnings, hard midday glare and short crisp shadows, the alley running straight to a vanishing point, wide frame down the alley, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A modest Malabar family house at dawn, whitewashed walls streaked with green monsoon algae, a sloping Mangalore-tile roof with moss and a few cracked tiles, a small front veranda with a low parapet and two plain concrete pillars, a dark-brown wooden front door, barred windows with half-open wooden shutters, a plastic chair on the veranda, a concrete water tank on a pillar, an electric meter box on the wall, coconut palms and a mango tree beside the house, a damp dirt yard with puddles and red laterite earth, a rope clothesline, a distant mosque minaret in silhouette against a blue-grey sky with the first pale gold on the horizon, wide frame from the yard, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A small bedroom in a Malabar house at dawn, limewashed pale green walls with damp patches near the ceiling, a red-oxide cement floor, a simple wooden cot with a thin striped mattress and a folded cotton sheet, a folded prayer mat at the end of the cot, a plastic chair holding folded clothes, a steel almirah in the corner, a wall clock stopped at the wrong time, a barred window with half-open wooden shutters letting in cold blue light, muddy football socks drying on the window bar, the dusty corner of an old football under the cot, no photographs or pictures on any wall, a switched-off ceiling fan, wide frame from the doorway, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A small Kerala kitchen at dawn, a two-burner gas stove on a tiled counter, a dented steel kettle with steam rising, a steel rack of glasses and plates, a plastic bucket and a brass pot, a white single-door fridge with a few fresh mint stems standing in a glass, a window with an iron grille showing orange sunrise, a stone grinder in the corner, a hanging bundle of curry leaves, a wet floor, wide frame from the doorway, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A plain room in a Malabar house with limewashed white walls, a wooden easy chair with long arms facing a barred window with white curtains stirring, a small wooden side table with a steel tumbler and a pair of spectacles, a ceiling fan turning slowly, a bed with a white sheet in the corner, a folded prayer mat on a shelf, a pair of leather sandals under the chair, dust floating in the window light, nothing on the walls, wide frame from the doorway, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A Kerala homestead backyard in morning mist, tall coconut palms with thick wet trunks, banana plants with torn leaves, wet red laterite earth, a half-dug pit with fresh red-brown soil heaped beside it, a shovel standing upright in the earth, a long shape under a torn sack beside the pit, a tin-roofed shed, a washbasin with a steel tap and a bucket against the back wall, a coir-rope clothesline, light mist between the trunks, wide frame from the back door, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"A concrete washbasin with a steel tap against a limewashed back wall, brown muddy water swirling toward the drain, a bar of green soap, a towel on a nail, morning light, close frame, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\", \"The side of a modest Malabar house with a barred window and half-open wooden shutters at eye level, a view through the bars into a dim room with a chair facing the light, a coconut palm and a plastic chair beside the wall, dappled late-morning sun, wide frame from outside the window, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour\"], \"text\": \"\", \"split\": \"line\", \"expand\": true, \"trim\": true, \"skipEmpty\": true, \"cap\": 200, \"wiredAt\": \"after\"}"
+      },
+      "color": "#1d1d1d",
+      "bgcolor": "#2a2a2a"
+    }
+  ],
+  "links": [
+    [
+      1,
+      14,
+      0,
+      15,
+      0,
+      "STRING"
+    ],
+    [
+      2,
+      10,
+      0,
+      15,
+      2,
+      "STRING"
+    ],
+    [
+      3,
+      12,
+      0,
+      16,
+      0,
+      "CLIP"
+    ],
+    [
+      4,
+      13,
+      0,
+      16,
+      1,
+      "STRING"
+    ],
+    [
+      5,
+      15,
+      0,
+      16,
+      2,
+      "STRING"
+    ],
+    [
+      6,
+      16,
+      0,
+      17,
+      0,
+      "STRING"
+    ],
+    [
+      7,
+      200,
+      0,
+      18,
+      0,
+      "STRING"
+    ],
+    [
+      8,
+      17,
+      0,
+      18,
+      1,
+      "STRING"
+    ],
+    [
+      9,
+      11,
+      0,
+      18,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      10,
+      18,
+      0,
+      19,
+      0,
+      "STRING"
+    ],
+    [
+      11,
+      21,
+      0,
+      23,
+      0,
+      "FLOAT"
+    ],
+    [
+      12,
+      22,
+      0,
+      23,
+      1,
+      "FLOAT"
+    ],
+    [
+      13,
+      20,
+      0,
+      23,
+      2,
+      "BOOLEAN"
+    ],
+    [
+      14,
+      23,
+      0,
+      24,
+      1,
+      "FLOAT"
+    ],
+    [
+      15,
+      2,
+      0,
+      30,
+      0,
+      "CLIP"
+    ],
+    [
+      16,
+      3,
+      0,
+      30,
+      1,
+      "VAE"
+    ],
+    [
+      27,
+      18,
+      0,
+      30,
+      12,
+      "STRING"
+    ],
+    [
+      28,
+      24,
+      0,
+      30,
+      13,
+      "INT"
+    ],
+    [
+      29,
+      24,
+      1,
+      30,
+      14,
+      "INT"
+    ],
+    [
+      30,
+      30,
+      0,
+      31,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      31,
+      3,
+      0,
+      33,
+      1,
+      "VAE"
+    ],
+    [
+      32,
+      33,
+      0,
+      34,
+      0,
+      "IMAGE"
+    ],
+    [
+      33,
+      1,
+      0,
+      36,
+      0,
+      "MODEL"
+    ],
+    [
+      34,
+      30,
+      0,
+      36,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      35,
+      31,
+      0,
+      36,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      36,
+      1,
+      0,
+      37,
+      0,
+      "MODEL"
+    ],
+    [
+      37,
+      35,
+      0,
+      39,
+      0,
+      "NOISE"
+    ],
+    [
+      38,
+      36,
+      0,
+      39,
+      1,
+      "GUIDER"
+    ],
+    [
+      39,
+      38,
+      0,
+      39,
+      2,
+      "SAMPLER"
+    ],
+    [
+      40,
+      37,
+      0,
+      39,
+      3,
+      "SIGMAS"
+    ],
+    [
+      41,
+      30,
+      1,
+      39,
+      4,
+      "LATENT"
+    ],
+    [
+      42,
+      39,
+      0,
+      33,
+      0,
+      "LATENT"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "Models",
+      "bounding": [
+        -20,
+        -80,
+        460,
+        480
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "Prompt",
+      "bounding": [
+        -20,
+        440,
+        810,
+        1240
+      ],
+      "color": "#a1309b",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "Size: aspect ratio + 16 MP (16 GB VRAM)",
+      "bounding": [
+        820,
+        -80,
+        690,
+        520
+      ],
+      "color": "#88A",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 4,
+      "title": "Reference pictures (Ctrl+B to switch a slot on)",
+      "bounding": [
+        820,
+        710,
+        1470,
+        870
+      ],
+      "color": "#8A8",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 5,
+      "title": "Render",
+      "bounding": [
+        1540,
+        -80,
+        1330,
+        750
+      ],
+      "color": "#b58b2a",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.5,
+      "offset": [
+        600,
+        150
+      ]
+    }
+  },
+  "version": 0.4
+}

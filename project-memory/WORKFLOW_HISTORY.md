@@ -4,6 +4,22 @@ Newest changes first.
 
 ---
 
+## 2026-11-29 — `h3image_t2i_env_pilot_vyrekai` (D288 — ADOPTED community workflow, adapted for our film)
+
+**Source:** `vyrekai/minimax-h3-image-comfyui-workflows` (HuggingFace) — mirrored at `workflows\h3image_vyrekai\` (original `minimax_h3_image_16gb_vram.json` + adapted `h3image_t2i_env_pilot_vyrekai.json` + `MINIMAX_H3_IMAGE_PROMPT_GUIDE.md`). 38-node **ALL-NATIVE** graph (zero custom nodes) from community research (Reddit 1y3tdzk / 1y7hgrp / 1xvbwwg / 1y7jcl9 + the HF collection).
+
+**Purpose:** H3-IMAGE side of the Krea2-vs-H3 A/B (5 env anchors, one queue) + base for the character phase (10 dormant reference slots pre-loaded with our character files).
+
+**Chain:** `UNETLoader(minimax_h3_image_pruned_int8_convrot)` + `CLIPLoader(qwen3vl_32b_minimax_h3_nvfp4_awq, type=minimax)` + `VAELoader(minimax_h3_image_vae_fp16)` → **`MiniMaxH3ImageConditioning`** (VAE plugged in — "without it the face and the room drift"; width/height from `ResolutionSelector`) → `ConditioningZeroOut` (no negative) → **`RandomNoise` + `CFGGuider(1.0)` + `BasicScheduler(simple, 6, 1.0)` + `SamplerLCM(1.1→0.9, 0.0)` + `SamplerCustomAdvanced`** → `VAEDecode` (normal, 16 GB+) → `SaveImage`.
+
+**Our adaptation (5 surgical edits):** ① `ResolutionSelector` = **`21:9 (Ultrawide)` @ 16.0 MP** (≈6272×2688, multiple 32) ② ref slots 41-50 **dormant (mode 2)** with `FACEFRONTAL_JAISAL_a` / `FACEFRONTAL2_ZIDANE_c` / `jaisal_face_locked` / `zidhan_face_ref` / `char{1,2}_sheet` pre-loaded in the dropdowns ③ new **`PixaromaPromptEach` node 200** (same 5 anchors as the Krea2 pilot) → `ComfySwitchNode.on_false` (link 7 repointed) = ONE queue → 5 plates ④ `SaveImage` prefix **`h3i_env`** ⑤ PE chain (`qwen3.5_9b_w4a8_gptq` + `TextGenerateV2`) wired but switch OFF (round 1).
+
+**Sampler doctrine:** LCM s_noise 1.1→0.9, 6 steps, cfg 1, simple, no negative — the model is distilled for 6 steps; community consensus: LCM > euler for H3-IMAGE. Native 16 MP generation = the "more pixels" answer (not upscaling small images).
+
+**Validated:** 0 errors / 0 warnings, `converted_node_count` 28 (= 39 nodes − 10 bypassed ref slots − 1 MarkdownNote), `spends_credits: false`. **Supersedes** `h3image_t2i_env_pilot_local.json` (9-node hand-built chain — kept as minimal reference). Paste file: `utilities\h3image_pilot5_prompts_paste.txt`.
+
+**Next improvement:** character phase — flip a ref slot to mode 0 + wire it + `<Picture N>` tags in the prompt; round 2 = PE ON; quality pass = civitai 2924512 upscaler batch.
+
 ## 2026-11-19 — WORKFLOW TRIAGE: flat 207-file dir → `movies/<stage>/` (92 reusable, all models) + `special/` (110 one-offs)
 
 **Context:** user: "there are lots of other workflows which is reusable and production pipeline… dont limit only for krea2. check for other models, experiments… i dont want the workflows folder to pile up, lets check and keep the reusable ones, and the special ones, redundant once we can remove."
