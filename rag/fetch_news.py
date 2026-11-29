@@ -314,7 +314,7 @@ def fetch_reddit_new(date, log):
         if html_posts is None:
             continue
         saved = 0
-        for p in html_posts[:limit]:
+        for idx, p in enumerate(html_posts[:limit]):
             fn = _save_item(date, f"reddit/{sub}", p["id"], p["title"],
                             p["url"] or f"https://www.reddit.com/r/{sub}/",
                             p["title"],
@@ -327,14 +327,20 @@ def fetch_reddit_new(date, log):
                 # Enqueue for depth only if not already enriched in THIS run
                 # (a post in both the top snapshot and the new list was already
                 # depth-enriched by the top pass, which rewrites the same file).
-                try:
-                    already = "enriched: true" in open(fn, encoding="utf-8").read()
-                except Exception:
-                    already = False
-                if not already:
-                    enrich_queue.append((sub, p["id"],
-                                         p["url"] or f"https://www.reddit.com/r/{sub}/",
-                                         p.get("score") or 0))
+                # Restrict to the NEWEST 8 per sub (the new list is newest-first):
+                # the morning top pass already covers high-scored posts; the
+                # fresh low-scored ones are exactly the release posts the author
+                # used to find by hand (2026-11-29 test: top-by-score picked a
+                # month-old pinned post over the day's releases).
+                if idx < 8:
+                    try:
+                        already = "enriched: true" in open(fn, encoding="utf-8").read()
+                    except Exception:
+                        already = False
+                    if not already:
+                        enrich_queue.append((sub, p["id"],
+                                             p["url"] or f"https://www.reddit.com/r/{sub}/",
+                                             p.get("score") or 0))
         log.append(f"reddit r/{sub} (new list): {saved} new of {len(html_posts)} posts")
     if enrich_queue:
         _enrich_reddit_posts(date, log, enrich_queue)
@@ -498,9 +504,16 @@ def _enrich_reddit_posts(date, log, queue):
         if r.get("comments"):
             lines.append("## Top comments (per-post browser-head depth tier)")
             for c in r["comments"]:
-                who = f"u/{c['author']}" if c.get("author") else "u/?"
-                sc = f" ({c['score']} pts)" if c.get("score") else ""
-                lines.append(f"### {who}{sc}\n\n{c['text']}")
+                # 2026-11-29: stealth_post_fetch emits COMMENTS AS STRINGS
+                # (author + age inlined in the text); the dict form is kept for
+                # any structured tier. (Old code assumed dicts only and crashed
+                # on the string form - AttributeError on the first new post.)
+                if isinstance(c, dict):
+                    who = f"u/{c.get('author') or '?'}"
+                    sc = f" ({c['score']} pts)" if c.get("score") else ""
+                    lines.append(f"### {who}{sc}\n\n{c.get('text', '')}")
+                else:
+                    lines.append(str(c))
         hdr = (f"source: reddit/{_sub}\n"
                f"id: {_pid}\n"
                f"url: {r['url']}\n"
