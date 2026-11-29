@@ -32,8 +32,13 @@ Your job is to help the user reason about workflows, create workflows, debug the
 
 # CRITICAL: Morning first check — RAG daily job (2026-11-15, user: "whenever i start the pc, that's the first thing you should check")
 
-The PC is usually asleep at the 08:00 RAG trigger, so the daily news/RAG run is
-often MISSED. The first thing to do when the user starts the PC / opens a new
+The PC is usually asleep at the morning RAG trigger, so the daily news/RAG run is
+often MISSED. **2026-11-29 (author: "we have to start early from today"): BOTH
+morning tasks (`VsCodeMcp-RagDaily` + `VsCodeMcp-BatchDaily`) now trigger
+DAILY AT 06:00** (was 08:00) — verified 11-29 06:01: WakeToRun + StartWhenAvailable
+preserved; today's 06:00 slot started manually at 06:00:43 and the process tree
+was verified alive (`run_daily_rag.bat` → `daily.py` + `mcp_fetch.js` + headless
+browser). The first thing to do when the user starts the PC / opens a new
 morning session — BEFORE anything else:
 
 1. Check the task: `Get-ScheduledTaskInfo VsCodeMcp-RagDaily` — did it run
@@ -61,6 +66,10 @@ morning session — BEFORE anything else:
    even when locked / no session): run
    `utilities\rebuild_vscode_mcp_tasks_admin.ps1` ONCE from an elevated
    prompt (non-elevated S4U registration is refused with 0x80070005).
+   **2026-11-29 UPDATE:** both morning tasks now trigger **daily at 06:00**
+   (was 08:00; author: "we have to start early from today") — WakeToRun +
+   StartWhenAvailable preserved; verify via `Get-ScheduledTask` trigger
+   StartBoundary. Morning-check cadence unchanged, just earlier.
 5. If the task run is dead (nonzero result, no process tree): fall back to the
    proven manual pattern — `D:\models\vsCodeMcp\rag\.venv\Scripts\python.exe
    D:\models\vsCodeMcp\rag\daily.py --news-only` from an interactive session

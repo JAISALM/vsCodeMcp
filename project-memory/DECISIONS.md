@@ -2366,6 +2366,12 @@
 - **Workflow gotcha (11-28):** native UI-format `links` are ARRAY form `[id, from_node, from_slot, to_node, to_slot, type]` — object-form links are silently dropped by the UI→API converter (node reported `required_input_missing` + `node_not_reachable_from_output` while `converted_node_count` still looked right).
 - **Status:** active (pilot awaiting author's Comfy auth + queue).
 
+## D283 — Morning RAG/fetcher tasks moved 08:00 → 06:00 (2026-11-29, author: "check todays date, its 29... we have to start early from today... running all the RAG and fetchers from 6 AM onwards from today")
+- **Decision:** `VsCodeMcp-RagDaily` (daily news + RAG) AND `VsCodeMcp-BatchDaily` (batch fetchers) now trigger **daily at 06:00** (was 08:00). Executed 11-29 06:01 via `Set-ScheduledTask -Trigger (New-ScheduledTaskTrigger -Daily -At 6am)` — WakeToRun + StartWhenAvailable preserved; today's 06:00 slot started manually at 06:00:43 (both tasks, lastRun confirmed) and the process tree verified alive (`run_daily_rag.bat` → `daily.py` + `mcp_fetch.js` + headless browser).
+- **Reason:** the author wakes early and wants the morning digest + fetcher store fresh before he starts work; 08:00 historically missed runs (PC asleep) — the earlier start + WakeToRun + StartWhenAvailable maximizes the catch-up window.
+- **Effect:** the morning-first-check (AGENTS.md section) now verifies the **06:00** slot, not 08:00; if the PC is asleep at 06:00, `StartWhenAvailable` catches up at wake and the manual check still verifies.
+- **Status:** active.
+
 
 
 
