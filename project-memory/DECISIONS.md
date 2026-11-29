@@ -2372,6 +2372,12 @@
 - **Effect:** the morning-first-check (AGENTS.md section) now verifies the **06:00** slot, not 08:00; if the PC is asleep at 06:00, `StartWhenAvailable` catches up at wake and the manual check still verifies.
 - **Status:** active.
 
+## D284 — RAG intra-day coverage: NEW-list tier + evening pass (2026-11-29, author: "these ind of finds should be done through RAG, but still i need to do things manually, there is not details from the RAG")
+- **Root cause (proven 11-29):** the Reddit list tiers fetch ONLY top-ranked lists (`top.json?t=day/week`, redlib top, HTML top page) — a post a few hours old (the H3-Motion-Context v0.8 release, posted ~02:30 IST, not yet ranked into top-30-week) is NOT in the daily 06:00 snapshot, so it is missed until it climbs. The depth tier only enriches posts already in the snapshot → the author kept finding release posts by hand and pasting links (this post: 1y7x3a3).
+- **Fix:** ① `rag\reddit_html_new.py` — sibling of `reddit_html_top.py`, browser-renders `r/{sub}/new/` (same proven card tier/profile/lock-handling). ② `fetch_news.py::fetch_reddit_new()` — per-sub new-list pass wired into `run()` right after `fetch_reddit`: saves fresh posts via `_save_item` (seen.json dedup), depth-enriches genuinely-new ones not already enriched this run (same 10 s pacing, wall/backoff rules, D280 link harvest). ③ Scheduled task **`VsCodeMcp-RagEvening`** — daily **18:00**, same action as `VsCodeMcp-RagDaily`, StartWhenAvailable=true, WakeToRun=false (registered via `schtasks /Create /XML` clone — PS 5.1 has no `Import-ScheduledTask`; `New-ScheduledTaskSettingsSet -AllowStartOnDemand` doesn't exist in 5.1 either).
+- **Effect:** worst-case discovery latency drops from ~24 h (next morning's top snapshot, if the post ever ranks) to ~12 h (new-list pass same evening); a 3-hour-old release post is now caught the SAME morning. Manual backfill of 1y7x3a3 done into `news\2026-11-29\reddit_StableDiffusion_1y7x3a3.md` (body + comments + link harvest surfacing the 2 required repos: `NikoDemon80/ComfyUI-Image-Oasis`, `bbaudio-2025/Comfyui-MMH3-UltimateUpscale`).
+- **Status:** active (first live new-pass run = 11-29 evening 18:00 task; manual test run same day).
+
 
 
 

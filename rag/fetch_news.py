@@ -269,6 +269,78 @@ def fetch_reddit(date, log):
     return out
 
 
+def fetch_reddit_new(date, log):
+    """Intra-day NEW-list coverage (2026-11-29, author: "these ind of finds
+    should be done through RAG, but still i need to do things manually").
+    Root cause: the top-list tiers only see what is ALREADY ranked - a post a
+    few hours old (e.g. a release post) is not in the top-30 snapshot yet, so
+    it is missed until it climbs (the author kept discovering such posts by
+    hand and pasting links). For each sub, browser-render the NEW list (the
+    same proven card tier as the top page, reddit_html_new.py), save the fresh
+    posts (dedup via _save_item/seen.json), and depth-enrich the genuinely-new
+    ones that were not already enriched in this run (same pacing/backoff
+    rules as the top tier's depth pass)."""
+    import subprocess
+    out = []
+    enrich_queue = []
+    limit = CFG.get("reddit_new_limit_per_sub", 30)
+    for sub in CFG["subreddits"]:
+        html_posts = None
+        try:
+            env = dict(os.environ)
+            env["PYTHONIOENCODING"] = "utf-8"
+            _pin = os.path.join(ROOT, "temp")
+            os.makedirs(_pin, exist_ok=True)
+            for _k in ("TEMP", "TMP", "TMPDIR"):
+                env[_k] = _pin
+            res = subprocess.run(
+                [r"C:\Program Files\Python310\python.exe",
+                 os.path.join(ROOT, "reddit_html_new.py"), sub],
+                capture_output=True, text=True, timeout=300,
+                encoding="utf-8", errors="replace", env=env)
+            if res.returncode == 0:
+                try:
+                    html_posts = json.loads(res.stdout)
+                except Exception:
+                    log.append(f"reddit r/{sub} (new): stdout unparseable")
+            else:
+                tail = (res.stderr or "").strip().splitlines()
+                log.append(f"reddit r/{sub} (new list): rc={res.returncode} "
+                           f"{' | '.join(tail[-3:])[:300] or 'no posts rendered'}")
+            time.sleep(5)  # profile-lock grace between subs (same as top tier)
+        except Exception as e:
+            log.append(f"reddit r/{sub} (new list) failed: {e}")
+            continue
+        if html_posts is None:
+            continue
+        saved = 0
+        for p in html_posts[:limit]:
+            fn = _save_item(date, f"reddit/{sub}", p["id"], p["title"],
+                            p["url"] or f"https://www.reddit.com/r/{sub}/",
+                            p["title"],
+                            {"author": p.get("author"), "score": p.get("score"),
+                             "age": p.get("created"), "comments": p.get("comments"),
+                             "note": "browser-rendered HTML NEW list (intra-day coverage, 2026-11-29)"})
+            if fn:
+                saved += 1
+                out.append(fn)
+                # Enqueue for depth only if not already enriched in THIS run
+                # (a post in both the top snapshot and the new list was already
+                # depth-enriched by the top pass, which rewrites the same file).
+                try:
+                    already = "enriched: true" in open(fn, encoding="utf-8").read()
+                except Exception:
+                    already = False
+                if not already:
+                    enrich_queue.append((sub, p["id"],
+                                         p["url"] or f"https://www.reddit.com/r/{sub}/",
+                                         p.get("score") or 0))
+        log.append(f"reddit r/{sub} (new list): {saved} new of {len(html_posts)} posts")
+    if enrich_queue:
+        _enrich_reddit_posts(date, log, enrich_queue)
+    return out
+
+
 def _depth_wall_active():
     """True if the post-page IP wall was seen within the backoff window.
     2026-11-28 (author: "why are we blocked and you haven't reported anything"):
@@ -890,6 +962,7 @@ def run(date=None):
     log = []
     new = []
     new += fetch_reddit(date, log)
+    new += fetch_reddit_new(date, log)
     new += fetch_hf(date, log)
     new += fetch_civitai(date, log)
     new += fetch_x(date, log)

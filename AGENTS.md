@@ -70,6 +70,14 @@ morning session — BEFORE anything else:
    (was 08:00; author: "we have to start early from today") — WakeToRun +
    StartWhenAvailable preserved; verify via `Get-ScheduledTask` trigger
    StartBoundary. Morning-check cadence unchanged, just earlier.
+    **2026-11-29 UPDATE 2 (D284):** a third task **`VsCodeMcp-RagEvening`** now
+    runs the same RAG pass **daily at 18:00** (StartWhenAvailable=true,
+    WakeToRun=false) — together with the new **Reddit NEW-list tier**
+    (`rag\reddit_html_new.py` + `fetch_news.py::fetch_reddit_new`, wired after
+    `fetch_reddit`) this closes the intra-day blind spot: the top-list tiers
+    only see ranked posts, so a few-hours-old release post was missed until it
+    climbed (author kept finding them by hand). The new-list pass catches fresh
+    posts same-morning; the evening pass catches same-day posts.
 5. If the task run is dead (nonzero result, no process tree): fall back to the
    proven manual pattern — `D:\models\vsCodeMcp\rag\.venv\Scripts\python.exe
    D:\models\vsCodeMcp\rag\daily.py --news-only` from an interactive session
