@@ -6,7 +6,10 @@
 # Jobs (NETWORK only, no GPU work - D192). Direct curl to the app's model dir
 # (NO CLI = no app-lock collision: CLI "models download" fails with
 # "Close RGB MoCap..." while the app is open). Specs from mocap/models.py:
-#   [pva]           pvanet.pt (3 GB) - Google Drive, anonymous limit fresh at 08:00
+#   [pva]           pvanet.pt (3 GB) - COMPLETED 2026-11-29 (author's manual Drive
+#                    download; sha256 a6e5f95a... verified, app shows pva ready=True)
+#                    - job REMOVED from the batch (the anonymous Drive quota was
+#                    never beatable via curl; the logged-in browser bypassed it)
 #   [rife49]        rife\rife49.pth (21 MB) - HuggingFace
 #   [sam31_people]  sam31\sam3.1_multiplex_fp16.safetensors (1.7 GB) - HuggingFace
 # Log: D:\models\vsCodeMcp\batch_logs\batch_<stamp>.log
@@ -31,7 +34,6 @@ function Get-Sha256([string]$file) {
 }
 
 $jobs = @(
-  @{ key = "pva"; target = "pvanet.pt"; kind = "drive"; id = "1dffyj3cdH1Myw2-tzgKTXryaO72Gbys1"; min = 3000000000; sha = "a6e5f95a287a45dc1e4944fe7381e7d0c5fe02d4009c5794b09717077a4e1a26" },
   @{ key = "rife49"; target = "rife\rife49.pth"; kind = "hf"; url = "https://huggingface.co/Isi99999/Frame_Interpolation_Models/resolve/bfbc870b7155e71d1ec2255f8dd800d065650e3d/rife49.pth"; min = 21345274; sha = "e55fd00f3cc184e3c65961f4bb827a9da022e78eed36b055242c0ac30000d533" },
   @{ key = "sam31_people"; target = "sam31\sam3.1_multiplex_fp16.safetensors"; kind = "hf"; url = "https://huggingface.co/Comfy-Org/sam3.1/resolve/5febd4769e8802cdfdb75e1f733abd8c68434a85/checkpoints/sam3.1_multiplex_fp16.safetensors"; min = 1745546848; sha = "9ba99c92703c2e8b4f47de2d34a539bb8e18923049e238b780d70dbe6368eb03" }
 )
