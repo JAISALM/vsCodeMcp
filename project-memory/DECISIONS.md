@@ -2385,6 +2385,12 @@
 - **Gotchas:** ① github.com DNS is broken direct from this machine — all git ops go through the **IPv4 proxy env** (`HTTP(S)_PROXY=http://127.0.0.1:8888`, `utilities\ipv4_proxy.py`). ② `Start-Process -WindowStyle Hidden` without `-RedirectStandardOutput` = zero crash evidence (first relaunch died silently — the log-capturing relaunch is the pattern). ③ ComfyUI startup with 127 packs takes ~60–120 s to bind :8188 — don't conclude "dead" before 2 min.
 - **Status:** active.
 
+## D286 — ComfyUI core update v0.45.2 → v0.46.4 (2026-11-29, author: "lets update comfyui also")
+- **Decision:** live tree (`E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI`) updated from tag **v0.45.2** (`6e8488ef9`, 11-11) to the latest stable tag **v0.46.4** (`4fcb66254`) — 118 commits behind before; **deliberately NOT raw `origin/master`** (master HEAD carried in-development partner-node churn; our 127-pack tree + battle-tested workflows want tagged stables). Rollback = `git checkout v0.45.2` (the clone is tag-detached, exactly its pre-update state).
+- **Verified:** restart with the standing args (log `session_tmp\comfy_startup.log`); **class count 5695 → 5720** (+25 native v0.46 classes, all 127+3 packs loaded); H3-Motion-Context **v0.8 widgets still live** (`hold`/`geiru_drop` on `MiniMaxH3MotionContext`); all 39 Krea2 classes live (`Krea2CharacterRouter`, `Krea2SupersampledKSampler`, `Krea2EditGroundedEncode` — note: the identity-edit class is `Krea2EditGroundedEncode`/`Krea2EditModelPatch`, there is NO `Krea2IdentityEdit` class); only import failure in the log = the pre-existing optional VRGDG `demucs` (unchanged).
+- **Gotcha:** this clone's mainline is **`origin/master`** (not `main`); the working tree sits on a **detached tag** — updates are `git checkout <tag>`, never `git pull` (there's no tracking branch).
+- **Status:** active.
+
 
 
 
