@@ -2,69 +2,84 @@
 
 ## query: Kerala
 
-1. [2026-11-29T02:18:05.000Z] https://x.com/i/status/2126863235626553348
-   I think he sometimes forgets that he is the Chief Minister of Kerala !
+1. [2026-11-26T18:44:47.000Z] https://x.com/i/status/2126024382485324014
+   Bihar and Keralam exists in same country
 
-2. [2026-11-28T12:40:22.000Z] https://x.com/i/status/2126657451625755065
-   VD Satheeshan casually strolling around tea shops in Kerala during his hectic political life and meeting new people. What a guy!
+2. [2026-11-24T17:55:27.000Z] https://x.com/i/status/2125287194520944865
+   Karnataka - Vokkaliga girl's Andhra - Kamma Girl's Tamilnadu - Thevar Girl's Kerala - Palakkad Iyer Girl's Telangana - Kalavakuntla Singh North India - Punjabi Khatri Girl's
 
-3. [2026-11-28T10:21:07.000Z] https://x.com/i/status/2126622406366408940
-   Kerala MP meeting KITU to understand challenges of IT workers
+3. [2026-11-29T15:54:06.000Z] https://x.com/i/status/2127068595305976166
+   Kerala & GCC numbers won't be considered for #AakasamLoOkaTara worldwide wide break even numbers. Breakeven will be achieved during this week days
 
-4. [2026-11-26T13:43:56.000Z] https://x.com/i/status/2125948670935994653
-   Development done by Keralam BJPs next PM candidate, Mayir “PR” Rajesh . If not for @TheKeralaPolice
+4. [2026-11-29T06:31:17.000Z] https://x.com/i/status/2126926958307299580
+   “We will not compromise on this path” - MK Stalin about Delimitation in support of BJP With Rahul's face stalin won all the MP seats and even he said we should make BJP to lose Right now STALIN Betrayed the whole TAMIL NADU . whatever happen LET'S see 2029 !!
 
-5. [2026-11-24T17:36:30.000Z] https://x.com/i/status/2125282422803861942
-   Tirumala Tirupati Devasthanam is in a core nationalist and anti-secular state like Andhra Pradesh, so the Lord receives services peacefully without any untoward incidents, If it were in Tamil Nadu or Kerala , they would have built churches and mosques on those hills
+5. [2026-11-29T05:01:00.000Z] https://x.com/i/status/2126904236600607140
+   #appam #kerala #keralam #food
 
-6. [2026-11-28T15:32:59.000Z] https://x.com/i/status/2126700892280029490
-   Indian Hindu supporting Tamils is good now ask them which is the OLDEST LANGUAGE? Tamil >> Hindi
+6. [2026-11-26T08:12:34.000Z] https://x.com/i/status/2125865281184772236
+   kollam is the florida of kerala
 
-7. [2026-11-29T06:16:54.000Z] https://x.com/i/status/2126923335556804614
-   My sincere thanks to brother @RahulGandhi
+7. [2026-11-28T03:01:18.000Z] https://x.com/i/status/2126511724119617638
+   You messed with wrong person mr @BJP4India
 
-8. [2026-11-29T06:37:16.000Z] https://x.com/i/status/2126928462908666278
-   BJP Puppet @mkstalin
+8. [2026-11-28T11:45:24.000Z] https://x.com/i/status/2126643616781328508
+   Sanghis favourite Travancore Kingdom was one of Kingdoms which wanted to be a independent country , there are still documents available about moves by Sir CP to start Embassies of different countries in Keralam .
 
-9. [2026-11-28T04:48:47.000Z] https://x.com/i/status/2126538774788419969
-   Why are Muslims from Kerala arriving in large groups to offer prayers at a site claimed to be the tomb of a person who massacred the Tamil people a place even most Tamil Muslims avoid and specifically on the very day the court ordered the lighting of the lamp #Thiruparankundram
+9. [2026-11-29T08:31:56.000Z] https://x.com/i/status/2126957317652635744
+   LK is from Kerala (Kerala) Fan Page is from ViGAY (Tamil Nadu) Tweets is from the Telugu States Politics (AP,TG) No one is more of a crossbreed than this guy
 
-10. [2026-11-28T07:06:03.000Z] https://x.com/i/status/2126573317289312500
-   Entire Kerala is travelling to TN to visit some dargah of some chachundar bandar undar. Till now they had never heard of that guy. But the minute anything comes up that challenges or insults Hinduism, all ISIS employees from Kerala will reach the spot first.
+10. [2026-11-28T14:10:13.000Z] https://x.com/i/status/2126680064398156126
+   Keeping kerala clean and dumping waste to neighbouring state is the old habit of Keralam
+
+11. [2026-11-28T09:29:30.000Z] https://x.com/i/status/2126609419215773884
+   To all keralam people.
 
 ## query: കേരളം
 
-1. [2026-11-23T13:57:33.000Z] https://x.com/i/status/2124864934656008588
-   ഏതു സംഘിയാടാ കേരളം ഭരിക്കുന്നത്???
+1. [2026-02-26T07:52:18.000Z] https://x.com/i/status/2026928295670124883
+   കേരളം കെയർഗിവേഴ്സ് കമ്മ്യൂണിറ്റിയിലെ അംഗങ്ങൾ അവതരിപ്പിച്ച മനോഹരമായ തിരുവാതിരക്കളിക്ക് സാക്ഷ്യംവഹിച്ചു. കേരളത്തിന്റെ സാംസ്കാരിക പാരമ്പര്യത്തിന്റെ മഹത്വവും അതിനോട് അഭിനിവേശം പുലർത്തുന്നവരുടെ പ്രതിജ്ഞാബദ്ധതയുമാണ് ഈ പ്രകടനം പ്രതിനിധാനംചെയ്യുന്നത്. നമ്മുടെ പ്രവാസികൾ ലോകത്തിന്റെ ഏതു
 
-2. [2020-01-24T15:50:14.000Z] https://x.com/i/status/1220735570910932992
+2. [2026-03-16T13:18:37.000Z] https://x.com/i/status/2033533394769097024
+   കേരളം ജയിക്കും യു.ഡി.എഫ് നയിക്കും. @udfkerala
+
+3. [2020-03-25T09:29:18.000Z] https://x.com/i/status/1242745364467326977
+   കോവിഡ് പാക്കേജ് (കോടി) ഹിമാചൽ പ്രദേശ് - 500 രാജസ്ഥാൻ - 2,000 തമിഴ്നാട് - 3,280 ഇന്ത്യ - 15,000 തമിഴ്നാടിന്റെ, രാജസ്ഥാന്റെ പകുതിയിൽ താഴെ ജനസംഖ്യയുള്ള, ഹിമാചലിന്റെ അഞ്ചിരട്ടി ജനസംഖ്യയുള്ള, ഇന്ത്യയുടെ 35ൽ ഒന്നു മാത്രം ജനസംഖ്യയുള്ള കേരളം - 20,000 കോടി You see the irony, don't you?
+
+4. [2024-04-16T03:19:45.000Z] https://x.com/i/status/1780073566236459224
+   68 വയസുള്ള രാഷ്ട്രീയപ്രവർത്തകരെ വരെ ലൈംഗിക അധിക്ഷേപം നടത്തുന്ന നാടാണത്രെ കേരളം . ഇക്കാര്യത്തിലൊന്നും ലജ്ജിക്കാൻ ആരെയും കാണുന്നില്ലല്ലോ? കെ കെ ശൈലജ ടീച്ചർക്കെതിരായി നടക്കുന്ന നീചമായ, അപഹാസ്യമായ, പരിഹാസ്യമായ, അപമാനകരമായ ഹേറ്റ് കാമ്പെയിനും ലൈംഗിക അധിക്ഷേപങ്ങളും കണ്ടിട്ട് ഇതാണോ
+
+5. [2026-11-25T15:12:56.000Z] https://x.com/i/status/2125608683732418608
+   ഷാഫി പറമ്പിൽ കേരളം കണ്ട ഏറ്റവും വലിയ പൊളിറ്റിക്കൽ പോയിസൺ എന്ന് പറഞ്ഞത് ഇന്ന് കേരളം മനസിലാക്കുന്നു
+
+6. [2024-07-31T17:25:10.000Z] https://x.com/i/status/1818699438409625776
+   വയനാട് ദുരന്തത്തിൽ കേരളം വിറങ്ങലിച്ചു നിൽക്കുമ്പോഴും 4000 കിലോമീറ്റർ അകലെ പലസ്തീനിൽ പ്രവർത്തിക്കുന്ന ഹമാസ് എന്ന ഭീ കര സംഘടനയുടെ തലവനായ ഇസ്മായിൽ ഹനിയ എന്ന കൊടുംഭീ₹കരൻ ഇസ്രായേലിന്റെ കൈകൊണ്ടു കൊ₹₹ല്ലപ്പെട്ടതിലുള്ള പ്രതിഷേധം പ്രകടിപ്പിക്കുന്ന, ഉണ്ണുന്ന ചോറിന് നന്ദിയില്ലാത്ത
+
+7. [2020-01-24T15:50:14.000Z] https://x.com/i/status/1220735570910932992
    ഇവിടെ നടക്കും ഇവൻമാരുടെ പ്രതിഷേധം... കേരളം വിട്ടാൽ ഒരു കളിയും നടത്തില്ല നടക്കില്ല...വീഡിയോ കണ്ടു നോക്കുക...
 
-3. [2026-11-26T16:56:32.000Z] https://x.com/i/status/2125997141936001037
-   ആറ്റുകാൽ പൊങ്കാലയുമായി ബന്ധപ്പെട്ട് ക്ഷേത്രഭരണസമിതിയും കോർപ്പറേഷനും ചേർന്ന് ഒരു തീരുമാനം എടുക്കണം. ചുടുകല്ലിന് പകരം ഇരുമ്പ് അടുപ്പ് ഉപയോഗിക്കുന്നത് പ്രോത്സാഹിപ്പിക്കണം. പൊങ്കാല ഇടാൻ എത്തുന്നവർ മൂന്ന് ചുടുകല്ലിന് ₹100–₹150 വരെ നൽകിയാണ് വാങ്ങുന്നത്. അതിന് പകരം കുറഞ്ഞ ചെലവിൽ
+8. [2026-11-01T07:02:13.000Z] https://x.com/i/status/2116787879427162436
+   ഒരു ഇന്തോനേഷ്യൻ റീൽ il കണ്ടതാ ഇത് കേരളം അല്ല ഇന്തോനേഷ്യ എന്ന് Avidem വരെ പോപ്പുലർ ആവണം എങ്കിൽ ഈ നാടിൻ്റെ റേഞ്ച്
 
-4. [2026-11-27T04:39:07.000Z] https://x.com/i/status/2126173952913571973
-   പക്ഷെ പിണറായി വിജയനോ ആര്യ രാജേന്ദ്രനോ vd സതീശനോ ആയിരുന്നെങ്കിൽ ഈ പന്നികൾ കേരളം കത്തിച്ചേനെ. നമ്മുടെ കുണ്ണകൾ ആയോണ്ട് പ്രശ്നമില്ല
-
-5. [2026-02-24T18:11:41.000Z] https://x.com/i/status/2026359392418029855
-   സംസ്ഥാനത്തിന്റെ പേര് ‘കേരള’ എന്നതിൽനിന്നു ‘ കേരളം ’ എന്നാക്കി മാറ്റാനുള്ള കേന്ദ്ര മന്ത്രിസഭാ സമിതിയുടെ തീരുമാനം സംസ്ഥാനത്തെ ജനങ്ങളുടെ ഇച്ഛാശക്തിയെയാണ് പ്രതിഫലിപ്പിക്കുന്നത്. നമ്മുടെ മഹത്തായ സംസ്കാരവുമായുള്ള ബന്ധം കരുത്തുറ്റതാക്കാനുള്ള നമ്മുടെ ശ്രമങ്ങളുടെ ഭാഗമാണിത്.
-
-6. [2023-04-27T05:47:42.000Z] https://x.com/i/status/1651463110304358401
-   'The Kerala Story' വസ്തുത വിരുദ്ധമായ കാര്യങ്ങൾ അവതരിപ്പിക്കാൻ ശ്രമിക്കുന്ന... സമൂഹത്തിന് മുന്നിലേക്ക് തീർത്തും തെറ്റായ സന്ദേശം നൽകുന്ന നടപടിക്കെതിരെ കേരളം ശക്തമായ പ്രതിഷേധം രേഖപ്പെടുത്തണം നിയമനടപടി സ്വീകരിക്കണം ആവിഷ്ക്കാര സ്വാതന്ത്ര്യം എന്ന പേരിൽ ഒരു സംസ്ഥാനത്തെ 1/3
-
-7. [2025-03-20T11:41:59.000Z] https://x.com/i/status/1902687057350394008
-   പിണറായി ഭരണമെന്ന ദുരന്തത്തെയും കേരളം അതിജീവിക്കും
+9. [2026-11-20T05:04:20.000Z] https://x.com/i/status/2123643582674575777
+   ഓണം "പിള്ളേർ" തൂക്കിയത് കേരളം കണ്ടു
 
 ## query: Kochi OR Thrissur OR Kozhikode
 
-1. [2024-07-01T12:08:01.000Z] https://x.com/i/status/1807747988997152771
-   ഇതിൽ ഏത് തീയേറ്റർ ആ കൊള്ളാവുന്നേ ?? Frd nu ആണ് .. Kozhikode ഉള്ള ആരേലും പറ. . #AskingForFriend
+1. [2026-11-23T11:07:27.000Z] https://x.com/i/status/2124822127106990106
+   I am at Trivandrum. Capital city. tier 2 city vibes. Can't blame Mallus for flocking to Bengaluru. When the best your state has to offer is a glorified town, you take what you can get. Must be quite something to experience a functioning city for the first time.
 
-2. [2026-11-26T05:00:02.000Z] https://x.com/i/status/2125816828001755533
-   He once delivered sacks of dog food on a scooter for his own failing startup. Investors wouldn't back him because he wasn't from an IIT or IIM. Years later, the company behind Naukri fully acquired his dating company for ₹127 crore. This is the story of Able Joseph from
+2. [2026-11-23T11:55:38.000Z] https://x.com/i/status/2124834256463573277
+   He is right tho. We need a bigger city than even Kochi
 
-3. [2026-11-26T05:00:02.000Z] https://x.com/i/status/2125816830065365371
-   He took a job with an e-commerce company in Dubai, lived frugally, and saved to start again. At 26, he noticed something. His friends were successful, yet none of them could find a partner. At the time, matrimony sites were selling phone numbers to anyone who paid. Dating sites
+3. [2026-11-30T00:57:40.000Z] https://x.com/i/status/2127205386000470165
+   *Kazhimbram Beach* * Thrissur , Kerala*
 
-4. [2026-11-26T05:00:02.000Z] https://x.com/i/status/2125816830988005472
-   He came back to Kerala after reading that Startup Village in Kochi was backing founders. But he decided to move to Bangalore for the talent, and in 2014 launched Aisle, an invite-only dating platform. For seven years, Aisle ran with a team of eight members. Its closest
+4. [2026-11-29T04:47:29.000Z] https://x.com/i/status/2126900836429398389
+   It's raining helicopters here in Kochi !
+
+5. [2023-06-26T12:19:32.000Z] https://x.com/i/status/1673304987945033729
+   ⦿ Distance between Thrissur (Kerala) and Coimbatore (TN): 120 kilometres. ⦿ To travel from Thrissur to Coimbatore in 10 minutes, one needs to travel at a speed of 720 kmph. And this fake news spread by bhakts has 3000+ retweets. The fu*king state of our country.
+
+6. [2026-02-12T12:51:39.000Z] https://x.com/i/status/2021930196329549843
+   An elderly woman in Kozhikode , Kerala, bravely stopped a scooty rider from misusing the footpath and sent him back to the road. Her civic sense and determination truly deserve appreciation.

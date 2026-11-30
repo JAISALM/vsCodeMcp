@@ -37,7 +37,8 @@
     "MiniMax_AI",
     "runwayml",
     "huggingface",
-    "GoogleDeepMind"
+    "GoogleDeepMind",
+    "jtydhr88"
   ],
   "x_search_terms": [
     "blockout 3d",
@@ -52,6 +53,8 @@
   "hf_search_terms": [
     "krea",
     "minimax",
+    "minimax h3",
+    "h3 style transfer",
     "gaussian splatting",
     "comfyui",
     "video generation"

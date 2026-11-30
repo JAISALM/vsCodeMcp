@@ -101,6 +101,33 @@ morning session — BEFORE anything else:
     and WHAT was fixed. Tiers failing in the log (e.g. dead redlib mirrors,
     CDP tiers not up) must be named in the morning report with the next tier
     (D202) — a digest written ≠ "all good".
+    **2026-11-30 UPDATE 2 (D292 — author: "i did not start anything manually
+    today … maybe [yesterday's change] is the issue"; "RAG bookends the workday
+    06:00–17:30"):** the 05:47:37 run was the TASK ENGINE'S catch-up of the
+    evening task's MISSED first occurrence, not a manual start (task is
+    `LogonType=Interactive` — runs only while the author is logged in;
+    `StartWhenAvailable=true` queued the missed slot and fired it at 05:47:37
+    when the session became available; the 06:00 scheduled instance then
+    collided with the in-flight catch-up and died — Root-cause proven from the
+    task XML + task info, no manual start exists in the evidence). **FIXED +
+    VERIFIED 2026-11-30:** (1) `VsCodeMcp-RagEvening` trigger moved 18:00 →
+    **daily 17:30** (author's workday bookend: RAG opens at 06:00, work runs
+    06:00–17:30, RAG closes at 17:30); (2) **`StartWhenAvailable=false` on all
+    three RAG tasks** (RagDaily, RagEvening, BatchDaily) — no more surprise
+    late catch-up runs colliding with scheduled ones; a missed slot is caught
+    by this morning check + the item-5 manual fallback, and the single-instance
+    guard makes any accidental double-start an audited skip; (3) **RAG
+    coverage-gap fix (author: "still i lurk around internet to find good things
+    — these posts should be found by RAG"):** `rag/config.json` — `jtydhr88`
+    ADDED to `x_accounts` (timeline fetched daily from the next run) +
+    `hf_search_terms` extended with `minimax h3` and `h3 style transfer`
+    (H3-ecosystem repos surface automatically); both author finds saved to the
+    store SAME DAY (`manual_hf_Ashmotv__H3-Style-Transfer-LoRA.md` +
+    `manual_x_2127029668553404576.md`). **Candidate tool to evaluate (author:
+    "we will see will it be helpful for us or not"):** ComfyReel (comfyreel.org,
+    open source) — shot-list → final-cut ComfyUI flow; the stored X post's
+    thread documents H3 limits (5–15s clips, Keyframes ≤60s, Long video
+    30–300s, soundtrack ≤5 min, edit/replace-subject/restyle ≤15s).
 5. If the task run is dead (nonzero result, no process tree): fall back to the
    proven manual pattern — `D:\models\vsCodeMcp\rag\.venv\Scripts\python.exe
    D:\models\vsCodeMcp\rag\daily.py --news-only` from an interactive session

@@ -32,11 +32,11 @@
    https://www.keralakaumudi.com/kerala/special/car-racing-1831571
 16. പരിമിതികൾ മറികടന്ന് ചിത്രരചനയിൽ രാഹുൽ
    https://www.keralakaumudi.com/kerala/special/kerala-1831539
-17. ആൺ​സുഹൃത്ത് കൊലപ്പെടുത്തി​യ ഗംഗയുടെ സംസ്കാരം ഇന്ന്
-   https://www.keralakaumudi.com/kerala/general/dd-1831241
-18. ഐ.എസ്.എ ദേശീയ സമ്മേളനം സമാപിച്ചു
-   https://www.keralakaumudi.com/kerala/general/kerala-1831537
-19. പ്രവാസികൾ കരുതിയിരിക്കുക; യുഎഇയിൽ മഴയ്ക്ക് സാദ്ധ്യത, താപനില കുറയുമെന്നും മുന്നറിയിപ്പ്
-   https://www.keralakaumudi.com/news-360/gulf/uae-rain-weather-alert-abu-dhabi-1831317
-20. ധൻകർ സ്വകാര്യ ഫ്ലാറ്റിലേക്ക് മാറുന്നു
-   https://www.keralakaumudi.com/news-360/national/national-1831490
+17. എങ്ങുമെത്താതെ സർക്കാർ രൂപീകരണം: വിട്ടുവീഴ്‌ചയ്ക്ക് നെതന്യാഹു, വഴങ്ങാതെ ഐസൻകോട്ട്
+   https://www.keralakaumudi.com/news-360/world/world-1831664
+18. ടിവികെയെ പിന്തുണച്ചത് ഡിഎംകെ - കോൺഗ്രസ് ബന്ധം തകർത്തുവെന്ന് പി ചിദംബരം
+   https://www.keralakaumudi.com/news-360/national/tvk-support-dmk-congress-alliance-rift-1831449
+19. സ്കൂൾ ബസുകളിലെ ബാറ്ററി വയറുകൾ മോഷ്ടിച്ച അന്യസംസ്ഥാനക്കാർ പിടിയിൽ
+   https://www.keralakaumudi.com/case-diary/kerala/kerala-1831659
+20. അതീവ വിഷമുള്ള മഞ്ഞവയറൻ കടൽപ്പാമ്പ് കരയ്‌ക്കടിഞ്ഞു; പൊതുജനങ്ങൾക്ക് അപായസൂചന നൽകി അധികൃതർ
+   https://www.keralakaumudi.com/news-360/america/yellow-bellied-sea-snake-washes-ashore-california-earthquake-concerns-1831339
