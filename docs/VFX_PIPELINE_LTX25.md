@@ -107,6 +107,22 @@ restart (author action). `ComfyUI-LTXVideo` v1.1.0 IS installed in the live tree
 (D169's install gap closed). LTX-2.3 22b base models (dev/dev-fp8/distilled-fp8,
 27–43 GB) sit in `F:\models_bkp\ltx\`.
 
+**F-drive sweep 2026-11-30 (author: "check there too"):**
+- `F:\models_bkp\loras\` (the D168 archive) carries a SECOND relight LoRA:
+  `WanAnimate_relight_lora_fp16.safetensors` (1.34 GB — Wan-family relight, archived,
+  not loaded) plus 29 more archived LoRAs (lightx2v 4-step distill, CausVid,
+  ChronoEdit, SCAIL-2, qwen Lightning 4/8-step, Krea2 styles, refcontrol poses…).
+- `F:\ModelArchive\ai-movie\repos\vlo\` = the **VLO** open-source AI video editor
+  (PxTicks), cloned locally — `backend\assets\.config\default_workflows\` carries
+  READY-MADE LTX-2.5 workflow JSONs: `vlo_ltx2_5.json`, `_clean_plate`, `_ic_edit`
+  (= the IC-LoRA editing wiring — the relight path), `_inpaint` (+ high_vram
+  variants). VLO bridges live to ComfyUI, so an IC-LoRA pass can be run from its
+  timeline. `F:\ModelArchive\comfyui_outputs\video\` holds past LTX-2.3 test
+  outputs (`ltx2.3_flf2v_*`, `LTX_2.3_i2v_*`, `LTX_2.3_ia2v_*`, `LTX_2.3_id_lora_*`,
+  `LTX_Director_*`) — the LTX-2.3 pipeline HAS been run on this box before.
+- `F:\ModelArchive\comfy_models\` = only `gemma_3_12B_it_fp8_scaled` (12.3 GB)
+  text encoder — no LTX there.
+
 **Download NOW (core, ~625 MB total):**
 - [ ] `sdr-to-hdr-scene-emb` (12.6 MB) — completes the HDR pair we already half-have
 - [ ] `clean-plate-1.0` (306 MB) — background removal
