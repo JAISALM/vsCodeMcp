@@ -6,12 +6,28 @@ proper video, just as the reference we have, i dont want any disappointment").**
 Pipeline = their SKILL.md (adopted, D314 in DECISIONS.md) run as our D312 loop
 (domain agents per file, meter + frame evidence, author gate).
 
-### State (as of 21:50, all in `D:\models\shorts\remotion\src\thames\`, tsc clean)
+### State (as of 22:05, all in `D:\models\shorts\remotion\src\thames\`, tsc clean)
 STAGES DONE: 1–2 script (SCRIPT.md) · 3 voice (voice.wav 70.30 s + sentences.json +
 beats.json) · 4 shot plan (story.ts, 10 shots + KICKS + DOF + flash + world state
 machine) · 5–7 world/char/post (world.tsx / char.tsx / post.tsx) · 8 audio
 (thames_audio.wav, D041 no-music) · comp (Thames.tsx) + Root registration +
 WorldTest harness.
+**FIX ROUND 1 DONE (21:5x, from the 4 world stills):** palette determinism bug
+(module-state lerp never accumulates in Remotion — now pure fns of f: `palAt(f)` /
+`winAt(f)` 20-f lerp at shot boundaries) · gates bottom-hinged (flat→vertical, no
+floating) · city lowered (≤8.4) + far (z−10.5) · kitchen tap on the cooker top ·
+cameras S1/S2/S6/S7/S9/S10 retuned. **VERIFIED stills:** night (f1850) = lit
+windows + closed gates = the money shot ✓ · snap (f1150) gate standing from
+waterline ✓ · kitchen (f1400) tap on cooker + hiss ✓ · hook (f100) storm palette ✓.
+**CAMERA TWEAK ROUND 2 (applied 22:0x, stills re-rendering):** S1 lower + tilt down
+(water presence) · S6 pulled up/over the gate (upstream-high contrast) · S7 window
+into frame.
+**ROUND 3 (22:1x, verified):** upstream water rise 1.35 → **2.6** (above gate top
+2.42 — the snap's "higher on one side" contrast is now visible as a water ribbon
+over the gates; toon exaggeration = emphasis) · S7 pulled back (z 5.6→5.4) for the
+full cooker. **WORLD VERIFIED COMPLETE** (7 stills across all light states +
+scenes). stage9_stills.ps1 fixed (`still` subcommand + `cmd /c npx`) → 11 full-comp
+stills (world+char+post) running → next: review 11 stills → 2K render.
 
 ### REMAINING (in order — ~30 min)
 1. **Inspect the 4 world stills** `out\wt\wt_{100,1150,1400,1850}.png`
