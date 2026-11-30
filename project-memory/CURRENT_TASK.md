@@ -35,13 +35,20 @@ city blurred, engineer sharp) ✓ · f1850 (night city, lit windows, moon glow) 
 **ALL 11 FULL-COMP STILLS RENDERED + REVIEWED ✓** `out\thames_stills\F1_{60,200,450,600,780,1000,1150,1400,1650,1850,2050}.png`. tsc clean.
 
 ### REMAINING
-1. **Author gate** — they watch `out\thames_final_2k.mp4` / the meter sheet. Awaiting verdict.
-   Likely asks: approve as-is / look-tweaks (brighter palette, character outfit, captions —
-   captions are against their own no-captions spec) / different story or reference.
-2. If tweaks: one domain owner per file (world.tsx palette · char.tsx outfit · post.tsx
-   grade), re-render only affected stills + final.
-3. If approved: their upload path (D311 fork `JAISALM/claude-animated-shorts`; their
-   timeline = uploading from December first week).
+**AUTHOR GATE FAILED ON QUALITY (23:1x review — 7 items: narration flat, flicker ×2, mechanical
+pace, boat meaningless + character absent 18 s, water reads as pavement + dot line, no weather
+life "no creativity", "cheap ripoff"). CAPTIONS NOW ON (D316 — supersedes no-captions rule;
+they were off only because an earlier agent populated them wrong; captions = verbatim script
+lines + actual edge-tts SentenceBoundary timings, DOM layer, pure fn of f, lower-third).**
+**NO RUNS TONIGHT (author order). Tomorrow 06:30 (IF author confirms): time-boxed fix round —
+45 m: flicker fix (KICK ×0.5 + kill boundary white-dip = evidence in) · water rework (wider,
+wave-streaks, weather-scaled bob, remove dot line) · life layer (tree sway/rain/cloud speed
+by weather, lightning flick, gate splash) · engineer in setting beat · boat on its line ·
+kitchen model · CAPTIONS layer. STILL GATE 07:15 (author 5-min check) → render 08:00 ONLY if
+passed. Fail the gate = stop, no render, report (D316 protocol).**
+1. Author confirms the 06:30 start (+ subtitles style: sentence-level, refC-like, lower-third).
+2. If he declines: consider v1 a failure (his words) — pipeline + memory stay; movie project
+   resumes; next video = first D316-protocol run when it happens.
 
 ### History (earlier today)
 Stages 1–8 done (script/voice/shot-plan/world/char/post/audio/comp) · world verified
