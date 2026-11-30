@@ -2,8 +2,11 @@
 
 Working doc for the author's row-by-row review. Each item carries: **where it's used**
 (scene + shot IDs), **its purpose** (story job), **must-show / avoid**, **the FULL current
-prompt** (verbatim from `utilities\env_batch_nodepaste.txt`, line = BG#) so you can EDIT
-HERE and paste back into the txt, and the **strict add** to append (see §0).
+prompt** (verbatim from `utilities\env_batch_nodepaste.txt`, line = BG#), and a
+**Final (paste this)** block — the paste-ready prompt with the era strict-add already
+merged in (see §0). Edit either block HERE and paste back into the txt. All 34 finals
+are also collected in one file: `utilities\env_batch_final_prompts.txt` (line = BG#) —
+paste that file's line N over `env_batch_nodepaste.txt` line N.
 
 Prompt source of truth = `utilities\env_batch_nodepaste.txt` — BG# = line number =
 generation queue order = `ep1_env_00NN` / `h3i_env_00NN`. Scene lines =
@@ -105,7 +108,7 @@ the accepted parent, never a fresh t2i re-roll (the ground must stay identical).
 
 ---
 
-## §2 · One by one (full prompt + strict add)
+## §2 · One by one (current prompt + paste-ready final)
 
 ### A-group — the Maracanã (A9, 1950 → B&W post)
 
@@ -118,7 +121,10 @@ the accepted parent, never a fresh t2i re-roll (the ground must stay identical).
 ```
 A vast 1950 concrete football stadium bowl under a heavy overcast sky, rising tiers of raw wet concrete stained dark with rain, stairways dividing the sections, an open upper rim against grey cloud, rain falling in thin silver sheets, the pitch firm red-orange laterite churned by boots exactly like a Kerala red-earth field, the white chalk lines cut into the red soil, boot-marks across the surface with a few water streaks reflecting the grey sky, white-painted timber goalposts with rope nets, a low timber barrier and plank benches along the pitch edge echoing a village ground grown huge, a wooden scoreboard with sliding numbers at the far end, a hand-painted bedsheet banner on two bamboo poles at one corner with a small round open-hand emblem, wet concrete steps running with water, wide frame from the opposite gallery, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950` (insert before "empty scene, no people…")
+- **Final (paste this):**
+```
+A vast 1950 concrete football stadium bowl under a heavy overcast sky, rising tiers of raw wet concrete stained dark with rain, stairways dividing the sections, an open upper rim against grey cloud, rain falling in thin silver sheets, the pitch firm red-orange laterite churned by boots exactly like a Kerala red-earth field, the white chalk lines cut into the red soil, boot-marks across the surface with a few water streaks reflecting the grey sky, white-painted timber goalposts with rope nets, a low timber barrier and plank benches along the pitch edge echoing a village ground grown huge, a wooden scoreboard with sliding numbers at the far end, a hand-painted bedsheet banner on two bamboo poles at one corner with a small round open-hand emblem, wet concrete steps running with water, wide frame from the opposite gallery, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG2 · A1 — Maracanã, dry overcast (line 2)
 - **Used:** Sc17 (606), Sc18 (627), Sc19 (642), Sc21 (690) · 17-01, 19-01..06, 21-01/02 · **Loc A9**
@@ -129,7 +135,10 @@ A vast 1950 concrete football stadium bowl under a heavy overcast sky, rising ti
 ```
 The same vast 1950 concrete stadium bowl on a dry overcast day, tiers of pale weathered concrete packed with a sea of small shapes of hats and paper flags in the distance, the pitch worn grass with patches of bare earth and fresh white lines, white-painted timber goalposts with rope nets, a low timber barrier along the pitch edge, the wooden scoreboard at the far end, a thin round open-hand emblem banner on two poles at one corner, soft grey light with no shadows, wide frame from the opposite gallery, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+The same vast 1950 concrete stadium bowl on a dry overcast day, tiers of pale weathered concrete packed with a sea of small shapes of hats and paper flags in the distance, the pitch worn grass with patches of bare earth and fresh white lines, white-painted timber goalposts with rope nets, a low timber barrier along the pitch edge, the wooden scoreboard at the far end, a thin round open-hand emblem banner on two poles at one corner, soft grey light with no shadows, wide frame from the opposite gallery, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG3 · A2 — Maracanã tunnel (line 3)
 - **Used:** Sc16 (585) 16-06..09 + Sc17 · **Loc A9**
@@ -140,7 +149,11 @@ The same vast 1950 concrete stadium bowl on a dry overcast day, tiers of pale we
 ```
 A long narrow concrete stadium tunnel in 1950 opening onto the pitch, wet brick walls, a single bare bulb on a cord, a low arched ceiling, puddles on the floor catching the overcast daylight, the bright rectangle of the pitch and the packed tiers beyond, a flagpole with a flag snapping in the wind at the opening, low frame at ankle height looking toward the opening, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950` (note: the bare bulb is a 1950 object, allowed)
+- **Final (paste this):**
+```
+A long narrow concrete stadium tunnel in 1950 opening onto the pitch, wet brick walls, a single bare bulb on a cord, a low arched ceiling, puddles on the floor catching the overcast daylight, the bright rectangle of the pitch and the packed tiers beyond, a flagpole with a flag snapping in the wind at the opening, low frame at ankle height looking toward the opening, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
+*note: the bare bulb is a 1950 object, allowed*
 
 ### BG4 · A3 — Maracanã pitch-edge rail (line 4)
 - **Used:** Sc23 (719) 23-01..03 · **Loc A9**
@@ -151,7 +164,10 @@ A long narrow concrete stadium tunnel in 1950 opening onto the pitch, wet brick 
 ```
 A low weathered timber and iron rail at the edge of a 1950 stadium pitch, wet with rain beads, the first row of plank benches behind it and the churned red-orange laterite pitch beyond, grey mist over the empty concrete tiers, puddles reflecting the sky, a single boot-print trail crossing the red soil toward the rail, low frame at rail height, the rail in sharp foreground, the empty bowl soft behind, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+A low weathered timber and iron rail at the edge of a 1950 stadium pitch, wet with rain beads, the first row of plank benches behind it and the churned red-orange laterite pitch beyond, grey mist over the empty concrete tiers, puddles reflecting the sky, a single boot-print trail crossing the red soil toward the rail, low frame at rail height, the rail in sharp foreground, the empty bowl soft behind, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### B-group — the silent stadium (A4 in 1950-B&W, empty, amber)
 
@@ -164,7 +180,11 @@ A low weathered timber and iron rail at the edge of a 1950 stadium pitch, wet wi
 ```
 The same small village football ground in amber golden hour, completely empty, the plank-and-bamboo gallery seats all unoccupied, firm red-orange laterite with scattered footprints that glow in the raking light, one rubber sandal lying in the red soil near the centre circle, the boundary rope sagging between posts, a hand-painted bedsheet banner on two bamboo poles with a round open-hand emblem, the wooden scoreboard reading 0-0, a portable speaker on a wooden stool silent, coconut palms in silhouette behind, long shadows, wide still frame, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Final (paste this for the re-gen):** same ground as the new C1 (both-side galleries, five rows) — "The same village festival ground, empty, at amber golden hour in 1950, low raking sun, the short red-soil pitch with rope boundary and two small painted timber goals, one worn rubber sandal left alone in the red mud, empty plank-and-bamboo galleries five rows high on both long sides with long amber shadows, a hand-painted wooden scoreboard on a post reading zero to zero in flaking white and red paint, no crowd in the frame, coconut palms and wet paddy behind, glowing humid dust, wide frame, `ADD-1950`, [tail]"
+- **Final (paste this):**
+```
+The same small village football ground in amber golden hour, completely empty, empty plank-and-bamboo galleries five rows high on both long sides with long amber shadows, firm red-orange laterite with scattered footprints that glow in the raking light, one rubber sandal lying in the red soil near the centre circle, the boundary rope sagging between posts, a hand-painted bedsheet banner on two bamboo poles with a round open-hand emblem, the wooden scoreboard reading 0-0, a portable speaker on a wooden stool silent, coconut palms in silhouette behind, long shadows, wide still frame, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
+*i2i from the accepted new C1 (same ground) — not a t2i re-roll*
 
 ### BG6 · B2 — The sandal (insert) (line 6)
 - **Used:** Sc7 7-01 insert · **Purpose:** the sandal is the evidence someone ran out.
@@ -174,7 +194,10 @@ The same small village football ground in amber golden hour, completely empty, t
 ```
 Close detail of one worn rubber sandal lying in firm red-orange laterite with footprints leading away, golden rim light on the red soil, a blur of empty plank gallery behind, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+Close detail of one worn rubber sandal lying in firm red-orange laterite with footprints leading away, golden rim light on the red soil, a blur of empty plank gallery behind, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG7 · B3 — Gallery steps (line 7)
 - **Used:** Sc7 7-04 · **Purpose:** the long walk down from the observer's seat into the game he has been avoiding.
@@ -184,7 +207,10 @@ Close detail of one worn rubber sandal lying in firm red-orange laterite with fo
 ```
 The empty plank-and-bamboo gallery steps of a village football ground in amber light, worn wooden planks and bamboo rails, long shadows across the steps, the red-soil pitch beyond, shot from the top of the steps looking down, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+The empty plank-and-bamboo gallery steps of a village football ground in amber light, worn wooden planks and bamboo rails, long shadows across the steps, the red-soil pitch beyond, shot from the top of the steps looking down, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### C-group — the final ground, 6 PM (A4, 2026 colour)
 
@@ -223,7 +249,10 @@ The same village festival ground seen from the centre of the red-soil pitch look
 ```
 A hand-painted wooden scoreboard on a bamboo post, sliding number plates in flaking white and red paint, a plank frame stained by rain, a coconut palm blurred behind, low golden light raking across the paint, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-2026-C`
+- **Final (paste this):**
+```
+A hand-painted wooden scoreboard on a bamboo post, sliding number plates in flaking white and red paint, a plank frame stained by rain, a coconut palm blurred behind, low golden light raking across the paint, strict era 2026 Kerala village — no 1950 elements (no wooden ships, no vintage props), no professional stadium, no floodlights, no digital boards, no corporate logos, no brand text, no watermarks, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG11 · C4 — Gallery rail close (line 11)
 - **Used:** Sc6 (gallery rail shots) · **Purpose:** the rail rhymes with A3 (BG4) — the 360° flip lands at the ground.
@@ -233,7 +262,10 @@ A hand-painted wooden scoreboard on a bamboo post, sliding number plates in flak
 ```
 A close view of the plank-and-bamboo gallery of a village football ground, rough worn planks lashed to bamboo uprights with coir rope, a low bamboo rail at the front, a few red and white plastic chairs, red-soil dust on the lowest plank, golden light raking along the grain, the pitch soft behind, one empty plastic chair at the very front of the gallery, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-2026-C`
+- **Final (paste this):**
+```
+A close view of the plank-and-bamboo gallery of a village football ground, rough worn planks lashed to bamboo uprights with coir rope, a low bamboo rail at the front, a few red and white plastic chairs, red-soil dust on the lowest plank, golden light raking along the grain, the pitch soft behind, one empty plastic chair at the very front of the gallery, strict era 2026 Kerala village — no 1950 elements (no wooden ships, no vintage props), no professional stadium, no floodlights, no digital boards, no corporate logos, no brand text, no watermarks, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG12 · C5 — Sideline corner (line 12) — ALTER (small)
 - **Used:** Sc6 (sideline corner) · **Purpose:** where the teams wait: bench, water bottle, school bag, speaker.
@@ -259,7 +291,10 @@ The sideline corner of a village football ground: a bedsheet banner with a round
 ```
 A Kerala fishing shore at dusk in 1950, drying fishing nets strung on wooden poles like giant cobwebs, a long wooden gangplank laid from the sand toward the water, the huge three-deck Beypore-style wooden uru MARJAN anchored near with a dark timber hull, big painted eyes on the bow, a vast folded square sail, thick coir rigging, coconut palms at the far edge, the sun low and amber on the water, long shadows on the wet sand, upturned fishing boats, tidal pools, wide frame, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+A Kerala fishing shore at dusk in 1950, drying fishing nets strung on wooden poles like giant cobwebs, a long wooden gangplank laid from the sand toward the water, the huge three-deck Beypore-style wooden uru MARJAN anchored near with a dark timber hull, big painted eyes on the bow, a vast folded square sail, thick coir rigging, coconut palms at the far edge, the sun low and amber on the water, long shadows on the wet sand, upturned fishing boats, tidal pools, wide frame, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG14 · D1a — MARJAN small and far (line 14)
 - **Used:** Sc9 · **Purpose:** the ship far away — the distance to cross.
@@ -268,7 +303,10 @@ A Kerala fishing shore at dusk in 1950, drying fishing nets strung on wooden pol
 ```
 The same Kerala fishing shore with the huge wooden uru MARJAN small and distant near the horizon line, nets on poles in the foreground, wet sand with a single trail of footprints leading down to the water, long amber shadows, wide still frame, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+The same Kerala fishing shore with the huge wooden uru MARJAN small and distant near the horizon line, nets on poles in the foreground, wet sand with a single trail of footprints leading down to the water, long amber shadows, wide still frame, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG15 · D1b — The gangplank (line 15)
 - **Used:** Sc11 (boarding) · **Purpose:** the threshold into the voyage.
@@ -277,7 +315,10 @@ The same Kerala fishing shore with the huge wooden uru MARJAN small and distant 
 ```
 A long wooden gangplank worn smooth by feet and rope, laid from wet sand up to the dark timber hull of the wooden uru MARJAN, painted eyes on the bow above, coir ropes and wooden pegs, low dusk light on the planks, low frame looking up the gangplank at the deck, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+A long wooden gangplank worn smooth by feet and rope, laid from wet sand up to the dark timber hull of the wooden uru MARJAN, painted eyes on the bow above, coir ropes and wooden pegs, low dusk light on the planks, low frame looking up the gangplank at the deck, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG16 · D2 — MARJAN deck at dawn (line 16)
 - **Used:** Sc12 (480), Sc14 (527), Sc15 (550) · **Loc A7**
@@ -287,7 +328,10 @@ A long wooden gangplank worn smooth by feet and rope, laid from wet sand up to t
 ```
 The deck of a large Beypore-style wooden uru ship at sea at dawn, a huge square sail half-set and glowing, big painted eyes on the bow, coils of coir rope on the planks wet with dew, mountains of coconuts in nets and baskets stacked against the mast and heaped at the stern, a low wooden cabin forward with a hand-painted route map on its wall and a swinging lantern, the endless dark-blue sea, first gold light on the water, wide frame from the stern looking forward, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+The deck of a large Beypore-style wooden uru ship at sea at dawn, a huge square sail half-set and glowing, big painted eyes on the bow, coils of coir rope on the planks wet with dew, mountains of coconuts in nets and baskets stacked against the mast and heaped at the stern, a low wooden cabin forward with a hand-painted route map on its wall and a swinging lantern, the endless dark-blue sea, first gold light on the water, wide frame from the stern looking forward, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG17 · D2a — Deck at night (line 17)
 - **Used:** Sc15 · **Purpose:** the voyage at night: first city lights (Rio is near).
@@ -296,7 +340,11 @@ The deck of a large Beypore-style wooden uru ship at sea at dawn, a huge square 
 ```
 The same large wooden uru deck at night under one swinging lantern, a field of stars, the lights of a far city glittering low on the horizon, rope coils, the dark mast and furled sail, the planks glowing warm around the lantern and falling into blue shadow, the painted eyes at the bow barely visible, wide frame from the stern, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950` (the far city lights are scripted — allowed)
+- **Final (paste this):**
+```
+The same large wooden uru deck at night under one swinging lantern, a field of stars, the lights of a far city glittering low on the horizon, rope coils, the dark mast and furled sail, the planks glowing warm around the lantern and falling into blue shadow, the painted eyes at the bow barely visible, wide frame from the stern, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
+*the far city lights are scripted — allowed*
 
 ### BG18 · D2b — Above the deck at midday (line 18)
 - **Used:** Sc15 · **Purpose:** the coconuts are shrinking (the pile is small and low now).
@@ -305,7 +353,10 @@ The same large wooden uru deck at night under one swinging lantern, a field of s
 ```
 The deck of a wooden uru seen from above at midday on an endless open sea, the pile of coconuts now small and low against the mast, rope coils, the shadow of the sail across the planks, glare on the water, a long wake behind, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+The deck of a wooden uru seen from above at midday on an endless open sea, the pile of coconuts now small and low against the mast, rope coils, the shadow of the sail across the planks, glare on the water, a long wake behind, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG19 · D2c — The cabin, route map (line 19)
 - **Used:** Sc14 (527) + Sc14A (542) · **Purpose:** the route: a chalk line from Madras to Rio.
@@ -314,7 +365,10 @@ The deck of a wooden uru seen from above at midday on an endless open sea, the p
 ```
 The interior of a small wooden ship's cabin at night, a hand-painted world map on the wall with a chalk route line from Madras to Rio, a low table, rolled charts, a swinging kerosene lantern throwing warm moving light, rough planks, brass fittings, a round porthole with black water beyond, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+The interior of a small wooden ship's cabin at night, a hand-painted world map on the wall with a chalk route line from Madras to Rio, a low table, rolled charts, a swinging kerosene lantern throwing warm moving light, rough planks, brass fittings, a round porthole with black water beyond, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG20 · D2d — The mast (line 20)
 - **Used:** Sc15 · **Purpose:** the X: the rigging crosses like an X (the same X as E3).
@@ -323,7 +377,10 @@ The interior of a small wooden ship's cabin at night, a hand-painted world map o
 ```
 The tall wooden mast of a large uru seen from the deck looking straight up, a huge square sail edged with gold dawn light, coir rigging crossing like a net against the sky, a gull far above, the planks wet with dew at the bottom of the frame, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+The tall wooden mast of a large uru seen from the deck looking straight up, a huge square sail edged with gold dawn light, coir rigging crossing like a net against the sky, a gull far above, the planks wet with dew at the bottom of the frame, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG21 · D3 — Pathimari at night (line 21)
 - **Used:** Sc9 (the pathimari section) · **Loc A6/A7**
@@ -333,7 +390,10 @@ The tall wooden mast of a large uru seen from the deck looking straight up, a hu
 ```
 A slim lateen-sailed pathemari boat at night on dark water, a single swinging lantern at the stern casting a warm pool of light on bare planks, the lateen sail loose and still, stars reflected in the black water, soft phosphorescence at the bow, tight frame from water level, a folded blank form on the plank beside the lantern, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+A slim lateen-sailed pathemari boat at night on dark water, a single swinging lantern at the stern casting a warm pool of light on bare planks, the lateen sail loose and still, stars reflected in the black water, soft phosphorescence at the bow, tight frame from water level, a folded blank form on the plank beside the lantern, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG22 · D4 — Rio quay at night (line 22)
 - **Used:** Sc20 (662) "The Quarrel" · **Loc A9**
@@ -343,7 +403,11 @@ A slim lateen-sailed pathemari boat at night on dark water, a single swinging la
 ```
 A 1950 Rio harbour quay at night, the MARJAN moored alongside with its painted bow eyes in the dark, the city lights and the hill silhouette above the clouds on the far shore, one lantern on the rail, black water reflecting the city lights in long streaks, wet stone, iron bollards and coiled rope, wide frame from the rail looking out, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950` (the 1950 Rio city lights are scripted — allowed)
+- **Final (paste this):**
+```
+A 1950 Rio harbour quay at night, the MARJAN moored alongside with its painted bow eyes in the dark, the city lights and the hill silhouette above the clouds on the far shore, one lantern on the rail, black water reflecting the city lights in long streaks, wet stone, iron bollards and coiled rope, wide frame from the rail looking out, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
+*the 1950 Rio city lights are scripted — allowed*
 
 ### E-group — the five recruitments (A6, Sc10)
 
@@ -354,7 +418,10 @@ A 1950 Rio harbour quay at night, the MARJAN moored alongside with its painted b
 ```
 A dense old coconut grove in golden afternoon light, leaning coconut palms with thick ringed trunks, one low branch with exactly twelve coconuts hanging from it, shafts of gold light cutting through the fronds, dust and pollen floating in the beams, coconut husks and dark earth on the ground, a stone at the grove edge, wide frame with the twelve-coconut branch dead centre, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+A dense old coconut grove in golden afternoon light, leaning coconut palms with thick ringed trunks, one low branch with exactly twelve coconuts hanging from it, shafts of gold light cutting through the fronds, dust and pollen floating in the beams, coconut husks and dark earth on the ground, a stone at the grove edge, wide frame with the twelve-coconut branch dead centre, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG24 · E2 — Sea shallows (line 24)
 - **Used:** Sc10B (427) · **Purpose:** reading the sea by one leaping fish (the wave-watcher).
@@ -363,7 +430,10 @@ A dense old coconut grove in golden afternoon light, leaning coconut palms with 
 ```
 Waist-deep shallows over a sandy sea floor in hard midday glare, the water clear to the sand, a silver fish mid-arc above the surface, a long spear lying on the sand at the waterline, the horizon dead level, glare and small whitecaps, wide frame from the beach looking out, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+Waist-deep shallows over a sandy sea floor in hard midday glare, the water clear to the sand, a silver fish mid-arc above the surface, a long spear lying on the sand at the waterline, the horizon dead level, glare and small whitecaps, wide frame from the beach looking out, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG25 · E3 — THE X SPOT (set-piece) (line 25)
 - **Used:** Sc10C (433) the iconic shot; REUSED in Sc15 (mast) + Sc17/19/22 (match shots) — the most-reused background in the film.
@@ -373,7 +443,10 @@ Waist-deep shallows over a sandy sea floor in hard midday glare, the water clear
 ```
 Two tall, very thin arecanut palms side by side in a dry grove at golden hour, their trunks so flexible that they lean, bending toward each other and crossing in a perfect X at the top against a bright sky, shafts of gold light through the sparse leaves, the dry grove floor scattered with arecanut husks and fallen fronds, low sun raking across the trunks so the crossing point glows, medium-wide frame with the X dead centre, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+Two tall, very thin arecanut palms side by side in a dry grove at golden hour, their trunks so flexible that they lean, bending toward each other and crossing in a perfect X at the top against a bright sky, shafts of gold light through the sparse leaves, the dry grove floor scattered with arecanut husks and fallen fronds, low sun raking across the trunks so the crossing point glows, medium-wide frame with the X dead centre, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG26 · E4 — Coir beach (line 26)
 - **Used:** Sc10D (438) · **Purpose:** the rhythm of the pounding boards (no instruments — the thump is the sound).
@@ -382,7 +455,10 @@ Two tall, very thin arecanut palms side by side in a dry grove at golden hour, t
 ```
 A Kerala coir beach in gold light, long rows of wooden husk-pounding boards in a line, piles of coconut husks and loose golden fibre, half-pounded husks, the sand packed hard from years of pounding, a few coir ropes drying on poles, the sea at the far edge, low gold sun, wide frame along the rows, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+A Kerala coir beach in gold light, long rows of wooden husk-pounding boards in a line, piles of coconut husks and loose golden fibre, half-pounded husks, the sand packed hard from years of pounding, a few coir ropes drying on poles, the sea at the far edge, low gold sun, wide frame along the rows, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG27 · E5 — Market alley (line 27)
 - **Used:** Sc10E (442) · **Purpose:** the market: the chase, the basket toppling.
@@ -391,7 +467,10 @@ A Kerala coir beach in gold light, long rows of wooden husk-pounding boards in a
 ```
 A narrow Kerala village market alley at midday, wooden market tables with baskets of silver mackerel and vegetables, a well at the corner, a tailor's stall with a treadle machine, cattle and carts at the far end, hawkers' stalls with cloth awnings, hard midday glare and short crisp shadows, the alley running straight to a vanishing point, wide frame down the alley, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-1950`
+- **Final (paste this):**
+```
+A narrow Kerala village market alley at midday, wooden market tables with baskets of silver mackerel and vegetables, a well at the corner, a tailor's stall with a treadle machine, cattle and carts at the far end, hawkers' stalls with cloth awnings, hard midday glare and short crisp shadows, the alley running straight to a vanishing point, wide frame down the alley, strict era 1950 — no floodlights, no stadium lights, no light poles, no electric lights, no digital or electronic boards, no modern vehicles (no cars, no trucks, no buses, no scooters), no modern buildings, no glass, no plastic, no logos, no brand text, no watermarks, no anachronisms, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### F-group — the house (A1/A2, 2026 colour)
 
@@ -402,7 +481,10 @@ A narrow Kerala village market alley at midday, wooden market tables with basket
 ```
 A modest Malabar family house at dawn, whitewashed walls streaked with green monsoon algae, a sloping Mangalore-tile roof with moss and a few cracked tiles, a small front veranda with a low parapet and two plain concrete pillars, a dark-brown wooden front door, barred windows with half-open wooden shutters, a plastic chair on the veranda, a concrete water tank on a pillar, an electric meter box on the wall, coconut palms and a mango tree beside the house, a damp dirt yard with puddles and red laterite earth, a rope clothesline, a distant mosque minaret in silhouette against a blue-grey sky with the first pale gold on the horizon, wide frame from the yard, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-2026-F`
+- **Final (paste this):**
+```
+A modest Malabar family house at dawn, whitewashed walls streaked with green monsoon algae, a sloping Mangalore-tile roof with moss and a few cracked tiles, a small front veranda with a low parapet and two plain concrete pillars, a dark-brown wooden front door, barred windows with half-open wooden shutters, a plastic chair on the veranda, a concrete water tank on a pillar, an electric meter box on the wall, coconut palms and a mango tree beside the house, a damp dirt yard with puddles and red laterite earth, a rope clothesline, a distant mosque minaret in silhouette against a blue-grey sky with the first pale gold on the horizon, wide frame from the yard, strict era 2026 Malabar homestead — no 1950 elements, no modern buildings, no glass, no air conditioners, no televisions, no modern furniture, no photographs on any wall, no logos, no brand text, no watermarks, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG29 · F2 — Jaisal's bedroom (line 29)
 - **Used:** Sc1 + Sc1A (143) · **Purpose:** his room: the stopped clock, the football under the cot he doesn't look at.
@@ -411,7 +493,10 @@ A modest Malabar family house at dawn, whitewashed walls streaked with green mon
 ```
 A small bedroom in a Malabar house at dawn, limewashed pale green walls with damp patches near the ceiling, a red-oxide cement floor, a simple wooden cot with a thin striped mattress and a folded cotton sheet, a folded prayer mat at the end of the cot, a plastic chair holding folded clothes, a steel almirah in the corner, a wall clock stopped at the wrong time, a barred window with half-open wooden shutters letting in cold blue light, red-soil-stained football socks drying on the window bar, the dusty corner of an old football under the cot, no photographs or pictures on any wall, a switched-off ceiling fan, wide frame from the doorway, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-2026-F`
+- **Final (paste this):**
+```
+A small bedroom in a Malabar house at dawn, limewashed pale green walls with damp patches near the ceiling, a red-oxide cement floor, a simple wooden cot with a thin striped mattress and a folded cotton sheet, a folded prayer mat at the end of the cot, a plastic chair holding folded clothes, a steel almirah in the corner, a wall clock stopped at the wrong time, a barred window with half-open wooden shutters letting in cold blue light, red-soil-stained football socks drying on the window bar, the dusty corner of an old football under the cot, no photographs or pictures on any wall, a switched-off ceiling fan, wide frame from the doorway, strict era 2026 Malabar homestead — no 1950 elements, no modern buildings, no glass, no air conditioners, no televisions, no modern furniture, no photographs on any wall, no logos, no brand text, no watermarks, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG30 · F3 — The kitchen (line 30)
 - **Used:** Sc1 · **Purpose:** the morning starting: steam, mint, the kettle.
@@ -420,7 +505,10 @@ A small bedroom in a Malabar house at dawn, limewashed pale green walls with dam
 ```
 A small Kerala kitchen at dawn, a two-burner gas stove on a tiled counter, a dented steel kettle with steam rising, a steel rack of glasses and plates, a plastic bucket and a brass pot, a white single-door fridge with a few fresh mint stems standing in a glass, a window with an iron grille showing orange sunrise, a stone grinder in the corner, a hanging bundle of curry leaves, a wet floor, wide frame from the doorway, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-2026-F`
+- **Final (paste this):**
+```
+A small Kerala kitchen at dawn, a two-burner gas stove on a tiled counter, a dented steel kettle with steam rising, a steel rack of glasses and plates, a plastic bucket and a brass pot, a white single-door fridge with a few fresh mint stems standing in a glass, a window with an iron grille showing orange sunrise, a stone grinder in the corner, a hanging bundle of curry leaves, a wet floor, wide frame from the doorway, strict era 2026 Malabar homestead — no 1950 elements, no modern buildings, no glass, no air conditioners, no televisions, no modern furniture, no photographs on any wall, no logos, no brand text, no watermarks, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG31 · F4 — Grandpa's room (line 31)
 - **Used:** Sc1 (1-05..07), Sc4 (4-01, 4-09..11), Sc25 (25-01..05) · **Purpose:** grandpa's stillness: the chair facing the window.
@@ -429,7 +517,10 @@ A small Kerala kitchen at dawn, a two-burner gas stove on a tiled counter, a den
 ```
 A plain room in a Malabar house with limewashed white walls, a wooden easy chair with long arms facing a barred window with white curtains stirring, a small wooden side table with a steel tumbler and a pair of spectacles, a ceiling fan turning slowly, a bed with a white sheet in the corner, a folded prayer mat on a shelf, a pair of leather sandals under the chair, dust floating in the window light, nothing on the walls, wide frame from the doorway, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-2026-F`
+- **Final (paste this):**
+```
+A plain room in a Malabar house with limewashed white walls, a wooden easy chair with long arms facing a barred window with white curtains stirring, a small wooden side table with a steel tumbler and a pair of spectacles, a ceiling fan turning slowly, a bed with a white sheet in the corner, a folded prayer mat on a shelf, a pair of leather sandals under the chair, dust floating in the window light, nothing on the walls, wide frame from the doorway, strict era 2026 Malabar homestead — no 1950 elements, no modern buildings, no glass, no air conditioners, no televisions, no modern furniture, no photographs on any wall, no logos, no brand text, no watermarks, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG32 · F5 — The backyard + the grave pit (line 32) — ALTER (small)
 - **Used:** Sc1–2 (1-08, 2-01), Sc4 (4-02..07) · **Purpose:** a man digging a grave for the past.
@@ -451,7 +542,10 @@ A Kerala homestead backyard in morning mist, tall coconut palms with thick wet t
 ```
 A concrete washbasin with a steel tap against a limewashed back wall, reddish soil-streaked water swirling toward the drain, a bar of green soap, a towel on a nail, morning light, close frame, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-2026-F`
+- **Final (paste this):**
+```
+A concrete washbasin with a steel tap against a limewashed back wall, reddish soil-streaked water swirling toward the drain, a bar of green soap, a towel on a nail, morning light, close frame, strict era 2026 Malabar homestead — no 1950 elements, no modern buildings, no glass, no air conditioners, no televisions, no modern furniture, no photographs on any wall, no logos, no brand text, no watermarks, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ### BG34 · F7 — The barred window (line 34)
 - **Used:** Sc4 4-01 · **Purpose:** the watcher at the window sees the stillness.
@@ -460,7 +554,10 @@ A concrete washbasin with a steel tap against a limewashed back wall, reddish so
 ```
 The side of a modest Malabar house with a barred window and half-open wooden shutters at eye level, a view through the bars into a dim room with a chair facing the light, a coconut palm and a plastic chair beside the wall, dappled late-morning sun, wide frame from outside the window, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
 ```
-- **Strict add:** `ADD-2026-F`
+- **Final (paste this):**
+```
+The side of a modest Malabar house with a barred window and half-open wooden shutters at eye level, a view through the bars into a dim room with a chair facing the light, a coconut palm and a plastic chair beside the wall, dappled late-morning sun, wide frame from outside the window, strict era 2026 Malabar homestead — no 1950 elements, no modern buildings, no glass, no air conditioners, no televisions, no modern furniture, no photographs on any wall, no logos, no brand text, no watermarks, empty scene, no people, no humans, no faces, no hands, shot like a documentary still, natural textures with no smoothing, soft honest lighting, shallow depth of field, subtle film grain, true-to-life colour
+```
 
 ---
 
@@ -475,10 +572,11 @@ The side of a modest Malabar house with a barred window and half-open wooden shu
 | 5 | **BG32 F5** | ADD the low fence with a gap + the bund path to the paddy | A2 geometry |
 | 6 | BG10 C3 | no prompt change — the 3-1 state for Sc23 = post step | avoid a re-roll |
 | 7 | all 1950 (A/B/D/E) | rule, not prompt: generate in colour, grade B&W in post, lift the survivors (tees, fire, watch) | the look of the mind-trip |
-| 8 | **all 34** | append the era strict add (§0 R3) before the tail + run the ACCEPTANCE CHECK (§0) on every output | the no-spill process (D301) |
+| 8 | **all 34** | every item now carries a **Final (paste this)** block with the era strict add (§0 R3) already merged in before the tail — paste it as-is or edit it here — and run the ACCEPTANCE CHECK (§0) on every output | the no-spill process (D301) |
 
-Everything else = KEEP as written. After your row-by-row review, paste the changed lines
-back into `utilities\env_batch_nodepaste.txt` (queue order = BG# stays, so the
-`ep1_env_00NN` / `h3i_env_00NN` numbering is preserved) — or tell me the line numbers
-and I'll write them. Regens you queue (D192); every output passes the ACCEPTANCE CHECK
-before it's accepted.
+Everything else = KEEP as written. All 34 paste-ready finals are collected in
+`utilities\env_batch_final_prompts.txt` (line = BG#). After your row-by-row review, paste
+the changed lines back into `utilities\env_batch_nodepaste.txt` (queue order = BG#
+stays, so the `ep1_env_00NN` / `h3i_env_00NN` numbering is preserved) — or tell me the
+line numbers and I'll write them. Regens you queue (D192); every output passes the
+ACCEPTANCE CHECK before it's accepted.
