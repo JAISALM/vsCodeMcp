@@ -47,7 +47,7 @@ Use when the overlay must be "designed" (rounded corners, logo, animated reveals
 | Layer | Tool |
 |---|---|
 | Real-footage segments (stadium, street) | H3 / LTX (author-queued, D192) |
-| 3D cartoon segments | **Blender** low-poly primitives, flat/toon materials, warm sun, flat sky (template: `session_tmp\build_demo_short.py` — desert + camel + 2 characters, 720×1280, captions) |
+| 3D cartoon segments | **CORRECTED 2026-11-30 (D306):** the refs' cartoon segments are actually **flat 2D doodle-style animation**, NOT 3D — the 3D-primitives route was a miss (dead "toys"). The correct route is now `docs\DOODLE_EXPLAINER_PIPELINE.md` (Krea2 style-locked stills → H3 i2v beats → ffmpeg screen-space captions). Blender 5.2 headless stays available for real 3D needs only. |
 | Captions (word-per-segment, bottom-centre, white+black outline) | Blender text objects with `hide_render` keyframes (constant interpolation) OR ffmpeg `drawtext` with `enable='between(t,f0,f1)'` |
 | Assembly | ffmpeg concat of segments |
 | Audio | author narration / TTS, ambient — **D041 no music** |
