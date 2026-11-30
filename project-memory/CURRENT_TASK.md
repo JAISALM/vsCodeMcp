@@ -35,8 +35,29 @@ city blurred, engineer sharp) ✓ · f1850 (night city, lit windows, moon glow) 
 **ALL 11 FULL-COMP STILLS RENDERED + REVIEWED ✓** `out\thames_stills\F1_{60,200,450,600,780,1000,1150,1400,1650,1850,2050}.png`. tsc clean.
 
 ### REMAINING
-**NEXT VIDEO = FOOTBALL (D317) — night run started 23:3x, author asleep, unattended protocol in force
-(memory commit per phase · one phase · hard stop at stills · NO render while he sleeps).**
+**NEXT VIDEO = FOOTBALL (D317) — RENDERED 2026-12-01 04:4x per author's direct order ("lets render it
+anyway, to look how the video comes") → `out/football_final_1080.mp4` + D315b 2K
+`out/football_final_2k.mp4` (78.3 s). Author watched and verdict: "the video is not upto the mark for
+explaining complex stuff, but its good simple items" — he attributes the ceiling to the local model's
+three.js code-writing ("claude is doing things better because it has more params"). NEW DIRECTION (author,
+05:0x): "we will plan our content accordingly … build things with REACHABLE content." **RESEARCH DONE
+(05:1x, author ask "check reddit or x, has anyone created these kind of videos locally?"):** (a) the two
+reference videos he attached ("allapinne" flood explainer + desert Bedouin cartoon, both ~72 s, 720×1280)
+are **2D flat-design motion graphics / hand-drawn 2D — NOT three.js**; "allapinne" = real Malayalam
+YouTube channel (human-made, AE-style). (b) Reddit: ZERO posts of local-AI+three.js explainer videos
+(closest = LLM as video editor of existing clips, Remotion for data videos). (c) X (searched with his
+session cookies via rag/x_search_fetch.py): the live pattern = CLOUD frontier models writing three.js
+scenes (Claude Opus/Sonnet, GPT, Gemini — e.g. "The Golden Line" 100%-JS train journey, "miniature
+Chittagong with Claude Opus + three.js", AT-AT comparison) + the exact local-model pain documented
+("Mini-3D-Coder LoRA … reasoning and code share one 64K window … base model hit the limit 12 times in
+70 runs") + tooling ecosystem (HyperFrames HTML→MP4 91.5K★, Remotion Skills). **CONCLUSION shared with
+author:** he's not doing something wrong — (1) the reference genre is 2D, and 2D canvas/SVG is the
+REACHABLE medium for a local model (3D = camera/depth/composition math where local quality shows),
+(2) context-window exhaustion on long 3D scene files is the known ceiling (Mini-3D-Coder LoRA = the
+community's fix, worth investigating). **REDDIT POST DRAFTED for him** (his idea: "if no one has posted
+these, we prepare a reddit post and ask for help") — r/LocalLLaMA ask "local LLM + programmatic
+animation: 2D vs 3D reachable ceiling, context handling, HyperFrames/Remotion" — draft in session
+05:1x; HE posts it (no account for us).
 Thames v1 stays as the author-gated artifact (7-item quality bar); the football video is the
 D316-protocol proof: captions ON (real SentenceBoundary timings), clean cuts (no KICKs, no
 boundary white-dips — the round-2 flicker verdict), one strike-flash at f592.
