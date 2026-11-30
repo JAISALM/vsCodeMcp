@@ -45,10 +45,15 @@ first draft's "Colombian striker vs Portugal" = wrong, retired pre-voice) · voi
 beats (out/football/beats.json) · `src/football/` built (story.ts world.tsx char.tsx captions.ts
 post.tsx Football.tsx, tsc clean, comp registered in Root.tsx) · voice → public/football_audio.wav
 · **12 stills at every beat rendering in background (job pwsh-479, out/football/stills/)**.
-**Morning (author awake):** ① author's 5-min stills check (the D316 gate) → ② render ONLY if
-passed: `npx remotion render Football out/football_final_1080.mp4` then the D315b 2K export
-(`ffmpeg -vf scale=1440:2560:flags=lanczos -c:v libx264 -crf 17 -preset medium -c:a copy`) →
-③ meter vs refC + report. Gate fail = stop, no render, report (the author's protocol).
+**Morning (author awake) — RESOLVED 2026-12-01 04:3x:** author looked at the stills ("doesnt
+look clean and good … a limitation with local model … but lets render it anyway, to look how
+the video comes") — his 5-min gate = RENDER ANYWAY. Rendered `out/football_final_1080.mp4`
+(2350 f, 31 MB) + D315b 2K `out/football_final_2k.mp4` (1440×2560, 78.3 s, 50 MB, -c:a
+copy). Caption spec re-confirmed by him same message: "should be in sync, do not add
+something else as subtitles, it must be what the narration is" — already exactly that (20
+verbatim script lines, real SentenceBoundary frames, nothing hand-typed). **AWAITING his
+watch-verdict on the video; if shots fail he names the shots/timestamps → fix individually
+(no guessing), then re-render ONLY those shots.**
 
 ### History (earlier today)
 Stages 1–8 done (script/voice/shot-plan/world/char/post/audio/comp) · world verified
