@@ -2,16 +2,16 @@
 
 1. പലതരം ചായകൾ, വിവിധ രുചികൾ , ഒരേ വികാരം! നിങ്ങളും ഇങ്ങനെയാണോ ചായ ഉണ്ടാക്കുന്നത്?
    https://www.manoramaonline.com/cooking/food-news/2025/05/20/how-to-make-perfect-tea.html
-2. ‘ഞാൻ വിരമിക്കുന്നു’: 26–ാം വയസ്സിൽ ലോക ഒന്നാംനമ്പർ ഓൾറൗണ്ടറുടെ അപ്രതീക്ഷിത പ്രഖ്യാപനം; പഞ്ചാബ് കിങ്സിന് തിരിച്ചടി
+2. ഇവിടെ ‘കല്യാണം’, അവിടെ ‘ബില്ല്’! ഹൽദിച്ചടങ്ങിനിടെ ഡൽഹിയിലേക്ക് ‘പറന്നെത്തി’ വനിതാ എംപി; ഇന്ത്യൻ ക്രിക്കറ്റ് താരത്തിന്റെ പ്രതിശ്രുത വധു
+   https://www.manoramaonline.com/sports/cricket/2026/11/30/priya-saroj-cuts-short-haldi-ceremony-for-parliament-session-before-rinku-singh-wedding-who-is-priya-saroj.html
+3. തോറ്റ പാക്കിസ്ഥാൻ ടീമിന് 5 കോടി പാരിതോഷികം പ്രഖ്യാപിച്ച് മൊഹ്‌സിൻ നഖ്‌വി, ഫൈനലിന് പിന്നാലെ ടൂർണമെന്റിന്റെ പേരും മാറ്റി
+   https://www.manoramaonline.com/sports/cricket/2026/11/30/mohsin-naqvi-announces-cash-reward-of-5-crore-for-pak-a-players-despite-defeat-in-asia-cup-rising-stars.html
+4. ‘ചില കാര്യങ്ങൾ പരസ്യമായി പറയാനാകില്ല’: മുഹമ്മദ് സിറാജ് പ്ലേയിങ് ഇലവനിൽ ഇല്ലാത്തതിനെക്കുറിച്ച് ഇന്ത്യൻ കോച്ച്
+   https://www.manoramaonline.com/sports/cricket/2026/11/30/in-case-of-siraj-there-are-certain-things-the-team-management-wont-explain-says-kotak.html
+5. ‘ഞാൻ വിരമിക്കുന്നു’: 26–ാം വയസ്സിൽ ലോക ഒന്നാംനമ്പർ ഓൾറൗണ്ടറുടെ അപ്രതീക്ഷിത പ്രഖ്യാപനം; പഞ്ചാബ് കിങ്സിന് തിരിച്ചടി
    https://www.manoramaonline.com/sports/cricket/2026/11/30/marco-jansen-announces-retirement-from-ipl-with-immediate-effect-big-blow-for-punjab-kings.html
-3. സൂപ്പർ ലീഗിലെ ആദ്യ പോരാട്ടത്തിൽ കേരളത്തിന് തോൽവി, പൊരുതിയത് സൽമാൻ നിസാർ മാത്രം, സഞ്ജു 11 റൺസെടുത്ത് പുറത്ത്
+6. സൂപ്പർ ലീഗിലെ ആദ്യ പോരാട്ടത്തിൽ കേരളത്തിന് തോൽവി, പൊരുതിയത് സൽമാൻ നിസാർ മാത്രം, സഞ്ജു 11 റൺസെടുത്ത് പുറത്ത്
    https://www.manoramaonline.com/sports/cricket/2026/11/30/syed-mushtaq-ali-trophy-super-league-vidarbha-defeats-kerala-by-45-runs.html
-4. ‘ഇന്ത്യൻ ടീമിൽനിന്ന് ഒഴിവാക്കിയപ്പോൾ മാനസികമായി തകർന്നുപോയി, പ്രതീക്ഷ അസ്തമിച്ചിട്ടില്ല’
-   https://www.manoramaonline.com/sports/cricket/2026/11/30/suryakumar-yadav-dropped-team-india.html
-5. കിരീടം പ്രതീക്ഷിച്ചിരിക്കെ അപ്രതീക്ഷിത തോൽവി, സങ്കടം സഹിക്കാനാകാതെ പൊട്ടിക്കരഞ്ഞ് പാക്കിസ്ഥാൻ താരം– വിഡിയോ
-   https://www.manoramaonline.com/sports/cricket/2026/11/30/rising-stars-asia-cup-final-sri-lanka-vs-pakistan-ahmed-daniyal-cries-pakistan-defeat-asia-cup.html
-6. വിനോദ് കാംബ്ലിയുടെ മക്കളുടെ പഠനം മുടങ്ങില്ല, ചികിത്സാ ചെലവുകൾ ഏറ്റെടുക്കുമെന്ന് മഹാരാഷ്ട്ര ഉപമുഖ്യമന്ത്രി
-   https://www.manoramaonline.com/sports/cricket/2026/11/30/former-cricketer-vinod-kambli-financial-crisis-kambli-family-meets-maharashtra-deputy-cm.html
 7. ഇത് തമാശയല്ല, അശ്ലീലമെന്ന് നടി സ്വര ഭാസ്കർ; വെള്ളക്കുപ്പി വച്ചും വൃത്തികെട്ട ആംഗ്യം; യൂട്യൂബർക്കെതിരെ പ്രതിഷേധം
    https://www.manoramaonline.com/movies/movie-news/2026/11/30/bhuvan-bam-controversy-parul-university-swara-bhasker-reacts.html
 8. 126 ദിവസത്തെ ഷൺമുഖ ദീക്ഷയ്ക്ക് തുടക്കം; തലമുണ്ഡനം ചെയ്ത് പവൻ കല്യാൺ

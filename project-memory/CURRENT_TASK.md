@@ -35,20 +35,20 @@ city blurred, engineer sharp) ✓ · f1850 (night city, lit windows, moon glow) 
 **ALL 11 FULL-COMP STILLS RENDERED + REVIEWED ✓** `out\thames_stills\F1_{60,200,450,600,780,1000,1150,1400,1650,1850,2050}.png`. tsc clean.
 
 ### REMAINING
-**AUTHOR GATE FAILED ON QUALITY (23:1x review — 7 items: narration flat, flicker ×2, mechanical
-pace, boat meaningless + character absent 18 s, water reads as pavement + dot line, no weather
-life "no creativity", "cheap ripoff"). CAPTIONS NOW ON (D316 — supersedes no-captions rule;
-they were off only because an earlier agent populated them wrong; captions = verbatim script
-lines + actual edge-tts SentenceBoundary timings, DOM layer, pure fn of f, lower-third).**
-**NO RUNS TONIGHT (author order). Tomorrow 06:30 (IF author confirms): time-boxed fix round —
-45 m: flicker fix (KICK ×0.5 + kill boundary white-dip = evidence in) · water rework (wider,
-wave-streaks, weather-scaled bob, remove dot line) · life layer (tree sway/rain/cloud speed
-by weather, lightning flick, gate splash) · engineer in setting beat · boat on its line ·
-kitchen model · CAPTIONS layer. STILL GATE 07:15 (author 5-min check) → render 08:00 ONLY if
-passed. Fail the gate = stop, no render, report (D316 protocol).**
-1. Author confirms the 06:30 start (+ subtitles style: sentence-level, refC-like, lower-third).
-2. If he declines: consider v1 a failure (his words) — pipeline + memory stay; movie project
-   resumes; next video = first D316-protocol run when it happens.
+**NEXT VIDEO = FOOTBALL (D317) — night run started 23:3x, author asleep, unattended protocol in force
+(memory commit per phase · one phase · hard stop at stills · NO render while he sleeps).**
+Thames v1 stays as the author-gated artifact (7-item quality bar); the football video is the
+D316-protocol proof: captions ON (real SentenceBoundary timings), clean cuts (no KICKs, no
+boundary white-dips — the round-2 flicker verdict), one strike-flash at f592.
+**Done tonight:** story + facts verified (David Luiz 2014 QF 69' 30-35yd over Ospina — NOT the
+first draft's "Colombian striker vs Portugal" = wrong, retired pre-voice) · voice 76.13 s +
+beats (out/football/beats.json) · `src/football/` built (story.ts world.tsx char.tsx captions.ts
+post.tsx Football.tsx, tsc clean, comp registered in Root.tsx) · voice → public/football_audio.wav
+· **12 stills at every beat rendering in background (job pwsh-479, out/football/stills/)**.
+**Morning (author awake):** ① author's 5-min stills check (the D316 gate) → ② render ONLY if
+passed: `npx remotion render Football out/football_final_1080.mp4` then the D315b 2K export
+(`ffmpeg -vf scale=1440:2560:flags=lanczos -c:v libx264 -crf 17 -preset medium -c:a copy`) →
+③ meter vs refC + report. Gate fail = stop, no render, report (the author's protocol).
 
 ### History (earlier today)
 Stages 1–8 done (script/voice/shot-plan/world/char/post/audio/comp) · world verified
