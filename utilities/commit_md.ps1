@@ -60,11 +60,15 @@ try {
   $prevEAP = $ErrorActionPreference
   $ErrorActionPreference = 'Continue'
   $pushOut = (git push -q origin main 2>&1 | Out-String).Trim()
+  # A successful push still prints "To https://..." on stderr, so an output-based
+  # check misreports it as a failure (D311, 2026-11-30). Judge the ACTUAL sync
+  # state instead: a clean "## main...origin/main" line means fully synced.
+  $sb = (git status -sb 2>&1 | Select-Object -First 1 | Out-String).Trim()
   $ErrorActionPreference = $prevEAP
-  if ($LASTEXITCODE -eq 0 -and $pushOut -eq "") {
+  if ($sb -match '^\s*## main\.\.\.origin/main\s*$') {
     Write-Output "commit_md: push OK (origin/main up to date)"
   } else {
-    Write-Output ("commit_md: PUSH FAILED - local commits still safe: " + $pushOut)
+    Write-Output ("commit_md: PUSH FAILED - local commits still safe (state: " + $sb + ") output: " + $pushOut)
   }
 } catch {
   Write-Output ("commit_md: PUSH ERROR - local commits still safe: " + $_.Exception.Message)
