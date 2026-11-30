@@ -78,6 +78,29 @@ morning session — BEFORE anything else:
     only see ranked posts, so a few-hours-old release post was missed until it
     climbed (author kept finding them by hand). The new-list pass catches fresh
     posts same-morning; the evening pass catches same-day posts.
+    **2026-11-30 UPDATE (D291 — strict actions; author: "things not working for
+    days and you're silently snubbing it off — enforce strict actions"):** the
+    06:00 instance died with zero evidence (block-buffered shared log lost the
+    traceback) — `run_daily_rag.bat` is now hardened: (1) `python -u` unbuffered,
+    output live in `scheduled.log` (crash tracebacks can no longer be lost);
+    (2) `daily.py` writes its own audit markers to `news\logs\audit.log`
+    (START with real PID at entry, END via atexit; a hard kill leaves START
+    without END); (3) single-instance guard — a new instance while any
+    `daily.py` process is running writes a SKIPPED marker to
+    `news\logs\skips.log` and exits 0 (a colliding trigger is an audited no-op,
+    never a silent crash; a crashed run leaves no process so the next one always
+    proceeds); (4) bat is ASCII-only + CRLF (non-ASCII bytes corrupt cmd line
+    parsing; `%PID%` is NOT a cmd built-in — it expands empty, holder identity
+    comes from the process table). **Morning check must read all three audit
+    surfaces — `audit.log` (START/END pairs), `scheduled.log` (content),
+    `skips.log` (skipped triggers) — not just LastTaskResult.**
+    **STRICT FAILURE RULE (no more "probably / stale / leftover" as a final
+    answer):** LastTaskResult ≠ 0, OR a START without END in `audit.log`, OR a
+    missing store file for the day = HARD FAILURE = same-turn root-cause
+    (task XML + process tree + audit.log + log tail), a report of WHAT failed
+    and WHAT was fixed. Tiers failing in the log (e.g. dead redlib mirrors,
+    CDP tiers not up) must be named in the morning report with the next tier
+    (D202) — a digest written ≠ "all good".
 5. If the task run is dead (nonzero result, no process tree): fall back to the
    proven manual pattern — `D:\models\vsCodeMcp\rag\.venv\Scripts\python.exe
    D:\models\vsCodeMcp\rag\daily.py --news-only` from an interactive session

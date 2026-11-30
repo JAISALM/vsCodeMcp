@@ -1370,3 +1370,6 @@ LoRAs = 0 new (partial — NOT verified-zero) · HF top-downloads RESOLVED (3 ro
 - community watch: reddit 50+: 74; hf trending: 13; hf downloads: 2; datasets: 5; civitai: 0; x: 179 (details: rag\news\weekly_watch_2026-11-28.md)
 ## 2026-11-29 (auto - VsCodeMcp-BatchDaily)
 - community watch: reddit 50+: 78; hf trending: 13; hf downloads: 2; datasets: 5; civitai: 0; x: 156 (details: rag\news\weekly_watch_2026-11-29.md)
+## 2026-11-30 (auto - VsCodeMcp-BatchDaily)
+- community watch: reddit 50+: 102; hf trending: 25; hf downloads: 4; datasets: 14; civitai: 0; x: 181 (details: rag\news\weekly_watch_2026-11-30.md)
+- lab watch: written D:\models\vsCodeMcp\utilities\..\rag\news\lab_watch_2026-11-30.md (fresh items: 67) (details: rag\news\lab_watch_2026-11-30.md)
