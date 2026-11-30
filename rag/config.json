@@ -37,8 +37,7 @@
     "MiniMax_AI",
     "runwayml",
     "huggingface",
-    "GoogleDeepMind",
-    "jtydhr88"
+    "GoogleDeepMind"
   ],
   "x_search_terms": [
     "blockout 3d",
@@ -48,13 +47,28 @@
     "AI short film",
     "character LoRA",
     "Krea AI",
-    "previs AI"
+    "previs AI",
+    "ComfyReel",
+    "ComfyUI video workflow",
+    "AI video editing",
+    "AI filmmaking tool",
+    "video generation pipeline"
+  ],
+  "reddit_search_terms": [
+    "ComfyReel",
+    "ComfyUI video workflow",
+    "AI video editing",
+    "MiniMax H3",
+    "character LoRA",
+    "AI short film"
   ],
   "hf_search_terms": [
     "krea",
     "minimax",
     "minimax h3",
     "h3 style transfer",
+    "comfyui workflow",
+    "video lora",
     "gaussian splatting",
     "comfyui",
     "video generation"

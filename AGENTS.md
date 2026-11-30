@@ -117,17 +117,37 @@ morning session — BEFORE anything else:
     late catch-up runs colliding with scheduled ones; a missed slot is caught
     by this morning check + the item-5 manual fallback, and the single-instance
     guard makes any accidental double-start an audited skip; (3) **RAG
-    coverage-gap fix (author: "still i lurk around internet to find good things
-    — these posts should be found by RAG"):** `rag/config.json` — `jtydhr88`
-    ADDED to `x_accounts` (timeline fetched daily from the next run) +
-    `hf_search_terms` extended with `minimax h3` and `h3 style transfer`
-    (H3-ecosystem repos surface automatically); both author finds saved to the
-    store SAME DAY (`manual_hf_Ashmotv__H3-Style-Transfer-LoRA.md` +
-    `manual_x_2127029668553404576.md`). **Candidate tool to evaluate (author:
-    "we will see will it be helpful for us or not"):** ComfyReel (comfyreel.org,
-    open source) — shot-list → final-cut ComfyUI flow; the stored X post's
-    thread documents H3 limits (5–15s clips, Keyframes ≤60s, Long video
-    30–300s, soundtrack ≤5 min, edit/replace-subject/restyle ≤15s).
+    coverage redesign (author, two turns 11-30: "these posts should be found
+    by RAG" → "lets not add handling to the x or reddit, lets try the
+    keywords … we should keep the names also, we should give same priority to
+    the keywords as well"):** discovery = HANDLES (kept: the 15 `x_accounts` —
+    the one-time `jtydhr88` addition was REVERTED per his order) + KEYWORDS at
+    equal priority (keywords are how UNKNOWN creators/tools surface):
+    `rag/config.json` — `x_search_terms` += `ComfyReel`, `ComfyUI video
+    workflow`, `AI video editing`, `AI filmmaking tool`, `video generation
+    pipeline` (the x_search tier runs each daily with the session cookies) +
+    `hf_search_terms` += `minimax h3`, `h3 style transfer`, `comfyui
+    workflow`, `video lora`. **NEW TIER — Reddit keyword search (2026-11-30,
+    D292):** `rag/reddit_search.py` + `fetch_news.py::fetch_reddit_search`
+    (wired after `fetch_reddit_new`), `config.json::reddit_search_terms`
+    (6 terms, 8 s pacing, cap 6). Routing proven by measurement (each tier
+    tested before wiring): head = network-policy wall on SEARCH pages ·
+    engine (mcp_fetch.js) = unsolved "prove your humanity" shell · JSON =
+    IP-walled → **plain XHR to
+    `/svc/shreddit/search/?q=<term>&type=posts&sort=new&t=week` through the
+    user's real browser context (CDP :9222)** = 200 SSR first page (7 items),
+    no tab opened, no head-profile lock. SERP quality (measured): Reddit
+    blends true matches with trending filler — the tier keeps only items whose
+    title contains a query word (>= 3 chars); a zero-match SERP (e.g.
+    "ComfyReel" this week) logs 0, not a failure. CDP down → D202-compliant
+    skip line. Both author finds saved to the store SAME DAY (`manual_hf_
+    Ashmotv__H3-Style-Transfer-LoRA.md` + `manual_x_2127029668553404576.md`)
+    and INDEXED 06:53 (manifest + news.faiss verified) — RAG-searchable
+    immediately. **Candidate tool to evaluate (author: "we will see will it be
+    helpful for us or not"):** ComfyReel (comfyreel.org, open source) —
+    shot-list → final-cut ComfyUI flow; the stored X post's thread documents
+    H3 limits (5–15s clips, Keyframes ≤60s, Long video 30–300s, soundtrack
+    ≤5 min, edit/replace-subject/restyle ≤15s).
 5. If the task run is dead (nonzero result, no process tree): fall back to the
    proven manual pattern — `D:\models\vsCodeMcp\rag\.venv\Scripts\python.exe
    D:\models\vsCodeMcp\rag\daily.py --news-only` from an interactive session
