@@ -91,6 +91,22 @@ IC-LoRA node on the distilled model.
 
 ## Download recommendations (2026-10-21)
 
+**STATUS 2026-11-30 (verified on disk):** the FULL set is staged in `F:\ltx2.5\`
+mirroring the models layout — `loras\` carries ALL items above, including the three
+"NOW" items (`sdr-to-hdr-scene-emb` 12.6 MB ✓, `clean-plate-1.0` 0.3 GB ✓,
+`day-to-night-0.9` 0.3 GB ✓) and the two "future" items
+(`ltx-2.3-22b-ic-lora-relight-1.0` 0.3 GB ✓ = sun-direction relight,
+`ltx-2.3-22b-ic-lora-outpaint` 1.22 GB ✓), plus water-sim/ingredients/
+layout-to-render/alpha-gen/union-control/distilled+dynamic+detailer/camera-control/
+transition/id-lora LoRAs; `diffusion_models\ltx-2.5-22b-distilled-transformer-comfy-int8-convrot`
+(20 GB) + `vae\` (2.3/2.5 video+audio) + `text_encoders\gemma4-12b-with-proj-ltx-2.5`
+(14.3 GB) + x2 spatial upscalers. **NOT loaded by the running ComfyUI** —
+`F:\ltx2.5` is a staging folder, not a model path (live paths = the two E: model
+dirs). To enable: move the staged files into the live tree's model folders +
+restart (author action). `ComfyUI-LTXVideo` v1.1.0 IS installed in the live tree
+(D169's install gap closed). LTX-2.3 22b base models (dev/dev-fp8/distilled-fp8,
+27–43 GB) sit in `F:\models_bkp\ltx\`.
+
 **Download NOW (core, ~625 MB total):**
 - [ ] `sdr-to-hdr-scene-emb` (12.6 MB) — completes the HDR pair we already half-have
 - [ ] `clean-plate-1.0` (306 MB) — background removal
