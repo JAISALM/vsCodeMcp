@@ -8,6 +8,23 @@
 - **llama.cpp:** `D:\llama` = **b11960** (CUDA 13.4 self-contained, upgraded from b11583 on 2026-10-29 — D204 in-place pattern, old build at `D:\llama_bkp_b11960_*`). Above CVE-2026-116096 fix line; v0.8.0 adds LFM3 / DeepSeek-V4.1-Flash / Flint arch support. Restart 8100 via `D:\models\qwen\start_qwen_8100.bat`.
 - **SLA (Sparse Linear Attention):** Used in MiniMax H3 workflows to keep 1MP generation under 4 minutes.
 
+## H3 VIDEO ROUTES — SPEED + VERDICTS (consolidated 2026-11-30 — SINGLE SOURCE OF TRUTH)
+
+**Rule: before proposing ANY workflow base or claiming a route is "tested/fastest", check this table first — never pick a base from whatever is in front.**
+All speeds measured on the 5090 at the noted settings (ABCD = 15 s @1 MP fixed seed, 2026-10-25/30, D200; kitchen = 5 s @1 MP, 2026-10-30).
+
+| Rank | Route | Workflow file | UNET + LoRA | Steps | Measured speed | Verdict |
+|---|---|---|---|---|---|---|
+| 1 (measured) | **Pika H3 Flex + Kitchen INT8** | `special\pika_h3_flex_ref2va_kitchen_LOCAL.json` (+`_480p`) | Pika H3 Flex base `minimax_h3_fl2va_pruned_int8_convrot` + 2 bf16 LoRAs @ 1.0 | 6 | **4.98 s/it** (5 s @1 MP = 66.86 s; dense = 114.4 s = 2.65× faster) | Fastest per-iteration measured; character/face-focused fine-tune; UNTESTED for 2D doodle style |
+| 2 (DEFAULT) | **C — FastH3 OmniRef TEMPLATE** | `special\ABCD_test_C_FastH3_OmniRef_TEMPLATE.json` (+`_novideo`) | `fasth3_omniref_8step_pruned_int8_convrot` (22.2 GB) | 8, cfg 1 | **16.2 s/it no-video · 569.8 s with-video (fastest overall)** | **Author favourite (10-30: "really liked the output of the 3rd one (C) with and without audio") → DEFAULT fast H3 route** (omni refs `<Picture 1>`/`<Video 1>`/`<Audio 1>`; plain t2v works but not its strength) |
+| 3 | **D — FastH3 i2v TEMPLATE** | `special\ABCD_test_D_FastH3_i2v_TEMPLATE.json` | `fastvideo_fasth3_8step_v2_pruned_int8_convrot` (22.1 GB) | 8 | **22.2 s/it flat** | Fast **i2v** option (ref = first frame; follows ref aspect) |
+| 4 | **B — HyperFlow 8-step** | `special\ABCD_test_B_H3_HyperFlow_Fast_LOCAL.json` | standard H3 UNET + `minimax_h3_hyperflow_8step_v1.0` LoRA | 8 | 36.74 s/it (631 s total) | Identity held, clean; slower |
+| 5 | **A — FastH3 Omni R2V (NVFP4)** | `special\ABCD_test_A_FastH3_Omni_R2V_LOCAL.json` | `fasth3_omniref_qad_nvfp4_comfy` (13.8 GB) | 8 | 37.05 s/it (653 s total) | **Follows the VIDEO ref hard** (scene content comes from the video, not the prompt) — use deliberately, not by accident |
+
+**Not a speed benchmark (character BEHAVIOR test only, Oct 29–30):** `h3_behavior_test_{jaisal,zidhan}.json` (workflows ROOT, not special/) — standard H3 UNET `minimax_h3_fl2va_pruned_int8_convrot` + **turbo 4-step LoRA** `minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16` @ 0.75, 4 steps, 512×512, 124 frames @24 fps. Question it answered = "do Jaisal/Zidhan perform the action correctly?" — NOT "which route is fastest" (that = the ABCD table above).
+
+**Derived defaults (2026-11-30):** fastest STYLE test = `doodle_style_test_C.json` (built from C's graph — author's fastest tested + favourite route; ref = `doodle_ref_c05.png`, 9:16 1 MP 768×1376, 5 s, prefix `doodle_style_test`). H3 native clip = 5–15 s; "1 minute" = 4–6 beats concatenated. Long video 30–300 s exists (ComfyReel) but refs are beat-concats.
+
 ## Current Objective (2026-10-14)
 **The Movie Project: Episode 1.**
 Moving from the "Ground Reality" (First Half) to the "Mind-Trip" (Second Half). 
