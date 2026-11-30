@@ -6,7 +6,23 @@ proper video, just as the reference we have, i dont want any disappointment").**
 Pipeline = their SKILL.md (adopted, D314 in DECISIONS.md) run as our D312 loop
 (domain agents per file, meter + frame evidence, author gate).
 
-### State (as of 22:50)
+### State (as of 23:10)
+**FINAL VIDEO DELIVERED + METERED — awaiting author gate.**
+- **`out\thames_final_2k.mp4`** (1440×2560, 71.616 s @ 30, h264+aac, 50.6 MB) = the author's 2K spec.
+  Rendered at 1× (1080×1920, `thames_final_1080.mp4` 29.8 MB, exit 0) then ffmpeg lanczos
+  upscale (crf 17) — because literal `--scale=1.3333` → 1920×1.3333=2559.936 = **non-integer,
+  Remotion's stitcher rejects it** ("height must be an integer"). The author's "--scale 1.3333"
+  = ×4/3 intent; 1×+lanczos achieves exactly 1440×2560. **GOTCHA for future: Remotion `--scale`
+  must produce integer dimensions — use 1×+ffmpeg or a scale that divides evenly.**
+- **Meter (D311) vs `refC_source.mp4`: verdict FAIL overall=1 conf=0.90** (`out\thames\meter_final.json`,
+  sheet `out\thames\meter_final_sheet.png`) — **EXPECTED content mismatch**: refC is the OLD
+  doodle-proof reference (dam/farm/generator story, orange-vest worker, white captions, bright
+  green). Our Thames = the AUTHOR-COMMISSIONED different story (storm→night arc, blue-uniform
+  engineer, NO captions per their spec). Judge's 5 fixes = all content/identity items (story
+  scenes, outfit, captions), NOT style items — the style family (doodle wobble lines, flat
+  colors, simple round-head character) matches. **Reported to author with the sheet; author
+  decides: approve as-is vs look-tweaks (brighter palette / outfit / captions — captions are
+  against their own spec).**
 **POST-CHAIN BLANK BUG FIXED (D315, ~22:45) — the pipeline blocker is gone.** Root cause:
 `@react-three/postprocessing` wrapper builds its composer in a passive useEffect that runs
 AFTER `@remotion/three`'s two `advance()` calls (onCreated + mount effect), and advance()
@@ -16,22 +32,26 @@ EffectComposer driven from a priority-1 `useFrame` in `post.tsx` (lazy build + s
 autoClear guard; lens pre/main get SEPARATE EffectPasses — "Convolution effects cannot be
 merged"). Verified full-comp stills: f60 (storm estuary + ink outlines) ✓ · f1150 (DOF snap —
 city blurred, engineer sharp) ✓ · f1850 (night city, lit windows, moon glow) ✓.
-**ALL 11 FULL-COMP STILLS RENDERED** `out\thames_stills\F1_{60,200,450,600,780,1000,1150,1400,1650,1850,2050}.png`
-(3 probes inspected ✓; 8 more pending review). tsc clean.
+**ALL 11 FULL-COMP STILLS RENDERED + REVIEWED ✓** `out\thames_stills\F1_{60,200,450,600,780,1000,1150,1400,1650,1850,2050}.png`. tsc clean.
 
-### REMAINING (in order)
-1. **Review the 8 unseen stills** (200/450/600/780/1000/1400/1650/2050) + run
-   `closeness_meter.py` (ref = `session_tmp\proof\refC_source.mp4`, judge :8100).
-2. **FINAL 2K render**: `cmd /c "npx remotion render Thames out\thames_final_2k.mp4 --scale=1.3333"`
-   (1080×1920 × 1.3333 = 1440×2560, ~9–12 min).
-3. **Author gate** — inspect frames BEFORE showing.
-4. Memory: D315 recorded in DECISIONS.md. `PostTest.tsx` = the diagnostic comp (keep;
-   it's the proven raw-composer pattern + priority probes).
+### REMAINING
+1. **Author gate** — they watch `out\thames_final_2k.mp4` / the meter sheet. Awaiting verdict.
+   Likely asks: approve as-is / look-tweaks (brighter palette, character outfit, captions —
+   captions are against their own no-captions spec) / different story or reference.
+2. If tweaks: one domain owner per file (world.tsx palette · char.tsx outfit · post.tsx
+   grade), re-render only affected stills + final.
+3. If approved: their upload path (D311 fork `JAISALM/claude-animated-shorts`; their
+   timeline = uploading from December first week).
 
 ### History (earlier today)
 Stages 1–8 done (script/voice/shot-plan/world/char/post/audio/comp) · world verified
-(palette determinism fix = pure fns of f; gates bottom-hinged; city lowered; tap on
-cooker; cameras retuned ×2 rounds; waterUp 2.6). WorldTest stills all good.
+(palette determinism = pure fns of f; gates bottom-hinged; city lowered; tap on cooker;
+cameras ×2 rounds; waterUp 2.6) · **D315 post-chain blank bug root-caused + fixed**
+(`@react-three/postprocessing` wrapper dead in Remotion still pipeline → raw composer in
+priority-1 useFrame) · **ALL 11 full-comp stills reviewed ✓** (hook/setting storm f60/200/450 ·
+day actions f600 hammer+building gates / f780 gates rising / f1000 closed gates · DOF snap
+f1150 · kitchen tap f1400 · gates row f1650 · night f1850 · callback f2050) · final 2K
+render + meter done ~23:0x.
 
 ### Gotchas (full list in DECISIONS.md D314)
 - pwsh EAP=Stop blocks `npx` → `cmd /c "npx ..."`; embedded python =
