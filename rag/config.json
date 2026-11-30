@@ -52,7 +52,12 @@
     "ComfyUI video workflow",
     "AI video editing",
     "AI filmmaking tool",
-    "video generation pipeline"
+    "video generation pipeline",
+    "comfyui",
+    "image model",
+    "blender",
+    "AI motion capture",
+    "AI short drama"
   ],
   "reddit_search_terms": [
     "ComfyReel",
@@ -61,6 +66,18 @@
     "MiniMax H3",
     "character LoRA",
     "AI short film"
+  ],
+  "reddit_search_pages": 3,
+  "reddit_search_scope": [
+    "StableDiffusion",
+    "LocalLLaMA",
+    "ComfyUI",
+    "comfyui_workflows",
+    "artificial",
+    "aivideo",
+    "AI_Art",
+    "NeuralCinema",
+    "MiniMax_AI"
   ],
   "hf_search_terms": [
     "krea",

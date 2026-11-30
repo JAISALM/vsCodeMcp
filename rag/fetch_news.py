@@ -350,20 +350,29 @@ def fetch_reddit_new(date, log):
 def fetch_reddit_search(date, log):
     """Reddit KEYWORD search tier (2026-11-30, D292 — author: "lets try the
     keywords for getting the posts … we should give same priority to the
-    keywords as well"). Closes the structural blind spot of the list tiers:
-    a few-days-old post that is no longer hot (top) and not today's (new) is
-    invisible to BOTH.
+    keywords as well"; D294 scoping — author: "for reddit, we dont need to go
+    further beyond the usual subreddits, qwen, localllama, comfyui, stable
+    diffusion, neural cinema etc would be fine"). Closes the structural blind
+    spot of the list tiers: a few-days-old post that is no longer hot (top)
+    and not today's (new) is invisible to BOTH.
 
     Routing (every tier measured 2026-11-30): browser head = network-policy
     wall on SEARCH pages · engine (mcp_fetch.js) = unsolved challenge shell
     · JSON API = IP-walled → PLAIN XHR to /svc/shreddit/search/ through the
     user's real browser context (CDP :9222) = 200 SSR first page, no tab
-    opened, no head-profile lock. The SERP blends true matches with trending
-    filler (measured) — the title-relevance filter (reddit_search.relevance_
-    filter) drops the filler. D202: a CDP-down skip names the next tier."""
-    import html as _html
+    opened, no head-profile lock. The SERP is GLOBAL — Reddit silently IGNORES
+    the `subreddit=` param (measured: identical results with/without; sub-
+    search pages hydrate client-side, results not reachable via XHR or the
+    captured graphql calls) — so sub-scoping is CLIENT-SIDE: each card's href
+    carries its subreddit, and items outside `reddit_search_scope` (the
+    author's usual subs, config) are dropped. The SERP also blends true
+    matches with trending filler — the title-relevance filter (reddit_search.
+    relevance_filter) is the second gate. D202: a CDP-down skip names the
+    next tier."""
     import urllib.parse
     terms = (CFG.get("reddit_search_terms") or [])[:6]
+    scope = CFG.get("reddit_search_scope")
+    pages = int(CFG.get("reddit_search_pages", 3))
     if not terms:
         return []
     if not _cdp_live():
@@ -373,56 +382,31 @@ def fetch_reddit_search(date, log):
         return []
     try:
         import reddit_search as _rs
-        from playwright.sync_api import sync_playwright
     except Exception as e:
         log.append(f"reddit_search: unavailable ({e})")
         return []
     out = []
-    ctx = None
-    try:
-        pw = sync_playwright()
-        browser = pw.chromium.connect_over_cdp("http://127.0.0.1:9222")
-        ctx = browser.contexts[0] if browser.contexts else browser.new_context()
-    except Exception as e:
-        log.append(f"reddit_search: CDP connect failed ({e}) — next tier = "
-                   "real browser (close ALL Brave windows once)")
-        return []
     for i, term in enumerate(terms):
         if i:
             time.sleep(8)  # pacing — depth-tier rule (no bursts)
         slug = term[:24].lower()
-        url = ("https://www.reddit.com/svc/shreddit/search/?q="
-               + urllib.parse.quote(term)
-               + "&type=posts&sort=new&t=week")
         try:
-            resp = ctx.request.get(url, timeout=30000)
-            if resp.status != 200:
-                log.append(f"reddit_search {term!r}: HTTP {resp.status} — "
-                           "next tier = real browser SERP")
-                continue
-            items, seen = [], set()
-            for m in _rs.SERP_CARD.finditer(resp.text()):
-                pid, href, title = m.group(1), m.group(2), m.group(3)
-                if pid in seen:
-                    continue
-                seen.add(pid)
-                items.append({
-                    "id": pid,
-                    "url": "https://www.reddit.com" + href,
-                    "title": _html.unescape(re.sub(r"<[^>]+>", "", title)).strip(),
-                })
-            kept = _rs.relevance_filter(items, term)
+            items = _rs.fetch_serp(term, "week", pages=pages)
+            in_scope = _rs.scope_filter(items, scope)
+            kept = _rs.relevance_filter(in_scope, term)
             saved = 0
             for it in kept:
                 fn = _save_item(date, f"reddit_search/{slug}", it["id"],
                                 it["title"], it["url"], it["title"],
-                                {"note": f"reddit keyword search {term!r} "
-                                          "(2026-11-30, D292)"})
+                                {"sub": it.get("sub", ""),
+                                 "note": f"reddit keyword search {term!r} "
+                                         "(2026-11-30, D292, scoped D294)"})
                 if fn:
                     saved += 1
                     out.append(fn)
-            log.append(f"reddit_search {term!r}: {len(kept)} of {len(items)} "
-                       f"SERP items kept, {saved} new"
+            log.append(f"reddit_search {term!r}: {len(in_scope)} of "
+                       f"{len(items)} SERP items in scope, {len(kept)} kept, "
+                       f"{saved} new"
                        + ("" if items else " (empty SERP)"))
         except Exception as e:
             log.append(f"reddit_search {term!r}: {e}")

@@ -140,7 +140,30 @@ morning session — BEFORE anything else:
     blends true matches with trending filler — the tier keeps only items whose
     title contains a query word (>= 3 chars); a zero-match SERP (e.g.
     "ComfyReel" this week) logs 0, not a failure. CDP down → D202-compliant
-    skip line. Both author finds saved to the store SAME DAY (`manual_hf_
+    skip line. **2026-11-30 D294 scoping + paging + X keyword expansion
+    (author: "for reddit, we dont need to go further beyond the usual
+    subreddits, qwen, localllama, comfyui, stable diffusion, neural cinema
+    etc would be fine" + "for x … the RGB mocap is found out by me just
+    because i scrolled a lot … we should use keywords, better keywords"):**
+    the SERP is GLOBAL — Reddit silently IGNORES the `subreddit=` param
+    (measured: identical results with/without scope; sub-search pages
+    hydrate client-side, results unreachable via XHR or captured graphql) →
+    the tier applies a CLIENT-SIDE scope filter (`reddit_search_scope`
+    config = the 7 usual subs + `NeuralCinema` + `MiniMax_AI` — both
+    verified real; `Qwen` excluded: not a real sub (empty shell, 0 posts,
+    measured), Qwen posts live on `LocalLLaMA` which is tracked) and follows
+    the SSR `cursor=` continuation for `reddit_search_pages` (3) pages —
+    the global top-7 is dominated by high-activity subs (page 1 alone had 0
+    in-scope items on 5 of 6 terms measured 11-30; short-tail queries
+    exhaust at 7 = no cursor = complete set). X discovery expanded at equal
+    priority: `x_search_terms` += `comfyui`, `image model`, `blender`, `AI
+    motion capture`, `AI short drama` (18 total — the RGBMoCap lesson:
+    general helper tools surface only via keywords, not handle timelines).
+    Measured 11-30 quality: `comfyui`/`AI motion capture`/`AI short drama`
+    = good signal; `image model` = mostly LLM model news (X reads "model" as
+    LLM); `blender` = 3D-art chatter + kitchen-blender ads — the latter two
+    kept per the author's words, flagged as noisy. Both author finds saved
+    to the store SAME DAY (`manual_hf_
     Ashmotv__H3-Style-Transfer-LoRA.md` + `manual_x_2127029668553404576.md`)
     and INDEXED 06:53 (manifest + news.faiss verified) — RAG-searchable
     immediately. **Candidate tool to evaluate (author: "we will see will it be

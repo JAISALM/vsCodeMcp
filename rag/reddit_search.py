@@ -47,6 +47,7 @@ if sys.platform == "win32":
 PORT = 9222
 SERP_CARD = re.compile(
     r'id="search-post-title-(t3_[a-z0-9]+)"\s+href="([^"]+)"[^>]*>(.*?)</a>', re.S)
+SERP_CURSOR = re.compile(r'cursor=([A-Za-z0-9_,:\-]+)')
 
 
 def port_live() -> bool:
@@ -61,33 +62,67 @@ def port_live() -> bool:
         s.close()
 
 
-def fetch_serp(query: str, period: str = "week", timeout: int = 30):
-    """Fetch the SSR'd first search page through the real browser context
+def fetch_serp(query: str, period: str = "week", timeout: int = 30, pages: int = 3):
+    """Fetch the SSR'd search page(s) through the real browser context
     (plain XHR — no tab, no DOM, no head-profile lock). Returns a list of
-    {id, url, title} (empty if the request fails)."""
+    {id, url, sub, title} (empty if the request fails).
+
+    NOTE: the SERP is GLOBAL (Reddit's search) — the `subreddit=` query param
+    is silently ignored (measured 2026-11-30: identical results with/without
+    scope; sub-search pages hydrate results client-side via non-capturable
+    partials). Sub-scoping is therefore done CLIENT-SIDE via `scope_filter`
+    (each card's href carries its subreddit).
+
+    PAGES (2026-11-30 D294): each page carries ~6-7 cards; a `cursor=...`
+    continuation is embedded in the SSR. The global ranking is dominated by
+    high-activity subs, so page 1 alone often contains ZERO items from the
+    author's usual subs (measured: 5 of 6 terms had 0 in-scope on page 1) —
+    follow the cursor for `pages` total (4 s between pages, no bursts)."""
     from playwright.sync_api import sync_playwright
-    url = ("https://www.reddit.com/svc/shreddit/search/?q="
-           + urllib.parse.quote(query)
-           + f"&type=posts&sort=new&t={period}")
+    base = ("https://www.reddit.com/svc/shreddit/search/?q="
+            + urllib.parse.quote(query)
+            + f"&type=posts&sort=new&t={period}")
+    import time
     with sync_playwright() as p:
         browser = p.chromium.connect_over_cdp(f"http://127.0.0.1:{PORT}")
         ctx = browser.contexts[0] if browser.contexts else browser.new_context()
-        resp = ctx.request.get(url, timeout=timeout * 1000)
-        if resp.status != 200:
-            raise RuntimeError(f"HTTP {resp.status} from SERP partial")
-        body = resp.text()
-    items, seen = [], set()
-    for m in SERP_CARD.finditer(body):
-        pid, href, title = m.group(1), m.group(2), m.group(3)
-        if pid in seen:
-            continue
-        seen.add(pid)
-        items.append({
-            "id": pid,
-            "url": "https://www.reddit.com" + href,
-            "title": _html.unescape(re.sub(r"<[^>]+>", "", title)).strip(),
-        })
+        items, seen = [], set()
+        url = base
+        for _page in range(max(1, pages)):
+            resp = ctx.request.get(url, timeout=timeout * 1000)
+            if resp.status != 200:
+                break
+            body = resp.text()
+            for m in SERP_CARD.finditer(body):
+                pid, href, title = m.group(1), m.group(2), m.group(3)
+                if pid in seen:
+                    continue
+                seen.add(pid)
+                sm = re.match(r"/r/([^/]+)/", href)
+                items.append({
+                    "id": pid,
+                    "url": "https://www.reddit.com" + href,
+                    "sub": sm.group(1) if sm else "",
+                    "title": _html.unescape(re.sub(r"<[^>]+>", "", title)).strip(),
+                })
+            cm = SERP_CURSOR.search(body)
+            if not cm:
+                break
+            url = base + f"&cursor={cm.group(1)}"
+            if _page < max(1, pages) - 1:
+                time.sleep(4)  # pacing between pages (depth-tier rule)
     return items
+
+
+def scope_filter(items, scope):
+    """Keep only items whose subreddit is in `scope` (case-insensitive).
+    2026-11-30 D294 (author: "for reddit, we dont need to go further beyond
+    the usual subreddits"): the SERP is global, so this is how the tier stays
+    within the author's usual subs (config `reddit_search_scope`)."""
+    if not scope:
+        return list(items)
+    allowed = {s.lower() for s in scope}
+    return [it for it in items if it.get("sub", "").lower() in allowed]
 
 
 def relevance_filter(items, query):
