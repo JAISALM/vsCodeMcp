@@ -130,28 +130,24 @@ x=w-30-text_w:y=40:enable='between(t,1,4.5)'" beat01_capped.mp4
 - Final: caption↔narration sync (word on screen = word being spoken) · pacing (no dead beats)
   · audio level · format (720×1280@30, H264).
 
-## 9. PROBE (run FIRST — author queues, D192) — READY WORKFLOWS BUILT 14:0x
+## 9. PROBE + REVERSE-ENGINEERING (author queues, D192)
 
-Before building a full series, one fast H3 test: does it hold the flat 2D doodle look?
-**PRIMARY (fastest, author-favoured route): `doodle_style_test_C.json`** — built from the
-ABCD-test winner **C = FastH3 OmniRef template route** (ABCD results verified 14:0x:
-C = 16.2 s/it no-video = fastest of the four; author verdict 10-30: "really liked the
-output of the 3rd one (C) with and without audio"). Pre-set: ref = **`doodle_ref_c05.png`**
-(author ref C frame, caption cropped out, in the input folder) · **9:16 1 MP → 768×1376** ·
-**5 s** (124 frames) · 8-step FastH3 OmniRef int8 UNET, Kitchen INT8 kernel + VSA attention
-(C route's stack, unchanged) · seed fixed (ABCD seed) · save prefix **`doodle_style_test`**
-(output in the ComfyUI output folder). Validated 0/0, no credits. Open → **Queue Prompt**
-(D192). In your Workflows tab + repo mirror.
+**PROBE RESULT (2026-11-30, verified from frames):**
+- **v1 `doodle_style_test_C.json`** (single anchor + weak action verb): style hold ✓ (flat 2D, zero 3D drift), camera pan ✓, water audio ✓ — but **character FROZEN in the ref pose** (arms-in-V identical at 0.5/2/4 s; the "bounces" never happened). Root cause: a single still anchor = the model holds that *state*; a small cyclic verb loses to pose anchoring, and the clip's motion budget goes to the camera. Community-confirmed i2v failure pattern (OpenAI community thread: static first frame → "output is 99% static"; LTX issue #438: audio plays, visual doesn't move).
+- **v2 `doodle_style_test_C_2anchor.json`** (2 anchors = explicit state change, D020): ref0 = `doodle_ref_c05.png` (worker on dam TOP holding drill) + ref1 = `doodle_ref_c48.png` (worker small at right edge near base, caption band cropped). Verified from `doodle_style_test2_00001_.mp4` (14:55): **worker actually MOVES** (walking right at 0.5 s → mid-wall at 2 s → right edge at 3.5–5 s), **camera pans down + pulls back**, scene interpolates toward `<Picture 2>` (cracks + grout pipes appear), **style held**, **no text/label cards leaked**, ambient-only audio. Author: "comparatively good". → **PROBE PASSED: the 2-anchor i2v rule works in the doodle style.** Production beats = 2 anchors per beat (start state + end state) from Krea2 style-locked stills; action language = state-change + cartoon-loop verbs ("begins from `<Picture 1>` and ends on `<Picture 2>`").
+
+**REVERSE-ENGINEERING WORKFLOW (the "pathway" answer, D308): `ref_C_reverse_eng.json`** — the installed **`ReaVideoBreakdown`** node ("Video Breakdown (Rea · native VLM)") does exactly what the author asked ("create a workflow to reverse engineer this video"): splits the video into shots, measures global camera motion, and reads each shot with our own **`qwen3vl_32b` VLM CLIP** (CLIPLoader type **`minimax`** = the recipe-verified Qwen3-VL path — the same model the C route runs; no external API) → outputs **per-shot VIDEO.md report** (scene content + actions + camera work + how-it-was-made), **one ready-to-use text-to-video prompt per shot**, structured JSON, and keyframe PNGs. Graph: `VHS_LoadVideo` (ref C copied to input as `ref_c_reverseng.mp4`; **subsampled every 3rd frame → 1117 frames @ effective 10 fps** — a full-rate 3351-frame 512-px batch (~18 GB) would OOM the 32 GB card alongside the 32B VLM; 10 fps is plenty for cut detection) → `ReaVideoBreakdown` (fps=10, sensitivity 0.5, 8 frames/shot, max_length 1024, temperature 0.4, language en) → 3× `SaveText` (**`ref_C_breakdown_video_*.md`**, **`ref_C_shot_prompts_*.txt`**, **`ref_C_breakdown_*.json`** in the output folder) + `SaveImage` (**`ref_C_keyframes_*.png`**). Validated 0/0, no credits, live Workflows tab + repo mirror. **Queue once → the reference's pathway becomes explicit shot-by-shot** — the missing "understanding about the pathways" (author: "we have a vision, but lack of understanding about the pathways are the challenge").
 
 **ALTERNATE (no-ref t2v): `doodle_probe_h3_t2v.json`** — gallery template
 `video_minimax_h3_t2v` (8-step turbo), 9:16, 5 s, probe prompt embedded, prefix
 `doodle_probe`. Use if you want to test t2v style-hold without a ref image.
 
 **Judgement (author):** style hold (flat 2D, outlines, no 3D shading) · character readable ·
-camera moves · bottom third clean.
-- **Holds** → proceed to Step 2 (style lock) for the series. t2v may be used for simple
-  character-less beats; character beats still go via i2v + face ref (D020/D023).
-- **Drifts to 3D/toy look** → never use t2v for style: all beats = i2v from Krea2
+character PERFORMS the action · camera moves · bottom third clean.
+- **v2 passed** → production rule = **2 anchors per beat** (start + end state stills from Krea2,
+  state-change prompt); t2v only for character-less simple beats; character beats = i2v + face
+  ref (D020/D023).
+- If a future beat still drifts to 3D/toy look → all beats = i2v from Krea2
   style-locked stills (the stills carry the look; H3 only animates).
 
 **Duration scaling (author: "gradually move from 5 to 15 or 1 minute"):** H3 native clip =
