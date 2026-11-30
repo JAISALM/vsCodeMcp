@@ -2,84 +2,87 @@
 
 ## query: Kerala
 
-1. [2026-11-26T18:44:47.000Z] https://x.com/i/status/2126024382485324014
-   Bihar and Keralam exists in same country
+1. [2026-11-28T12:50:55.000Z] https://x.com/i/status/2126660108427931694
+   I think he sometimes forgets that he is the Chief Minister of Kerala ! Absolutely no words!
 
-2. [2026-11-24T17:55:27.000Z] https://x.com/i/status/2125287194520944865
-   Karnataka - Vokkaliga girl's Andhra - Kamma Girl's Tamilnadu - Thevar Girl's Kerala - Palakkad Iyer Girl's Telangana - Kalavakuntla Singh North India - Punjabi Khatri Girl's
+2. [2026-11-30T08:52:43.000Z] https://x.com/i/status/2127324938570969196
+   Delimitation in Kerala could weaken Christians in Kerala Politics Strenghten Muslims Neutral to Hindus
 
-3. [2026-11-29T15:54:06.000Z] https://x.com/i/status/2127068595305976166
-   Kerala & GCC numbers won't be considered for #AakasamLoOkaTara worldwide wide break even numbers. Breakeven will be achieved during this week days
+3. [2026-11-30T04:15:12.000Z] https://x.com/i/status/2127255097151574242
+   Haryana population→ 3.2cr Seat→ 10 Kerala population→ 3.3cr Seat →20 After delimitation Haryana→ 15 seat Kerala → 30 seat This is the truth of this bill while they know that Haryana will never allow BJP to come to power again because this time they will be vote thieves
 
-4. [2026-11-29T06:31:17.000Z] https://x.com/i/status/2126926958307299580
-   “We will not compromise on this path” - MK Stalin about Delimitation in support of BJP With Rahul's face stalin won all the MP seats and even he said we should make BJP to lose Right now STALIN Betrayed the whole TAMIL NADU . whatever happen LET'S see 2029 !!
+4. [2026-11-24T04:53:24.000Z] https://x.com/i/status/2125090385588597209
+   This just happened in Keralam Ayyappa song in Church One guy opposed it. People beat him up and continued with the Ayyappa song.
 
-5. [2026-11-29T05:01:00.000Z] https://x.com/i/status/2126904236600607140
-   #appam #kerala #keralam #food
+5. [2026-11-27T04:27:08.000Z] https://x.com/i/status/2126170938068881881
+   Classic Texas sharpshooter fallacy. Shooting the arrow first and drawing the bullseye around it afterward. Just cherry-picking numbers to push a narrative without any objective context. First, migration happens because Kerala actually educated and skilled its youth. When young
 
-6. [2026-11-26T08:12:34.000Z] https://x.com/i/status/2125865281184772236
-   kollam is the florida of kerala
+6. [2026-11-29T13:20:03.000Z] https://x.com/i/status/2127029827702305075
+   Stalin has officially confirmed that they will stand with BJP and support whatever they do. From tomorrow annan @tvkvijayhq
 
-7. [2026-11-28T03:01:18.000Z] https://x.com/i/status/2126511724119617638
-   You messed with wrong person mr @BJP4India
+7. [2026-11-26T13:43:56.000Z] https://x.com/i/status/2125948670935994653
+   Development done by Keralam BJPs next PM candidate, Mayir “PR” Rajesh . If not for @TheKeralaPolice
 
-8. [2026-11-28T11:45:24.000Z] https://x.com/i/status/2126643616781328508
-   Sanghis favourite Travancore Kingdom was one of Kingdoms which wanted to be a independent country , there are still documents available about moves by Sir CP to start Embassies of different countries in Keralam .
+8. [2026-11-24T02:51:24.000Z] https://x.com/i/status/2125059682805190829
+   Youtuber: Nomad Shubham Was shocked to see missionery converting people predominantly ( Santhal tribes and Das ) in remote areas of Dulampur, Chakai block of Jamui district, Bihar, near the Jharkhand border. Nothing can be done without funding. @vijaygajera
 
-9. [2026-11-29T08:31:56.000Z] https://x.com/i/status/2126957317652635744
-   LK is from Kerala (Kerala) Fan Page is from ViGAY (Tamil Nadu) Tweets is from the Telugu States Politics (AP,TG) No one is more of a crossbreed than this guy
+9. [2026-11-24T03:03:52.000Z] https://x.com/i/status/2125062817791562089
+   What is shockingly one malayali from Kerala is promoting this. India's condition will be like Africa if it is not stopped. @swati_gs
 
-10. [2026-11-28T14:10:13.000Z] https://x.com/i/status/2126680064398156126
-   Keeping kerala clean and dumping waste to neighbouring state is the old habit of Keralam
-
-11. [2026-11-28T09:29:30.000Z] https://x.com/i/status/2126609419215773884
-   To all keralam people.
+10. [2026-11-30T11:18:54.000Z] https://x.com/i/status/2127361723917369722
+   So Pinarayi supports Delimitation based on 2027 census as suggested by Pappu? He doesn't mind Keralam losing seats?
 
 ## query: കേരളം
 
-1. [2026-02-26T07:52:18.000Z] https://x.com/i/status/2026928295670124883
-   കേരളം കെയർഗിവേഴ്സ് കമ്മ്യൂണിറ്റിയിലെ അംഗങ്ങൾ അവതരിപ്പിച്ച മനോഹരമായ തിരുവാതിരക്കളിക്ക് സാക്ഷ്യംവഹിച്ചു. കേരളത്തിന്റെ സാംസ്കാരിക പാരമ്പര്യത്തിന്റെ മഹത്വവും അതിനോട് അഭിനിവേശം പുലർത്തുന്നവരുടെ പ്രതിജ്ഞാബദ്ധതയുമാണ് ഈ പ്രകടനം പ്രതിനിധാനംചെയ്യുന്നത്. നമ്മുടെ പ്രവാസികൾ ലോകത്തിന്റെ ഏതു
+1. [2026-11-30T07:23:25.000Z] https://x.com/i/status/2127302463677943892
+   സർക്കാരിനോട് നടപടി സ്വീകരിക്കാൻ എങ്ങനെ പറയും ? 24 മണിക്കൂറും മുസ്ലിങ്ങൾക്കെതിരെ വർഗീയ വിഷം തുപ്പുന്ന സാജൻ സ്കാറിയയുടെ വീട്ടിൽ ആണ് UDF സർക്കാർ കാബിനേറ്റ് മീറ്റിംഗ് നടത്തുന്നത്. പിന്നെ എങ്ങനെ കേരളം രക്ഷപെടും? .
 
-2. [2026-03-16T13:18:37.000Z] https://x.com/i/status/2033533394769097024
-   കേരളം ജയിക്കും യു.ഡി.എഫ് നയിക്കും. @udfkerala
+2. [2026-11-29T14:02:30.000Z] https://x.com/i/status/2127040508996546807
+   70+കൊല്ലം ഇന്ത്യ അടക്കി ഭരിച്ചിരുന്ന കോൺഗ്രസ്സ് പാർട്ടിയാണ് ഇറച്ചി കടയിലെ പട്ടിയെ പോലെ ഇരിക്കുനത്. ചെന്നൈയിലെ കാല് നക്കലിന് ശേഷം മുംബൈയിൽ കാല് നക്കൽ അതിന് ശേഷം ജാർഖണ്ഡ് കാല് നക്കൽ അതും ബിജെപിയുടെ സഖ്യ കക്ഷികളെ ആണെങ്കി പിന്നെയും ഉണ്ട് ഇത് സ്വന്തം മുന്നണിയിലെ ഘടകകക്ഷി കളുടെ കാല്
 
-3. [2020-03-25T09:29:18.000Z] https://x.com/i/status/1242745364467326977
-   കോവിഡ് പാക്കേജ് (കോടി) ഹിമാചൽ പ്രദേശ് - 500 രാജസ്ഥാൻ - 2,000 തമിഴ്നാട് - 3,280 ഇന്ത്യ - 15,000 തമിഴ്നാടിന്റെ, രാജസ്ഥാന്റെ പകുതിയിൽ താഴെ ജനസംഖ്യയുള്ള, ഹിമാചലിന്റെ അഞ്ചിരട്ടി ജനസംഖ്യയുള്ള, ഇന്ത്യയുടെ 35ൽ ഒന്നു മാത്രം ജനസംഖ്യയുള്ള കേരളം - 20,000 കോടി You see the irony, don't you?
+3. [2026-11-29T16:05:48.000Z] https://x.com/i/status/2127071538642059388
+   ET മുഹമ്മദ് ബഷീറിനെയും AA റഹിമിനെയും ജോൺ ബ്രിട്ടാസിനേയും തവിട് കൊടുത്ത് വാങ്ങിയതാണോയെന്ന് കേരളം ഭരിക്കുന്ന മുസ്‌ളീം ലീഗും കത്തോലിക്ക ലീഗും ??? അവർക്കു വേണ്ടി സംസാരിക്കാൻ VD സതീശനും MA ബേബിയും സോണിയാ ഗാന്ധിജിയും ഉണ്ടല്ലോയെന്ന് രാഹുൽ ഗാന്ധിജി.
 
-4. [2024-04-16T03:19:45.000Z] https://x.com/i/status/1780073566236459224
-   68 വയസുള്ള രാഷ്ട്രീയപ്രവർത്തകരെ വരെ ലൈംഗിക അധിക്ഷേപം നടത്തുന്ന നാടാണത്രെ കേരളം . ഇക്കാര്യത്തിലൊന്നും ലജ്ജിക്കാൻ ആരെയും കാണുന്നില്ലല്ലോ? കെ കെ ശൈലജ ടീച്ചർക്കെതിരായി നടക്കുന്ന നീചമായ, അപഹാസ്യമായ, പരിഹാസ്യമായ, അപമാനകരമായ ഹേറ്റ് കാമ്പെയിനും ലൈംഗിക അധിക്ഷേപങ്ങളും കണ്ടിട്ട് ഇതാണോ
+4. [2019-08-11T19:15:24.000Z] https://x.com/i/status/1160630814847242240
+   ചിരിക്കാൻ അറിയില്ല , കരയാൻ അറിയില്ല , ഹിന്ദി അറിയില്ല, ഇംഗ്ലീഷ് അറിയില്ല , നല്ല മലയാളം പോലും മര്യാദയ്ക്ക് അറിയില്ല. കേരളം കണ്ട ഏറ്റവും അരസികനും നിരക്ഷരനും അഹങ്കാരിയുമായ മുഖ്യമന്ത്രി . ഇങ്ങേരെ വീട്ടുകാരിയും മക്കളും ഒക്കെ എങ്ങനെ സഹിക്കുന്നു ആവോ ?
 
-5. [2026-11-25T15:12:56.000Z] https://x.com/i/status/2125608683732418608
-   ഷാഫി പറമ്പിൽ കേരളം കണ്ട ഏറ്റവും വലിയ പൊളിറ്റിക്കൽ പോയിസൺ എന്ന് പറഞ്ഞത് ഇന്ന് കേരളം മനസിലാക്കുന്നു
-
-6. [2024-07-31T17:25:10.000Z] https://x.com/i/status/1818699438409625776
-   വയനാട് ദുരന്തത്തിൽ കേരളം വിറങ്ങലിച്ചു നിൽക്കുമ്പോഴും 4000 കിലോമീറ്റർ അകലെ പലസ്തീനിൽ പ്രവർത്തിക്കുന്ന ഹമാസ് എന്ന ഭീ കര സംഘടനയുടെ തലവനായ ഇസ്മായിൽ ഹനിയ എന്ന കൊടുംഭീ₹കരൻ ഇസ്രായേലിന്റെ കൈകൊണ്ടു കൊ₹₹ല്ലപ്പെട്ടതിലുള്ള പ്രതിഷേധം പ്രകടിപ്പിക്കുന്ന, ഉണ്ണുന്ന ചോറിന് നന്ദിയില്ലാത്ത
-
-7. [2020-01-24T15:50:14.000Z] https://x.com/i/status/1220735570910932992
+5. [2020-01-24T15:50:14.000Z] https://x.com/i/status/1220735570910932992
    ഇവിടെ നടക്കും ഇവൻമാരുടെ പ്രതിഷേധം... കേരളം വിട്ടാൽ ഒരു കളിയും നടത്തില്ല നടക്കില്ല...വീഡിയോ കണ്ടു നോക്കുക...
 
-8. [2026-11-01T07:02:13.000Z] https://x.com/i/status/2116787879427162436
-   ഒരു ഇന്തോനേഷ്യൻ റീൽ il കണ്ടതാ ഇത് കേരളം അല്ല ഇന്തോനേഷ്യ എന്ന് Avidem വരെ പോപ്പുലർ ആവണം എങ്കിൽ ഈ നാടിൻ്റെ റേഞ്ച്
+6. [2026-01-18T11:34:49.000Z] https://x.com/i/status/2012851164409217484
+   ഇവിടെ പ്രതി മുസ്ലിം ലീഗ് നേതാവായ സ്ത്രീയും, ഇര ഹിന്ദു പുരുഷനും ഇനി ഇതൊന്ന് തിരിച്ച് ആലോചിച്ച് നോക്കിക്കേ ബിജെപി നേതാവായ സ്ത്രീ കാരണം, മുസ്ലിം പുരുഷൻ ആത്മഹത്യ ചെയ്തു കത്തില്ലേ കേരളം ?
 
-9. [2026-11-20T05:04:20.000Z] https://x.com/i/status/2123643582674575777
-   ഓണം "പിള്ളേർ" തൂക്കിയത് കേരളം കണ്ടു
+7. [2026-11-29T19:11:54.000Z] https://x.com/i/status/2127118370919289021
+   മലപ്പുറത്തെ കുറിച്ച് പറയുമ്പോൾ ഹാഷമിക്ക് ഇത്ര പൊള്ളുന്നത് എന്തിനാണ് അതെ ഹാഷമി മലപ്പുറം കേരളത്തിലാണ് അത് പോല്ലേ കേരളം ഇന്ത്യയിൽ ആണ് അത് മറക്കരുത്..
+
+8. [2026-11-30T08:46:39.000Z] https://x.com/i/status/2127323408501453058
+   യുപിയെയും ബീഹാറിനെയും ഒക്കെ ആക്ഷേപിക്കുക, മലപ്പുറത്തെ പറഞ്ഞാൽ മോങ്ങുക. യുപിയിലും ബീഹാറിന്റെയും നിലവാരത്തിലും താഴെയാണ് മലപ്പുറം നിലവാരം, ഇത് പറഞ്ഞു കൊണ്ടേ ഇരിക്കണം. അല്ലെങ്കിൽ മലപ്പുറത്ത്‌ സീറ്റുകളുടെ എണ്ണം കൂടി കൊണ്ടിരിക്കും. കേരളം മലപ്പുറം ഭരിക്കും.
+
+9. [2026-11-29T03:54:48.000Z] https://x.com/i/status/2126887578112831944
+   സ്വകാര്യ സർവകലാശാലയ്ക്ക് 20 ഏക്കർ സർക്കാർ ഭൂമി പതിച്ചുനൽകും, 100 ഏക്കർ വരെ 10 വർഷം സ്റ്റാമ്പ് ഡ്യൂട്ടിയും രജിസ്ട്രേഷൻ ഫീസും ഇളവ്, ഭൂമി പണയപ്പെടുത്തി വായ്പയും! പൊതുഭൂമി ആർക്കുവേണ്ടി? ഇത് വിദ്യാഭ്യാസമോ അതോ റിയൽ എസ്റ്റേറ്റോ? #KeralaPrivateUniversityBill #UDF
+
+10. [2026-11-29T07:13:47.000Z] https://x.com/i/status/2126937652868063518
+   ഇങ്ങനത്തെ കമ്മികളുടെ മണ്ടൻ ബുദ്ധി കാരണമാണ് കേരളം ഇങ്ങനെ ആയിപ്പോയി. അതിൽ എന്താ എഴുതി വച്ചിരിക്കുന്ന പോലും വായിക്കാതെ , കമ്മ്യൂണിസ്റ്റ് മാനിഫെസ്റ്റും വായിച്ചു കൊണ്ടിരുന്നോട്ടാ...
+
+11. [2026-11-26T11:12:16.000Z] https://x.com/i/status/2125910506133151765
+   വി വി രാജേഷ് അണ്ണാ PR മാത്രം പോരാ പണി എടുക്കണം
 
 ## query: Kochi OR Thrissur OR Kozhikode
 
-1. [2026-11-23T11:07:27.000Z] https://x.com/i/status/2124822127106990106
-   I am at Trivandrum. Capital city. tier 2 city vibes. Can't blame Mallus for flocking to Bengaluru. When the best your state has to offer is a glorified town, you take what you can get. Must be quite something to experience a functioning city for the first time.
+1. [2026-11-28T13:02:11.000Z] https://x.com/i/status/2126662942976516110
+   Take it from me the benefits of Vizhinjam will be reaped more by Kochi and Thoothukudi than Trivandrum (unfortunate af).
 
-2. [2026-11-23T11:55:38.000Z] https://x.com/i/status/2124834256463573277
-   He is right tho. We need a bigger city than even Kochi
+2. [2026-11-26T19:17:49.000Z] https://x.com/i/status/2126032699509092528
+   എന്തൂട്ടാ തൃശൂർകാരുടെ ഒരു സെറ്റപ്പ് Veezhaa Veeraa … Thrissur Puthanpalli Light Show #Mammootty #Dhanush #OM
 
-3. [2026-11-30T00:57:40.000Z] https://x.com/i/status/2127205386000470165
-   *Kazhimbram Beach* * Thrissur , Kerala*
+3. [2025-09-01T04:21:58.000Z] https://x.com/i/status/1962370321182523897
+   In Kerala's Kochi , employees of Canara Bank organised "Beef fest" after bank's regional manager Ashwini Kumar, resident of Bihar, allegedly banned beef in the office canteen after joining the Kochi office.
 
-4. [2026-11-29T04:47:29.000Z] https://x.com/i/status/2126900836429398389
-   It's raining helicopters here in Kochi !
+4. [2026-11-30T10:49:06.000Z] https://x.com/i/status/2127354226519253380
+   eh eh no, the DEFINITIVE one would be 1. tulus 2. kannadiga ethnosupremacists 3. tambrahms 4. rubber plantation mallu christians 5. thevars 6. pawan kalyan garu fans (telugu movie fans in general) 7. gujarati/marwari/sindhi/punjabi/konkani upper class merchants in chennai/ kochi
 
-5. [2023-06-26T12:19:32.000Z] https://x.com/i/status/1673304987945033729
-   ⦿ Distance between Thrissur (Kerala) and Coimbatore (TN): 120 kilometres. ⦿ To travel from Thrissur to Coimbatore in 10 minutes, one needs to travel at a speed of 720 kmph. And this fake news spread by bhakts has 3000+ retweets. The fu*king state of our country.
+5. [2026-11-26T13:33:07.000Z] https://x.com/i/status/2125945950850224260
+   കോഴിക്കോട് സിപിഎം പരിപാടികളിൽ സജീവമായി ആര്യ രാജേന്ദ്രൻ #Kozhikode #cpm #AryaRajendran #ManoramaNews
 
-6. [2026-02-12T12:51:39.000Z] https://x.com/i/status/2021930196329549843
-   An elderly woman in Kozhikode , Kerala, bravely stopped a scooty rider from misusing the footpath and sent him back to the road. Her civic sense and determination truly deserve appreciation.
+6. [2024-04-17T03:34:13.000Z] https://x.com/i/status/1780439596066840579
+   This was the pro-palestinian mural that the Austrian woman destroyed yesterday at Kochi , Kerala. The entitlement is outrageous with these Zionists. Colonial mentality.

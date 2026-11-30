@@ -1,42 +1,42 @@
 # news18_ml — https://malayalam.news18.com/ — 2026-11-30 (tier: requests)
 
-1. ക്രിക്കറ്റ് താരം മുഹമ്മദ് ഷമി രാഷ്ട്രീയത്തിലേക്കോ? ബിജെപി ദേശീയ അധ്യക്ഷൻ നിതിൻ നബിനുമായി കൂടിക്കാഴ്ച
-   https://malayalam.news18.com/news/india/cricketer-mohammed-shami-heading-into-politics-met-with-bjp-national-president-nitin-nabin-sparks-buzz-nkn-ws-l-797126.html
-2. മണ്ഡല പുനർനിർണയ ബിൽ 2.0: പുതുക്കിയ ബില്ലിൽ‌ 3 പ്രധാന മാറ്റങ്ങൾ; ലോക്‌സഭാ സീറ്റുകളിൽ 50 % വർധനവ് യാഥാർത്ഥ്യമാകുമോ?
-   https://malayalam.news18.com/news/india/from-verbal-assurances-to-constitutional-guarantees-whats-new-in-the-delimitation-bill-rv-ws-l-796907.html
-3. ബിജെപി തട്ടിയെടുക്കാൻ ശ്രമിച്ചെന്ന വാർത്തകൾ തെറ്റ്; വോട്ട് ചെയ്യാൻ ഡൽഹിയിൽ ഉണ്ടാകും: കെ സുധാകരൻ
-   https://malayalam.news18.com/news/gulf/congress-mp-k-sudhakaran-denies-bjp-intervention-in-dubai-hospital-admission-assures-in-delhi-on-monday-nkn-ws-l-797124.html
-4. കോൺഗ്രസിന്റെ ചെന്നൈ ദൗത്യം പാളി; ബിജെപിയെ പിന്തുണയ്ക്കുന്ന നിലപാടിലുറച്ച് ഡി എം കെ
-   https://malayalam.news18.com/news/india/congress-last-minute-chennai-push-fails-to-change-stalin-dmk-stand-on-delimitation-nkn-797117.html
-5. ലോക് സഭയിൽ ബില്ലുകൾ: ദുബായിൽ നിന്നും കെ സുധാകരൻ എംപി വരുന്ന കാര്യത്തിൽ അനിശ്ചിതത്വം തുടരുന്നു
-   https://malayalam.news18.com/news/india/uncertainty-regarding-return-of-congress-mp-k-sudhakaran-from-dubai-amidst-crucial-bills-loksabha-nkn-ws-l-797104.html
-6. 543-ൽ നിന്ന് 815 എംപിമാരിലേക്ക്:ലോക്‌സഭാ സീറ്റുകളിലെ 50% വർദ്ധനവ് ഇന്ത്യൻ പാർലമെന്റിന്റെ മുഖച്ഛായ മാറ്റുന്നതെങ്ങനെ?
-   https://malayalam.news18.com/news/explained/from-543-to-815-mps-how-will-a-50-percent-increase-in-lok-sabha-seats-transform-the-face-of-the-indian-parliament-nkn-ws-l-797112.html
-7. &#x27;രാജ്യതാൽപ്പര്യത്തേക്കാൾ വലുതായി പാർട്ടി മാറി&#x27;:വനിതാ ബില്ലിനെ എതിർക്കുന്ന പ്രതിപക്ഷത്തിനെതിരെ പ്രധാനമന്ത്രി മോദി
-   https://malayalam.news18.com/news/india/party-has-become-more-important-than-national-interest-pm-modi-slams-opposition-for-opposing-the-womens-reservation-bill-nkn-ws-l-797122.html
-8. സോണിയാ ഗാന്ധിയുടെ പേര് ഇന്ത്യൻ പൗരയാകുന്നതിന് 3 വർഷം മുമ്പ് വോട്ടർ പട്ടികയിൽ;ഡൽഹി പോലീസ് കോടതിയിൽ
-   https://malayalam.news18.com/news/india/delhi-police-to-court-sonia-gandhi-name-featured-on-voter-list-despite-her-being-italian-citizen-in-1980-nkn-ws-l-797064.html
-9. മണ്ഡല പുനർനിർണയ ബിൽ &#x27;ആവശ്യങ്ങളെല്ലാം കേന്ദ്രം അംഗീകരിച്ചു&#x27;; കോൺഗ്രസ് സമ്മർദത്തിന് വഴങ്ങാതെ ഡിഎംകെ
-   https://malayalam.news18.com/news/india/centre-has-accepted-all-demands-dmk-stands-firm-on-the-constituency-delimitation-bill-despite-congress-pressure-nkn-ws-l-797100.html
-10. തനിക്കെതിരെ ബലാത്സംഗ പരാതിയിൽ ഗീതു മോഹൻദാസ് സമ്മർദം ചെലുത്തി; സംവിധായകൻ ലിജു കൃഷ്ണ
-   https://malayalam.news18.com/news/film/padavettu-director-liju-krishna-acquitted-geetu-mohandas-controversy-mm-797058.html
-11. തിരുപ്പരൻക്കുണ്ഡ്രം: സുപ്രീം കോടതി ഉത്തരവ് നടപ്പാക്കി; ദീപത്തൂണിൽ ദീപം തെളിച്ചു
-   https://malayalam.news18.com/news/india/the-karthika-deepam-was-lit-on-the-deepathoon-at-thiruparankundram-nkn-797053.html
-12. വ്യാജ പോക്സോ കേസിൽ കുടുങ്ങി കൊല്ലം സ്വദേശി ജയിലിൽ കിടന്നത് 53 ദിവസം
-   https://malayalam.news18.com/news/kerala/kollam-native-spent-53-days-in-jail-after-being-implicated-in-a-false-pocso-case-nkn-ws-l-797068.html
-13. &#x27;ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങളുടെ വിജയം&#x27;; മണ്ഡല പുനർനിർണ്ണയ ബില്ലിനെ പിന്തുണച്ചതിന് പിന്നാലെ എം.കെ. സ്റ്റാലിൻ
-   https://malayalam.news18.com/news/india/a-victory-for-south-indian-states-m-k-stalin-following-dmks-support-for-the-delimitation-bill-nkn-ws-l-797039.html
-14. Kerala Lottery Result: പൂജ ബംപർ ഭാഗ്യക്കുറി; ഒന്നാം സമ്മാനമായ 12 കോടി നേടിയ ഭാഗ്യശാലിയെ അറിയാം
-   https://malayalam.news18.com/news/money/kerala-lottery-result-pooja-bumper-lottery-lucky-winner-first-prize-of-12-crore-nkn-797036.html
-15. ഉണ്ണിത്താന് നെല്ലിക്ക അയച്ചതിന് പിന്നാലെ ഷാഫി പറമ്പിൽ എംപിക്ക് ഗർഭനിരോധന ഉറകൾ
-   https://malayalam.news18.com/news/kerala/condoms-sent-to-shafi-parambil-mp-visuals-viral-mm-797001.html
-16. ‘വെട്രിവേൽ മുരുകനുക്ക് ഹരോഹര’ ; തിരുപ്പരൻകുണ്ഡ്രം സുപ്രീംകോടതി ഉത്തരവിൽ പ്രധാനമന്ത്രി
-   https://malayalam.news18.com/news/india/pm-narendra-modi-welcomes-supreme-court-order-on-thirupparankundram-karthigai-deepam-sbs-ws-l-796988.html
-17. തിരുപ്പരൻകുണ്ഡ്രം: CRPF സുരക്ഷയിൽ ദീപത്തൂണിൽ കാർത്തിക ദീപം തെളിക്കാൻ സുപ്രീം കോടതി; ട്രസ്റ്റ് സസ്‌പെൻഡ് ചെയ്തു
-   https://malayalam.news18.com/news/india/thiruparankundram-deepathoon-case-supreme-court-verdict-mm-796930.html
+1. മോദി-ഷാ സഖ്യത്തിന്റെ മണ്ഡല പുനർനിർണയ നീക്കം: പ്രതിപക്ഷ സഖ്യത്തിൽ വിള്ളൽ, രാഹുൽ ഗാന്ധി പ്രതിരോധത്തിൽ
+   https://malayalam.news18.com/news/india/modi-shah-delimitation-strategy-exposes-india-bloc-divisions-puts-rahul-gandhi-on-the-defensive-rv-ws-l-797192.html
+2. ‘ഇത് കോൺഗ്രസ് ഓഫീസല്ല’ മണ്ഡല പുനർനിർണയ ബിൽ ചർച്ചക്കിടെ പ്രതിഷേധമുയർത്തിയ കെ സി വേണുഗോപാലിനോട് അമിത് ഷാ
+   https://malayalam.news18.com/news/india/amit-shah-hits-back-at-kc-venugopal-in-lok-sabha-defends-delimitation-bill-rv-ws-l-797182.html
+3. &#x27;നരഹത്യാകുറ്റം ചുമത്തിയത് മാധ്യമ -രാഷ്ട്രീയ സമ്മർദത്താൽ&#x27; ചേരാനല്ലൂര്‍ കാറപകടത്തിൽ 17കാരന്റെ അമ്മ ഹൈക്കോടതിയില്‍
+   https://malayalam.news18.com/news/kerala/cheranallur-accident-case-17-year-olds-mother-challenges-culpable-homicide-charge-in-high-court-rv-ws-l-797184.html
+4. സെൻസെക്സ് 1700 പോയിന്റ് ഉയർന്നു, 11 മാസത്തിനിടെ ആദ്യമായി നിഫ്റ്റി 26,000ന് മുകളിൽ ക്ലോസ് ചെയ്തു
+   https://malayalam.news18.com/news/money/stock-market-rally-sensex-surges-1700-points-nifty-closes-above-26000-for-first-time-in-11-months-rv-ws-l-797195.html
+5. &#x27;ഞാനൊരു മോദി ഫാന്‍&#x27;; പ്രധാനമന്ത്രിയെയും സാമ്പത്തിക നയത്തെയും വീണ്ടും പുകഴ്ത്തി ട്രംപ്
+   https://malayalam.news18.com/news/world/a-big-fan-trump-calls-pm-modi-a-great-leader-hails-indias-economic-progress-sbs-ws-l-797135.html
+6. തിരുത്തണി സുബ്രഹ്മണ്യ ക്ഷേത്രത്തിൽ തലമുണ്ഡനം ചെയ്ത് ആന്ധ്രാ ഉപമുഖ്യമന്ത്രി പവൻ കല്യാൺ
+   https://malayalam.news18.com/news/india/andhra-deputy-cm-pawan-kalyan-offers-hair-at-tiruttani-murugan-temple-begins-126-day-shanmukha-deeksha-rv-ws-l-797187.html
+7. ബംഗ്ലാദേശ് പ്രക്ഷോഭത്തിൽ ഇന്ത്യക്ക് നേട്ടം; ആഗോള ഫാഷൻ ബ്രാൻഡുകൾ ഇന്ത്യയ്ക്ക് നൽകിയത് 2361 കോടി രൂപയുടെ ഓർഡർ
+   https://malayalam.news18.com/news/money/global-fashion-brands-shift-orders-worth-2361-crore-from-bangladesh-to-india-amid-unrest-nkn-ws-l-797139.html
+8. സുരക്ഷാ ജീവനക്കാരനെ കൈവീശി കാട്ടി കൂളായി പുറത്തേക്ക് ; ബെല്ലാരി ജയിലിൽ നിന്ന് കൊലക്കേസ് പ്രതി രക്ഷപ്പെട്ടു
+   https://malayalam.news18.com/news/india/murder-convict-waves-at-cop-and-walks-out-of-bellari-jail-in-karnataka-sbs-797180.html
+9. ജിടിഎ 6-ന് ഇന്ത്യൻ എതിരാളിയോ? രാമായണം പ്രമേയമാക്കി വീഡിയോ ഗെയിം വരുന്നു
+   https://malayalam.news18.com/news/buzz/an-indian-rival-to-gta-6-video-game-based-on-the-ramayana-is-on-the-way-nkn-ws-l-797168.html
+10. വന്ദേഭാരതിലെ വടയിൽ ഇരുമ്പ് ബോൾട്ട് ; വിൽപ്പനക്കാരന് രണ്ട് ലക്ഷം രൂപ പിഴ
+   https://malayalam.news18.com/news/india/irctc-fines-vande-bharat-food-vendor-2-lakh-after-passenger-finds-bolt-in-vada-sbs-ws-l-797150.html
+11. തഞ്ചാവൂരിലെ ക്ഷേത്രത്തിന് മുന്നിൽ സ്ഥാപിച്ച പെരിയാറിന്റെ പ്രതിമ മാറ്റി; നടപടി മദ്രാസ് ഹൈക്കോടതി ഉത്തരവിൽ
+   https://malayalam.news18.com/news/india/periyar-statue-removed-from-temple-land-in-thanjavur-district-as-per-madras-highcourt-order-sbs-ws-l-797137.html
+12. മാരത്തണിൽ ഓടുന്നതിന് മുമ്പ് എന്താണ് കഴിക്കേണ്ടത്? സ്റ്റാമിനയും ഊർജവും നിലനിർത്താൻ ഭക്ഷണക്രമത്തിൽ ഇവ ഉൾപ്പെടുത്തൂ
+   https://malayalam.news18.com/news/life/health-nammude-run-calicut-2026-marathon-diet-guide-ws-kl-797175.html
+13. പങ്കാളിയെ തേടി യുവാക്കളുടെ വൻ ഒഴുക്ക്; ചെങ്ങന്നൂരിലും അവിവാഹിതർക്കായി ക്ഷേത്രത്തിൽ വിവാഹ രജിസ്‌ട്രേഷൻ ക്യാമ്പ്
+   https://malayalam.news18.com/news/kerala/huge-turnout-of-bachelors-at-chengannur-temple-marriage-registration-camp-rv-ws-l-797202.html
+14. ഐപിഎല്ലിൽ നിന്നും അപ്രതീക്ഷിത വിരമിക്കൽ പ്രഖ്യാപിച്ച് മാർക്കോ യാൻസെൻ
+   https://malayalam.news18.com/news/sports/marco-jansen-announces-shock-retirement-from-ipl-cites-mental-health-and-work-life-balance-rv-ws-l-797170.html
+15. മണ്ഡല പുനർനിർണയ ബിൽ: മോദി സർക്കാരിന് ലോക്‌സഭയിൽ 371 എംപിമാരുടെ പിന്തുണ ലഭിച്ചേക്കും
+   https://malayalam.news18.com/news/india/delimitation-bill-modi-government-may-get-support-of-371-mps-in-lok-sabha-sbs-ws-l-797131.html
+16. മുല്ലപ്പൂവിന് പൊന്നുംവില; പാലക്കാട് ഒരു കിലോ മുല്ലയ്ക്ക് 2400 രൂപ
+   https://malayalam.news18.com/news/kerala/jasmine-prices-hike-in-kerala-amid-winter-season-sbs-ws-l-797141.html
+17. സ്ത്രീധനമായി &#x27;ഥാർ&#x27; ചോദിച്ച വരന്റെ വീട്ടുകാർക്ക് കളിപ്പാട്ട കാർ സമ്മാനമായി നൽകി വധുവിന്റെ വീട്ടുകാർ
+   https://malayalam.news18.com/news/buzz/the-brides-family-gifted-a-toy-car-to-the-grooms-family-who-demanded-a-thar-as-dowry-nkn-ws-l-797115.html
 18. IFFI 2026 | ഗോവ രാജ്യാന്തര ചലച്ചിത്രോല്‍സവം;മികച്ച നടനുള്ള സിൽവർ പീക്കോക്ക് പുരസ്കാരം ഋഷഭ് ഷെട്ടിക്ക്
    https://malayalam.news18.com/news/film/international-film-festival-of-goa-rishab-shetty-wins-the-silver-peacock-award-for-best-actor-nkn-ws-l-797108.html
-19. വിജയ് സേതുപതിയുടെ &#x27;മഹാരാജ&#x27; ടോം ഹാങ്ക്സിനും ഇഷ്ടമായി; സചനയുടെ പ്രകടനം മറക്കാനാകുന്നില്ലെന്ന് താരം
+19. തനിക്കെതിരെ ബലാത്സംഗ പരാതിയിൽ ഗീതു മോഹൻദാസ് സമ്മർദം ചെലുത്തി; സംവിധായകൻ ലിജു കൃഷ്ണ
+   https://malayalam.news18.com/news/film/padavettu-director-liju-krishna-acquitted-geetu-mohandas-controversy-mm-797058.html
+20. വിജയ് സേതുപതിയുടെ &#x27;മഹാരാജ&#x27; ടോം ഹാങ്ക്സിനും ഇഷ്ടമായി; സചനയുടെ പ്രകടനം മറക്കാനാകുന്നില്ലെന്ന് താരം
    https://malayalam.news18.com/news/film/tom-hanks-praises-sachana-namidass-in-vijay-sethupathi-maharaja-movie-mm-796902.html
-20. യുസ്‌വേന്ദ്ര ചഹലുമായുള്ള വേർപിരിയലിന് ശേഷം &#x27;സ്വപ്നം&#x27; കണ്ടെത്തി ധനശ്രീ വർമ്മ; &#x27;ഹേ കണ്ണമ്മാ&#x27; ട്രെയ്‌ലർ
-   https://malayalam.news18.com/news/film/dhanashree-verma-acting-debut-hey-kannamma-movie-trailer-mm-796871.html

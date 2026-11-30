@@ -1,42 +1,42 @@
 # kaumudi_ml_news — https://www.keralakaumudi.com/news/ — 2026-11-30 (tier: requests)
 
-1. വന്നു, കണ്ടു, വഴങ്ങിയില്ല: നാണക്കേട് സോണിയയോട് സോറി പറഞ്ഞ് സ്റ്റാലിൻ
-   https://www.keralakaumudi.com/news-360/national/national-1831590
-2. ചെന്നൈ / ന്യൂഡൽഹി: സോണിയാഗാന്ധി നേരിട്ടെത്തി അഭ്യർത്ഥിച്ചിട്ടും ഡി.എം.കെ നേതാവ് എം.കെ.സ്റ്റാലിൻ തീരുമാനം മാറ്റിയില്ല. സ്വീകരിച്ചിരുത്തി സൗഹൃദം പങ്കിട്ടെങ്കിലും 'ഐ ആം സോറി' എന്നുപറഞ്ഞ് മടക്കുകയായിരുന്നു. ഒന്നേകാൽ മണിക്കൂർ നീണ്ട ചർച്ചയിലും മാദ്ധ്യമങ്ങളുടെ മുന്നിലും മണ്ഡല പുനർനിർണയ ബില്ലിനെ അനുകൂലിക്കുമെന്ന നിലപാട് സ്റ്റാലിൻ ആവർത്തിച്ചു. സോണിയ ഡൽഹിയിലേക്ക് മടങ്ങി.
-   https://www.keralakaumudi.com/news-360/national/national-1831590
-3. ദുബായ് ചികിത്സയിൽ ദുരൂഹത: കെ.സുധാകരൻ ഡിസ്ചാർജ് വാങ്ങി; ഡൽഹിയിലേക്ക്; ഇന്ന് ലോക് സഭയിൽ‌?
-   https://www.keralakaumudi.com/kerala/general/k-sudhakaran-1831467
-4. 'തിരുപ്പരൻകുൺ‌ഡ്രം' പാഠമായി,​ ക്ഷേത്രഭൂമിയിലെ പെരിയാർ പ്രതിമ നീക്കി വിജയ് സർക്കാർ
-   https://www.keralakaumudi.com/news-360/national/national-1831613
-5. ബി.ജെ.പി അന്നേ കരുക്കൾ നീക്കി; കോൺഗ്രസിന്റെ ബുദ്ധിമോശം
-   https://www.keralakaumudi.com/news-360/national/national-1831534
-6. വെള്ളം കുടിച്ച് വാട്ടർ അതോറിട്ടി! വരുമാനം 100 കോടി,​ ബാദ്ധ്യത 1478 കോടി
-   https://www.keralakaumudi.com/kerala/special/kwa-1831525
-7. മൂന്ന് ജില്ലകളിലായി അഞ്ചു വിദ്യാർത്ഥികൾ മുങ്ങി മരിച്ചു
-   https://www.keralakaumudi.com/kerala/general/drown-to-death-1831581
-8. നിയന്ത്രണരേഖ മറികടന്ന പാക് സ്വദേശി അറസ്റ്റിൽ
-   https://www.keralakaumudi.com/news-360/national/national-1831563
-9. മ​ദ്യ​പി​ച്ച് ​സൂ​പ്പ​ർ​ഫാ​സ്റ്റ് ​ബ​സ് ​ഓ​ടി​ച്ച ഡ്രൈ​വ​ർക്ക് സസ്പെൻഷൻ
-   https://www.keralakaumudi.com/kerala/general/ksrtc-1831443
-10. സീനിയർ വിദ്യാർത്ഥിയുടെ മർദ്ദനം: 12കാരന്റെ നില ഗുരുതരം
-   https://www.keralakaumudi.com/kerala/general/ragging-1831441
-11. അവധി ഉത്തരവ് കെ.എസ്.ആർ.ടി.സി പിൻവലിച്ചു
-   https://www.keralakaumudi.com/kerala/general/ksrtc-1831528
-12. എങ്ങും വലിഞ്ഞു കേറണ്ട , ഒറ്റ സ്വിച്ചിൽ ത്രീഡി ക്രിസ്മസ് സ്റ്റാറും ട്രീയും കൺമുന്നിൽ
+1. 'ഇത് കോൺഗ്രസ് പാർട്ടിയുടെ ഓഫീസല്ല, പാർലമെന്റാണ്'; കെ സി വേണുഗോപാലിന് നേരെ വിരൽചൂണ്ടി അമിത് ഷാ
+   https://www.keralakaumudi.com/news-360/national/amit-shah-kc-venugopal-delimitation-bill-1831707
+2. ന്യൂഡൽഹി: മണ്ഡല പുനർനിർണയ ബില്ലിനെച്ചൊല്ലി കേന്ദ്ര ആഭ്യന്തര മന്ത്രി അമിത് ഷായും കോൺഗ്രസ് എംപി കെ സി വേണുഗോപാലും തമ്മിൽ ലോക്‌സഭയിൽ വാക്‌പോര്.
+   https://www.keralakaumudi.com/news-360/national/amit-shah-kc-venugopal-delimitation-bill-1831707
+3. പശ്ചമേഷ്യൻ സംഘർഷം; പ്രവാസി യാത്രക്കാർക്ക് തിരിച്ചടി, വിമാന സ‌ർവീസുകൾക്ക് കടുത്ത നിയന്ത്രണം
+   https://www.keralakaumudi.com/news-360/gulf/west-asia-tensions-iran-hormuz-strait-gulf-flight-disruptions-saudi-missile-1831696
+4. 'നാലരക്കോടി രൂപ തരാം, സ്വയം പിരിഞ്ഞുപോകണം'; ജീവനക്കാർക്ക് വമ്പൻ ഓഫറുമായി മെഴ്‌സിഡസ് ബെൻസ്
+   https://www.keralakaumudi.com/news-360/world/mercedes-benz-voluntary-retirement-scheme-1831685
+5. മണ്ഡല പുനർനിർണയ ബിൽ അവതരിപ്പിച്ച് അർജുൻ റാം മേഘ്‌വാൾ; ശക്തമായ പ്രതിഷേധമുയർത്തി പ്രതിപക്ഷം
+   https://www.keralakaumudi.com/news-360/national/delimitation-bill-introduced-lok-sabha-1831693
+6. ഇന്ത്യാ സഖ്യത്തിന് ആശ്വാസം; മണ്ഡല പുനർനിർണയ ബില്ലിനെ പിന്തുണയ്‌ക്കില്ലെന്ന് ജെഎംഎം, തീരുമാനം രാഹുലിന്റെ ഇടപെടലിൽ
+   https://www.keralakaumudi.com/news-360/national/jmm-delimitation-bill-india-alliance-1831675
+7. ദേശീയപാതയിൽ ബസും ചരക്കുലോറിയും കൂട്ടിയിടിച്ചു; 26 പേർക്ക് ദാരുണാന്ത്യം, നിരവധിപേർക്ക് പരിക്ക്
+   https://www.keralakaumudi.com/news-360/national/madhya-pradesh-satna-bus-dumper-accident-26-killed-1831701
+8. 'പാകിസ്ഥാനിലേക്ക് പോടാ', ഡ്രൈവർ മുസ്ലീമായതിനാൽ ഊബർ ക്യാൻസൽ ചെയ്‌ത് യാത്രക്കാരൻ, വീഡിയോ വൈറൽ
+   https://www.keralakaumudi.com/kerala/general/kochi-uber-driver-religious-discrimination-1831715
+9. പുറത്തിറങ്ങുന്ന പ്രവാസികൾ ശ്രദ്ധിക്കുക; യുഎഇയിൽ അടുത്ത അഞ്ച് ദിവസത്തേക്ക് കാലാവസ്ഥ മാറും, മഴയും കാറ്റും എത്തുന്നു
+   https://www.keralakaumudi.com/news-360/gulf/uae-weather-alert-rain-forecast-five-days-temperature-drop-expats-1831711
+10. അങ്കണവാടി തുറന്നില്ല, തിരികെ വീട്ടിലേക്ക് നടന്ന കുഞ്ഞുങ്ങൾ തോട്ടിൽ വീണ് മരിച്ചു; സംഭവം ഇടുക്കിയിൽ
+   https://www.keralakaumudi.com/kerala/general/idukki-two-children-drown-upputhode-1831702
+11. ഒരാഴ്‌ചയ്‌ക്കിടെ വൻ ഇടിവ്, പിന്നാലെ തിരിച്ചുകയറ്റം; സ്വർണവിലയിൽ വീണ്ടും വർദ്ധനവ്
+   https://www.keralakaumudi.com/news-360/business/kerala-gold-rate-today-price-increased-200-rupees-december-gold-price-drop-prediction-1831682
+12. ഏഴ് നക്ഷത്രക്കാർക്ക് നല്ലകാലം വരുന്നു; സാമ്പത്തിക മുന്നേറ്റം, മനസിന് ഉത്സാഹം ഒപ്പം ആരോഗ്യവും മെച്ചപ്പെടും
+   https://www.keralakaumudi.com/astro/yours-tomorrow/astrology-yours-tomorrow-1831724
+13. 'മോശമായി സ്‌പർശിച്ചു, ദേഷ്യത്തോടെ പുസ്‌തകങ്ങൾ വലിച്ചെറിഞ്ഞു'; കൗമാരക്കാരനിൽ നിന്നുണ്ടായ മോശം അനുഭവം വെളിപ്പെടുത്തി അനുപമ
+   https://www.keralakaumudi.com/cinema/news/anupama-parameswaran-bad-shooting-experience-1831691
+14. എങ്ങും വലിഞ്ഞു കേറണ്ട , ഒറ്റ സ്വിച്ചിൽ ത്രീഡി ക്രിസ്മസ് സ്റ്റാറും ട്രീയും കൺമുന്നിൽ
    https://www.keralakaumudi.com/kerala/special/chrismastree-1831616
-13. സ്വയം ചാർജ് ചെയ്യുന്ന സാങ്കേതികവിദ്യ, 85 ശതമാനം എഥനോൾ കലർന്ന പെട്രോളിൽവരെ പ്രവർത്തിക്കുന്ന എഞ്ചിൻ, ഏതൊരാളും കൊതിച്ചുപോകും ഈ കാർ
+15. സ്വയം ചാർജ് ചെയ്യുന്ന സാങ്കേതികവിദ്യ, 85 ശതമാനം എഥനോൾ കലർന്ന പെട്രോളിൽവരെ പ്രവർത്തിക്കുന്ന എഞ്ചിൻ, ഏതൊരാളും കൊതിച്ചുപോകും ഈ കാർ
    https://www.keralakaumudi.com/lifestyle/auto/toyota-innova-hycross-flex-fuel-hybrid-1831607
-14. മെഡലിൽ തീർത്ഥയ്‌ക്ക് സ്വപ്‌ന സാഫല്യം
-   https://www.keralakaumudi.com/kerala/special/theertha-1831521
-15. ഈ വീട്ടിലുണ്ട് കാർ റേസിംഗ് ട്രാക്ക്! ഇൻഡോർ ഗെയിമൊരുക്കി 19കാരൻ
-   https://www.keralakaumudi.com/kerala/special/car-racing-1831571
-16. പരിമിതികൾ മറികടന്ന് ചിത്രരചനയിൽ രാഹുൽ
-   https://www.keralakaumudi.com/kerala/special/kerala-1831539
-17. എങ്ങുമെത്താതെ സർക്കാർ രൂപീകരണം: വിട്ടുവീഴ്‌ചയ്ക്ക് നെതന്യാഹു, വഴങ്ങാതെ ഐസൻകോട്ട്
-   https://www.keralakaumudi.com/news-360/world/world-1831664
-18. ടിവികെയെ പിന്തുണച്ചത് ഡിഎംകെ - കോൺഗ്രസ് ബന്ധം തകർത്തുവെന്ന് പി ചിദംബരം
-   https://www.keralakaumudi.com/news-360/national/tvk-support-dmk-congress-alliance-rift-1831449
-19. സ്കൂൾ ബസുകളിലെ ബാറ്ററി വയറുകൾ മോഷ്ടിച്ച അന്യസംസ്ഥാനക്കാർ പിടിയിൽ
-   https://www.keralakaumudi.com/case-diary/kerala/kerala-1831659
-20. അതീവ വിഷമുള്ള മഞ്ഞവയറൻ കടൽപ്പാമ്പ് കരയ്‌ക്കടിഞ്ഞു; പൊതുജനങ്ങൾക്ക് അപായസൂചന നൽകി അധികൃതർ
-   https://www.keralakaumudi.com/news-360/america/yellow-bellied-sea-snake-washes-ashore-california-earthquake-concerns-1831339
+16. അവഗണനയല്ല, കരുതലാണ് വേണ്ടത്; എയ്‌ഡ്‌സ് രോഗത്തെക്കുറിച്ച് അറിയേണ്ടതെല്ലാം
+   https://www.keralakaumudi.com/lifestyle/health/world-aids-day-hiv-awareness-prevention-treatment-1831720
+17. സീനിയർ വിദ്യാർത്ഥിയുടെ മർദ്ദനം: 12കാരന്റെ നില ഗുരുതരം
+   https://www.keralakaumudi.com/kerala/general/ragging-1831441
+18. ശ്രീനാരായണ ഗുരുദേവൻ സമൂഹത്തിന് ദിശാബോധം നൽകിയ യുഗപുരുഷൻ:യോഗി ആദിത്യനാഥ്
+   https://www.keralakaumudi.com/kerala/general/yogi-1831434
+19. ശ്രീനാരായണ ഗുരു ഓപ്പൺ​ യൂണി​. കലോത്സവം തി​രു. മാർ ഇവാനിയോസ് ഓവറോൾ ചാമ്പ്യന്മാർ
+   https://www.keralakaumudi.com/kerala/general/open-university-1831568
+20. ലോട്ടറി വിൽപ്പനക്കാരിയെ കോമ്പസിന് കുത്തിയ യുവാവ് അറസ്റ്റിൽ
+   https://www.keralakaumudi.com/case-diary/kerala/kerala-1831653
