@@ -130,12 +130,30 @@ x=w-30-text_w:y=40:enable='between(t,1,4.5)'" beat01_capped.mp4
 - Final: caption↔narration sync (word on screen = word being spoken) · pacing (no dead beats)
   · audio level · format (720×1280@30, H264).
 
-## 9. PROBE (run FIRST — author queues, D192)
+## 9. PROBE (run FIRST — author queues, D192) — READY WORKFLOW BUILT 14:0x
 
-Before building a full series, one H3 t2v test: does H3 hold the flat 2D doodle look at all?
-Template **`video_minimax_h3_t2v`** (free, local, verified in gallery 2026-11-30), 9:16,
-5 s. **Paste-ready prompt:**
+Before building a full series, one H3 t2v test: does H3 hold the flat 2D doodle look at
+all? **READY WORKFLOW (validated 0/0, no credits): `doodle_probe_h3_t2v.json`** — in your
+Workflows tab (`E:\comfyUi_latest\...\user\default\workflows\` + repo mirror
+`workflows\doodle_probe_h3_t2v.json`), built from gallery template `video_minimax_h3_t2v`
+(free/local). Pre-set: **9:16** (ResolutionSelector 0.98 MP → ~768×1344, 24 fps H3-native)
+· **5 s** (124 frames, 17k+5 grid) · probe prompt filled in the H3 node · seed fixed at 1
+· SaveVideo prefix **`doodle_probe`** (output in the ComfyUI output folder). Open →
+**Queue Prompt** (D192).
 
+**Judgement (author):** style hold (flat 2D, outlines, no 3D shading) · character readable ·
+camera moves · bottom third clean.
+- **Holds** → proceed to Step 2 (style lock) for the series. t2v may be used for simple
+  character-less beats; character beats still go via i2v + face ref (D020/D023).
+- **Drifts to 3D/toy look** → never use t2v for style: all beats = i2v from Krea2
+  style-locked stills (the stills carry the look; H3 only animates).
+
+**Duration scaling (author: "gradually move from 5 to 15 or 1 minute"):** H3 native clip =
+5–15 s. 5 s = the cheap feel-test. Scale path: beat length 5 → 10–15 s (set the seconds
+widget / `length` accordingly), and **1 minute = 4–6 beats concatenated** (Step 6) — the
+pipeline's assembly is exactly how the long refs B/C (71 s / 112 s) are built.
+
+**Probe prompt (already embedded in the H3 node — paste copy for reference):**
 ```
 [reference generation]
 subject_definitions: <Subject 1> = a small cartoon construction worker: orange hi-vis safety
@@ -161,13 +179,6 @@ overall_soundscape: Natural ambient only: soft wind, distant low water rumble.
 non_diegetic_music: NO music, NO instrumental music, NO musical instruments, NO melody, NO
 beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.
 ```
-
-**Judgement (author):** style hold (flat 2D, outlines, no 3D shading) · character readable ·
-camera moves · bottom third clean.
-- **Holds** → proceed to Step 2 (style lock) for the series. t2v may be used for simple
-  character-less beats; character beats still go via i2v + face ref (D020/D023).
-- **Drifts to 3D/toy look** → never use t2v for style: all beats = i2v from Krea2
-  style-locked stills (the stills carry the look; H3 only animates).
 
 ## 10. Football application
 
