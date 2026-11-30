@@ -143,6 +143,9 @@ def main() -> None:
     ap.add_argument("--frames", type=int, default=8)
     ap.add_argument("--brain", default=BRAIN_DEFAULT)
     ap.add_argument("--note", default="", help="what changed this iteration (helps the judge focus)")
+    ap.add_argument("--gate", default="", help="STAGE GATE: comma list area=threshold, e.g. 'scene=8,palette=8' — exit 0 only if every area >= threshold AND confidence >= --min-conf. The agentic-loop rule: a stage is not 'built' until its gate passes.")
+    ap.add_argument("--min-conf", type=float, default=0.7, help="confidence floor for a gate pass (default 0.7)")
+    ap.add_argument("--stage", default="", help="stage label stored in the result JSON (e.g. 'world', 'character')")
     ap.add_argument("--out", default="session_tmp/meter/latest.json")
     ap.add_argument("--timeout", type=int, default=240)
     a = ap.parse_args()
@@ -168,6 +171,22 @@ def main() -> None:
     result["sheet"] = str(sheet_p)
     result["ours"] = a.ours
     result["ref"] = a.ref
+    if a.stage:
+        result["stage"] = a.stage
+    # STAGE GATE (the agentic-loop rule): a stage only counts as BUILT when its
+    # areas meet thresholds AND the judge's own confidence is above the floor.
+    # Low confidence is a NOT-A-DECISION, never a pass.
+    if a.gate:
+        fails = []
+        for spec in a.gate.split(","):
+            area, thr = spec.split("=")
+            val = float(result.get("areas", {}).get(area.strip(), 0))
+            if val < float(thr):
+                fails.append(f"{area.strip()} {val} < {thr}")
+        conf = float(result.get("confidence", 0.0))
+        if conf < a.min_conf:
+            fails.append(f"confidence {conf:.2f} < {a.min_conf} (NOT a decision)")
+        result["gate"] = {"spec": a.gate, "min_conf": a.min_conf, "passed": not fails, "fails": fails}
     outp.write_text(json.dumps(result, indent=2))
     print(json.dumps(result, indent=2))
     if "parse_error" in result:
@@ -176,7 +195,14 @@ def main() -> None:
     conf = float(result.get("confidence", 0.0))
     verdict = result.get("verdict", "?")
     overall = result.get("areas", {}).get("overall", 0)
-    # the confidence gate (author's meter): low confidence = NOT a decision
+    if a.gate:
+        g = result["gate"]
+        if g["passed"]:
+            print(f"GATE PASS [{a.stage or 'stage'}]: all areas >= thresholds, conf={conf:.2f}", file=sys.stderr)
+            sys.exit(0)
+        print(f"GATE FAIL [{a.stage or 'stage'}]: {'; '.join(g['fails'])} — iterate on the fix list, then re-run the gate", file=sys.stderr)
+        sys.exit(2)
+    # legacy (no gate): confidence floor is still a NOT-A-DECISION
     if conf < 0.6:
         print(f"METER: verdict={verdict} overall={overall} but confidence={conf:.2f} < 0.6 — NOT a decision; re-run or fix frames", file=sys.stderr)
         sys.exit(4)
