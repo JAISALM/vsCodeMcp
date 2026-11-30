@@ -130,16 +130,22 @@ x=w-30-text_w:y=40:enable='between(t,1,4.5)'" beat01_capped.mp4
 - Final: caption↔narration sync (word on screen = word being spoken) · pacing (no dead beats)
   · audio level · format (720×1280@30, H264).
 
-## 9. PROBE (run FIRST — author queues, D192) — READY WORKFLOW BUILT 14:0x
+## 9. PROBE (run FIRST — author queues, D192) — READY WORKFLOWS BUILT 14:0x
 
-Before building a full series, one H3 t2v test: does H3 hold the flat 2D doodle look at
-all? **READY WORKFLOW (validated 0/0, no credits): `doodle_probe_h3_t2v.json`** — in your
-Workflows tab (`E:\comfyUi_latest\...\user\default\workflows\` + repo mirror
-`workflows\doodle_probe_h3_t2v.json`), built from gallery template `video_minimax_h3_t2v`
-(free/local). Pre-set: **9:16** (ResolutionSelector 0.98 MP → ~768×1344, 24 fps H3-native)
-· **5 s** (124 frames, 17k+5 grid) · probe prompt filled in the H3 node · seed fixed at 1
-· SaveVideo prefix **`doodle_probe`** (output in the ComfyUI output folder). Open →
-**Queue Prompt** (D192).
+Before building a full series, one fast H3 test: does it hold the flat 2D doodle look?
+**PRIMARY (fastest, author-favoured route): `doodle_style_test_C.json`** — built from the
+ABCD-test winner **C = FastH3 OmniRef template route** (ABCD results verified 14:0x:
+C = 16.2 s/it no-video = fastest of the four; author verdict 10-30: "really liked the
+output of the 3rd one (C) with and without audio"). Pre-set: ref = **`doodle_ref_c05.png`**
+(author ref C frame, caption cropped out, in the input folder) · **9:16 1 MP → 768×1376** ·
+**5 s** (124 frames) · 8-step FastH3 OmniRef int8 UNET, Kitchen INT8 kernel + VSA attention
+(C route's stack, unchanged) · seed fixed (ABCD seed) · save prefix **`doodle_style_test`**
+(output in the ComfyUI output folder). Validated 0/0, no credits. Open → **Queue Prompt**
+(D192). In your Workflows tab + repo mirror.
+
+**ALTERNATE (no-ref t2v): `doodle_probe_h3_t2v.json`** — gallery template
+`video_minimax_h3_t2v` (8-step turbo), 9:16, 5 s, probe prompt embedded, prefix
+`doodle_probe`. Use if you want to test t2v style-hold without a ref image.
 
 **Judgement (author):** style hold (flat 2D, outlines, no 3D shading) · character readable ·
 camera moves · bottom third clean.
