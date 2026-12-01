@@ -15,6 +15,13 @@ replaces the scattered open-questions sections (they now point here).
 | **by December** | **all 3 channels (1 daily · 2 pradhana · 3 football) ready/uploading** |
 | **Jaisal Cut** | **slow-burn, OWN timeline** — cinema + growth + art/film-festival if needed ("give some time") — NOT in the December 3-channel target |
 
+## CHANNEL STATUS — verified 2026-12-01 (against the D258 "by December" date)
+
+- **Ch1 learnhadithAndQuranDaily:** videos built for **11-25 + 11-26 only** (`data\daily\`) — idle since. Upload status + Gmail/8 accounts (1.1) unverified — **AUTHOR TO CONFIRM**.
+- **Ch2 pradhana:** 3-layer feed ran **every day 11-22 → 12-01** (10 days of digests accumulated) · X cookies re-copied 11-26 ✓ — but **first script still unstructured (2.2 open since 11-19)**.
+- **Ch3 football:** understat store **never created** (3.1 match pick never happened) · 12-01: Remotion football explainer rendered (D317) — author verdict "good simple items, not complex" → direction = **REACHABLE content** (2D flat, not 3D).
+- **ACTIVE WINDOW (author 12-01 re-prioritization): 2-week channel-stabilization 12-01 → ~12-15** before job-market/LeetCode resumes. 50+ upload goal (11-23) = the measure of stabilization.
+
 ## Channel 1 — learnhadithAndQuranDaily
 
 Handle = **@learnhadithAndQuranDaily** (FINAL, D253). Launch Wed 2026-11-25.
@@ -23,7 +30,7 @@ Handle = **@learnhadithAndQuranDaily** (FINAL, D253). Launch Wed 2026-11-25.
 |---|---|---|---|
 | 1.1 | Create the fresh Gmail → then 8 accounts (EN+ML × IG/YT/FB/X) | author | open (you) |
 | 1.2 | Arabic calligraphy font into `fonts\` (or after 11-24 — D228) | author/agent | open |
-| 1.3 | Day-2 topic: 3 scenario→hadith pairings from the RAG store | agent | tomorrow (11-20) |
+| 1.3 | ~~Day-2 topic~~ **BUILT 11-26** (`data\daily\2026-11-26\`) — day-3+ NOT built (channel idle since) | agent | done 11-26 — resume on 12-01+ confirmation |
 | 1.4 | Bio/profile copy for all 8 accounts (EN + ML) — once Gmail exists | agent | blocked on 1.1 |
 
 ## Channel 2 — pradhana_prashnam (ML — final, D254)
@@ -75,4 +82,4 @@ work (char1/char2, identity-edit v1.2). —
 | S.1 | Job prep from Sat 11-21 — NeetCode 1 problem/day MINIMUM (D252) | author | scheduled |
 | S.2 | X session-cookie refresh (Brave DevTools 2-min copy) — **DONE 2026-11-26** (author re-copied; verified live 11-27 full timeline). Next refresh ~late Dec (X sessions last ~30 days) | author | ~12-26 |
 | S.3 | ControlFoley TC-V2A install (after 11-24 — D228) | agent | 11-24+ |
-| S.4 | 11-24 online day: model/font downloads unblock (Arabic font if 1.2 still open) | agent | 11-24 |
+| S.4 | ~~11-24 online day~~ **PASSED** (11-24 was the online day — model/font downloads were unblocked) | agent | **done 11-24** |
