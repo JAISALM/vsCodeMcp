@@ -1,5 +1,29 @@
 # Inkling 2 Mini 3D-Coder — local setup (2026-12-01)
 
+## HOW TO RUN IT — the author's workflow (2026-12-01, author's questions: "will it figure out context? same agentic approach as Qwen? where?")
+
+**1. Will Inkling figure out workspace context/details? NO — it has no file access.** It is a chat model that sees ONLY what is in the prompt (no tools, no file reads, no workspace awareness). Its 262K context fits a big prompt, but the fine-tune was trained on FOCUSED scene descriptions, so focused = best output. **The context work belongs to the Qwen DSH agent**: read project memory → distill into a tight scene description → save as `D:\models\inkling\gen\prompts\<name>.txt` (one file per scene; description only — the system prompt is added automatically).
+
+**2. Same agentic approach as Qwen? SPLIT IT — Qwen stays the DSH agent, Inkling = a one-shot specialist tool.** Qwen: read memory, plan, prepare prompt files, verify results, fix small HTML bugs (after it's back). Inkling: one prompt → one standalone HTML, nothing else. **Do NOT make Inkling the DSH session's agent** — the 3D-Coder fine-tune writes HTML on every turn and won't use DSH's tools well. **The DSH session runs BEFORE and AFTER generation, never DURING** — the hardware forces it: Qwen holds 29/32 GB VRAM, so the two cannot coexist, and the DSH chat (which runs on Qwen) dies while Inkling runs.
+
+**3. WHERE + HOW (the handoff flow, all in `D:\models\inkling\gen\`):**
+1. DSH session (Qwen alive): write scene description files to `gen\prompts\` (e.g. `scene_football_example.txt`).
+2. Double-click **`gen\swap_inkling.bat`** — stops Qwen :8100, starts Inkling :8101 (the chat drops — expected).
+3. Double-click **`gen\run_queue.bat`** — processes every `gen\prompts\*.txt` via `gen_scene.py` (ccore system prompt verbatim + description, temp 0.95, top_p 1.0, max_tokens 40960) → `gen\results\<name>.json` + `gen\results\<name>.html`. **~30–60 min per scene.**
+4. Double-click **`gen\swap_qwen.bat`** — stops Inkling, restarts Qwen with its exact original command, health-checks. The chat comes back.
+5. DSH session: open `gen\results\*.html` in a browser, judge, iterate (write a revised prompt → repeat the handoff). All steps logged to `gen\logs\` (swap.log, queue.log, gen.log).
+- **One-off football test** (no queue): `D:\models\inkling\test\orchestrator.bat` does the whole cycle in one click (single fixed prompt).
+
+**4. Getting the BEST output** (ccore README + their eval settings):
+- **System prompt VERBATIM** (the training prompt — `gen_scene.py` handles it): "Use only the Three.js core ES module from …/three.js/0.160.0/three.module.min.js. Do not import addons or legacy examples/js paths; implement any camera controls directly inside the HTML."
+- **Focused descriptions**: subject + action + camera (BASIC angles — the 2D lesson transfers) + style, ONE scene per generation. ccore's fine-tune completes scenes at 29–38K tokens → allow 40960.
+- **Sampling**: temperature 0.9–1.0, top_p 1.0 (their eval values; we use 0.95).
+- **Iterate**: if a scene is off, write a revised description (say what was wrong) and regenerate — cheaper than asking for a fix inside one long generation.
+- **Reference image (optional, untested for the fine-tune)**: the base model is multimodal (mmproj loaded) — ccore verified image input on b12720; the 3D-Coder fine-tune was TEXT-trained, so image conditioning may or may not survive. Worth a test: pass one of our 2D stills + "make this scene in 3D" (needs the `images` field in the chat request — extend `gen_scene.py`).
+- **Post-verify on the Qwen side**: open in browser, check the JS console, run the page; small code fixes are the Qwen agent's job after the swap back.
+
+**5. Optional live agent→Inkling loop (SLOW — not the default):** CPU-offload coexistence (e.g. `--n-cpu-moe` / partial `-ngl`) keeps Qwen alive while Inkling runs at ~2–5 tok/s → 2–4 h per scene. Only if the author wants the DSH agent to call Inkling interactively.
+
 ## TL;DR STATUS (10:25)
 Everything is READY except the run itself:
 - (a) model file = **byte-identical + sha256-verified** official ccore epoch-5 Q4_K_M ✓
