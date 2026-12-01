@@ -42,9 +42,11 @@ holds BOTH lanes, fully integrated (cloned, not just analyzed):
    editable HyperFrames project — the "copy this style" path), `media-use`
    (free local TTS/SFX, HeyGen for the rest).
 4. **Remotion 2D flat-design comp** — `shorts/remotion/src/football2d/`
-   (the football explainer: per-shot CAMERA VANTAGES — behind OTS, aerial,
-   side tracking, net-cam, macro, top-down, low-angle — see D319). This is
-   the template for "explainer with cinematic 2D camera moves."
+   (the football explainer, v3 — BASIC storytelling angles per D319b:
+   side view default, behind over-the-shoulder hook/strike, net-cam with a
+   REAL net, face insert, macro; one consistent world, real goal
+   proportion = 1.35× player height, no aerial/fancy gimmicks). This is
+   the template for "explainer with 2D camera cuts."
 
 ## Per-episode workflow (style switching)
 
