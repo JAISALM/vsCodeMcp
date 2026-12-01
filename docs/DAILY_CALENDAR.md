@@ -23,7 +23,7 @@ weekday palette automatically (override: `--palette NAME`).
 | Sat 2026-11-28 | Sat | F_clay | Day 4 — topic TBC | — |
 | Sun 2026-11-29 | Sun | G_plum | Day 5 — topic TBC | — |
 | Mon 2026-11-30 | Mon | A_green | Day 6 — topic TBC | — |
-| Tue 2026-12-01 | Tue | B_indigo | Day 7 — topic TBC | — |
+| Tue 2026-12-01 | Tue | B_indigo | Day 7 — **Verify the News** (scenario = AI deepfake era; hadith = "It is enough for a man to be a liar that he narrates everything he hears" — **SAHIH MUSLIM, Book of Faith** (verified via sunnah.com search 12-01: top hit Riyad as-Salihin 1547, "رواه مسلم"; NOT Bukhari — my first draft cite was wrong, caught at content level; sunnah.com /bukhari/6099 + /muslim/2688 both "does not exist" = site numbering ≠ Fath; search-box is the working tier when search engines are down)) | **DONE** (`data\daily\2026-12-01\day7_verify_the_news{,_sfx,_part1,_part2}.mp4` — 40 s h264+aac, whoosh SFX @ 4.4/12.3/32.1, no music D041) |
 
 Week 2+ cycles the palette table (Wed→C again).
 
