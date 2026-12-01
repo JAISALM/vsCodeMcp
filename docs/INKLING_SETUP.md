@@ -8,7 +8,7 @@
 
 **3. WHERE + HOW (the handoff flow, all in `D:\models\inkling\gen\`):**
 1. DSH session (Qwen alive): write scene description files to `gen\prompts\` (e.g. `scene_football_example.txt`).
-2. Double-click **`gen\swap_inkling.bat`** — stops Qwen :8100, starts Inkling :8101 (the chat drops — expected).
+2. Double-click **`gen\swap_inkling.bat`** — stops Qwen :8100, starts Inkling :8104 (the chat drops — expected).
 3. Double-click **`gen\run_queue.bat`** — processes every `gen\prompts\*.txt` via `gen_scene.py` (ccore system prompt verbatim + description, temp 0.95, top_p 1.0, max_tokens 40960) → `gen\results\<name>.json` + `gen\results\<name>.html`. **~30–60 min per scene.**
 4. Double-click **`gen\swap_qwen.bat`** — stops Inkling, restarts Qwen with its exact original command, health-checks. The chat comes back.
 5. DSH session: open `gen\results\*.html` in a browser, judge, iterate (write a revised prompt → repeat the handoff). All steps logged to `gen\logs\` (swap.log, queue.log, gen.log).
@@ -24,11 +24,16 @@
 
 **5. Optional live agent→Inkling loop (SLOW — not the default):** CPU-offload coexistence (e.g. `--n-cpu-moe` / partial `-ngl`) keeps Qwen alive while Inkling runs at ~2–5 tok/s → 2–4 h per scene. Only if the author wants the DSH agent to call Inkling interactively.
 
+## DSH model registration (10:5x, author: "i will change the model in the dsh dropdown — is there a yml change?")
+**DONE:** `C:\Users\user\.dsh\profiles\web\cordis.patch.yml` now carries provider **`inkling-3d`** (baseURL `http://localhost:8104/v1` — **8101 is reserved for writing-muse**, so Inkling runs on **8104**; the whole Inkling package was port-migrated 8101→8104), `apiKeyEnv: INKLING_LOCAL_KEY` (set in HKCU user env), model entry `Inkling 2 Mini 3D-Coder (local, scenes)` (ctx 262144, maxTokens 40960, input text+image). YAML validated with pyyaml. **Author flow:** (1) run `D:\models\inkling\gen\swap_inkling.bat` (Qwen stops — chat drops), (2) **restart the DSH GUI** (loads the new provider + env var), (3) pick **"Inkling 2 Mini 3D-Coder (local, scenes)"** in the model dropdown. With DSH running ON Inkling, the session does everything itself — reads project memory, writes scene HTML directly, edits `.md` files — no curl needed; `gen\run_queue.bat` stays for unattended batch. Return: `gen\swap_qwen.bat`.
+
+**Is the fine-tune still a general model? (author's question: "agentic coding + thinking ability too? can it change the instruction md?") — YES.** The base is a full ~26B-class MoE **thinking** model (MTP block; ccore's evals use reasoning effort ~0.9), and the 3D-Coder is a narrow epoch-5 **LoRA** (~7.1k examples) on top — not a retraining — so general coding, instruction-following and reasoning are preserved (it can edit `.md` files, do agentic coding). Two caveats: (a) behavioral BIAS toward HTML/Three.js output — give explicit instructions for non-3D tasks; (b) **DSH tool-calling compatibility is UNVERIFIED** (Qwen3 is tool-trained; Inkling's chat template is unknown to DSH) — the first task in the new session should be a small tool task ("read X file and tell me line 1") to confirm it CALLS tools, not just talks about them.
+
 ## TL;DR STATUS (10:25)
 Everything is READY except the run itself:
 - (a) model file = **byte-identical + sha256-verified** official ccore epoch-5 Q4_K_M ✓
 - (b) **b12887 build extracted** to `D:\llama-b12887\`, `inkling2_loop` support **PROVEN** (passes arch validation; only fails on VRAM coexistence with running Qwen) ✓
-- (c) one-click **`D:\models\inkling\test\orchestrator.bat`** prepared (stops Qwen :8100 → Inkling :8101 → football 3D test → restarts Qwen) ✓
+- (c) one-click **`D:\models\inkling\test\orchestrator.bat`** prepared (stops Qwen :8100 → Inkling :8104 → football 3D test → restarts Qwen) ✓
 - **Only remaining step = author runs that batch.** The DSH chat drops while Qwen is down (expected — this chat runs on the :8100 server); the batch continues independently. Results: `test\scene_index.html` (open in browser) + `test\scene_test_response.json` + `test\orchestrator.log`.
 
 ## What it is
@@ -55,7 +60,7 @@ D:\llama-b12887\llama-server.exe
   -m D:\models\inkling\Inkling-2-Mini-3D-Coder-Q4_K_M.gguf
   --mmproj D:\models\inkling\mmproj-Inkling-2-Mini-BF16.gguf
   --jinja
-  --port 8101
+  --port 8104
   -ngl 99
   --ctx-size 262144
   --cache-type-k q8_0 --cache-type-v q8_0
@@ -69,7 +74,7 @@ D:\llama-b12887\llama-server.exe
 Generation params (ccore eval): temperature 0.9–1.0, top_p 1.0, reasoning effort ~0.9.
 
 ### One-click test flow (`D:\models\inkling\test\`)
-Author runs **`orchestrator.bat`** (double-click or from a terminal): (1) kills the :8100 Qwen server by port, (2) drains VRAM, (3) launches Inkling on :8101 with the config above (server runs in its own window titled INKLING-8101), (4) polls `/health` up to ~100 min, (5) POSTs the football 3D-scene test (`scene_test_request.json` = ccore system prompt verbatim + football scene, temp 0.95 / top_p 1.0 / max_tokens 40960 — expect 30–60 min generation), (6) `extract_scene.py` writes `scene_index.html`, (7) kills Inkling and **restarts Qwen with its original full command** (byte-for-byte verified from the process table), (8) checks :8100 `/health`. Every step logged to `test\orchestrator.log`. Results: `test\scene_test_response.json` (full API response incl. usage) + `test\scene_index.html` (open in browser).
+Author runs **`orchestrator.bat`** (double-click or from a terminal): (1) kills the :8100 Qwen server by port, (2) drains VRAM, (3) launches Inkling on :8104 with the config above (server runs in its own window titled INKLING-8104), (4) polls `/health` up to ~100 min, (5) POSTs the football 3D-scene test (`scene_test_request.json` = ccore system prompt verbatim + football scene, temp 0.95 / top_p 1.0 / max_tokens 40960 — expect 30–60 min generation), (6) `extract_scene.py` writes `scene_index.html`, (7) kills Inkling and **restarts Qwen with its original full command** (byte-for-byte verified from the process table), (8) checks :8100 `/health`. Every step logged to `test\orchestrator.log`. Results: `test\scene_test_response.json` (full API response incl. usage) + `test\scene_index.html` (open in browser).
 
 ## System prompt (from ccore training/eval — use verbatim)
 ```
