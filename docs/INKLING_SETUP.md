@@ -4,8 +4,7 @@
 - `thinkingmachines/Inkling-2-Mini` base (Thinking Machines, 2026-11-17, Apache-2.0, ~26B-class MoE multimodal, `inkling2_loop` arch: looped transformer, 128 routed experts/8 active, 24 layers GQA 24:8 head_dim 128, 20/24 layers SWA-1024, MTP head, nominal 1M ctx).
 - `ccore/Inkling-2-Mini-3D-Coder` = epoch-5 LoRA fine-tune (Three.js 3D scenes from text; 34–86% fewer output tokens vs base). Published as merged GGUF Q4_K_M / Q8_0 / F16 (epoch 5, step 8925, quantized with llama.cpp b12600).
 - Files in `D:\models\inkling\`:
-  - `Inkling-2-Mini-3D-Coder-Q4_K_M.gguf` (16.28 GB) — EARLY ccore revision (superseded).
-  - `Inkling-2-Mini-3D-Coder-Q4_K_M-official.gguf` (17.48 GB) — current official, sha256 `6b86d32c...` (from ccore repo).
+  - `Inkling-2-Mini-3D-Coder-Q4_K_M.gguf` — **THE official ccore epoch-5 file**: byte-identical to the repo's `gguf/Inkling-2-Mini-3D-Coder-Q4_K_M.gguf` (both exactly **17,478,093,984 bytes** = "16.28 GB" in GiB / "17.48 GB" decimal — the earlier "earlier revision" suspicion was a GiB-vs-GB unit confusion; sha256 verify running).
   - `mmproj-Inkling-2-Mini-BF16.gguf` (642 MB) — vision projector (optional; 3D-Coder was text-trained; image input verified by ccore on b12720).
   - `adapter_model.safetensors` (0.69 GB) — raw epoch-5 LoRA (from `adapter/`).
 
@@ -22,7 +21,7 @@ VRAM (5090 32 GB): model 17.48 + mmproj 0.64 + compute ~2 ≈ 20 GB.
 ## Launch (best config for our machine)
 ```
 D:\llama-b12887\llama-server.exe
-  -m D:\models\inkling\Inkling-2-Mini-3D-Coder-Q4_K_M-official.gguf
+  -m D:\models\inkling\Inkling-2-Mini-3D-Coder-Q4_K_M.gguf
   --mmproj D:\models\inkling\mmproj-Inkling-2-Mini-BF16.gguf
   --jinja
   --port 8101
