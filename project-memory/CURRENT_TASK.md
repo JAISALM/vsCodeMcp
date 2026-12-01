@@ -75,6 +75,28 @@ something else as subtitles, it must be what the narration is" — already exact
 verbatim script lines, real SentenceBoundary frames, nothing hand-typed). **AWAITING his
 watch-verdict on the video; if shots fail he names the shots/timestamps → fix individually
 (no guessing), then re-render ONLY those shots.**
+**05:2x UPDATE (author narrowed scope — "focus on these and close it ASAP … do the analysis
+thoroughly"):** (1) LINKS DELIVERED — Mini-3D-Coder: X post
+`x.com/Khaled865412521/status/2127263041985073650` → HF `huggingface.co/ccore/Inkling-2-Mini-3D-Coder`
+(+ public datasets ccore/ThreeJS-3D-Scenes 7.1k examples, ThreeJS-3D-Scenes-v2; base = Thinking
+Machines Inkling 2 Mini ~26B, NOT our Qwen; GGUF+Safetensors, apache-2.0) · "20 GitHub projects":
+X post `x.com/wanerfu/status/2127260644106019100` → item 01 HyperFrames
+`github.com/heygen-com/hyperframes` (HeyGen, Apache 2.0, HTML→MP4, agent-built) + item 02 Remotion
+Skills `github.com/remotion-dev/skills` (official 57 skills, `npx skills add remotion-dev/remotion`;
+community: Liamrjohnston/remotion-motion-graphics-skill). (2) **HYPERFRAMES PROVEN LOCAL** (test in
+`session_tmp/hyperframes_test/hf-demo`): npm i @0.10.4 ✓ · init ✓ · render = 10 s/300 f 1080p MP4 in
+13.7 s "artifact validated" (headless Chrome + ffmpeg, 6 workers; Node 25.6.1 + ffmpeg = our stack ✓).
+Telemetry beacon skipped (account-linked, no consent). (3) **2D FOOTBALL PROOF DONE** —
+`src/football2d/Football2D.tsx` (flat 2D SVG, reuses 3D beats/captions/voice; comp registered, tsc
+clean) + 10 stills `out/football2d/stills/st_*.png` — ALL 9 reviewed clean; 2D clearly cleaner than
+3D for the explainer shots. Verdict recorded = D318: 2D is the reachable lane, quality good. (4)
+Desert ref (refB) = 2.5D hybrid (flat 2D characters + shaded 3D-ish environment), reproducible as
+parallax bands + flat characters. **AWAITING AUTHOR CALLS:** (a) render Football2D full + 2K now?
+(b) lane standard: Remotion-2D (proven, reuses everything) vs HyperFrames (new tool, easier scene
+language; /remotion-to-hyperframes port exists) vs both? (c) Mini-3D-Coder route: run Inkling 2 Mini
++ LoRA GGUF locally (26B fits 5090 32 GB) vs replicate the pattern (fine-tune our model on the
+public 7.1k ThreeJS-3D-Scenes dataset) vs defer. Reddit post = author posts it himself (no action
+for us).**
 
 ### History (earlier today)
 Stages 1–8 done (script/voice/shot-plan/world/char/post/audio/comp) · world verified
