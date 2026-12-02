@@ -236,12 +236,31 @@ finish=stop, 1223 completion tokens, NO reasoning burn (6.9s).** Fact-check vs E
 findings: ALL CLEAN (34' xG22%+177th · 40' xG43% · long balls 36/58 · 48' Bouaddi→Gabriel dilemma
 →10v11→Enzo · 83' Timber xG 1-in-10 + VAR 3min no foul/handball · xG 1.95/1.58 · 6 pts). Note:
 apostrophes are curly (') in the source — normalize to ASCII on story build (D335 pure-ASCII
-captions). **NEXT:** 1) board
-rebuild in `D:\models\shorts\remotion\src\arsenalfull\` (11-v-11 context every scene, FMS order,
-v2 code base; gen_story.py → story_full.ts → stage3_voice_full.py TTS → stage3b words →
-ArsenalFull.tsx); 3) QA stills (rules a-g) → render 1080 (~19 min) → 2K lanczos + voice mux →
-`F:\football_made_simple\..._v3_2k.mp4`; 4) author review. v2 stays on disk. Hard rules: D041 no
-music · D330 no footage · D192 no ComfyUI · ASCII captions · flat v13 · D327 board IS the video.
+captions).
+**V3 BUILD — IN PROGRESS (00:22, render running):**
+- ✅ **stage3_voice_full.py** BEATS → 12 v3 beats (ids B1_hook…B12_cta), **983 words** (RVN,
+  curly→ASCII), edge-tts +14% SR44100 → `out\arsenalfull\voice.wav` (**340.5 s = 5:40**) +
+  windows.json (12 beat anchors) + sentences.json.
+- ✅ **gen_story.py** goal map → v3 ids {B4_g34:0-1, B5_g40:1-1, B8_g48:1-2, B10_g83:2-2} →
+  **story_full.ts TOTAL=10215** (12 scenes, GOAL_FLASH at 2100/3180/5340/7530).
+- ✅ **stage3b_words_full.py** → **words.ts 71.4% whisper-matched** (956 words, 0 non-ASCII) —
+  drives the flowing captions (up from v2 57.4%).
+- ✅ **ArsenalFull.tsx REBUILT (v3):** new **FullXI** primitive = FULL 11-v-11 both XIs in
+  position on EVERY build scene (ARS Raya/Calafiori/Gabriel/Saliba/Timber/DM/DM/Merino/Odegaard/
+  RW/Havertz · MCI Donnarumma/Hall/Guehi/CB/Gvardiol/Ndiaye/Bouaddi/Doku/Enzo/Madueke/Haaland);
+  only involved players highlighted (dim context). 12 v3 beat components (B1 hook · B2 Arsenal
+  keep+spread · B3 City drop-deep · B4 34' Haaland · B5 40' Havertz · B6 HT · B7 City 2H length ·
+  B8 48' Enzo THE GAP+Gabriel dilemma+10v11 · B9 pressing 6-1 · B10 83' Timber corner→fumble→
+  pounce→VAR · B11 verdict xG1.95/1.58+6pts · B12 question+CTA). CAUSE FIRST, no slogans,
+  FMS order. Timing = fractions of each beat's measured duration (robust to RVN word timing).
+- ✅ **QA stills (11 frames):** all boards verified. FIXED double-player on goal boards (B4/B5/B8/
+  B10 — scorer now the single prominent dot; back-line copy dimmed). B8 Enzo, B10 Timber, B2, B3,
+  B4 all clean + readable.
+- 🔄 **RENDER 1080 RUNNING** (job pwsh-172, ~19 min, `out\arsenalfull_v3_1080.mp4`, h264 Chrome
+  pinned). NEXT: ffmpeg lanczos 1440×2560 crf17 slow → mux `voice.wav` (no -shortest) →
+  `F:\football_made_simple\malabar_baller_arsenal_mancity_FULL_v3_2k.mp4` → author review. v2 stays
+  on disk. Hard rules: D041 no music · D330 no footage · D192 no ComfyUI · ASCII captions ·
+  flat v13 · D327 board IS the video.
 **SERVERS:** 8108 RVN = SESSION MODEL (do NOT stop mid-session) · 8109 Humanlike (pid 40352).
 
 ## Thames Barrier short — "The Gate for the River" (D314) — 2026-11-30 evening
