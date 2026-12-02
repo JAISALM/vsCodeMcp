@@ -45,6 +45,12 @@ a background bonus run on the 11-29 extended `aCl7hF8T5uI` was still in flight a
 - DATA (T0, proven): ESPN (`fetch_match.py`) → FotMob → FBref/Understat (T2, browser tier).
 **FIRST TARGET (locked by author):** Arsenal 2-2 Man City, 2026-11-29 (Emirates).
 T0 sheet already exists: `D:\models\shorts\tactical\arsenal_mancity_11-29_data.md`.
+**STATUS 16:2x (12-02):** full-match links FOUND via Reddit (D331j): `gofile.io/d/0fo6Qpbf`
+(Sky UHD 2160p full) + `gofile.io/d/7kxp4XP4` / `gofile.io/d/H6yYCNBR` (1080p) + extended
+`soccerhighlightshd.com/arsenal-vs-manchester-city/2026/11/29/`. Sent to author —
+**AWAITING his download into `D:\models\shorts\tactical\footage\inbox\`** → then pipeline
+(verify → T0 cross-check → D327 board → D328 short → deep dive). Standing source for
+future matches: r/footballhighlights per-match threads (Gofile/MEGA links).
 
 ## Thames Barrier short — "The Gate for the River" (D314) — 2026-11-30 evening
 **Author approved the story at 20:12 and ordered the full build ("i want nothing but a
