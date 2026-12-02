@@ -228,9 +228,15 @@ press blocks reviewed at 1-2s resolution from the author's full-match footage. W
   Arsenal compact low block — City's 2H dominance (37-63) is why it ended level.
 - **Superiority:** ARS = possession 55.8% + 6 big chances + transition/set-piece. MCI = duels 60%,
   aerials 58%, long balls 58, 2H possession 63%, patience.
-**NEXT (resume point, author has GO):** 1) FINAL narration (all 12 beats) with **RVN 8108**
-using the human-sentences system prompt (`narration_test_prompt.md` style; enable_thinking off
-or max_tokens≥3000) → my fact-check vs ESPN sheet + findings (Enzo #17, not #32!); 2) board
+**V3 NARRATION LOCKED (00:07, author GO):** RVN 8108 (model id = full path
+`D:\models\qwen\RVN-Q4_K_M-mtp.gguf`), request `session_tmp\narr_v3_request.json` (thinking-off
+via `chat_template_kwargs.enable_thinking=false`, temp 0.8, max_tokens 4200) → out
+`session_tmp\narr_v3_out.json`, text `session_tmp\narr_v3_text.txt`. **995 words, 12 beats B1-B12,
+finish=stop, 1223 completion tokens, NO reasoning burn (6.9s).** Fact-check vs ESPN sheet +
+findings: ALL CLEAN (34' xG22%+177th · 40' xG43% · long balls 36/58 · 48' Bouaddi→Gabriel dilemma
+→10v11→Enzo · 83' Timber xG 1-in-10 + VAR 3min no foul/handball · xG 1.95/1.58 · 6 pts). Note:
+apostrophes are curly (') in the source — normalize to ASCII on story build (D335 pure-ASCII
+captions). **NEXT:** 1) board
 rebuild in `D:\models\shorts\remotion\src\arsenalfull\` (11-v-11 context every scene, FMS order,
 v2 code base; gen_story.py → story_full.ts → stage3_voice_full.py TTS → stage3b words →
 ArsenalFull.tsx); 3) QA stills (rules a-g) → render 1080 (~19 min) → 2K lanczos + voice mux →
