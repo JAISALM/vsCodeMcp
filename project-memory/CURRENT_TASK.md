@@ -1,5 +1,29 @@
 # CURRENT TASK
 
+## Football channel — content sourcing (2026-12-02)
+**Author (in middle of analysis for football channel):** needs (a) reliable + pirated sources for
+full-match highlights of top-5 leagues + ISL, (b) a DOWNLOADER for key-moment highlights onto
+the system, (c) "extended highlights" = tactical details: shots blocked, dribbles completed,
+key moments (the worry: YouTube highlights may miss key moments).
+**VERIFIED 2026-12-02 (live from this machine):**
+- **yt-dlp 2026.10.21 installed** (`C:\Program Files\Python310\python.exe -m yt_dlp`) + PROVEN
+  against YouTube football searches (ISL highlights formats extracted OK).
+- Site liveness map: 200 = YallaShoot · FootyHighlights · FotMob · premierleague.com · laliga.com ·
+  bundesliga.com · ligue1.com · indiansuperleague.com · BBC · Flashscore · Soccer24 · StatsBomb.
+  TLS-quirk (bypass curl -k / verify=False) = Footballia · Understat · FanCode.
+  403 bot-wall (browser tier D202) = FBref · Sofascore · WhoScored. DNS-DEAD = fullmatchhd.net /
+  fullmatcharchive.com (rotating clones).
+- Tactical data route: **StatsBomb open data (free, event-level: shots/blocked/dribbles/key
+  passes/carries w/ coords)** for the 5 leagues; FBref/Understat xG tables; ESPN API (already
+  proven for the 11-29 Arsenal–Man City data sheet). ISL = weaker stats coverage (FotMob/FanCode
+  match pages only — no event-level free set).
+**AWAITING author answers:** league list confirm · highlights-only vs full 90' · one-off vs
+matchday-auto · save path + quality (default `D:\models\vsCodeMcp\football\`, 1080p) · tactical
+CSV/JSON wanted (StatsBomb) · ISL all teams vs specific team.
+**NEXT after answers:** build `utilities\football_download.py` (URL-or-match → official-channel
+YouTube search via yt-dlp → named mp4; TLS-bypass tier for archives; matchday batch mode) +
+per-match tactical data fetcher.
+
 ## Thames Barrier short — "The Gate for the River" (D314) — 2026-11-30 evening
 **Author approved the story at 20:12 and ordered the full build ("i want nothing but a
 proper video, just as the reference we have, i dont want any disappointment").**
