@@ -158,11 +158,22 @@ xG chips + "nearest man wins" + corner dot; B7 Gabriel CHASE/HOLD ghost arrows +
 B8 "THE ONLY ROUTE" funnel line + trigger chips; B9 semicircle resynced; B10 fumble→drop→Timber
 sequence + VAR chips; B11 CardLines with "BOTH SIDES HAVE A POINT"; B12 verdict built line-by-line
 ending "THE GAP IS EXACTLY THE SIZE OF ONE ERROR") — tsc clean (3 pre-existing Football2D errors
-only). (3) **NEXT:** QA stills (job pwsh-59, 26 frames incl. B3 f1700/2050/2260/2450/2500/2640/
-2840, B7 f6220-11170, B8 f7500-8050, B2/B5/B10/B12 checkpoints) → read_image verify + fix →
-full render 12135 f (~17 min) → 1080 `out/arsenalfull_1080_v2.mp4` → lanczos 2K → mux v2 voice →
-`F:\football_made_simple\malabar_baller_arsenal_mancity_FULL_v2_2k.mp4` → ONE author review round.
-Voice v2 (reusable): `src\arsenalfull\out\arsenalfull\voice.{mp3,wav}`.
+only). (3) **QA DONE (2026-12-02 20:2x):** 28 stills (26 + 2 B7 turn/closer) via `remotion still`
+(remotion 4.0.547: `render` has NO `--frame` flag — use `still <comp> <out> --frame=N`; `render`
+accepts `--frames` (plural) only) → read_image verify → **3 bugs found + fixed + re-verified:**
+(a) B3 "THE FREE MAN" label crossed the pitch left border (was end-anchored at 380,1170) → now
+middle-anchored (450,1184) under the gold ring, fully inside the pitch; (b) B7 "HOLD" label at
+(545,700) sat on the Bouaddi→Enzo blue pass arrow → moved to the arrow-free side (497,655 end
+anchor); (c) **B10 c3 chip text CLIPPED at the right edge** ("VAR: NO FOUL - NO HANDBALL - IT IS
+2 - 2" @ fs21 exceeded the 1000px chip) → shortened to "NO FOUL - NO HANDBALL - 2 - 2" (fits;
+B8's 52-char chip @ fs20 fits, so the limit is text-specific width, ~>950px = too long).
+Everything else verified clean (B2 plan chips, B5 nearest-man + xG chip, B7 paradox, B8 funnel,
+B10 fumble→Timber sequence, B11 endgame lines, B12 line-by-line verdict, captions on-sync at
+every checkpoint). **FULL RENDER v2 LAUNCHED (job pwsh-68):** 12135 f →
+`out/arsenalfull_1080_v2.mp4` → ffmpeg lanczos 1440×2560 crf 17 → mux v2 voice
+(`src\arsenalfull\out\arsenalfull\voice.mp3`, 406.06 s) →
+`F:\football_made_simple\malabar_baller_arsenal_mancity_FULL_v2_2k.mp4` → ONE author review
+round. Voice v2 (reusable): `src\arsenalfull\out\arsenalfull\voice.{mp3,wav}`.
 
 ## Thames Barrier short — "The Gate for the River" (D314) — 2026-11-30 evening
 **Author approved the story at 20:12 and ordered the full build ("i want nothing but a
