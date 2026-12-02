@@ -1,12 +1,15 @@
 # CURRENT TASK
 
 ## Football channel (Malabar Baller) — content sourcing + full-match pipeline (2026-12-02)
-**AUTHOR SCOPE LOCK (D329):** EPL + La Liga + Bundesliga + Serie A + **UCL + UEL FULL MATCHES**
+**AUTHOR SCOPE LOCK (D329 + D330):** EPL + La Liga + Bundesliga + Serie A + **UCL + UEL FULL MATCHES**
 (highlights are too short: YouTube ~3 min, FanCode/JioHotstar <10 min — tactical explanation needs
 the 90'). **ISL removed · Ligue 1 removed as league** (keep trend-watch on PSG + other big teams:
 last 5-10 games, tactical changes). **Funnel:** deep-dive long-form (YouTube) + 90-sec shorts
 (IG/FB) → CTA to full analysis. **Cherry-pick bigger games only.** Order (author): FIRST download
-target matches' clips → THEN automation script.
+target matches' clips → THEN automation script. **D330 (footage rule): NO actual-match footage in
+any published video — full matches = analysis input ONLY; every published video = 2D tactical board
+(D327) + narration, 100% our own work; scene-splitting = navigate the 90' while analyzing, not
+clip extraction.**
 **VERIFIED 2026-12-02 (live from this machine):**
 - yt-dlp 2026.10.21 (`C:\Program Files\Python310`) + PROVEN on football YouTube searches.
 - ffmpeg+ffprobe ✓ `D:\ffmpeg\ffmpeg-2025-08-25-git-1b62f9d3ae-full_build\bin\`.
@@ -18,12 +21,25 @@ target matches' clips → THEN automation script.
   Sofascore · WhoScored. DNS-DEAD = fullmatchhd.net / fullmatcharchive.com (rotating clones).
 - Data tiers (D328): T0 = ESPN site API sheet (PROVEN, `fetch_match.py`) · T1 = author footage ·
   T2 = premium event data (StatsBomb/FBref/Understat) = FUTURE.
-**AWAITING author calls (D329-f):** which 2-3 matches to download FIRST (proposal: last UCL
-matchday 11-24/25 big games + Arsenal–Man City 11-29 [T0 sheet already exists]) · full-match
-quality 720p vs 1080p · trend-watch list (PSG + others?).
-**NEXT after answers:** download first batch (full matches via pirate tier + highlights) →
-build `utilities\football_download.py` + parting stage (scenedetect + ffmpeg) → per-match data
-sheet → D327 board / D328 <90s short → deep dive.
+**WORKFLOW SWITCH 2026-12-02 (author, D331): MANUAL DOWNLOAD MODE.** Author downloads the
+match himself in his own browser (no bot walls for him); we STOP spending time on
+auto-download for now. Drop point (single place): **`D:\models\shorts\tactical\footage\inbox\`**.
+Naming: `YYYY-MM-DD_<home>_v_<away>_<score>_<source>_<full|ext>.mp4`
+(e.g. `2026-11-29_arsenal_v_mancity_2-2_kooora_full.mp4`). After a drop lands, the agent
+pipeline = ffprobe verify → T0 data-sheet cross-check → D327 2D board → D328 <90s short →
+deep-dive script. Automation of the download tier stays PARKED (revisit later: yt-dlp +
+Brave CDP cookies + Fetch-intercept CDP path already built in `utilities\yt_cdp_download.py`;
+a background bonus run on the 11-29 extended `aCl7hF8T5uI` was still in flight at handoff).
+**AUTHOR SITE LIST (final, all verified live from this machine 2026-12-02):**
+- FULL MATCH (90') tier: **Kooora.com** (EPL/La Liga match-centre VODs — top pick) ·
+  **Footballia.org** (current-season archive, uploads lag 1-7 days) · **YallaShoot** (match
+  live pages often keep a post-match VOD) · **Footfull.com** (bot-walls scripts, works in
+  a plain browser). **FullMatchHD = DNS-DEAD, do not chase.**
+- EXTENDED (5-15') tier: **YouTube** (his own browser: zero bot wall — search
+  "Arsenal 2-2 Manchester City extended highlights 29 November 2026") · **FootyHighlights.org**.
+- DATA (T0, proven): ESPN (`fetch_match.py`) → FotMob → FBref/Understat (T2, browser tier).
+**FIRST TARGET (locked by author):** Arsenal 2-2 Man City, 2026-11-29 (Emirates).
+T0 sheet already exists: `D:\models\shorts\tactical\arsenal_mancity_11-29_data.md`.
 
 ## Thames Barrier short — "The Gate for the River" (D314) — 2026-11-30 evening
 **Author approved the story at 20:12 and ordered the full build ("i want nothing but a
