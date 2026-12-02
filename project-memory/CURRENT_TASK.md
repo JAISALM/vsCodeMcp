@@ -50,8 +50,15 @@ T0 sheet already exists: `D:\models\shorts\tactical\arsenal_mancity_11-29_data.m
 1280×720, h264+aac, 323 MB, 2.48 Mbps). Full-match links also in hand for later:
 `gofile.io/d/7kxp4XP4` (1080p 4.9GB single) · `gofile.io/d/0fo6Qpbf` (2160p 2×5GB) ·
 alt `gofile.io/d/H6yYCNBR`.
+**PROGRESS 16:2x (12-02):** (a) commentary TRANScribed (whisper base.en, 95 s, 253 segments —
+D331n toolchain) → **BEAT MAP DONE** + 90-sec SCRIPT DRAFT v1 + 8-phase TACTICAL OUTLINE →
+`D:\models\shorts\tactical\arsenal_mancity_11-29_beats.md` (all timestamps = position in the
+18-min file; new facts: Haaland 177th-goal record, City Donnarumma→Haaland long-ball tactic,
+3-min VAR on Timber goal, late penalty/handball controversy). (b) **AWAITING AUTHOR GREEN
+LIGHT on the 90-sec angle** (current draft = title-race arc + Timber moment + VAR controversy;
+alts: pure long-ball tactic / pure VAR controversy).
 **NEXT (production order, D331k):** (1) TACTICAL VIDEO from the 18-min extended
-(analyze the file → beat table → D327 board + narration, coach-level) → (2) 90-SEC SHORT
+(beat table ✅ → D327 boards + narration, coach-level) → (2) 90-SEC SHORT
 (D328, audience acquisition: Shorts + IG + FB, full-video link in description) →
 (3) 90-min deep dive after author grabs the full (links above). T0 sheet for cross-check:
 `D:\models\shorts\tactical\arsenal_mancity_11-29_data.md` (Haaland 34' / Havertz 40' /
