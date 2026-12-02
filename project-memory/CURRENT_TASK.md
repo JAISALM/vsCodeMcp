@@ -1,28 +1,29 @@
 # CURRENT TASK
 
-## Football channel — content sourcing (2026-12-02)
-**Author (in middle of analysis for football channel):** needs (a) reliable + pirated sources for
-full-match highlights of top-5 leagues + ISL, (b) a DOWNLOADER for key-moment highlights onto
-the system, (c) "extended highlights" = tactical details: shots blocked, dribbles completed,
-key moments (the worry: YouTube highlights may miss key moments).
+## Football channel (Malabar Baller) — content sourcing + full-match pipeline (2026-12-02)
+**AUTHOR SCOPE LOCK (D329):** EPL + La Liga + Bundesliga + Serie A + **UCL + UEL FULL MATCHES**
+(highlights are too short: YouTube ~3 min, FanCode/JioHotstar <10 min — tactical explanation needs
+the 90'). **ISL removed · Ligue 1 removed as league** (keep trend-watch on PSG + other big teams:
+last 5-10 games, tactical changes). **Funnel:** deep-dive long-form (YouTube) + 90-sec shorts
+(IG/FB) → CTA to full analysis. **Cherry-pick bigger games only.** Order (author): FIRST download
+target matches' clips → THEN automation script.
 **VERIFIED 2026-12-02 (live from this machine):**
-- **yt-dlp 2026.10.21 installed** (`C:\Program Files\Python310\python.exe -m yt_dlp`) + PROVEN
-  against YouTube football searches (ISL highlights formats extracted OK).
-- Site liveness map: 200 = YallaShoot · FootyHighlights · FotMob · premierleague.com · laliga.com ·
-  bundesliga.com · ligue1.com · indiansuperleague.com · BBC · Flashscore · Soccer24 · StatsBomb.
-  TLS-quirk (bypass curl -k / verify=False) = Footballia · Understat · FanCode.
-  403 bot-wall (browser tier D202) = FBref · Sofascore · WhoScored. DNS-DEAD = fullmatchhd.net /
-  fullmatcharchive.com (rotating clones).
-- Tactical data route: **StatsBomb open data (free, event-level: shots/blocked/dribbles/key
-  passes/carries w/ coords)** for the 5 leagues; FBref/Understat xG tables; ESPN API (already
-  proven for the 11-29 Arsenal–Man City data sheet). ISL = weaker stats coverage (FotMob/FanCode
-  match pages only — no event-level free set).
-**AWAITING author answers:** league list confirm · highlights-only vs full 90' · one-off vs
-matchday-auto · save path + quality (default `D:\models\vsCodeMcp\football\`, 1080p) · tactical
-CSV/JSON wanted (StatsBomb) · ISL all teams vs specific team.
-**NEXT after answers:** build `utilities\football_download.py` (URL-or-match → official-channel
-YouTube search via yt-dlp → named mp4; TLS-bypass tier for archives; matchday batch mode) +
-per-match tactical data fetcher.
+- yt-dlp 2026.10.21 (`C:\Program Files\Python310`) + PROVEN on football YouTube searches.
+- ffmpeg+ffprobe ✓ `D:\ffmpeg\ffmpeg-2025-08-25-git-1b62f9d3ae-full_build\bin\`.
+- PySceneDetect NOT installed (pip, pure-python) = full-match shot-boundary splitting →
+  agent frame-grab review → beat table → ffmpeg clip cuts (the "part the video" stack).
+- Site liveness: 200 = YallaShoot · FootyHighlights · FotMob · premierleague.com · laliga.com ·
+  bundesliga.com · ligue1.com · BBC · Flashscore · Soccer24 · StatsBomb.
+  TLS-quirk (bypass) = Footballia · Understat · FanCode. 403 (browser tier D202) = FBref ·
+  Sofascore · WhoScored. DNS-DEAD = fullmatchhd.net / fullmatcharchive.com (rotating clones).
+- Data tiers (D328): T0 = ESPN site API sheet (PROVEN, `fetch_match.py`) · T1 = author footage ·
+  T2 = premium event data (StatsBomb/FBref/Understat) = FUTURE.
+**AWAITING author calls (D329-f):** which 2-3 matches to download FIRST (proposal: last UCL
+matchday 11-24/25 big games + Arsenal–Man City 11-29 [T0 sheet already exists]) · full-match
+quality 720p vs 1080p · trend-watch list (PSG + others?).
+**NEXT after answers:** download first batch (full matches via pirate tier + highlights) →
+build `utilities\football_download.py` + parting stage (scenedetect + ffmpeg) → per-match data
+sheet → D327 board / D328 <90s short → deep dive.
 
 ## Thames Barrier short — "The Gate for the River" (D314) — 2026-11-30 evening
 **Author approved the story at 20:12 and ordered the full build ("i want nothing but a
