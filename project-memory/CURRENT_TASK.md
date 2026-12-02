@@ -173,9 +173,28 @@ every checkpoint). **FULL RENDER v2 DONE (job pwsh-68):** 12135 f →
 `out/arsenalfull_1080_v2.mp4` (1080×1920, 404.5 s, 14.1 MB) → 2K lanczos + v2 voice mux (job
 pwsh-70) → **DELIVERED 2026-12-02 20:45: `F:\football_made_simple\malabar_baller_arsenal_mancity_FULL_v2_2k.mp4`**
 (1440×2560, h264+AAC, 406.06 s = 6:46, 28.5 MB; v1 superseded on disk:
-`malabar_baller_arsenal_mancity_FULL_2k.mp4`). **AWAITING ONE AUTHOR REVIEW ROUND** — if
-style-accepted: done; if adjustments: apply + re-render (all 3 QA fixes are one-line edits,
-re-render ~20 min). Voice v2 (reusable): `src\arsenalfull\out\arsenalfull\voice.{mp3,wav}`.
+`malabar_baller_arsenal_mancity_FULL_2k.mp4`). **AUTHOR REVIEWED 20:45 → NOT FINAL — V3 REBUILD
+ORDERED (D335, 21:00):** (1) no slogan chips — plain sentences ("Arsenal chose patience. City
+chose chaos."); (2) FULL 11-v-11 context on every build scene (v2 sparse boards = "symbolic");
+(3) FMS flow: Arsenal's game → City's game → goals → defence, chronological not symmetrical;
+(4) CAUSE FIRST, name the concept only after (or never) — "10v11 problem" = straight out of the
+PDF guide; (5) narration + tactical detail BEFORE boards/render; (6) **MODEL HUNT (author):**
+find a fine-tuned LLM that WRITES LIKE A HUMAN — LocalLLaMA/Reddit + X + HuggingFace.
+**V3 STATUS (21:25):** (a) v3 narration + board spec WRITTEN:
+`D:\models\shorts\tactical\arsenal_mancity_v3_plan.md` (12 beats B1…B12, plain-voice narration
+drafted per beat, 11-v-11 board spec per scene, facts re-verified — CORRECTION: long balls 36/58
+= ARS/MCI match-total, NOT 1H/2H split; B7 narration fixed accordingly). (b) Model hunt:
+HuggingFace DONE (subagent ebcb5d7b) — TOP: **LessThanThreeAI/Qwen3.8-27B-Humanlike-Chat-GGUF**
+(43k DL, Qwen3.8-27B base = same generation as our RVN model, GGUF Q4–Q8 + SHA256SUMS);
+runner-up Qwen3.8-27B-Humanlike-Chat-2.0 (mradermacher GGUF); then Gemma-4-31B-Humanlike-Chat,
+Crow-9B Creative-Writing, HumanLLMs Human-Like DPO line (7–12B). Reddit (subagent
+241f465f) + X (subagent b0a5ebaf) still running. **DOWNLOAD RUNNING (job pwsh-80):**
+`Qwen3.8-27B-Humanlike-Chat-Q5_K_M.gguf` (19.2 GB) → `D:\models\qwen\` (local llama.cpp server
+confirmed: `D:\llama\llama-server.exe` port 8108, RVN-Q4_K_M-mtp 15.8 GB, 260K ctx, MTP spec —
+a 27B Q5 fits the same way). **NEXT:** download done + sha256 verify → launch test server port
+8109 → narration A/B test (v3 B8 Enzo beat: my draft vs Humanlike-Chat vs RVN) → author picks
+voice → FINAL narration pass with winning model → boards rebuilt with 11-v-11 (v2 code base,
+~10 scene edits) → render → deliver v3.
 
 ## Thames Barrier short — "The Gate for the River" (D314) — 2026-11-30 evening
 **Author approved the story at 20:12 and ordered the full build ("i want nothing but a
