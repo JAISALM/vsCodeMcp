@@ -180,21 +180,46 @@ chose chaos."); (2) FULL 11-v-11 context on every build scene (v2 sparse boards 
 (4) CAUSE FIRST, name the concept only after (or never) — "10v11 problem" = straight out of the
 PDF guide; (5) narration + tactical detail BEFORE boards/render; (6) **MODEL HUNT (author):**
 find a fine-tuned LLM that WRITES LIKE A HUMAN — LocalLLaMA/Reddit + X + HuggingFace.
-**V3 STATUS (21:25):** (a) v3 narration + board spec WRITTEN:
-`D:\models\shorts\tactical\arsenal_mancity_v3_plan.md` (12 beats B1…B12, plain-voice narration
-drafted per beat, 11-v-11 board spec per scene, facts re-verified — CORRECTION: long balls 36/58
-= ARS/MCI match-total, NOT 1H/2H split; B7 narration fixed accordingly). (b) Model hunt:
-HuggingFace DONE (subagent ebcb5d7b) — TOP: **LessThanThreeAI/Qwen3.8-27B-Humanlike-Chat-GGUF**
-(43k DL, Qwen3.8-27B base = same generation as our RVN model, GGUF Q4–Q8 + SHA256SUMS);
-runner-up Qwen3.8-27B-Humanlike-Chat-2.0 (mradermacher GGUF); then Gemma-4-31B-Humanlike-Chat,
-Crow-9B Creative-Writing, HumanLLMs Human-Like DPO line (7–12B). Reddit (subagent
-241f465f) + X (subagent b0a5ebaf) still running. **DOWNLOAD RUNNING (job pwsh-80):**
-`Qwen3.8-27B-Humanlike-Chat-Q5_K_M.gguf` (19.2 GB) → `D:\models\qwen\` (local llama.cpp server
-confirmed: `D:\llama\llama-server.exe` port 8108, RVN-Q4_K_M-mtp 15.8 GB, 260K ctx, MTP spec —
-a 27B Q5 fits the same way). **NEXT:** download done + sha256 verify → launch test server port
-8109 → narration A/B test (v3 B8 Enzo beat: my draft vs Humanlike-Chat vs RVN) → author picks
-voice → FINAL narration pass with winning model → boards rebuilt with 11-v-11 (v2 code base,
-~10 scene edits) → render → deliver v3.
+**V3 STATUS (23:50, PRE-GO SNAPSHOT — author stops session, will resume + say "GO"):**
+(a) v3 narration + board spec: `D:\models\shorts\tactical\arsenal_mancity_v3_plan.md`
+(12 beats B1…B12, 11-v-11 board spec per scene; facts re-verified; long balls 36/58 = ARS/MCI
+match-total). (b) MODEL HUNT CLOSED (D336) — A/B RUN 23:05-23:25: **A (RVN, 8108) = 115 words,
+FMS-rhythm, "Now watch Gabriel" / "One touch, one shot" (`session_tmp\test_rvn2.json`)** vs
+**B (Qwen3.8-27B-Humanlike-Chat Q5_K_M, 8109) = 101 words, flatter/contractions, "notes-like"
+(`session_tmp\test_humanlike3.json`)**. My read: A has the better narrator voice; B wins on
+casualness. **(c) AUTHOR DECISION (23:35 turn): "fms feel, but human like sentences"** →
+**WINNING VOICE = RVN (8108) with the human-sentences instruction** (plain words, contractions
+allowed, no sophistication; keep A's guiding rhythm + B's plainness). (d) **FORMAT CONFIRMED:**
+full video = **9:16 vertical "cinematic"** on YouTube (1080×1920 master → 2K 1440×2560
+delivery, = v2 setup) + vertical 90s cutdowns for Shorts/Insta/FB. One render, two deliverables.
+(e) **FULL MATCH ANALYSIS (author's "extract the details"):** `F:\football_made_simple\EPL.2026.
+Arsenal.vs.MC.1080pEN60fps.mkv` VERIFIED (h264 1920×1080@29.97, AAC, 6301s = 105 min).
+Montage grids (20s) → `session_tmp\fullmatch\montage_1..4.png`; DENSE 2s windows →
+`g1_haaland_34 / g2_havertz_40 / g3_enzo_48 / g4_timber_83 / press_block_a / press_block_b.png`.
+G1 REVIEWED: GOAL GRAPHIC at frame-row 7 (≈video 34:26-34:40); **Bouaddi #32 IN CELEBRATION**
+(build-up involvement plausible); Gvardiol = #24 (shirt verified); Bouaddi = #32 (shirt
+verified — author board's "ENZO 32" label is suspect, Enzo ≠ #32); full-res grids `g1_fr_a/b.png`
+(1s frames 34:14-35:00) extracted, REVIEW PENDING. (f) SERVERS: 8108 RVN = SESSION MODEL
+(pid 38768 — do NOT stop mid-session without restart) · 8109 Humanlike running (pid 40352,
+`-ngl 8 --ctx-size 32768 --jinja` partial offload — coexists with 8108). **API FINDINGS (any
+future LLM work):** (1) Qwen3.8 family = THINKING models — small `max_tokens` burns budget in
+`reasoning_content` → empty content + finish_reason=length; FIX: `"chat_template_kwargs":
+{"enable_thinking": false}` (works, verified: 2.9s clean answer) or max_tokens ≥ 3000;
+(2) llama-server flag is `--jinja` (double dash — `-jinja` = invalid argument);
+(3) request JSON must be CLEAN FILES (LF, no BOM) via `curl --data-binary @file` — PowerShell
+`ConvertTo-Json` + inline `-d` sends CRLF → HTTP 400 parse error. **EXACT RESUME POINT (new
+session, after author says "GO"):** 1) finish fullmatch review: g1_fr_a/b (passer + finish),
+g2 window (Havertz header chain + Merino involvement per author board), g3 window (Enzo 48':
+who was open, Bouaddi's turn, exact run line), g4 window (Timber 83': Donnarumma's error
+sequence, VAR), press blocks (trigger + shape) → write `session_tmp\fullmatch_findings.md`;
+2) FINAL narration pass (all 12 beats) with RVN 8108 using the human-sentences system prompt
+(`narration_test_prompt.md` style, enable_thinking off or max_tokens≥3000), my fact-check vs
+ESPN sheet + findings; 3) board rebuild in `D:\models\shorts\remotion\src\arsenalfull\`
+(11-v-11 context every scene, FMS order, v2 code base; gen_story.py → story_full.ts →
+stage3_voice_full.py TTS → stage3b words → ArsenalFull.tsx); 4) QA stills (rules a-g) →
+render 1080 (~19 min) → 2K lanczos + voice mux → `F:\football_made_simple\..._v3_2k.mp4`;
+5) author review. v2 stays on disk. Hard rules: D041 no music · D330 no footage · D192 no
+ComfyUI · ASCII captions · flat v13 · D327 board IS the video.
 
 ## Thames Barrier short — "The Gate for the River" (D314) — 2026-11-30 evening
 **Author approved the story at 20:12 and ordered the full build ("i want nothing but a
