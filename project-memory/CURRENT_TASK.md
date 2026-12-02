@@ -169,11 +169,13 @@ anchor); (c) **B10 c3 chip text CLIPPED at the right edge** ("VAR: NO FOUL - NO 
 B8's 52-char chip @ fs20 fits, so the limit is text-specific width, ~>950px = too long).
 Everything else verified clean (B2 plan chips, B5 nearest-man + xG chip, B7 paradox, B8 funnel,
 B10 fumble→Timber sequence, B11 endgame lines, B12 line-by-line verdict, captions on-sync at
-every checkpoint). **FULL RENDER v2 LAUNCHED (job pwsh-68):** 12135 f →
-`out/arsenalfull_1080_v2.mp4` → ffmpeg lanczos 1440×2560 crf 17 → mux v2 voice
-(`src\arsenalfull\out\arsenalfull\voice.mp3`, 406.06 s) →
-`F:\football_made_simple\malabar_baller_arsenal_mancity_FULL_v2_2k.mp4` → ONE author review
-round. Voice v2 (reusable): `src\arsenalfull\out\arsenalfull\voice.{mp3,wav}`.
+every checkpoint). **FULL RENDER v2 DONE (job pwsh-68):** 12135 f →
+`out/arsenalfull_1080_v2.mp4` (1080×1920, 404.5 s, 14.1 MB) → 2K lanczos + v2 voice mux (job
+pwsh-70) → **DELIVERED 2026-12-02 20:45: `F:\football_made_simple\malabar_baller_arsenal_mancity_FULL_v2_2k.mp4`**
+(1440×2560, h264+AAC, 406.06 s = 6:46, 28.5 MB; v1 superseded on disk:
+`malabar_baller_arsenal_mancity_FULL_2k.mp4`). **AWAITING ONE AUTHOR REVIEW ROUND** — if
+style-accepted: done; if adjustments: apply + re-render (all 3 QA fixes are one-line edits,
+re-render ~20 min). Voice v2 (reusable): `src\arsenalfull\out\arsenalfull\voice.{mp3,wav}`.
 
 ## Thames Barrier short — "The Gate for the River" (D314) — 2026-11-30 evening
 **Author approved the story at 20:12 and ordered the full build ("i want nothing but a
