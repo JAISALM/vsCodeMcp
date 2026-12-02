@@ -1,7 +1,8 @@
 # Project State
 
 ## AI Stack (The Engine)
-- **Agent Brain:** Qwen3.8-27B-NVFP4-MTP-LOW (@8100) — Handles tools, coding, and orchestration.
+- **Agent Brain (ACTIVE 2026-12-02):** **Qwen3.8-27B Heretic-Abliterated-Uncensored** (`D:\models\qwen\RVN-Q4_K_M-mtp.gguf`, 15.8 GB, 0bserverx RVN series) **@8108** — swapped in by the author today (uncensored analysis mode; chat drops during swap — resume via memory files). Base brain **Qwen3.8-27B-NVFP4-MTP-LOW @8100** remains the fallback (`swap_to_qwen.bat`). Swap bats: `D:\models\qwen\swap_to_{heretic,qwen}.bat` (netstat-based kill + :8108 health-wait).
+- **VISION ON HERETIC (2026-12-02, author ask):** the :8108 server originally launched WITHOUT mmproj → no image input. The 0bserverx repo ships NO mmproj (LLM weights only — file listing verified: RVN-*/Q4_K_M/GSQ series, no mmproj slot) and abliteration only transforms LLM TEXT weights (dimensions + vision tower + projector interface unchanged), so the SAME base-family projector works: **`--mmproj "D:\models\qwen\mmproj-BF16.gguf"`** (0.87 GB; already proven on the :8100 base brain) — added to BOTH `start_heretic_8108.bat` and `swap_to_heretic.bat` (12/2 17:0x). **Active from the next :8108 restart; verify post-restart with `read_image` on a still.**
 - **Writer Models:** Gemma4-31B-QAT (@8106) as default; Ortenzya Q5 (@8107) as prose backup.
 - **Hardware:** NVIDIA RTX 5090 (32GB VRAM) + 64GB System RAM.
 - **Second machine (2026-11-03):** GTX 1660 Ti (6 GB) + 16 GB DDR4. User is running **qwen3.5-4b Q6** via llama.cpp (machine unconfirmed, assumed the 1660 Ti box — the 18 s-for-"hi" timing fits CPU-only + thinking-mode). Ideal config: `qwen35_4b_q6_server.bat` (workspace root: `-ngl 99`, 8192 ctx, flash-attn, q8 KV, `/no_think` system prompt). Verify "offloaded N/NN layers" in the log.
