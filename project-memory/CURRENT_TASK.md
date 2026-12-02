@@ -115,9 +115,16 @@ B10 83' TIMBER (xG 0.11 · near zone open · VAR no foul/no handball) · B11 END
 handball "arms natural" debate) · B12 VERDICT (big chances 6-1 · xG 1.58-1.95 · simple things done
 better) · B13 CTA) + ScoreStrip final 2-2 + 4 GoalFlash + word-synced captions. Facts: all sheet/
 transcript-verified (Gvardiol + Bouaddi per author board = source of record). tsc clean (3
-PRE-EXISTING Football2D errors only). **IN FLIGHT: 13-scene still QA (job pwsh-25) → full render
-(~9675 f, 70-90 min background) → 2K 1440×2560 + voice mux → stills + read_image QA → deliver
-`F:\football_made_simple\` + ONE author review round.**
+PRE-EXISTING Football2D errors only). **DELIVERED 18:58 (12-02):** QA loop caught + fixed 7 layout bugs (sub/strip, 3 label/arrow
+collisions, 4th chip vs caption, 83' top-box tangle, black stat values — see EXPERIMENTS.md),
+ALL 13 scenes re-verified clean via stills, tsc clean, full render 9675/9675 f in ~15 min
+(faster than the 70-90 min estimate — RTX 5090 GPU encode), 2K 1440×2560 lanczos crf17 +
+voice mux (audio mean -22 dB / peak -3.4 dB ✓) → **`F:\football_made_simple\malabar_baller_arsenal_mancity_FULL_2k.mp4`
+(26.6 MB, 5:22.7, 1440×2560)** + 5 board stills `full_board_*.png`. Source mp4:
+`D:\models\shorts\remotion\out\arsenalfull_2k_v1.mp4` (+1080 `arsenalfull_1080_v1.mp4`).
+Voice (reusable): `src\arsenalfull\out\arsenalfull\voice.{mp3,wav}`. **AWAITING ONE AUTHOR
+REVIEW ROUND** → then publish set (YT Shorts crop of teaser + IG/FB) + 90-min deep dive only
+if gaps remain.
 NEXT STEPS (in order): (a) 90-sec v2 → collect render job pwsh-8 → 2K → author
 re-review (still one-round discipline) → publish set (Shorts/IG/FB + full-video link) →
 (b) TACTICAL FULL VIDEO build (new comp `TacticalFull`, same lane, board standard D333) →
