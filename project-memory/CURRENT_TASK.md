@@ -73,13 +73,24 @@ S5 Enzo, S6 Donnarumma spin + Timber pounce, S7 ref card, S8 result card → CTA
 `out\arsenal90_2k.mp4` = 1440x2560, 80.33 s, h264+aac 192k, 8.8 MB (lanczos upscale + voice mux,
 exit 0, ffprobe verified) → DELIVERED to `F:\football_made_simple\malabar_baller_arsenal_mancity_
 90sec_2k.mp4` + 5 review stills copied there** ·
-**AWAITING AUTHOR REVIEW GATE (ONE round, content level):** stills shown 16:4x (S1 frame / S2
-Haaland+177th chip / S3 top-down long-ball board / S6 Timber / S8 CTA); final video ready NOW —
-if he wants a scene/wording change: edit the scene in src/arsenal90/Arsenal90.tsx (or narration
-→ re-run stage3_voice + stage3b_words) → re-render (2410 f took ~20 min) → re-upscale.
-NEXT (after gate): publish set (YouTube Shorts + IG + FB, full-video link in description) →
-TACTICAL FULL VIDEO (8-phase outline in arsenal_mancity_11-29_beats.md) → 90-min deep dive
-(author grabs gofile.io/d/7kxp4XP4).
+**AUTHOR REVIEWED + PIVOT (17:2x, same turn as his board-ref image):** he approved the storyboard
+style ("this story board is also fine") and set the two-tier strategy (D332): (1) 90-sec = TEASER
+with board GLIMPSE — his critique: current 90-sec "doesnt have that much of a tactical note, just
+Haaland and Donnarumma's long pass" → FIX = 2.0 s top-down flash crossfade in the TAIL of each
+goal scene S2/S4/S5/S6 (builder→scorer arrow + xG chip from his board: 0.22 / 0.43-highest /
+FAST BREAK / 0.11-VAR; NO window shifts → voice/captions untouched, 2410 f kept) → (2) **TACTICAL
+FULL VIDEO = next main build, structure = his reference board (D333: P1 formations 4-2-3-1 mirror →
+P2 setup style-contrast + stat chips → P3-P6 per-goal boards → P7 "the difference" + full chips →
+CTA), built from the 18-min extended FIRST (author's order)**; full-match gofile download =
+fallback only if minute-level gaps after review. **VISION CONFIRMED LIVE IN-CHAT 17:2x** (his board
+attach came through + read_image returned it — bat --mmproj + profile input:[text,image] both live).
+FLAGS before final (D333): Gvardiol/Bouaddi pass-providers not in ESPN sheet or transcript (board =
+author's source of record, or he confirms) · board xG totals inconsistent (1.95 vs 1.58) · 40' =
+sheet "Havertz header" vs board "Merino's header -> close range".
+NEXT STEPS (in order): (a) 90-sec flash upgrade → tsc → render (2410 f ~20 min) → 2K → author
+re-review (still one-round discipline) → publish set (Shorts/IG/FB + full-video link) →
+(b) TACTICAL FULL VIDEO build (new comp `TacticalFull`, same lane, board standard D333) →
+(c) 90-min deep dive only if (b) review shows minute-level gaps (author grabs gofile.io/d/7kxp4XP4).
 **NEXT (production order, D331k):** (1) TACTICAL VIDEO from the 18-min extended
 (beat table ✅ → D327 boards + narration, coach-level) → (2) 90-SEC SHORT
 (D328, audience acquisition: Shorts + IG + FB, full-video link in description) →
