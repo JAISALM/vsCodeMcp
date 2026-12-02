@@ -1,42 +1,42 @@
 # kaumudi_ml — https://www.keralakaumudi.com/ — 2026-12-02 (tier: requests)
 
-1. വനിത, മോദി ചരിത്രവിജയം,​ നി​ർ​ണാ​യ​ക​മാ​യ​ത് 45​ ​പ്ര​തി​പ​ക്ഷ​ ​വോ​ട്ടു​കൾ
-   https://www.keralakaumudi.com/news-360/national/national-1832182
-2. ന്യൂഡൽഹി: കോൺഗ്രസും ഇന്ത്യ മുന്നണിയും തീർത്ത കടമ്പകൾ പൊതു പ്രതീക്ഷയ്ക്കുമപ്പുറം മറികടന്ന് മോദി സർക്കാർ വിജയക്കൊടി നാട്ടി.
-   https://www.keralakaumudi.com/news-360/national/national-1832182
-3. സി.ഐ.ടി.യു പാർല. മാർച്ചിന് തുടക്കം: രാംലീലയിൽ അണിനിരന്നത് അര ലക്ഷത്തിലേറെപ്പേർ
-   https://www.keralakaumudi.com/news-360/national/national-1832153
-4. ചൂലെടുത്ത് 'പപ്പൻ ചേട്ടൻ'; പ്രായം തളർത്താത്ത മാതൃക
-   https://www.keralakaumudi.com/kerala/special/special-1832101
-5. കലോത്സവ വേദിയിലേക്ക് കാർ പാഞ്ഞുകയറി അദ്ധ്യാപകന് ദാരുണാന്ത്യം
-   https://www.keralakaumudi.com/kerala/general/accedent-1832099
-6. ഒറ്റപ്പെട്ട മഴയ്ക്ക് സാദ്ധ്യത
-   https://www.keralakaumudi.com/kerala/general/rain-1832184
-7. ഇടപെട്ട് ഹൈക്കോടതി: ശബരിമല വെർച്വൽ ക്യൂ ക്രമക്കേട് അന്വേഷണം സൈബർ വിംഗിന്
-   https://www.keralakaumudi.com/kerala/general/sabarimala-1832127
-8. വെർച്വൽ ക്യൂ തട്ടിപ്പ്: പിന്നിൽ വൻ സംഘം,​ കോയമ്പത്തൂരിൽ നിന്ന് കമ്പ്യൂട്ടറും ഡയറിയും പിടിച്ചെടുത്തു
-   https://www.keralakaumudi.com/kerala/general/sabarimala-1832125
-9. കപ്പലിടിച്ച് ബോട്ട് ഭാഗികമായി തകർന്നു; 4 പേർക്ക് പരിക്ക്
-   https://www.keralakaumudi.com/kerala/general/ship-1832191
-10. നോളന്റെ ഡാർക് നൈറ്റ് റൈസസിലെ ആൽഫ്രഡ്, ഓസ്‌കാർ ജേതാവ് സർ മൈക്കിൾ കെയിൻ അന്തരിച്ചു, നിര്യാണം ലണ്ടനിൽ
-   https://www.keralakaumudi.com/cinema/news/legendary-british-actor-s-1832202
-11. വ്യവസായി ബാബോയ് ജോർജ് യു.കെയിൽ നിര്യാതനായി
-   https://www.keralakaumudi.com/kerala/general/obit-1832107
-12. കാക്കി കുപ്പായത്തിൽ നിന്ന് സിനിമയിലേക്ക്; സോഷ്യൽ മീഡിയയിൽ താരമായി 'ആക്ടർ കോപ്'
-   https://www.keralakaumudi.com/cinema/news/actor-cop-bibin-joseph-police-to-cinema-1832189
-13. ഗോൾഫിലെ ദ്രോണരായി മോഹനൻനായർ
-   https://www.keralakaumudi.com/kerala/special/golf-1832169
-14. പി.എസ്. ഉണ്ണിരാജ് ഉപരാഷ്ട്രപതിയുടെ ഒ.എസ്.ഡി
-   https://www.keralakaumudi.com/kerala/general/vice-president-osd-1832124
-15. പെരിയാറിന്റെ ഭംഗി ആസ്വദിക്കാം,​ ഹെലികോപ്‌റ്റർ റൈഡും ബോട്ടിംഗും നടത്തം,​ ഉപേക്ഷിച്ച പദ്ധതി വീണ്ടും തുടങ്ങി
-   https://www.keralakaumudi.com/lifestyle/travel/bhoothathankettu-and-periyar-travel-1832242
-16. വെള്ളം കുറേ കുടിച്ചതാ, ബാക്കി പറയുന്നില്ല സഭയിൽ ക്ഷുഭിതനായി പിണറായി
-   https://www.keralakaumudi.com/kerala/general/kerala-1832256
-17. മണ്ഡല പുനർനിർണയ ബിൽ; മൂന്ന് എംപിമാരെ 130 കോടി നൽകി ബിജെപി വിലയ്‌ക്കെടുത്തു, വെളിപ്പെടുത്തലുമായി എൻസിപി എംഎൽഎ
-   https://www.keralakaumudi.com/news-360/national/rohit-pawar-delimitation-bill-horse-trading-1831995
-18. പാഠപുസ്തകങ്ങൾ നേരത്തെ വിതരണം ചെയ്യും
-   https://www.keralakaumudi.com/kerala/general/school-text-1832161
-19. സ്‌പെയിനിൽ വലതുപക്ഷ തരംഗം
-   https://www.keralakaumudi.com/news-360/world/world-1831972
-20. കോൺഗ്രസിനു നേർക്ക് ചീറി കനിമൊഴിയും സുലെയും ബില്ലിനെ പിന്തുണയ്‌ക്കുന്നതിൽ അഭിമാനം
-   https://www.keralakaumudi.com/news-360/national/national-1832310
+1. നാല് കത്തുകൾ അയച്ചിട്ടും മറുപടിയില്ലെന്ന് ഖാർഗെ, വിവാദമാണ് കോൺഗ്രസിന് വേണ്ടതെന്ന് അമിത് ഷാ; രാജ്യസഭയിലും വാക്പോര്
+   https://www.keralakaumudi.com/news-360/national/kharge-amit-shah-clash-rajya-sabha-four-letters-no-reply-1832388
+2. ന്യൂഡൽഹി: ലോക്സഭയിൽ മൂന്നിൽ രണ്ട് ഭൂരിപക്ഷത്തോടെ പാസായ മണ്ഡല പുനർനിർണയ ബില്ലുകൾക്ക് രാജ്യസഭയിലും അംഗീകാരം നേടാനുള്ള നീക്കവുമായി കേന്ദ്രസർക്കാർ.
+   https://www.keralakaumudi.com/news-360/national/kharge-amit-shah-clash-rajya-sabha-four-letters-no-reply-1832388
+3. 'സീരീയൽ ഷൂട്ട് കഴിഞ്ഞ് മുറിയിലെത്തുന്നത് പേടി സ്വപ്‌നമായിരുന്നു, രാത്രി ഉറങ്ങാൻ കഴിഞ്ഞിരുന്നില്ല'; തുറന്നുപറഞ്ഞ് മേഘ്ന
+   https://www.keralakaumudi.com/cinema/news/meghna-vincent-opens-up-depression-1832393
+4. പുതിയ തലമുറയിലെ നായികമാ‌ർക്ക് സിനിമാമേഖലയിൽ നിലനിൽക്കാനാകില്ല; സായ് പല്ലവിയെക്കുറിച്ച് രമ്യാകൃഷ്‌ണൻ
+   https://www.keralakaumudi.com/cinema/news/young-actors-long-career--ramya-krishnan-about-sai-pallavi-praise-1832369
+5. 'ഇവരേക്കാൾ വലിയ രാജ്യദ്രോഹികൾ വേറെയില്ല': മണ്ഡല പുനർനിർണയ ബില്ലിൽ അമിത് ഷാക്കെതിരെ ധ്രുവ് റാഠി
+   https://www.keralakaumudi.com/news-360/national/dhruv-rathee-amit-shah-delimitation-bill-1832412
+6. എൻസിപിയിൽ വീണ്ടും രാജി; ശരദ് പവാറിന്റെ കൊച്ചുമകൻ പദവികൾ ഒഴിഞ്ഞു,​ കോടികളുടെ വാഗ്ദാനം നൽകിയെന്ന് ആരോപണം
+   https://www.keralakaumudi.com/news-360/national/rohit-pawar-resigns-ncp-sharad-pawar-grandson-crore-offer-delimitation-bill-1832420
+7. 'ഉള്ളിലെ കലാകാരൻ ഇടയ്ക്കിടെ ഉണരുന്നു, സുരേഷ് ഗോപിക്ക് അഭിനയിക്കാൻ പറ്റാത്തതിന്റെ വിമ്മിഷ്ടം': പരിഹസിച്ച് ജോൺ ബ്രിട്ടാസ്
+   https://www.keralakaumudi.com/kerala/general/suresh-gopi-gesture-in-parliament-controversy-john-brittas-1832392
+8. 'എസ്ഐആറിനും മണ്ഡല പുനർനിർണയ ബില്ലിനും പിന്നിൽ ഗ്യാനേഷ് കുമാർ': ആരോപണവുമായി നേഹ ബോറ
+   https://www.keralakaumudi.com/news-360/national/neha-bora--delimitation-bill-protest-gyanesh-kumar-1832386
+9. കെഎസ്ആ‌ർടിസി സൗജന്യയാത്ര മുതൽ പരിചരണം വരെ: ഭിന്നശേഷിക്കാർക്കായി 'സിഎം കാവൽ മിഷൻ' പ്രഖ്യാപിച്ച് മുഖ്യമന്ത്രി
+   https://www.keralakaumudi.com/kerala/general/cm-kaaval-mission-disabled-people-cm-vd-satheesan-1832366
+10. കെവിൻ വധക്കേസ്; ഒമ്പത് പ്രതികളുടെ ഇരട്ട ജീവപര്യന്തം ശരിവച്ച് ഹൈക്കോടതി, ഒരു പ്രതിയുടെ ശിക്ഷ റദ്ദാക്കി
+   https://www.keralakaumudi.com/kerala/general/kevin-honour-killing-case-kerala-high-court-1832350
+11. 'ദൈവത്തിന്റെയും കുടുംബത്തിന്റെയും പിന്തുണ കൊണ്ടാണ് ഈ നിലയിലെത്തിയത്,​ ഞാൻ ഇങ്ങനെയാണ്'
+   https://www.keralakaumudi.com/news-360/sports/sunil-gavaskar-reply-to-gautam-gambhir-nri-comment-1832379
+12. ഈ നാളുകാർക്ക് ഇനി ഭാഗ്യകാലം; നാളെ മുതൽ സമ്പത്തും നേട്ടങ്ങളും തേടിയെത്തും
+   https://www.keralakaumudi.com/astro/yours-tomorrow/december-3-horoscope-nakshatra-predictions-1832416
+13. 'രണ്ട് വർഷം ജോലി ചെയ്‌ത പണമെല്ലാം അയാൾ കൈക്കലാക്കി, ആ വീടും വിറ്റു': ഷാൽബിൻ വിനയനെതിരെ നോറ മുസ്‌കാൻ
+   https://www.keralakaumudi.com/kerala/social-media/youtuber--shaji-pappan-wife-complaint-nora-muskan-revelation-1832384
+14. സ്വർണമല്ല, മുളകാണ് താരം, വില ലക്ഷത്തിലേക്ക്; കൃഷിയിടത്തിന് കാവലിരുന്ന് കർഷകർ
+   https://www.keralakaumudi.com/lifestyle/agriculture/byadgi-chilli-price-karnataka-1832378
+15. ബാങ്കിൽ പോകാൻ പദ്ധതിയുണ്ടോ? നാളെ പണിമുടക്ക്, ഉപഭോക്താക്കൾ ഇതറിയാതെ പോകരുത്
+   https://www.keralakaumudi.com/news-360/national/bank-strike-december-3-idbi-sbi-bank-services-disruption-1832396
+16. മൂന്ന് ലക്ഷത്തോളം രൂപ ശമ്പളം; കൊച്ചി മെട്രോയിൽ വൻ തൊഴിലവസരം, ഉടൻ അപേക്ഷിക്കൂ
+   https://www.keralakaumudi.com/info/career/kochi-metro-recruitment-1832381
+17. സ്റ്റാർട്ടപ്പിനുള്ള ഇൻസെന്റീവ് വർദ്ധിപ്പിക്കും: മന്ത്രി
+   https://www.keralakaumudi.com/kerala/general/kerala-1832298
+18. കൊച്ചിയിൽ എ.ഐ നഗരം ഒരുക്കാൻ സിയാൽ
+   https://www.keralakaumudi.com/news-360/business/business-1832119
+19. വഖഫ് ബോർഡ് അമുസ്ലീം നിയമനം; ഷോൺ ജോർജിന്റെ ഹർജി പരിഗണിക്കാനാവില്ലെന്ന് ഹൈക്കോടതി
+   https://www.keralakaumudi.com/kerala/general/kerala-high-court-declines-shone-george-waqf-board-plea-1832403
+20. കുറഞ്ഞനിരക്കിൽ എസ്.എം.എ മരുന്ന് നൽകുമെന്ന് സ്റ്റാർട്ടപ്പ് കമ്പനി
+   https://www.keralakaumudi.com/kerala/general/kerala-1832280

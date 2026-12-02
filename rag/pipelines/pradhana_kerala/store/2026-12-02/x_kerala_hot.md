@@ -2,105 +2,111 @@
 
 ## query: Kerala
 
-1. [2026-12-01T15:36:17.000Z] https://x.com/i/status/2127788885241475318
-   I get that almost all political discourse in India these days is hopelessly tribal, but the idea that Kerala and Tamil Nadu are somehow getting a raw deal from the delimitation bill is preposterous. v @PRSLegislative
+1. [2026-12-01T13:29:37.000Z] https://x.com/i/status/2127757010364141625
+   Kerala to SCAM Scene movie- 30cr Kerala to Mammootty OM - 18cr Kerala ppl to #Ramayana - 81cr (Record In Kerala even their own big actor or director film can fail, while others good film like Ramayana can become a huge hit.
 
-2. [2026-11-29T13:43:55.000Z] https://x.com/i/status/2127035833752637795
-   കുളന്തെകളെ ഡോണ്ട് ട്രൈ ദിസ് #keralapolice
+2. [2026-11-29T15:35:47.000Z] https://x.com/i/status/2127063983530352657
+   Literally abandoned DMK who has 22 MP seats for 2 minister positions has to be the political suicide of the decade
 
-3. [2026-11-27T06:07:51.000Z] https://x.com/i/status/2126196283383976400
-   Just a day after food fights in Bihar this visual comes from Kerala . That's the difference between an underdeveloped state and a developed one. Bihar deserves better. #KeralaStory
+3. [2025-12-13T09:45:50.000Z] https://x.com/i/status/1999777774970831319
+   Thank you Thiruvananthapuram! The mandate the BJP-NDA got in the Thiruvananthapuram Corporation is a watershed moment in Kerala’s politics. The people are certain that the development aspirations of the state can only be addressed by our Party. Our Party will work towards
 
-4. [2026-11-29T08:53:05.000Z] https://x.com/i/status/2126962641461448726
-   From the North, West, East and South, everyone’s favourite travel destination is Keralam! One land, endless beauty, unforgettable experiences.
+4. [2025-12-13T10:13:18.000Z] https://x.com/i/status/1999784688651735211
+   And some were saying BJP can't win in Kerala ? So is it vote chori in Kerala too?
 
-5. [2026-11-28T01:49:36.000Z] https://x.com/i/status/2126493679749841397
-   Mekkarai is a picturesque border village located in the Tenkasi district of Tamil Nadu, right at the foothills of the Western Ghats along the Tamil Nadu– Kerala border. Widely celebrated as one of Tamil Nadu's prettiest and untouched rural gems, it is famous for its panoramic
+5. [2026-08-27T13:34:04.000Z] https://x.com/i/status/2092968896039161873
+   The Real Kerala Story!
 
-6. [2026-12-01T07:06:18.000Z] https://x.com/i/status/2127660546392527303
-   Across ages, the joy of getting lost in reading remains the same. Masoud Moslem #KeralaLitDestination #ReadingVibes #Books #KeralaTourism
+6. [2026-12-01T10:57:48.000Z] https://x.com/i/status/2127718802934899196
+   The delimitation bill’s proposed seat allocation is blatant injustice to Karnataka. Yet, our state’s politicians remain silent, unwilling to stand up and defend Karnataka’s interests. Failed state Keralam is the biggest beneficiary in South India.
 
-7. [2026-11-25T16:22:36.000Z] https://x.com/i/status/2125626215738560632
-   Kerala is among the few places in India where you can experience proper monsoon like feels in November/December. This was Kottayam town earlier today.
+7. [2025-07-30T09:36:21.000Z] https://x.com/i/status/1950490640652878134
+   Gurugram Horror: Pet Husky (Dog) Attacks Woman, Tries to Chew Her Hand, Keeps It in Mouth for 15 Seconds! Dog attacks, from stray dogs to fancy pets are now a serious threat. But our lawmakers are too busy with jumlas and drama to talk about public safety.
 
-8. [2026-12-01T14:31:31.000Z] https://x.com/i/status/2127772584972632065
-   Remember, Kongas and Gultees betrayed the South. Only Karnataka, Telangana, and Kerala fought until the very end
+8. [2025-07-30T10:00:02.000Z] https://x.com/i/status/1950496599697740025
+   Kerala is reeling under this horror for a while now. Mass killing option limited due to central laws. Kerala HC last day asked a dog lover to take these dogs to their house if they love it too much.
 
-9. [2026-11-26T09:15:14.000Z] https://x.com/i/status/2125881051600068858
-   Anand is teaching Mallus how to earn $$ through exports. Another guy from Kerala who genuinely deserves to be called an “Influencer.”
+9. [2026-12-01T09:08:18.000Z] https://x.com/i/status/2127691248337293350
+   Amit Shah openly declared: "No Muslim reservation as long as a single BJP MP exists." Meanwhile, Stalin's DMK is actively backing the BJP on this very Delimitation & Women's Reservation Bill. Are DMK's Muslim voters watching??
+
+10. [2026-11-29T15:38:28.000Z] https://x.com/i/status/2127064660499447808
+   Kerala Halwas made in kozhikode uses beef fat also in many fried items As beef fat is cheap and easily available I never buy from these bakeries since decades
+
+11. [2026-11-27T03:05:45.000Z] https://x.com/i/status/2126150455940247829
+   This isn't Kerala Police's job; it's the Corporation's duty. But with a BJP Mayor in Trivandrum who truly follows Modi's path of doing nothing but PR, the Police are forced to do Corporation's job too. Rajesh has achieved the impossible, making people say,'Arya was far better'
 
 ## query: കേരളം
 
-1. [2026-11-26T16:55:29.000Z] https://x.com/i/status/2125996879238595013
-   ഇതിൻ്റെ അടിയിൽ ചില കാക്കമാരുടെ അഭിപ്രായം കാണുമ്പോ "കെട്ടുമ്പോൾ തന്നെ ജോലിക്ക് വിടില്ല എന്നു പറയണം എന്നൊക്കെ" ഇതിലും നല്ലത് യോഗിക്ക് കേരളം ഭരിക്കാൻ കൊടുക്കുന്നത് തന്നെയാണ് ഇവൻ്റെ okke വായ കുറച്ചു കാലം എങ്കിലും അടയും 2026 ആയി എന്നാരെങ്കിലും പറഞ്ഞു kodu
+1. [2026-11-30T15:32:24.000Z] https://x.com/i/status/2127425521789391326
+   അയാളിൽമാത്രമായിരുന്നു ഞാൻപൂത്തുനിറഞ്ഞതുംപടർന്നുപിടിച്ചതും എവിടെയായാലും സന്തോഷമായിരിക്കട്ടെ തോറ്റുപോകാതിരിക്കട്ടെ തളർന്നുപോകാതിരിക്കട്ടെ,കാരണം ആഹൃദയം ഇന്നലെവരെഎന്റേതുമാത്രമായിരുന്നു ഇനിയാര് എന്നചോദ്യമില്ലഅറിയാതെഅടുക്കുകയും അറിഞ്ഞുകൊണ്ട്അകലുകയും ചെയ്ത ആഒരാളിൽതീർന്നിരിക്കുന്നുഎല്ലാം
 
-2. [2026-11-26T10:00:07.000Z] https://x.com/i/status/2125892348865651008
-   Will this be the next trend on social media to counter certain others doing prayers on trains, roads and wherever! Will you post a similar one? @the_kerala_girl
+2. [2026-12-01T01:14:32.000Z] https://x.com/i/status/2127572017805222146
+   കേരളം മുഴുവൻ നിറഞ്ഞു നിൽക്കുന്നവൻ എന്തൊക്കെ അസംബന്ധമാണ് പറയുന്നത്
 
-3. [2026-11-26T16:45:53.000Z] https://x.com/i/status/2125994463575134309
-   ഒരു തവണ ആന്ധ്ര നിന്നും #സ്കോർ ചെയ്തു വരുമ്പോൾ കൊൽക്കത്ത ട്രെയിൻ local pole ആണ് സ്ലീപ്പർ... അങ്ങനെ വിജയവാഡ കഴിഞ്ഞു appudu full swamimaar കയറി അവരുടെ സീറ്റ് ഹിന്ദിക്കാരെ മൊത്തം തെറി വിളിച്ചു പേടിപ്പിച്ചു സീറ്റ് മാറ്റി. കുറച്ചു കഴിഞ്ഞു കമ്പനി ആയി ഞാൻ അവരോട്
+3. [2026-11-25T13:56:47.000Z] https://x.com/i/status/2125589520792137733
+   Kerala Politics Episode 5: അടുത്ത കേരളം എങ്ങോട്ട്?
 
-4. [2026-11-26T16:51:21.000Z] https://x.com/i/status/2125995836220060099
-   പറഞ്ഞു ഞാൻ കേരളത്തിൽ നിന്നും ആണ് തെലുങ്ക് അറിയാം. പിന്നെ കാസർകോട് ശബരിമല അടുത്ത് ആയി. കേരളം ചെറുതല്ലേ മണ്ടന്മാർ gmap എല്ലാ കാണിച്ചു ഒരു വിധത്തിൽ പറഞ്ഞു മനസ്സിലാക്കി. ഞാൻ പറഞ്ഞു ഭവാനി (സ്വാമി) കേരളത്തിൽ അയ്യപ്പ സ്വാമിമാർ ചെരുപ്പ് ഇടില്ല ഞങൾ ഇത്രേം ദൂരം പോണ്ടyo
+4. [2026-12-01T16:48:33.000Z] https://x.com/i/status/2127807072829870202
+   ഇനി കേരളം കാണാൻ പോകുന്നത് ഈ രണ്ടു മൊണ്ണകളും കൂടി ചേർന്ന് നിയമസഭയിൽ ഡീലിമിറ്റേഷൻ ബില്ലിനെതിരെ ഒരു പ്രമേയം ഒരുമിച്ച് പാസാക്കുന്നതായിരിക്കും. ഈ പ്രമേയം എന്തിനാണ് പാസാക്കുന്നതെന്ന് ഒരുത്തനും അറിയില്ല, മറ്റവനും അറിയില്ല. കഴിഞ്ഞ കാലങ്ങളിൽ ഇതുപോലെ പാസാക്കിയ പ്രമേയങ്ങൾ കൊണ്ട് എന്ത്
 
-5. [2026-11-30T08:18:16.000Z] https://x.com/i/status/2127316268579709400
-   ഭാരതത്തിന്റെ ജനാധിപത്യഭൂപടത്തിൽ നിർണായകമായ മാറ്റങ്ങൾക്ക് വഴിയൊരുക്കുന്ന ചരിത്രപരമായ തീരുമാനത്തിനാണ് പാർലമെന്റ് സാക്ഷ്യം വഹിക്കുന്നത്... ചരിത്രബിൽ പാർലമെന്റിൽ അവതരിപ്പിച്ച കേന്ദ്രനിയമമന്ത്രി ശ്രീ. അർജുൻ റാം മേഘ്‌വാൾ ജി യോടൊപ്പം... വികസിത ഭാരതത്തിനൊപ്പം വികസിത കേരളം …
+5. [2026-11-28T05:10:21.000Z] https://x.com/i/status/2126544199432696012
+   True af
 
-6. [2026-11-29T14:41:20.000Z] https://x.com/i/status/2127050282941206862
-   മിനിമം ബുദ്ധിയുള്ള ഒരു ആരോഗ്യമന്ത്രിയെ കേരളം അർഹിക്കുന്നില്ലേ ? കെ മുരളീധരൻ പറഞ്ഞ 10 ആരോഗ്യ മണ്ടത്തരങ്ങൾ..
+6. [2026-11-28T16:18:29.000Z] https://x.com/i/status/2126712341022797885
+   Do us a favor and migrate to ur brothers in UP & Bihar
 
-7. [2026-12-01T08:40:55.000Z] https://x.com/i/status/2127684355766247797
-   ഡിയർ മെംബേർസ് , ഐ സ്പീക്കിംഗ് ഇൻ പാർലമെൻ്റ്. എനി മെമ്പർ shouting ഈസ് വെരി വെരി ബാഡ്. വാർ റൂമിൻ്റെ പ്രസംഗം കേൾക്കുമ്പോൾ ഇതാണ് ഓർമ്മ വരുന്നത്.
+7. [2026-11-28T16:56:55.000Z] https://x.com/i/status/2126722014882967915
+   കേരളം നിന്റെ ഒന്നും തന്തയുടെ വകയല്ല
 
-8. [2026-12-01T14:19:56.000Z] https://x.com/i/status/2127769670866678086
-   മിനിമം 10/+2 പാസ്സ് ആയി കേരളം വിട്ട് പോകുന്ന ഒരാൾ ഹിന്ദി / ഇംഗ്ലീഷ് എങ്ങനെ എങ്കിലും പഠിച്ചെടുക്കും.. ഇത്രയും കാലമായി ഇവന്മാർക്ക് അറിയില്ല / ശ്രമിച്ചില്ല എങ്കിൽ ഒരു മനുഷ്യൻ എന്ന നിലയിൽ പരാജയം അല്ലേ?
+8. [2026-11-26T13:59:58.000Z] https://x.com/i/status/2125952707257356455
+   അതിപ്പോ തമിഴ് നാട്ടിൽ ആയാലും തെലുഗിൽ ആയാലും അങ്ങ് ബോളിവുഡിൽ ആയാലും കേരളം അല്ലെങ്കിൽ മലയാളം സൂപ്പർസ്റ്റാർ എന്ന് പറഞ്ഞാൽ ഒരാളെ ഒള്ളു. നമ്മൾ ആയിട്ട് ആരോടും തർക്കിക്കാൻ പോവരുത് #Mohanlal
 
-9. [2026-11-30T15:15:12.000Z] https://x.com/i/status/2127421193162813546
-   "താമര വേണ്ട" സൂരജ് സന്തോഷ്
+9. [2026-11-27T17:56:50.000Z] https://x.com/i/status/2126374707234754664
+   @BIMARUKUMARI_
 
-10. [2026-11-30T17:56:36.000Z] https://x.com/i/status/2127461811486130336
-   Aadyam SDPIkaare neridada ennit aakam RSSne
+10. [2026-11-27T18:21:21.000Z] https://x.com/i/status/2126380873415344564
+   ഇതായിരുന്നു ബ്രിട്ടീഷ്ഇന്ത്യ ഉണ്ടാക്കാൻ കാരണം. ഭാഷ ബേസ് തമ്മിൽ തല്ലുന്ന മണ്ടന്മാർ. മലയാളി അന്നും ഒരുപടി മുന്നിൽ ആണ് തെളിവ് പദ്ബനാമസ്വാമി ടെമ്പിൾ. Vere ഒരു കാര്യം കേരളം അന്നെ 3 രാജ്യം ആണ്. ഇന്ത്യ real ഹിസ്റ്ററി അറിയുമോ? ഡോക്യുമെൻ്ററി പേര് മറന്നു പോയി
 
-11. [2026-12-01T16:11:44.000Z] https://x.com/i/status/2127797807960707297
-   ബുദ്ധിയുള്ള ആസ്വിന്റെ കോണക പാർട്ടിയെ കേരളം അടക്കം ഇന്ത്യയിൽ എല്ലായിടത്തും നിന്നും എടുത്തു ചവറ്റു കൊട്ടയിൽ ഇട്ടു. അപ്പൊ ആണ് ഏതോ ഒരു പൊട്ടൻ എന്തോ പറഞ്ഞു എന്ന് പറഞ്ഞു ഈ പൊട്ടൻ വരുന്നത്. അന്തം കമ്മി
+11. [2026-11-30T02:20:51.000Z] https://x.com/i/status/2127226319935316472
+   കേരളം വിട്ടാൽ സ്ഥിരമായി കണ്ട് വരുന്ന വൈറസ് ഒടുവിൽ നമ്മുടെ നാട്ടിലും എത്തി ...
 
-12. [2026-11-30T21:22:15.000Z] https://x.com/i/status/2127513564483403928
-   
+12. [2026-11-27T16:28:18.000Z] https://x.com/i/status/2126352424512405736
+   എന്നാ പിന്നെ GST return കൂടി ഇങ്ങോട്ട് തന്നേക്ക് അങ്ങനെ സൗത്ത് le പണവും വേണം സീറ്റും വേണം എന്നൊക്കെ പറഞ്ഞാൽ
 
 ## query: Kochi OR Thrissur OR Kozhikode
 
-1. [2026-12-01T13:14:44.000Z] https://x.com/i/status/2127753264032813072
-   Big Breaking @KochiAirport
+1. [2026-11-28T12:49:32.000Z] https://x.com/i/status/2126659759415947530
+   6/30 seats are Ms dominated. All other 24 seats should be targeted by BJP
 
-2. [2026-12-01T06:03:18.000Z] https://x.com/i/status/2127644690485068059
-   1) A personal thread on the impact of #Ramayana in Kerala. On Sunday, it became the highest-grossing non-Malayalam film ever in Kerala, crossing Rs.80 crore. When it had just crossed Rs.50 crore, distributor #MukeshMehta told me this would happen.
+2. [2026-11-28T14:57:16.000Z] https://x.com/i/status/2126691905585271069
+   Kasagod, Nilambur, Malappuram, Tirur, Ponnani Proper Kozhikode south seat can also be Targetted
 
-3. [2026-12-01T06:03:20.000Z] https://x.com/i/status/2127644698298970170
-   When I sent her a screenshot of the ticket, she had no clue what to do with it. Her first question: "I'm going to the photostat shop anyway. Should I take a print of the ticket?"
+3. [2026-12-01T14:09:29.000Z] https://x.com/i/status/2127767044129202246
+   Subhumans of UP, Bihar and Haryana are gonna decide our democracy
 
-4. [2026-12-01T06:03:21.000Z] https://x.com/i/status/2127644701906075886
-   She watched many films at Shenoys in Kochi when she was younger, back when my dad was still around, but not since its renovation. She had great things to say about it. Rs.120 for popcorn, though? Far too expensive. I didn't have the heart to tell her about PVR.
+4. [2026-12-01T14:22:28.000Z] https://x.com/i/status/2127770308346093828
+   Trust me 5 years ago trs seemed like it would never lose Telengana and now bjp are two elections from majority there. So much can change. It was a good run you mallus madrasis had. Unfortunately Bjp deffo will creep in Tamil nadu as well a fair bit.
 
-5. [2026-11-30T14:13:37.000Z] https://x.com/i/status/2127405692978114593
-   #Kochi #books
+5. [2026-12-01T14:23:31.000Z] https://x.com/i/status/2127770575091400983
+   Anti bjp propaganda is very strong here except for Trivandrum, Thrissur and Kollam
 
-6. [2026-12-01T12:33:27.000Z] https://x.com/i/status/2127742874884419772
-   Coconut water costs the same in Kerala and NCR. What’s this kolaviri ?
+6. [2026-12-01T04:10:14.000Z] https://x.com/i/status/2127616234258940121
+   I love Kerala!
 
-7. [2026-12-01T13:19:46.000Z] https://x.com/i/status/2127754530674937865
-   Nothing is produced in Keralam except parasitic commies. We even import our food from out of state. Only rents are cheap in Keralam; food, fuel all costlier than neighbouring states. I found vegetables, fruits cheaper & with more variety in Bengaluru than Kochi .
+7. [2026-12-01T04:36:17.000Z] https://x.com/i/status/2127622791285637309
+   If you visit kerala 1) You have munnar nice hill station ,2)Ooty though its in Tamil Nadu 2) Beaches in thrissur area , and Athrapally water fall3) Kochi area visit fort kochi , 4) Back waters .5)Again lot of beaches all beaches every where .. But be careful of the heat..when
 
-8. [2026-11-07T14:30:07.000Z] https://x.com/i/status/2119074927257215166
-   Fast filling status of #Ramayana all versions in Kerala as of now. • Kochi - 118/127 • TVM - 90/118 • Kozhikode - 54/67 • Thrissur - 58/77 • Kollam - 36/41 • Alappuzha - 24/25 • Kottayam - 10/12 Yash, the adopted son of Kerala!
+8. [2023-04-24T20:10:43.000Z] https://x.com/i/status/1650593132306890752
+   “PM Modi ko dekhne ke liye itni bheed jama hui, Jo Shayad kisi Malayalam Superstar ko bhi dekhne nahi aayegi.” : @sudhirchaudhary
 
-9. [2015-12-14T07:01:48.000Z] https://x.com/i/status/676296011971620864
-   Looking forward to visiting 'God's Own Country', the beautiful #Kerala for a 2-day visit. Will be in Thrissur , Kochi , Kollam & Varkala.
+9. [2026-12-02T07:05:35.000Z] https://x.com/i/status/2128022750929559671
+   Cockroaches in Kerala! See you this Sunday at 11 am.
 
-10. [2026-11-30T08:16:37.000Z] https://x.com/i/status/2127315851477184901
-   A passenger in Kochi refused to ride with a Muslim Uber driver, cancelling four times and telling him to "go to Pakistan", in a video that has sparked widespread outrage. Watch:
+10. [2026-12-02T07:48:54.000Z] https://x.com/i/status/2128033651401400392
+   തിരുവനന്തപുരം മാത്രമാണ് രണ്ട് ലോക്സഭാ മണ്ഡലങ്ങളും BJPക്ക് അനുകൂലം ആയിട്ടുള്ളത്. പുതിയ മണ്ഡലങ്ങൾ വരുമ്പോഴും ബിജെപിക്ക് അനുകൂലമായിരിക്കണം..
 
-11. [2026-11-26T08:23:16.000Z] https://x.com/i/status/2125867973026120121
-   @mytechnopark
+11. [2026-12-02T09:11:32.000Z] https://x.com/i/status/2128054449935708358
+   Malappuram and Kozhikode - women reservation. Wayanad and Ponnani - SC/ST reservation. Would be hilarious.
 
-12. [2026-11-30T16:34:11.000Z] https://x.com/i/status/2127441070674043349
-   She seems to be angry about something else
+12. [2026-11-30T20:01:43.000Z] https://x.com/i/status/2127493296494981144
+   I invite you to try living in Kochi .

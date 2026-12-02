@@ -98,6 +98,26 @@ clean via stills (S2 + S10 read back: titles clear of strip, all labels clear of
 still_v3 boards** → AWAITING AUTHOR RE-REVIEW (one round) → then TACTICAL FULL VIDEO (D333 scene
 list). Lesson (EXPERIMENTS): VISION QA LOOP — render stills → read_image → fix → re-verify before
 delivery; caught 3 bugs the author would have caught anyway.
+**FULL TACTICAL VIDEO — PRODUCTION IN FLIGHT (19:0x, 12-02):** author's ask = "5+ min tactical
+breakdown, boards + cards ONLY, no player animation, the attached image style, coach-level: press
+structure + triggers, pressure types, space (between the lines), both teams' possession/build-up,
+both press/defend, each player's contribution, must resonate — not AI slop". **BUILT (same lane,
+`src\arsenalfull\`):** stage3_voice_full.py (13 beats, 889 words, TTS 322.68 s = **5:22**, all
+anchors ✓, windows.json → story_full.ts, TOTAL 9675 f) · stage3b_words_full.py (whisper 526/889 =
+59.2% matched, words.ts 55.7 KB pure ASCII) · ArsenalFull.tsx (13 scenes: B1 title · B2 MIRROR with
+named F11s (CALAFIORI/GABRIEL/TIMBER/MERINO/ODEGAARD/HAVERTZ + DONNARUMMA/GUEHI/NDIAYE/BOUADDI/
+DOKU/HAALAND/MADUEKE/ENZO) · B3 ARSENAL BUILD (Calafiori→Ødegaard→Merino arrows + 10v11 problem
+Donnarumma) · B4 NUMBERS WAR (possession 56-44 · duels 49-60 · aerials 42-58 · 2H 37-63 · long balls
+36-58) · B5 34' HAALAND (xG 0.22 · 177th goal · no-swarm lesson) · B6 40' HAVERTZ (xG 0.43 · Merino
+nod-back) · B7 48' ENZO (between-the-lines zone + Gabriel's pressing paradox) · B8 CITY SHAPE
+(Ndiaye+Enzo press pair · Guehi steps up · Doku triggers) · B9 DORTMUND SEMICIRCLE corner defense ·
+B10 83' TIMBER (xG 0.11 · near zone open · VAR no foul/no handball) · B11 ENDGAME (late chance +
+handball "arms natural" debate) · B12 VERDICT (big chances 6-1 · xG 1.58-1.95 · simple things done
+better) · B13 CTA) + ScoreStrip final 2-2 + 4 GoalFlash + word-synced captions. Facts: all sheet/
+transcript-verified (Gvardiol + Bouaddi per author board = source of record). tsc clean (3
+PRE-EXISTING Football2D errors only). **IN FLIGHT: 13-scene still QA (job pwsh-25) → full render
+(~9675 f, 70-90 min background) → 2K 1440×2560 + voice mux → stills + read_image QA → deliver
+`F:\football_made_simple\` + ONE author review round.**
 NEXT STEPS (in order): (a) 90-sec v2 → collect render job pwsh-8 → 2K → author
 re-review (still one-round discipline) → publish set (Shorts/IG/FB + full-video link) →
 (b) TACTICAL FULL VIDEO build (new comp `TacticalFull`, same lane, board standard D333) →
