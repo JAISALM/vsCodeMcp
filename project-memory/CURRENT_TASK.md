@@ -256,11 +256,19 @@ captions).
 - ✅ **QA stills (11 frames):** all boards verified. FIXED double-player on goal boards (B4/B5/B8/
   B10 — scorer now the single prominent dot; back-line copy dimmed). B8 Enzo, B10 Timber, B2, B3,
   B4 all clean + readable.
-- 🔄 **RENDER 1080 RUNNING** (job pwsh-172, ~19 min, `out\arsenalfull_v3_1080.mp4`, h264 Chrome
-  pinned). NEXT: ffmpeg lanczos 1440×2560 crf17 slow → mux `voice.wav` (no -shortest) →
-  `F:\football_made_simple\malabar_baller_arsenal_mancity_FULL_v3_2k.mp4` → author review. v2 stays
-  on disk. Hard rules: D041 no music · D330 no footage · D192 no ComfyUI · ASCII captions ·
-  flat v13 · D327 board IS the video.
+- ✅ **RENDER 1080 DONE** (job pwsh-172, exit 0, ~24 min — full-11 + word-captions add per-frame
+  DOM; `out\arsenalfull_v3_1080.mp4` h264 1080×1920 30fps **340.5 s** 11.5 MB).
+- ✅ **2K + VOICE MUX DONE** (job pwsh-182, ~35 s @ 9.7x; the "exit 1" was PowerShell's
+  NativeCommandError stderr quirk, NOT a failure — all 10215 frames + moov-faststart completed):
+  **`F:\football_made_simple\malabar_baller_arsenal_mancity_FULL_v3_2k.mp4`** = 1440×2560 h264 +
+  AAC 44.1k, **5:42** (audio 342.26 s > video 340.5 s → holds CTA frame for the tail), **25.4 MB**,
+  integrity decode clean. **AUDIO>VIDEO IS CORRECT — never -shortest.**
+- 📌 **AWAITING AUTHOR REVIEW (v3).** v2 (28.5 MB) stays on disk. **RESUME IF AUTHOR RETURNS
+  WITH FEEDBACK:** re-read this file + D337 (DECISIONS.md) + `session_tmp\narr_v3_text.txt` (locked
+  narration) + `arsenal_mancity_v3_plan.md`; boards in `D:\models\shorts\remotion\src\arsenalfull\`
+  (ArsenalFull.tsx + story_full.ts + words.ts); render loop = `npx remotion still/render ArsenalFull`
+  → ffmpeg 2K mux (command in D337). Hard rules: D041 no music · D330 no footage · D192 no ComfyUI ·
+  ASCII captions · flat v13 · D327 board IS the video · 8108 RVN = session model (keep running).
 **SERVERS:** 8108 RVN = SESSION MODEL (do NOT stop mid-session) · 8109 Humanlike (pid 40352).
 
 ## Thames Barrier short — "The Gate for the River" (D314) — 2026-11-30 evening
