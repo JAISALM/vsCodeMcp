@@ -207,19 +207,36 @@ future LLM work):** (1) Qwen3.8 family = THINKING models — small `max_tokens` 
 {"enable_thinking": false}` (works, verified: 2.9s clean answer) or max_tokens ≥ 3000;
 (2) llama-server flag is `--jinja` (double dash — `-jinja` = invalid argument);
 (3) request JSON must be CLEAN FILES (LF, no BOM) via `curl --data-binary @file` — PowerShell
-`ConvertTo-Json` + inline `-d` sends CRLF → HTTP 400 parse error. **EXACT RESUME POINT (new
-session, after author says "GO"):** 1) finish fullmatch review: g1_fr_a/b (passer + finish),
-g2 window (Havertz header chain + Merino involvement per author board), g3 window (Enzo 48':
-who was open, Bouaddi's turn, exact run line), g4 window (Timber 83': Donnarumma's error
-sequence, VAR), press blocks (trigger + shape) → write `session_tmp\fullmatch_findings.md`;
-2) FINAL narration pass (all 12 beats) with RVN 8108 using the human-sentences system prompt
-(`narration_test_prompt.md` style, enable_thinking off or max_tokens≥3000), my fact-check vs
-ESPN sheet + findings; 3) board rebuild in `D:\models\shorts\remotion\src\arsenalfull\`
-(11-v-11 context every scene, FMS order, v2 code base; gen_story.py → story_full.ts →
-stage3_voice_full.py TTS → stage3b words → ArsenalFull.tsx); 4) QA stills (rules a-g) →
-render 1080 (~19 min) → 2K lanczos + voice mux → `F:\football_made_simple\..._v3_2k.mp4`;
-5) author review. v2 stays on disk. Hard rules: D041 no music · D330 no footage · D192 no
-ComfyUI · ASCII captions · flat v13 · D327 board IS the video.
+`ConvertTo-Json` + inline `-d` sends CRLF → HTTP 400 parse error.
+**V3 STATUS (00:00, AUTHOR SAID GO — analysis PASS COMPLETE ✅):**
+**FULL-MATCH TACTICAL ANALYSIS DONE (this session, ~23:55-00:00).** All four goals + both
+press blocks reviewed at 1-2s resolution from the author's full-match footage. Written to
+**`session_tmp\fullmatch_findings.md`** (footage-verified, timestamped). Key verified facts:
+- **Enzo = #17** (board's "Enzo 32" was a mislabel — **#32 = Bouaddi (DM)**). Doku=#11 (MCI LW),
+  Madueke=#20 (ARS RW), Bruno G=#70 (ARS RM), Timber=#12 (ARS RB), Gabriel=#6 (ARS CB),
+  Gvardiol=#24 (MCI RB), Havertz=#29 (ARS ST), Konsa=#15 (ARS).
+- **G1 (34', 0-1):** width → cut → Haaland 6-yard finish, xG 0.22, Donnarumma drawn out.
+- **G2 (40', 1-1):** Merino header/flick → Havertz close range, xG 0.43 (highest of match).
+- **G3 (48', 1-2) = PIVOTAL:** City win it mid → **Bouaddi #32 wins 2nd ball** → through lane →
+  **Enzo #17 breaks, Arsenal chasing 10v11** → close finish. **The press breaking = the match's
+  tactical heart (no recovery plan when DM beats the press).** VIDEO time ~52:38-53:05 (match
+  clock 48'; video ran ~5 min ahead after stoppages).
+- **G4 (83', 2-2):** corner → **Donnarumma error** → Timber pounce, xG 0.11, VAR ~3 min
+  (no handball) → stands. VIDEO time ~86:00-87:00.
+- **17'-19' block:** VAR "Possible Red Card - Violent Conduct" review (17:27-47) + string of
+  Arsenal free kicks = aggressive high press. **55'-57' block (2H):** City sustained possession,
+  Arsenal compact low block — City's 2H dominance (37-63) is why it ended level.
+- **Superiority:** ARS = possession 55.8% + 6 big chances + transition/set-piece. MCI = duels 60%,
+  aerials 58%, long balls 58, 2H possession 63%, patience.
+**NEXT (resume point, author has GO):** 1) FINAL narration (all 12 beats) with **RVN 8108**
+using the human-sentences system prompt (`narration_test_prompt.md` style; enable_thinking off
+or max_tokens≥3000) → my fact-check vs ESPN sheet + findings (Enzo #17, not #32!); 2) board
+rebuild in `D:\models\shorts\remotion\src\arsenalfull\` (11-v-11 context every scene, FMS order,
+v2 code base; gen_story.py → story_full.ts → stage3_voice_full.py TTS → stage3b words →
+ArsenalFull.tsx); 3) QA stills (rules a-g) → render 1080 (~19 min) → 2K lanczos + voice mux →
+`F:\football_made_simple\..._v3_2k.mp4`; 4) author review. v2 stays on disk. Hard rules: D041 no
+music · D330 no footage · D192 no ComfyUI · ASCII captions · flat v13 · D327 board IS the video.
+**SERVERS:** 8108 RVN = SESSION MODEL (do NOT stop mid-session) · 8109 Humanlike (pid 40352).
 
 ## Thames Barrier short — "The Gate for the River" (D314) — 2026-11-30 evening
 **Author approved the story at 20:12 and ordered the full build ("i want nothing but a
