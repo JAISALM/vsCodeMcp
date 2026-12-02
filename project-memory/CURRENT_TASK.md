@@ -137,6 +137,32 @@ re-review (still one-round discipline) → publish set (Shorts/IG/FB + full-vide
 Enzo 48' / Timber 83'). **SESSION HANDOFF OK:** all state is in memory files —
 `FOOTBALL_FOOTAGE_SOURCING.md` (core reusable playbook, NEW) + this file + DECISIONS D329/D330/D331;
 a new chat starts by reading those (AGENTS.md resume protocol).
+**FULL v1 AUTHOR STYLE-REJECT (20:0x, 12-02):** "we are not explaining like we should… explanation
+feels robotic, does not feel like a human being explaining the tactical side… what he [FMS] explains
+should be explained via our tactical board — more drawings and explanation than filler words, more
+design, like how 11 players moving in times etc" + "take your time". References: FMS helper video
+`youtu.be/gpgYLJrPP2M` + example `youtu.be/bRmfQrwqYIg` ("check the whole channel if you can").
+→ **V2 REBUILD IN FLIGHT (D334, FMS-style):** (1) FMS style study DONE (3 transcripts + 23 .eml
+bodies in `D:\models\shorts\tactical\session_tmp\ref_*.txt` — 10v11 free-man problem,
+between-the-lines, pressing paradox, funnelling+triggers, dilemma framing, numbers-as-evidence,
+cold-open→roadmap→principle→phases→the-moment→close-question; see EXPERIMENTS.md). (2) v2
+NARRATION WRITTEN (13 beats, 1105 words, pure ASCII) + TTS'd (edge-tts en-GB-RyanNeural +14%,
+**406.06 s**) → `stage3_voice_full.py` rerun OK → windows.json (13 scenes, TOTAL **12135 f = 6:44**,
+FMS band 7-13 min) → `gen_story.py` (NEW, regenerates story_full.ts) → story_full.ts (GOAL_FLASH at
+B5/B6/B7/B10 starts; FINAL_SCORE) → `beat_offsets.py` (NEW: per-sentence start offsets per beat,
+from sentences.json) → **ALL 13 SCENES REBUILT in ArsenalFull.tsx** (B1 chip; B2 two plans in
+sequence; B3 = NEW animated CITY build vs press: Donnarumma→Guehi→Doku pass chain, Calafiori/
+Ødegaard+Merino press highlights, backpass arrow, gold "THE FREE MAN" ring on Donnarumma, 3
+consequence chips; B4 numbers-in-narration-order + closer line; B5/B6 goal scenes resynced with
+xG chips + "nearest man wins" + corner dot; B7 Gabriel CHASE/HOLD ghost arrows + Enzo turn arrow;
+B8 "THE ONLY ROUTE" funnel line + trigger chips; B9 semicircle resynced; B10 fumble→drop→Timber
+sequence + VAR chips; B11 CardLines with "BOTH SIDES HAVE A POINT"; B12 verdict built line-by-line
+ending "THE GAP IS EXACTLY THE SIZE OF ONE ERROR") — tsc clean (3 pre-existing Football2D errors
+only). (3) **NEXT:** QA stills (job pwsh-59, 26 frames incl. B3 f1700/2050/2260/2450/2500/2640/
+2840, B7 f6220-11170, B8 f7500-8050, B2/B5/B10/B12 checkpoints) → read_image verify + fix →
+full render 12135 f (~17 min) → 1080 `out/arsenalfull_1080_v2.mp4` → lanczos 2K → mux v2 voice →
+`F:\football_made_simple\malabar_baller_arsenal_mancity_FULL_v2_2k.mp4` → ONE author review round.
+Voice v2 (reusable): `src\arsenalfull\out\arsenalfull\voice.{mp3,wav}`.
 
 ## Thames Barrier short — "The Gate for the River" (D314) — 2026-11-30 evening
 **Author approved the story at 20:12 and ordered the full build ("i want nothing but a
