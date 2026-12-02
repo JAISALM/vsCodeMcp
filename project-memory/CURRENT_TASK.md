@@ -54,9 +54,32 @@ alt `gofile.io/d/H6yYCNBR`.
 D331n toolchain) → **BEAT MAP DONE** + 90-sec SCRIPT DRAFT v1 + 8-phase TACTICAL OUTLINE →
 `D:\models\shorts\tactical\arsenal_mancity_11-29_beats.md` (all timestamps = position in the
 18-min file; new facts: Haaland 177th-goal record, City Donnarumma→Haaland long-ball tactic,
-3-min VAR on Timber goal, late penalty/handball controversy). (b) **AWAITING AUTHOR GREEN
-LIGHT on the 90-sec angle** (current draft = title-race arc + Timber moment + VAR controversy;
-alts: pure long-ball tactic / pure VAR controversy).
+3-min VAR on Timber goal, late penalty/handball controversy). (b) **AUTHOR GREEN-LIGHTED THE 90-SEC SHORT HERE (16:3x, 12-02: "lets do 90 second vidoe here... we
+have agents, lets utilize that") — PRODUCTION IN FLIGHT:** (1) spec + final narration (184 words,
+pure ASCII) in `D:\models\shorts\tactical\arsenal90_spec.md` (title-race arc + City long-ball
+mechanic + Timber/VAR + CTA to full video in description); (2) TTS LOCKED: `remotion\src\arsenal90\
+stage3_voice.py` → voice 75.36 s (2260 f), 8 beats all framed: S1 f0 · S2 f210 · S3 f480 · S4 f870 ·
+S5 f1170 · S6 f1440 · S7 f1830 · S8 f2010; (3) word timing (faster-whisper base.en, ComfyUI embedded
+python, job pwsh-106) + board composition (subagent 6e89575e: src/arsenal90/ — 8 scenes incl. NEW
+top-down long-ball board S3 + ref card S7 + CTA outro S8; TOTAL 2410 f = 80.3 s); (4) words.ts REAL file landed (29 sents, 76/177 whisper-matched, rest proportional fallback —
+captions flow OK) · board built: **subagent 6e89575e DIED (ran out of context reading the big
+reference files before writing any code)** → orchestrator built it directly: `src/arsenal90/`
+(story.ts + Arsenal90.tsx: 8 scenes — S1 title card, S2 Haaland + 177th-goal chip, S3 NEW top-down
+long-ball board (gold GK→ST arrow + wing run arrows + 58/36 stat chip), S4 Havertz header,
+S5 Enzo, S6 Donnarumma spin + Timber pounce, S7 ref card, S8 result card → CTA card at voice
+"The full breakdown...") · Root.tsx registered (id "Arsenal90") · tsc clean for new files
+(3 PRE-EXISTING dead-mode errors in football2d/Football2D.tsx — lane renders fine, untouched) ·
+**RENDER DONE (16:5x): 2410/2410 f, exit 0 → `out\arsenal90_1080.mp4` (4.5 MB) → 2K FINAL:
+`out\arsenal90_2k.mp4` = 1440x2560, 80.33 s, h264+aac 192k, 8.8 MB (lanczos upscale + voice mux,
+exit 0, ffprobe verified) → DELIVERED to `F:\football_made_simple\malabar_baller_arsenal_mancity_
+90sec_2k.mp4` + 5 review stills copied there** ·
+**AWAITING AUTHOR REVIEW GATE (ONE round, content level):** stills shown 16:4x (S1 frame / S2
+Haaland+177th chip / S3 top-down long-ball board / S6 Timber / S8 CTA); final video ready NOW —
+if he wants a scene/wording change: edit the scene in src/arsenal90/Arsenal90.tsx (or narration
+→ re-run stage3_voice + stage3b_words) → re-render (2410 f took ~20 min) → re-upscale.
+NEXT (after gate): publish set (YouTube Shorts + IG + FB, full-video link in description) →
+TACTICAL FULL VIDEO (8-phase outline in arsenal_mancity_11-29_beats.md) → 90-min deep dive
+(author grabs gofile.io/d/7kxp4XP4).
 **NEXT (production order, D331k):** (1) TACTICAL VIDEO from the 18-min extended
 (beat table ✅ → D327 boards + narration, coach-level) → (2) 90-SEC SHORT
 (D328, audience acquisition: Shorts + IG + FB, full-video link in description) →
