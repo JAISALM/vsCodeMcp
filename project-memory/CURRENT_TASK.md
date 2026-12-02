@@ -30,13 +30,18 @@ pipeline = ffprobe verify → T0 data-sheet cross-check → D327 2D board → D3
 deep-dive script. Automation of the download tier stays PARKED (revisit later: yt-dlp +
 Brave CDP cookies + Fetch-intercept CDP path already built in `utilities\yt_cdp_download.py`;
 a background bonus run on the 11-29 extended `aCl7hF8T5uI` was still in flight at handoff).
-**AUTHOR SITE LIST (final, all verified live from this machine 2026-12-02):**
-- FULL MATCH (90') tier: **Kooora.com** (EPL/La Liga match-centre VODs — top pick) ·
-  **Footballia.org** (current-season archive, uploads lag 1-7 days) · **YallaShoot** (match
-  live pages often keep a post-match VOD) · **Footfull.com** (bot-walls scripts, works in
-  a plain browser). **FullMatchHD = DNS-DEAD, do not chase.**
-- EXTENDED (5-15') tier: **YouTube** (his own browser: zero bot wall — search
-  "Arsenal 2-2 Manchester City extended highlights 29 November 2026") · **FootyHighlights.org**.
+**SITE LIST v2 (AUTHOR FIELD-TESTED v1 2026-12-02 → CORRECTED, see D331g/h):**
+- **TIER-1 FULL MATCH = FOOTBALLORGIN.COM** (daily uploads, same-day; covers ALL our leagues
+  + UCL/UEL; player = mixdrop → direct mp4 on `*.mxcontent.net`; save = right-click video →
+  "Save video as..."). **EXACT 11-29 TARGET FOUND:**
+  `https://www.footballorgin.com/arsenal-v-manchester-city-full-match-29-november-2026/`
+  (tabs: Full match / Post match / Highlights = `?video_index=1/2/3`).
+- v1 FAILURES (author's browser, 12-02): Kooora = stats only · Footballia = DNS-dead for him ·
+  YallaShoot = no download option · Footfull.com = PARKED (hugedomains) · FullMatchHD = DNS-dead.
+- LANDSCAPE TRACKER: `wheresthematch.com/live-streams/` (operating: 6streams, 720pstream,
+  Futbollibre, MamaHD...; seized: Buffstreams, Crackstreams, CricHD).
+- TORRENT TIER: rutracker.nl (Reddit r/footballhighlights answer).
+- EXTENDED tier: **YouTube** (his browser, zero wall) · FootyHighlights (unverified v1).
 - DATA (T0, proven): ESPN (`fetch_match.py`) → FotMob → FBref/Understat (T2, browser tier).
 **FIRST TARGET (locked by author):** Arsenal 2-2 Man City, 2026-11-29 (Emirates).
 T0 sheet already exists: `D:\models\shorts\tactical\arsenal_mancity_11-29_data.md`.
