@@ -87,16 +87,17 @@ attach came through + read_image returned it — bat --mmproj + profile input:[t
 FLAGS before final (D333): Gvardiol/Bouaddi pass-providers not in ESPN sheet or transcript (board =
 author's source of record, or he confirms) · board xG totals inconsistent (1.95 vs 1.58) · 40' =
 sheet "Havertz header" vs board "Merino's header -> close range".
-**V2 BUILD STATE (17:5x):** narration v2 done (12 beats, 205 words, TTS 85.10 s / 2553 f, 31
-sentences — `stage3_voice.py` v2 + `out/arsenal90/beats.json`); stage3b words.ts 13,076 B pure
-ASCII (60/202 whisper-matched, fallback covers rest); story.ts v2 = 12 scenes TOTAL 2673 (89.1 s);
-Arsenal90.tsx REWRITTEN (5 boards: S2_setup mirror 4-2-3-1 + chips 56/44·36/58·49/60, S4/S6/S8/S10
-per-goal with xG chips 0.22/0.43/FAST-BREAK/0.11-VAR + 4 goal animations + ref card + CTA;
-KITS per author: ARS red/white, MCI #6cadda sky + #1c2c5b navy, Donnarumma #f2c93c, ARS GK #2e9e5b);
-tsc clean (new files; only the 3 known Football2D dead-mode errors); **RENDER RUNNING (job pwsh-8,
-out/arsenal90_1080_v2.mp4, ~20-25 min)** → NEXT: 2K upscale + voice mux (voice.wav v2 ready) → 5+
-stills (S2 setup board, S4/S6/S8/S10 boards, S3 goal) → copy F: → author re-review → then TACTICAL
-FULL VIDEO (D333 scene list).
+**V3 FINAL DELIVERED (18:2x):** v2 boards had 3 layout bugs found by VISION QA (read_image on
+stills — new capability used for self-review): (1) ScoreStrip overlapped board titles (title y92
+→ 200; pitch pushed down: top 150→240, halfway 680→725, F11 top 220→310) (2) S10 TIMBER label
+crossed the red arrow → label moved RIGHT of the dot (x700 anchor start) (3) S10 DONNARUMMA label
+crossed the gold arrow → label moved LEFT (x492 anchor end) + S4/S6/S8 dot coords shifted for the
+new top box. Fixed → tsc clean → render 2673 f OK → 2K 1440×2560 89.1 s 9.5 MB → boards re-verified
+clean via stills (S2 + S10 read back: titles clear of strip, all labels clear of arrows) →
+**DELIVERED `F:\football_made_simple\malabar_baller_arsenal_mancity_90sec_final_2k.mp4` + 5
+still_v3 boards** → AWAITING AUTHOR RE-REVIEW (one round) → then TACTICAL FULL VIDEO (D333 scene
+list). Lesson (EXPERIMENTS): VISION QA LOOP — render stills → read_image → fix → re-verify before
+delivery; caught 3 bugs the author would have caught anyway.
 NEXT STEPS (in order): (a) 90-sec v2 → collect render job pwsh-8 → 2K → author
 re-review (still one-round discipline) → publish set (Shorts/IG/FB + full-video link) →
 (b) TACTICAL FULL VIDEO build (new comp `TacticalFull`, same lane, board standard D333) →
