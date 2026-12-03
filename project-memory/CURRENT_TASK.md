@@ -13,6 +13,7 @@
 - [x] **SHORT DONE (12:20 IST):** `src\barcshort\` — 181-word narration + `voice_short.wav` (64.8 s) + **word-match v3** (D339 §9: first-chunk rule · NUMBER_WORDS · ALIASES · token punctuation strip · window 4) → **all 23 caption sentences token-anchored, 0 EST, 0 overlaps** + anchors B1 f0 · B2 f652 · B3 f1031 · B4 f1328 · B5 f1617 · goals 1015/1282/1567 (D339 §7) + `BarcaShort.tsx` QA-passed (sub-pill collision fixed ≤26 chars · B2 foul text centered SX(0.7) · captions re-synced) → render 2005 f exit 0 → 1440×2560 crf17 → mux `voice_short.wav` → **`F:\football_made_simple\malabar_baller_barca_atm_SHORT_2k.mp4`** (5 MB, ffprobe-verified: h264 1440×2560 + aac, 66.83 s).
 - [x] Memory: D339 extended §7–§12 (short lane, rendering table, word-match v3, 9:16 layout rules, deliverables).
 - [ ] **AUTHOR: upload both TODAY (2026-12-03)** — files on `F:\football_made_simple\`; titles/descriptions are the author's call (channel voice = Kokoro George, no music, no footage — D041/D330/D338).
+- [ ] **AUTHOR REVIEW FLAG (12-03 12:2x IST):** quality below the mark — first line's pronunciation "literally OFF" (Kokoro says "Simeone" as **"Simon"**, dropping the final syllable — see D340). **DIRECTIVE: DO NOT RE-RENDER anything right now.** Direction under review by the author (he is checking in another chat): may ABANDON the tactical-board format and focus on simpler items (D341). Status = **HOLD pending his call.**
 **KEY COMMANDS:** anchors `& "E:\comfyUi_latest\ComfyUI_windows_portable\python_embeded\python.exe" "D:\models\shorts\remotion\src\barcfull\stage3_barca_anchors.py"` · tsc `cd D:\models\shorts\remotion; & "C:\Program Files\nodejs\npx.cmd" tsc --noEmit` · still `npx.cmd remotion still BarcaFull out\qa\<label>.png --frame=<N> --log=error` (env TEMP/TMP/TMPDIR=`D:\models\shorts\remotion-tmp`, CHROME_EXECUTABLE=`C:\Program Files\Google\Chrome\Application\chrome.exe`) · 2K `D:\ffmpeg\ffmpeg-2025-08-25-git-1b62f9d3ae-full_build\bin\ffmpeg -i in -vf "scale=2560:1440:flags=lanczos" -c:v libx264 -crf 17 -preset slow out`.
 
 ## Football channel (Malabar Baller) — content sourcing + full-match pipeline (2026-12-02)
@@ -60,6 +61,11 @@ a background bonus run on the 11-29 extended `aCl7hF8T5uI` was still in flight a
 - DATA (T0, proven): ESPN (`fetch_match.py`) → FotMob → FBref/Understat (T2, browser tier).
 **FIRST TARGET (locked by author):** Arsenal 2-2 Man City, 2026-11-29 (Emirates).
 T0 sheet already exists: `D:\models\shorts\tactical\arsenal_mancity_11-29_data.md`.
+**STATUS 2026-12-03 — BAR 2-1 ATM DELIVERED, THEN AUTHOR QUALITY FLAG:** full + short delivered
+12:01/12:20 to `F:\football_made_simple\` (D339 §11). Author review: first line's pronunciation
+"literally OFF" ("Simeone"→"Simon"), overall "not upto the mark" — **NO RE-RENDER until direction
+is set** (explicit directive). Possible pivot: abandon tactical-board format, focus on simpler
+items (author deciding in another chat — D341). No new match productions started until then.
 **STATUS 16:2x (12-02) — FIRST FOOTAGE LANDED ✅:** author downloaded the 18:15 extended →
 **`F:\football_made_simple\arsenal_vs_mancity_11292026.mp4`** (ffprobe VERIFIED: 18:12,
 1280×720, h264+aac, 323 MB, 2.48 Mbps). Full-match links also in hand for later:
