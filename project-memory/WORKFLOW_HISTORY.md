@@ -4,6 +4,14 @@ Newest changes first.
 
 ---
 
+## 2026-12-03 — `malabar_baller_profile.json` (D356 — LANE D: words-only QI2.1 T2I + BSAI PE enhancer, Malabar Baller profile)
+
+**Purpose:** 4th profile lane — the author's "let qwen give the design from words" lane with the BSAI prompt-enhancer ("style node") doing the design-in-words expansion: `BSAI_Qwen_Prompt_Enhancer` (pack `BSAI-Qwen-Prompt-Enhancer`, internal id `comfyui_fearnworksnodes`) official-PE backend → `TextEncodeQwenImage21` → Qwen Image 2.1 T2I.
+**Chain:** `UNETLoader(qwen_image_2.1_bf16)` + `CLIPLoader(qwen3vl_8b_int8_convrot, qwen_image)` + `VAELoader(qwen_image_2.1_vae_bf16)` + **`CLIPLoader(qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot) → BSAI_Qwen_Prompt_Enhancer.clip` (backend `Official PE (local Qwen3.5-9B)`; 42-widget shape from live object_info; `system_template`=`official_t2i`; `pe_mode`=T2I; design brief IN `prompt_text`)** → `ENHANCED_PROMPT` → `TextEncodeQwenImage21` (zero image slots = T2I) → `EmptySD3LatentImage(1024²)` → `KSampler(25 steps, cfg 1.0, euler, simple, seed randomize)` → `VAEDecode` → `SaveImage(malabar_baller_profile)`.
+**Validated:** 10/10 nodes, 0 warnings, `spends_credits: false`; 1 known false-positive error (`autogrow_no_slots` on `TextEncodeQwenImage21.images` — PROVEN server-legal: `_io.py` Autogrow template `min: 0`; ComfyReel's own T2I reference trips the same error).
+**Sibling lanes (same D355 spec):** `malabar_baller_profile_design.json` (A/B/C 3-way) · `malabar_baller_profile_poster_ab.json` (Krea2/QI2.1/H3 3-way) · `malabar_baller_profile_restyle_qwen.json` (superseded). 2026-12-03: all 3 siblings UNBLOCKED — their 3 CLIP files were missing from the LIVE tree (two-tree gotcha D281) → copied from the old staging tree (22.4 GB).
+**Status:** AUTHOR RUNS (D192). Output: `output\malabar_baller_profile_*.png`.
+
 ## 2026-11-29 — `h3image_t2i_env_pilot_vyrekai` (D288 — ADOPTED community workflow, adapted for our film)
 
 **Source:** `vyrekai/minimax-h3-image-comfyui-workflows` (HuggingFace) — mirrored at `workflows\h3image_vyrekai\` (original `minimax_h3_image_16gb_vram.json` + adapted `h3image_t2i_env_pilot_vyrekai.json` + `MINIMAX_H3_IMAGE_PROMPT_GUIDE.md`). 38-node **ALL-NATIVE** graph (zero custom nodes) from community research (Reddit 1y3tdzk / 1y7hgrp / 1xvbwwg / 1y7jcl9 + the HF collection).
