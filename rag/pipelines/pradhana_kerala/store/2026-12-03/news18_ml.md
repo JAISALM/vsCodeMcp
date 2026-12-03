@@ -1,42 +1,42 @@
 # news18_ml — https://malayalam.news18.com/ — 2026-12-03 (tier: requests)
 
-1. ഷാ ബാനു മുതൽ മുത്തലാഖ് വരെ: കോൺഗ്രസിനെ &#x27;സ്ത്രീവിരുദ്ധരായി&#x27; മുദ്രകുത്തി പ്രധാനമന്ത്രി മോദി
-   https://malayalam.news18.com/news/india/from-shah-bano-to-triple-talaq-pm-modi-accuses-congress-of-being-anti-women-in-rajya-sabha-debate-rv-ws-l-797424.html
-2. നിയമനത്തിന് പുതിയ ഫോർമുല; സെക്രട്ടേറിയറ്റിന് മുന്നിലെ LPST സമരം അവസാനിപ്പിച്ചു; സന്തോഷമെന്ന് വളര്‍മതി
-   https://malayalam.news18.com/news/kerala/lpst-protest-ends-after-government-agreement-on-new-appointment-formula-says-valarmathi-rv-ws-l-797426.html
-3. &#x27;ആരെയും വഞ്ചകർ എന്ന് വിളിച്ചിട്ടില്ല&#x27; ഡിഎംകെയെയും എൻസിപിയെയും കടന്നാക്രമിച്ച രാഹുൽ ഗാന്ധിക്കെതിരെ പ്രധാനമന്ത്രി
-   https://malayalam.news18.com/news/india/pm-modi-hits-back-at-rahul-gandhi-over-traitor-remark-against-dmk-ncp-during-womens-reservation-bill-debate-rv-ws-l-797420.html
-4. തിരുപ്പരൻകുന്ധ്രം ക്ഷേത്രത്തിൽ ഭക്തർക്ക് ഡ്രസ് കോഡ്; പ്ലാസ്റ്റിക്കിന് നിരോധനം
-   https://malayalam.news18.com/news/india/dress-code-introduced-at-thiruparankundram-temple-plastic-items-banned-for-devotees-rv-ws-l-797427.html
-5. ഹിന്ദു, ക്രിസ്ത്യൻ, ഷിയാ വിശ്വാസങ്ങളെ സാക്കിർ നായിക് മനഃപൂർവം അവഹേളിച്ചെന്ന് ഇ ഡി
-   https://malayalam.news18.com/news/india/ed-alleges-zakir-naik-insulted-hindu-christian-shia-deliberately-rv-ws-l-797435.html
-6. മൂന്ന് ലക്ഷം സ്ത്രീകള്‍ ചേര്‍ന്ന് പ്രധാനമന്ത്രി മോദിയെ വരവേല്‍ക്കും; വെള്ളിയാഴ്ച തിരുപ്പതിയില്‍ &#x27;നാരിശക്തി ആരതി&#x27;
-   https://malayalam.news18.com/news/india/three-lakh-women-to-welcome-pm-modi-in-tirupati-at-nari-shakti-aarti-event-rv-ws-l-797431.html
-7. മണ്ഡല പുനർനിർണയ ബില്ലിനെ അനുകൂലിച്ച 3 ആർജെഡി എംപിമാരിൽ ലാലുവിന്റെ മകൾ മിസാ ഭാരതിയും; പപ്പു യാദവും പട്ടികയിൽ‌
-   https://malayalam.news18.com/news/india/misa-bharti-among-3-rjd-mps-who-backed-delimitation-bill-parliament-records-show-rv-ws-l-797409.html
-8. 363-166ൽ ആടിയുലഞ്ഞ് &#x27;ഇൻഡി&#x27; മുന്നണി; പ്രതിപക്ഷ ഐക്യത്തിന് മുന്നിലുള്ള 5 അടിയന്തര പരീക്ഷണങ്ങൾ
-   https://malayalam.news18.com/news/india/india-bloc-faces-fresh-crisis-after-363-166-vote-5-major-tests-await-opposition-unity-ahead-of-2027-polls-rv-ws-l-797380.html
-9. ബുള്ളറ്റിലേറി സബ് ഇൻസ്പെക്ടർ ലൗലജൻ; ആരാധകരെ ആവേശത്തിലാക്കി &#x27;അതിമനോഹരം&#x27; ടീസർ
+1. മണ്ഡല പുനർനിർണയ ബില്ലുകൾ പാസായി: ഇനി എന്ത് സംഭവിക്കും? 2029ലേക്കുള്ള വഴിയും വനിതാ സംവരണവും
+   https://malayalam.news18.com/news/explained/delimitation-bills-passed-what-happens-next-how-2029-elections-and-33-pc-womens-reservation-will-be-impacted-rv-ws-l-797529.html
+2. &#x27;എന്നന്നേക്കും ഓർമിക്കപ്പെടേണ്ട ദിവസം&#x27; വനിതാ സംവരണ ബിൽ പാർലമെന്റ് പാസാക്കിയതിൽ പ്രധാനമന്ത്രി മോദി
+   https://malayalam.news18.com/news/india/pm-modi-hails-passage-of-womens-reservation-and-delimitation-bills-calls-it-a-day-to-be-remembered-forever-rv-ws-l-797525.html
+3. 177-65 വോട്ടുകൾക്ക് മണ്ഡല പുനർനിർണയ ബില്ലുകൾ രാജ്യസഭ പാസാക്കി; പാർലമെന്റിൽ 33% വനിതാ സംവരണത്തിന് വഴിതുറന്നു
+   https://malayalam.news18.com/news/kerala/rajya-sabha-passes-delimitation-bills-177-65-paving-way-for-33-pc-womens-reservation-and-expanded-lok-sabha-rv-ws-l-797515.html
+4. കാലടി സംസ്കൃത സർവകലാശാലയിലെ വിദ്യാർത്ഥികൾക്ക് തിരിച്ചടി; സസ്പെൻഷൻ‌ പുനഃസ്ഥാപിച്ചു
+   https://malayalam.news18.com/news/kerala/kerala-high-court-division-bench-restores-suspension-of-16-students-in-kalady-sanskrit-university-case-rv-ws-l-797511.html
+5. കേരളത്തിന് 2031 വരെ എയിംസ് ഇല്ല; കേന്ദ്ര സർക്കാര്‍ ഹൈക്കോടതിയിൽ നിലപാട് ആവർത്തിച്ചു
+   https://malayalam.news18.com/news/kerala/kerala-unlikely-to-get-aiims-before-2031-centre-reiterates-stand-before-high-court-rv-ws-l-797522.html
+6. &#x27;തമിഴ്നാടിന് വേണ്ടി സംസാരിക്കുന്നവരെ വഞ്ചകരെന്ന് മുദ്രകുത്തുന്നു&#x27; മണ്ഡല പുനർനിർണയ ബില്ലിനെ പിന്തുണച്ച് കമൽഹാസൻ
+   https://malayalam.news18.com/news/india/kamal-haasan-backs-delimitation-bill-in-rajya-sabha-condemns-traitor-graffiti-targeting-kanimozhi-and-a-raja-rv-ws-l-797494.html
+7. സിംബാബ്‌വെ ഏകദിന പരമ്പരയ്ക്കുള്ള ഇന്ത്യൻ മുഖ്യ പരിശീലകനായി വിവിഎസ് ലക്ഷ്മണിനെ നിയമിക്കാൻ സാധ്യത
+   https://malayalam.news18.com/news/sports/vvs-laxman-likely-to-coach-india-in-zimbabwe-odi-series-as-gautam-gambhir-focuses-on-australia-tests-rv-ws-l-797531.html
+8. തൃശൂരിൽ പ്രായപൂർത്തിയാകാത്ത ആൺകുട്ടികളെ ലൈംഗികമായി പീഡിപ്പിച്ച മദ്രസ അധ്യാപകൻ അറസ്റ്റിൽ
+   https://malayalam.news18.com/news/crime/madarsa-teacher-arrested-in-thrissur-for-allegedly-sexually-abusing-minor-boys-rv-ws-l-797518.html
+9. തിരുവനന്തപുരം സ്കൂളിലെ ഭക്ഷ്യവിഷബാധ:266 പേർ ചികിത്സയിൽ: ലൈസൻസില്ലാത്ത ചിക്കൻ സ്റ്റാൾ അടച്ചു
+   https://malayalam.news18.com/news/kerala/unlicensed-chicken-stall-closed-as-266-fell-ill-after-consuming-biryani-in-thiruvananthapuram-chemboor-srr-ws-l-797446.html
+10. തിരുവനന്തപുരം വിമാനത്താവളത്തിൽ മുസ്ലിം ലീഗ് വനിതാ കൗൺസിലർ ദുബായിൽ നിന്ന് കൊണ്ടുവന്ന സ്വർണം പിടിച്ചു
+   https://malayalam.news18.com/news/kerala/muslim-league-councillor-sajina-beevi-caught-with-219-grams-of-gold-at-thiruvananthapuram-airport-rv-ws-l-797479.html
+11. മതപരിവർത്തന നിരോധന, ഗോവധ നിരോധന നിയമങ്ങൾ കർണാടക ഉടൻ റദ്ദാക്കും: പ്രിയങ്ക് ഖാർഗെ
+   https://malayalam.news18.com/news/india/karnataka-government-to-soon-repeal-anti-conversion-and-cow-slaughter-laws-says-priyank-kharge-rv-ws-l-797482.html
+12. ഈ സഹോദരിമാരെ കണ്ടു പഠിക്കൂ! പത്താം വയസ്സിലും 12-ാം വയസ്സിലും ആടുവളർത്തൽ തുടങ്ങി; ഇന്ന് 20 ലക്ഷം രൂപയുടെ സംരംഭം
+   https://malayalam.news18.com/news/buzz/punjab-sisters-turn-goat-farming-into-rs-20-lakh-business-build-150-goat-enterprise-while-excelling-in-studies-rv-ws-l-797502.html
+13. കലോത്സവത്തിൽ ഭരതനാട്യത്തിന് ഒന്നാം സ്ഥാനത്തിന് 2 ലക്ഷം കൈക്കൂലി ആവശ്യപ്പെട്ട അധ്യാപകൻ പിടിയിൽ
+   https://malayalam.news18.com/news/crime/teacher-caught-taking-bribe-to-secure-bharatanatyam-first-prize-at-thiruvananthapuram-school-kalolsavam-rv-ws-l-797499.html
+14. കേരളത്തിൽ രണ്ട് മാസത്തിനിടെ കസ്റ്റംസ് പിടികൂടിയത് 32 കോടിയിലധികം വിലവരുന്ന 24 കിലോയിലധികം സ്വർണം
+   https://malayalam.news18.com/news/kerala/kerala-customs-seizes-over-24-kg-gold-worth-rs-32-crore-in-two-months-23-arrested-rv-ws-l-797457.html
+15. വിവാഹച്ചടങ്ങിനിടെ വിവരാവകാശ പ്രവർത്തകനെ വെടിവെച്ചുകൊന്നു; കർണാടക ബിജെപി എംഎൽഎയുടെ മകൻ ഒളിവിൽ
+   https://malayalam.news18.com/news/india/karnataka-bjp-mlas-son-absconding-after-allegedly-shooting-rti-activist-dead-at-wedding-srr-ws-l-797450.html
+16. ‘പള്ളിയിൽ പോയാൽ ഹിന്ദുവല്ലാതാകില്ല;&#x27; ഭാര്യ മതംമാറിയെന്നു കാണിച്ച് നൽകിയ വിവാഹമോചന ഹർജി തള്ളി
+   https://malayalam.news18.com/news/india/madras-hc-clarifies-praying-in-church-or-reading-bible-does-not-change-one-s-hindu-identity-sbs-ws-l-797451.html
+17. സിനിമ വിട്ട് ടാക്സി ഓടിച്ചു, മെക്കാനിക്കായി; &#x27;കാതൽദേശ&#x27;ത്തിലൂടെ താരോദയം; അബ്ബാസ് വീണ്ടും ടോളിവുഡിലേക്ക്
+   https://malayalam.news18.com/photogallery/film/former-south-indian-heartthrob-abbas-returns-to-films-after-working-as-taxi-driver-and-mechanic-in-new-zealand-rv-ws-l-797467.html
+18. ബുള്ളറ്റിലേറി സബ് ഇൻസ്പെക്ടർ ലൗലജൻ; ആരാധകരെ ആവേശത്തിലാക്കി &#x27;അതിമനോഹരം&#x27; ടീസർ
    https://malayalam.news18.com/news/film/athimanoharam-teaser-out-mohanlal-returns-as-si-laulajan-fans-thrilled-rv-ws-l-797429.html
-10. മഹാമാഘം 2027: സർക്കാർ ഇടപെടൽ ആവശ്യപ്പെട്ട് ഹൈക്കോടതിയിൽ പൊതുതാൽപര്യ ഹർജി
-   https://malayalam.news18.com/news/kerala/pil-in-kerala-high-court-seeks-government-intervention-for-smooth-conduct-of-tirunavaya-mahamagham-2027-rv-ws-l-797437.html
-11. മലയാളി യുവാവ് ബെംഗളൂരുവിലെ താമസസ്ഥലത്ത് മരിച്ച നിലയില്‍
-   https://malayalam.news18.com/news/kerala/kerala-youth-found-dead-at-bengaluru-residence-rv-ws-l-797433.html
-12. ‘സിഎം കാവൽ മിഷൻ’;ഭിന്നശേഷിക്കാർക്ക് ഗർഭകാലം മുതൽ ജീവിതാന്ത്യം വരെ സർക്കാരിന്റെ കരുതൽ
-   https://malayalam.news18.com/news/explained/keralam-chief-minister-satheesans-welfare-initiative-cm-kaval-mission-kerala-state-disability-empowerment-scheme-797415.html
-13. &#x27;മണ്ഡല പുനർനിർണയ ബില്ലിനെ പിന്തുണയ്ക്കുന്നില്ല&#x27; NCP(SP) ഭാരവാഹിത്വം രാജിവെച്ച് രോഹിത് പവാർ; മാർച്ച് പ്രഖ്യാപിച്ചു
-   https://malayalam.news18.com/news/india/rohit-pawar-quits-ncpsp-posts-over-support-for-delimitation-bill-announces-tractor-march-rv-ws-l-797413.html
-14. &#x27;എന്തുകൊണ്ട് നിങ്ങൾ ശരിയത്തിനെക്കുറിച്ച് സംസാരിക്കുന്നില്ല?&#x27; ഖാർഗെയുടെ &#x27;മനുസ്മൃതി&#x27; പരാമർശത്തിന് അമിത് ഷായുടെ മറുപടി
-   https://malayalam.news18.com/news/india/amit-shah-hits-back-at-kharges-manusmriti-remarks-asks-why-congress-avoids-discussing-sharia-law-rv-ws-l-797406.html
-15. ഒറ്റയാൾ പോരാളിയോ? രാഹുൽ ഗാന്ധിയുടെ ആക്രമണോത്സുക രാഷ്ട്രീയവും സഖ്യകക്ഷികളെ നഷ്ടപ്പെടുത്തുന്നതിന്റെ വിലയും
-   https://malayalam.news18.com/news/india/rahul-gandhis-aggressive-politics-costs-congress-allies-as-opposition-unity-faces-fresh-strain-rv-ws-l-797367.html
-16. ട്രെയിൻ ടിക്കറ്റ് ബുക്ക് ചെയ്യുമ്പോൾ ഈ &#x27;ടിക്ക്&#x27; മറക്കരുത്; അധിക ചെലവില്ലാതെ എസിയിൽ യാത്ര ചെയ്യാം!
-   https://malayalam.news18.com/news/money/auto-dont-miss-this-tick-while-booking-train-tickets-get-free-ac-class-upgrades-on-indian-railways-rv-ws-l-797416.html
-17. എട്ടുവർഷത്തെ പ്രണയവും ദാമ്പത്യവും; പ്രിയങ്കയ്ക്കൊപ്പമുള്ള അപൂർവ ചിത്രങ്ങൾ പങ്കുവെച്ച് നിക്ക് ജോനാസ്
+19. എട്ടുവർഷത്തെ പ്രണയവും ദാമ്പത്യവും; പ്രിയങ്കയ്ക്കൊപ്പമുള്ള അപൂർവ ചിത്രങ്ങൾ പങ്കുവെച്ച് നിക്ക് ജോനാസ്
    https://malayalam.news18.com/news/film/nick-jonas-priyanka-chopra-8th-anniversary-throwback-photos-mm-797412.html
-18. ഡേർട്ടി പിക്ച്ചർ രണ്ടാം ഭാഗം വരുന്നു; സ്‌ക്രീനിൽ ഈ നടിയുടെ കഥ കാണാം
+20. ഡേർട്ടി പിക്ച്ചർ രണ്ടാം ഭാഗം വരുന്നു; സ്‌ക്രീനിൽ ഈ നടിയുടെ കഥ കാണാം
    https://malayalam.news18.com/news/film/the-dirty-picture-2-zeenat-aman-biopic-to-come-on-screen-mm-797405.html
-19. എന്തുകൊണ്ട് സായ് പല്ലവിക്ക് ദീർഘകാലം സിനിമയിൽ തുടരാനാകും? മറുപടിയുമായി രമ്യ കൃഷ്ണൻ
-   https://malayalam.news18.com/news/film/ramya-krishnan-praises-sai-pallavi-praises-career-longevity-mm-797395.html
-20. &#x27;രജനീകാന്ത് അങ്കിൾ&#x27; വീണ്ടും മുന്നിൽ; ജയിലർ 2ലെ അനുഭവം അസ്ഥികളിൽ വരെ പതിഞ്ഞെന്ന് ഋതിക് റോഷൻ
-   https://malayalam.news18.com/news/film/rajinikanth-hrithik-roshan-reunion-jailer-2-mm-797378.html

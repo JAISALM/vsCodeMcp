@@ -661,6 +661,33 @@ def fetch_hf(date, log):
     return out
 
 
+_X_TIER_STATE = {"t0": None, "budget": None}
+
+
+def _x_tier_within_budget(log):
+    """Shared hard time budget across BOTH X tiers (accounts + search).
+    2026-12-03 (D348): the 17:30 evening run stalled 31+ min inside the X
+    tiers — throttled X + 36 sequential browser fetches + per-child
+    timeouts of 300-420 s each = a theoretical ~4 h worst case, which the
+    task engine stamped 0x41301. The budget caps the X cost at
+    `x_tier_budget_sec` (config, default 900 s); the remaining
+    handles/terms are static and get retried at the next bookend
+    (06:00 / 17:30), so deferral loses nothing. D202: the skip line names
+    the next tier."""
+    now = time.monotonic()
+    if _X_TIER_STATE["t0"] is None:
+        _X_TIER_STATE["t0"] = now
+        _X_TIER_STATE["budget"] = int(CFG.get("x_tier_budget_sec", 900))
+    if now - _X_TIER_STATE["t0"] > _X_TIER_STATE["budget"]:
+        log.append("x tier: time budget exhausted "
+                   f"({int(now - _X_TIER_STATE['t0'])}s > "
+                   f"{_X_TIER_STATE['budget']}s) — remaining handles/terms "
+                   "deferred to the next bookend (06:00/17:30); next tier = "
+                   "X via real-browser CDP (:9222) if needed right now")
+        return False
+    return True
+
+
 def fetch_x(date, log):
     """Best-effort unauth: syndication timeline-profile widget JSON.
 
@@ -670,6 +697,8 @@ def fetch_x(date, log):
     for i, acct in enumerate(CFG["x_accounts"]):
         if i:
             time.sleep(8)  # syndication rate-limits rapid sequential calls (429 seen 2026-10-25)
+            if not _x_tier_within_budget(log):
+                break
         url = f"https://syndication.twitter.com/srv/timeline-profile/screen-name/{acct}"
         try:
             r = requests.get(url, headers={"User-Agent": UA}, timeout=30)
@@ -970,6 +999,8 @@ def fetch_x_search(date, log):
     for i, term in enumerate(terms):
         if i:
             time.sleep(10)  # X search is rate-sensitive — pace it
+            if not _x_tier_within_budget(log):
+                break
         try:
             child_env = _x_child_env()
             res = subprocess.run(

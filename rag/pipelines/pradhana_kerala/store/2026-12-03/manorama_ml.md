@@ -2,33 +2,33 @@
 
 1. പലതരം ചായകൾ, വിവിധ രുചികൾ , ഒരേ വികാരം! നിങ്ങളും ഇങ്ങനെയാണോ ചായ ഉണ്ടാക്കുന്നത്?
    https://www.manoramaonline.com/cooking/food-news/2025/05/20/how-to-make-perfect-tea.html
-2. ഹോർത്തൂസ് ആദ്യദിനം: അക്ഷരത്തിര, ആശയക്കടൽ
-   https://www.manoramaonline.com/news/latest-news/2026/12/03/manorama-hortus-2026-kochi-day-one.html
-3. Manorama Hortus വാക്കിന്റെ പൂക്കാലം; മനോരമ ഹോർത്തൂസ് ഇന്നു മുതൽ കൊച്ചിയിൽ, സെഷനുകൾ രാവിലെ 10 മുതൽ
-   https://www.manoramaonline.com/news/latest-news/2026/12/03/manorama-hortus-2026-kochi.html
-4. അനധികൃതമായി ബംഗ്ലദേശിൽ നിന്ന് ഇന്ത്യയിലേക്ക് മനുഷ്യക്കടത്ത്; രണ്ടു പ്രതികൾ എൻഐഎ വലയിൽ
-   https://www.manoramaonline.com/news/latest-news/2026/12/03/nia-arrests-two-in-kozhikode-human-trafficking-case.html
-5. പ്രകാശം പരത്തുന്ന റീനാമ്മ; മെഴുകുതിരി നിർമാണത്തിലൂടെ ജീവിതം കരുപ്പിടിപ്പിക്കുന്ന വനിതയുടെ കഥ
-   https://www.manoramaonline.com/district-news/idukki/2026/12/02/reenamma-george-idukki-candle-making.html
-6. വീട്ടിൽ സംശയാസ്പദമായി യുവാവ്; സംഘർഷത്തിൽ ഗൃഹനാഥൻ മരിച്ചു, ഹൃദയാഘാതമെന്ന് പോസ്റ്റുമോർട്ടം റിപ്പോർട്ട്
-   https://www.manoramaonline.com/news/latest-news/2026/12/02/attingal-man-dies-of-heart-attack-following-scuffle-with-intruder.html
-7. ‘ഡാ, ഐപിഎൽ ഒക്കെ കളിക്കുമ്പോൾ അവിടെ മലയാളത്തിൽ പറഞ്ഞാൽ മതിയോ’: കയ്യടി നേടി സഞ്ജുവിന്റെ ‘ഗ്രൂമിങ്’, ഒടുവിൽ പൊട്ടിച്ചിരി– വിഡിയോ
-   https://www.manoramaonline.com/sports/cricket/2026/12/02/sanju-samson-huddle-speech-training-for-mohammed-sharafudeen-viral-video.html
-8. അഭിഷേകിന്റെ (52 പന്തിൽ 140) വെടിക്കെട്ട് സെഞ്ചറി, 300+ ടോട്ടലുമായി പഞ്ചാബിന്റെ ജയം; മറുപടി ബാറ്റിങ്ങിൽ തിളങ്ങി സർഫറാസ് (19 പന്തിൽ 65)
-   https://www.manoramaonline.com/sports/cricket/2026/12/02/abhishek-sharma-hundred-smat-super-league-punjab-score-mumbai.html
-9. സമാജ്‌വാദി പാർട്ടി എംപിയുമായി വിവാഹം, തൊട്ടുമുൻപ് റിങ്കു സിങ്ങിന് യോഗി ആദിത്യനാഥ് സർക്കാരിന്റെ വക വമ്പൻ ‘ഓഫർ’‌
-   https://www.manoramaonline.com/sports/cricket/2026/12/02/rinku-singh-offered-gazetted-officer-post-by-yogi-government-ahead-of-wedding.html
-10. ‘എൻആർഐ കമന്റേറ്റർ’: ഗംഭീറിന്റെ വിമർശനത്തിൽ ഒടുവിൽ നിലപാട് വ്യക്തമാക്കി സുനിൽ ഗാവസ്കർ
-   https://www.manoramaonline.com/sports/cricket/2026/12/02/i-am-what-i-am-sunil-gavaskar-on-gautam-gambhirs-nri-commentator-dig.html
-11. സ‍ഞ്ജുവിന്റെ ‘തന്ത്രങ്ങൾ’ ഫലിച്ചില്ല, മുൻ സഹതാരത്തിന് അതിവേഗ ഫിഫ്‌റ്റി; ബറോഡയ്‌ക്ക് വൻ ജയം; കേരളം തോറ്റ് പുറത്ത്
-   https://www.manoramaonline.com/sports/cricket/2026/12/02/syed-mushtaq-ali-trophy-2026-kerala-vs-barod-match-highlights-sanju-samson-mohammed-azharuddeen.html
-12. ‘പ്രണയത്തിന് മാത്രം പ്രായമാകില്ല’; 23–ാം വിവാഹ വാർഷികം ആഘോഷിച്ച് നടി സിമ്രൻ
-   https://www.manoramaonline.com/movies/movie-news/2026/12/02/actress-simran-celebrates-23rd-anniversary-deepak-bagga.html
-13. സൂര്യയെയും ആലിയയെയും പിന്നിലാക്കി മമിത ബൈജു; 2026ലെ പ്രശസ്തരായ താരങ്ങളുടെ പട്ടിക പുറത്തുവിട്ട് ഐഎംഡിബി
-   https://www.manoramaonline.com/movies/movie-news/2026/12/02/imdb-2026-popular-stars-and-directors-list-released-mamitha-baiju-top-8.html
-14. പുതിയ മാറ്റങ്ങൾക്ക് വഴിയൊരുക്കുന്ന ചുവടുവയ്പ്പ്: പ്രധാനമന്ത്രിയെ അഭിനന്ദിച്ച് അഞ്ജലി നായർ
-   https://www.manoramaonline.com/movies/movie-news/2026/12/02/anjali-nair-lok-sabha-delimitation-bill.html
-15. ‘മനസ്സറിഞ്ഞ് ചിരിക്കാൻ ഒരാളുണ്ടാകുക മനോഹരമായ അനുഗ്രഹം’: പങ്കാളിയെക്കുറിച്ച് ലെന
-   https://www.manoramaonline.com/movies/movie-news/2026/12/02/lena-shares-heartwarming-note-on-husband-prashanth-balakrishnan.html
-16. യുദ്ധമുഖത്തും അഭിനയമികവിലും പ്രണയത്തിലും മുടിചൂടാമന്നനായ മൈക്കിള്‍ കെയ്ന്‍; ഹോളിവുഡ് ഇതിഹാസം ജീവിതത്തിന് കട്ട് പറയുമ്പോള്‍
-   https://www.manoramaonline.com/movies/movie-news/2026/12/02/michael-caine-biography.html
+2. ഐഎസ്എൽ ആവേശത്തിൽ വീണ്ടും നഗരം: 6ന് കൊച്ചി മെട്രോ അധിക സർവീസുകൾ
+   https://www.manoramaonline.com/district-news/ernakulam/2026/12/03/kochi-metro-special-services-kerala-blasters-match.html
+3. മണ്ഡല പുനർനിർണയം: സീറ്റു വിഭജനം കീറാമുട്ടി; മലബാറിൽ എംഎൽഎമാർ കൂടും, നഗരങ്ങളിൽ കണ്ണുംനട്ട് ബിജെപി
+   https://www.manoramaonline.com/news/latest-news/2026/12/03/kerala-constituency-delimitation-political-map.html
+4. രക്ഷപ്പെട്ടത് ഭാഗ്യത്തിന്; റോ റോ സർവീസിനു മുന്നിലൂടെ മത്സ്യബന്ധന ബോട്ടിന്റെ അപകട യാത്ര; കേസെടുത്തു
+   https://www.manoramaonline.com/district-news/ernakulam/2026/12/03/fort-kochi-roro-boat-incident.html
+5. Manorama Hortus ‘ചന്ദ്രയാന് 500 കോടി, എസി റോഡിന് 675 കോടി!; ഞാൻ രാഷ്ട്രീയത്തിലേക്ക് വരാതിരുന്നത്..’; അഴിമതിയുടെ കാണാപ്പുറങ്ങൾ തുറന്നുകാട്ടി ബിജു പ്രഭാകർ
+   https://www.manoramaonline.com/news/latest-news/2026/12/03/manorama-hortus-biju-prabhakar-and-joy-mathew-on-kerala-corruption.html
+6. 40,000 നെൽമണികൾകൊണ്ട് നിർമിച്ച വാൾ കൃഷിമന്ത്രി ടി. സിദ്ദിഖിന് സമ്മാനിച്ച് കർഷക കലാകാരൻ
+   https://www.manoramaonline.com/district-news/thiruvananthapuram/2026/12/03/paddy-grain-sword-gifted-to-kerala-agriculture-minister.html
+7. 2000 അതിഥികൾ, ഹോട്ടൽ ഫ്ലോർ‍ മുഴുവന്‍ ബുക്ക് ചെയ്തു, വിളമ്പുക രാജകീയ വെജിറ്റേറിയൻ ഭക്ഷണം, വിവാഹത്തിനൊരുങ്ങി റിങ്കു സിങ്ങും പ്രിയയും
+   https://www.manoramaonline.com/sports/cricket/2026/12/03/rinku-singh-priya-saroj-wedding-guest-list-food-menu-celebrations.html
+8. ഒരു സമനിലയ്ക്കാണോ ഇത്ര ആവേശം, ആദ്യം ജയിക്ക് എന്നിട്ട് സംസാരിക്ക്: ഗൗതം ഗംഭീറിനെ നിര്‍ത്തിപ്പൊരിച്ച് ഇന്ത്യയുടെ ലോകകപ്പ് ജേതാവ്
+   https://www.manoramaonline.com/sports/cricket/2026/12/03/kris-srikkanth-slams-gautam-gambhir-nri-comment-controversy.html
+9. 18 പന്തിൽ അർധ സെഞ്ചറി, ഇംഗ്ലണ്ട് യുവ ബാറ്റർക്ക് ഇന്ത്യൻ പ്രീമിയര്‍ ലീഗ് വേണ്ട, പാക്ക് ലീഗിലേക്ക് ‘‍ഡയറക്ട് എൻട്രി’!
+   https://www.manoramaonline.com/sports/cricket/2026/12/03/anuerin-donald-confirmed-psl-direct-signing-ahead-auction-skip-ipl.html
+10. സിറാജിനു പിന്നാലെ മറ്റൊരു ഇന്ത്യൻ താരത്തിനു കൂടി പൊലീസ് ജോലി, ഡിഎസ്പിയായി ചുമതലയേറ്റ് 26 വയസ്സുകാരൻ സ്പിന്നർ
+   https://www.manoramaonline.com/sports/cricket/2026/12/03/ravi-bishnoi-dsp-rajasthan-police-indian-cricketers-police-service-jobs.html
+11. ‘ദയവായി ക്രിക്കറ്റിനെ രാഷ്ട്രീയത്തിൽനിന്ന് വേറിട്ടുനിർത്തണം, ഇന്ത്യ ഒരു ചുവടുവച്ചാൽ പാക്കിസ്ഥാൻ രണ്ട് ചുവടുകൾ വയ്ക്കും’: നഖ്‍വി
+   https://www.manoramaonline.com/sports/cricket/2026/12/03/if-they-take-one-step-well-take-two-mohsin-naqvi-reveals-chat-with-bcci.html
+12. Manorama Hortus ‘സിനിമയ്ക്കും ബ്ലാക്ക് മണി വേണ്ട, അഴിമതിയുടെ ദീർഘവീക്ഷണത്തിന് അവരെ ആദരിക്കണം; ഞാൻ മന്ത്രിയായാൽ...’: കയ്യടി നേടി ജോയ് മാത്യു
+   https://www.manoramaonline.com/movies/movie-news/2026/12/03/joy-mathew-biju-prabhakar-on-corruption-manorama-hortus.html
+13. ബ്ലാക്ക് മാജിക്കും ഫാന്റസിയും; ഗംഭീരമായി ‘മായൻ’: പ്രേക്ഷക പ്രതികരണം
+   https://www.manoramaonline.com/movies/movie-news/2026/12/03/jayasurya-mayan-movie-audience-response.html
+14. മമ്മൂക്ക പഠിപ്പിച്ച രീതി ഇന്നും പിന്തുടരുന്നു; അന്ന് ഇരുപതുകളുടെ തുടക്കത്തിൽ: ‘കാഴ്ച’യുടെ ഓർമകളുമായി പത്മപ്രിയ
+   https://www.manoramaonline.com/movies/movie-news/2026/12/03/actress-padmapriya-shares-kaazhcha-movie-memories.html
+15. ‘നവംബറിന്റെ ഇഷ്ടം’, &#39;സ്നേഹമാണ് ഏറ്റവും വലിയ അനുഗ്രഹം&#39;; 50-ാം പിറന്നാൾ ചിത്രങ്ങളുമായി കുഞ്ചാക്കോ ബോബൻ
+   https://www.manoramaonline.com/movies/movie-news/2026/12/03/kunchacko-boban-50th-birthday.html
+16. ‘ഇവിടെ വരെ എത്താൻ 16 വർഷം’; അഭിനയജീവിതത്തിൽ ആദ്യ അവാർഡുമായി സണ്ണി ലിയോണി
+   https://www.manoramaonline.com/movies/movie-news/2026/12/03/sunny-leone-first-acting-award-for-kennedy-movie.html

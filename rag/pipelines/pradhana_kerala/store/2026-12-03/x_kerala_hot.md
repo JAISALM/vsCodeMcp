@@ -2,102 +2,84 @@
 
 ## query: Kerala
 
-1. [2026-12-02T16:14:42.000Z] https://x.com/i/status/2128160941305123269
-   A very rare genre in Mollywood. If they get it right, this film can do really well, especially with no major competition for the next two weeks. Good pre-sales already. #Mayan in cinemas from tomorrow!
+1. [2026-12-02T14:48:30.000Z] https://x.com/i/status/2128139247626694732
+   Exclusive - Nivin Pauly on #Vijayam
 
-2. [2026-11-26T09:21:16.000Z] https://x.com/i/status/2125882570512421088
-   A vehicle meets with an accident in Kerala , and what follows is truly heartwarming. Humanity, compassion and solidarity above everything else. This is what makes Kerala special.
+2. [2026-12-03T10:01:55.000Z] https://x.com/i/status/2128429514430824792
+   I never knew such monsters existed in Kerala ?
 
-3. [2026-11-30T16:34:51.000Z] https://x.com/i/status/2127441236697272451
-   Kerala Assembly (140 seats) Delimitation in 2008: South Kerala lost 7 seats while North Kerala gained 7, notably Malappuram Dist. +4.
+3. [2026-11-26T08:23:45.000Z] https://x.com/i/status/2125868096431030282
+   A Tamil Nadu transport vehicle carrying pineapples met with an accident in Kerala , and this is what happened afterwards. Now imagine the scenes if the same incident had happened in a North Indian state.
 
-4. [2026-12-01T04:53:59.000Z] https://x.com/i/status/2127627245892370683
-   Kerala Football players Legendary Football players Chettas
+4. [2026-12-01T18:31:35.000Z] https://x.com/i/status/2127833002084646932
+   ഈ gov വന്നു രണ്ടു ദിവസം കഴിഞ്ഞപ്പോ പ്രിയദർശിനി ഫ്രീ കിട്ടിയില്ല എന്ന് പറഞ്ഞു കടിപിടി ഉണ്ടാക്കിയ ടീംസ് അല്ലേ. Below 50 IQ dehatis of Keralam
 
-5. [2026-11-30T08:33:15.000Z] https://x.com/i/status/2127320037073854845
-   #Ramayana team should visit Kerala for the success meet. I believe KBO is the biggest regional contributor of the movie.
+5. [2026-12-01T06:25:41.000Z] https://x.com/i/status/2127650324982993338
+   ശബരിമലയിൽ വരുന്ന എല്ലാവരും അയ്യപ്പനെ കണ്ടു തൊഴുകാൻ വരുന്നവർ ആയിക്കൊള്ളണം എന്നില്ലത്രേ, ഓകെ ശരിയാണ്, സാങ്കേതികമായ ഒരു വാദത്തിന് അത് സമ്മതിക്കാം പക്ഷേ അവർ സന്നിധാനത്ത് ആ ഹിന്ദു ക്ഷേത്രത്തിൽ എത്തുന്നത് ആ ഹിന്ദു ക്ഷേത്രവുമായി ബന്ധപ്പെട്ട സ്പോട്ട് ബുക്കിംഗ് അല്ലെങ്കിൽ ഓൺലൈൻ ബുക്കിംഗ്
 
-6. [2026-11-27T07:04:58.000Z] https://x.com/i/status/2126210657695773038
-   A railway station in Malappuram, Kerala
+6. [2026-11-26T18:44:47.000Z] https://x.com/i/status/2126024382485324014
+   Bihar and Keralam exists in same country
 
-7. [2026-12-02T02:53:53.000Z] https://x.com/i/status/2127959411692126560
-   In Keralam, 10 new LS seats likely: Payyannur, Nilambur, Manjeri, Tirur, Ottapalam, Kodungallur, Muvattupuzha, Poonjar, Adoor & Neyyattinkara. Via @Manojexpress
+7. [2026-12-03T11:46:50.000Z] https://x.com/i/status/2128455919105376337
+   By the end of today, #AakasamLoOkaTara will cross the 10 crore mark in Kerala !
 
-8. [2026-11-28T03:00:34.000Z] https://x.com/i/status/2126511540820172968
-   After delimitation in Keralam muslim league should ideally get minimum 6 seats, 4 around malappuram 1 in kozhikode dist and 1 with majority of Kasargod. But league being league, will settle for 3-4 seats and cong as usual will reap rewards of increase in M LS seat share .
-
-9. [2026-11-27T03:50:40.000Z] https://x.com/i/status/2126161758876491821
-   Keralam (India)
-
-10. [2026-12-02T11:56:45.000Z] https://x.com/i/status/2128096025558872165
-   
+8. [2026-12-03T08:02:33.000Z] https://x.com/i/status/2128399474364228010
+   ബാങ്കിലൂടെ ക്ഷേമം പെൻഷൻ കൊടുക്കാൻ യുഡിഎഫ് തീരുമാനം എടുത്തപ്പോൾ കമ്മ്യൂണിസ്റ്റുകാർ എതിർത്തില്ലേ ... ദേ ഇത് തന്നെ ആണ് കാരണം ആ എതിർപ്പിന് @vdsatheesan
 
 ## query: കേരളം
 
-1. [2026-12-01T06:20:11.000Z] https://x.com/i/status/2127648939528843516
-   ഒരു സംശയം - കേരളം ഗവർണർ ഭരണത്തിലാണോ? ഇവിടെ ഒരു സർക്കാരില്ലേ?
+1. [2026-12-02T14:54:56.000Z] https://x.com/i/status/2128140867949183351
+   4/ ഇനി ഒരേ അളവിൽ നോക്കാം: ജനുവരി 2026 (LDF): 3.67% ഓഗസ്റ്റ് 2026 (UDF): 4.67% സെപ്റ്റംബർ 2026 (UDF): 5.26% ഒക്ടോബർ 2026 (UDF): 6.22% കുറഞ്ഞതല്ല. തുടർച്ചയായി കൂടുന്നു. LDF കാലത്ത് തന്നെ കേരളം ഒന്നാം സ്ഥാനത്ത് നിന്ന് 6-ആം സ്ഥാനത്തേക്ക് താഴ്ന്നു
 
-2. [2026-11-28T02:55:57.000Z] https://x.com/i/status/2126510378356294069
-   500 മെഗാവാട്ട് അധിക വൈദ്യുതി അനുവദിക്കണം; കേന്ദ്രത്തോട് ആവശ്യപ്പെട്ട് കേരളം https:// madhyamam.com/n-1576514
+2. [2026-12-02T07:00:49.000Z] https://x.com/i/status/2128021551710900706
+   കേരളം കടൽവ്യാപാര ഹബ്ബാകുമോ? മിഷൻ സമുദ്രവുമായി വൻ നീക്കം!
 
-3. [2026-11-28T07:31:59.000Z] https://x.com/i/status/2126579843253117051
-   ഇതുപോലെ ഒരു നശിച്ച ജനത... മൈരാഹു അല്ലാതെ മറ്റൊരു ആരാധ്യൻ ഇല്ല. പക്ഷെ, ഹിന്ദുക്കളെ ചൊറിയാൻ വേണ്ടി മൈരാഹുവിന് മീതെ ഏത് തൂറാഹുവിനെ വരെ ആരാധിക്കും. ഇജ്ജാതി വൈറസുകൾ പെറ്റ് പെരുകിയിരിക്കുന്ന, കേരളം ആണ് മതേതരം. മൈരാഹു ഊക്ക് ബ്ബിർ
+3. [2026-11-30T06:35:38.000Z] https://x.com/i/status/2127290438344458672
+   എറണാകുളത്ത് യൂബർ ഡ്രൈവറിന്റെ മതം നോക്കി അധിക്ഷേപിച്ചവനും മലയാളി... പ്രബുദ്ധ കേരളം ആണ് പോലും... മാങ്ങാത്തൊലി..! uber taxi | ernakulam | viral video #ubertaxi #ernakulam #viralvideo
 
-4. [2026-11-28T10:44:23.000Z] https://x.com/i/status/2126628262029992351
-   കേരളം വേറെ രാജ്യം ആകാൻ പറ്റുമോ ? #DelimitationBill
+4. [2026-11-28T06:41:43.000Z] https://x.com/i/status/2126567195539120411
+   കേരളം സീറ്റ്‌ 20 ൽ നിന്ന് 30 ആക്കിയാൽ CPIMന് മത്സരിക്കാൻ 30 പേരെ കിട്ടില്ല എന്നതാണ് CPIM നെ ഭയപ്പെടുത്തുന്ന ഒന്നാമത്തെ സംഭവം മത്സരിക്കാൻ കഴിവുള്ള 10 വനിതകളെ കണ്ടെത്തുക എന്നതാണ് CPIM നെ ഭയപ്പെടുത്തുന്ന മറ്റൊരു സംഭവം. 30/30 or 1/30 എന്നതാകും റിസൾട്ട്‌ എന്നതാണ് അടുത്ത ഭയം
 
-5. [2026-11-28T11:55:00.000Z] https://x.com/i/status/2126646033551904958
-   കേരളം എന്നും ഭാരതത്തിന്റെ ഒപ്പം തന്നെയാവും... പറ്റാത്തവർ പൊയ്ക്കോളൂ
+5. [2026-11-28T03:00:01.000Z] https://x.com/i/status/2126511402685006181
+   കേരളം ഇപ്പോഴും ഒരു ഫാന്റസി വേൾഡിലാണ് | Vayujith | Nilin Kripakaran
 
-6. [2026-12-02T09:56:47.000Z] https://x.com/i/status/2128065834803470703
-   കരുതലിന്റെ പുതിയ ചുവടുവെപ്പ്. 'സിഎം കാവല്‍ മിഷന്‍ - കേരളം സംസ്ഥാന ഭിന്നശേഷി പുനരധിവാസ പദ്ധതി' പ്രഖ്യാപിച്ച് സര്‍ക്കാര്‍. ആരെയും ഒഴിവാക്കാതെ, ആരെയും പിന്നിലാക്കാതെ, ഓരോ ഭിന്നശേഷി വ്യക്തിക്കും ഓരോ കുടുംബത്തിനും കാവല്‍ #Keralamgovernment
+6. [2026-12-02T12:51:59.000Z] https://x.com/i/status/2128109924983226661
+   സ്വകാര്യ സർവകലാശാലകൾ വേണ്ടെന്നല്ല; നടപ്പാക്കും മുൻപ് പഠനം വേണം; പ്രൊഫ. എ.ജി.ജോർജ് | സമകാലികം നിയമം മാറിയാൽ കേരളം നോളജ് വാലി ആകുമോ? | സമകാലികം #ddnewsmalayalam #KnowledgeValley #PrivateUniversityBill #RojiMJohn #keralapolitics
 
-7. [2026-11-28T12:14:14.000Z] https://x.com/i/status/2126650873531224538
-   പറമ്പിലുള്ള പഴയ സർവ്വേ കല്ലും ആട്ടുകല്ലും അമ്മിക്കലുമൊക്കെ ഉടൻ മാറ്റിക്കോളൂ. നാളെ ഏതെങ്കിലും സംഘി വന്ന് അതിനെ ശിവലിംഗവും പറമ്പിനെ പുരാതന ക്ഷേത്രവുമാക്കിയാലോ
+7. [2026-11-26T15:18:19.000Z] https://x.com/i/status/2125972424051294488
+   സമുദ്ര കേരളം പദ്ധതി തിരുവനന്തപുരം ജില്ലയിൽ നിന്നു ആണോ സ്റ്റാർട്ട് ചെയുന്നത്
 
-8. [2026-11-28T19:46:13.000Z] https://x.com/i/status/2126764620983808471
-   എട്ടാം നൂറ്റാണ്ടിൽ കേരള കടാപ്പുറത്ത് കച്ചവടത്തിന് വന്നവര് മതം കൂടി വിറ്റപ്പോൾ മണ്ണും മനുഷ്യനെയും കൊടുത്ത് ഇരു കൈയ്യും നീട്ടി സ്വീകരിച്ച പുണ്ണ്യ ഭൂമിയാണ് കേരളം . മിഡിൽ ഈസ്റ്റിലെ ഒരൊറ്റ പൗരൻ ഇവിടെയില്ല ഹൈന്ദവ ജനത മതപരിവർത്തനം ചെയ്തവരാണ് മുസ്ലിങ്ങൾ
+8. [2026-12-02T13:00:18.000Z] https://x.com/i/status/2128112020763574407
+   കേരളം കൈകോർത്ത രക്ഷാ ദൗത്യം; SMA കുരുന്നുകള്‍ക്കായുള്ള ധനസമാഹരണം അവസാനിപ്പിച്ചു #SMA #SpinalMuscularAtrophy #Kerala #FundraisingCampaign #ReporterLive
 
-9. [2026-11-30T08:18:16.000Z] https://x.com/i/status/2127316268579709400
-   ഭാരതത്തിന്റെ ജനാധിപത്യഭൂപടത്തിൽ നിർണായകമായ മാറ്റങ്ങൾക്ക് വഴിയൊരുക്കുന്ന ചരിത്രപരമായ തീരുമാനത്തിനാണ് പാർലമെന്റ് സാക്ഷ്യം വഹിക്കുന്നത്... ചരിത്രബിൽ പാർലമെന്റിൽ അവതരിപ്പിച്ച കേന്ദ്രനിയമമന്ത്രി ശ്രീ. അർജുൻ റാം മേഘ്‌വാൾ ജി യോടൊപ്പം... വികസിത ഭാരതത്തിനൊപ്പം വികസിത കേരളം …
-
-10. [2026-11-30T07:00:38.000Z] https://x.com/i/status/2127296732040147063
-   'ക്ലീൻ കേരളം , ഗ്രീൻ കേരളം ' ; മുഖ്യാതിഥിയായി മലയാളത്തിന്റെ മെഗാ സ്റ്റാർ മമ്മൂട്ടിയെത്തുന്നു | Mammootty | Clean Keralam, Green Keralam #24News #MalayalamNews #latestnews #Mammootty #CleanKeralaGreenKerala
+9. [2026-11-29T07:55:59.000Z] https://x.com/i/status/2126948271608488374
+   മണ്ഡല പുനർനിർണയവുമായി ബന്ധപ്പെട്ട് പ്രതിപക്ഷം പ്രധാനമായും ഉന്നയിക്കുന്ന ആശങ്കകൾ ഇവയാണ്: ജനസംഖ്യ കൂടുതലുള്ള സംസ്ഥാനങ്ങൾക്ക് കൂടുതൽ ലോക്‌സഭാ സീറ്റുകൾ ലഭിക്കുമ്പോൾ ജനസംഖ്യ നിയന്ത്രിച്ച ദക്ഷിണേന്ത്യൻ സംസ്ഥാനങ്ങളുടെ രാഷ്ട്രീയ സ്വാധീനം കുറയുമോ എന്ന ആശങ്ക. കേരളം , തമിഴ്‌നാട് തുടങ്ങിയ
 
 ## query: Kochi OR Thrissur OR Kozhikode
 
-1. [2026-12-01T16:14:53.000Z] https://x.com/i/status/2127798599790805398
-   Imitated thrissur accent and lowkey i realise idk how to voice modulate
+1. [2026-11-30T15:02:22.000Z] https://x.com/i/status/2127417962332045556
+   In Thrissur , Kerala, sale of 1,248 acres of Waqf land in Alur have sparked demands for accountability and protection of Muslim trust property.
 
-2. [2026-11-29T04:11:09.000Z] https://x.com/i/status/2126891688954335632
-   for me, it’s the thrissur accent>
+2. [2026-12-02T09:48:03.000Z] https://x.com/i/status/2128063636900049031
+   KSWTD should explore a model similar to KSRTC’s wet-lease programme for boats, sourcing modern vessels from private manufacturers like NAValt or Samudra for Kochi -Kottayam-Alleppey-Kollam region. This could modernise the boats without a need of massive upfront public investment.
 
 3. [2026-11-28T14:49:46.000Z] https://x.com/i/status/2126690017712165304
    Kochi ORR Update : from reliable sources, it's understood that the crucial 3A notification publication is being delayed because of a one pending issue at Kumbalam side. However, @NHAI_Official
 
-4. [2026-11-29T17:26:03.000Z] https://x.com/i/status/2127091733590945847
-   If all the south indian states were students in a classroom and you were a strict, angry teacher with a beating stick. How would you treat each student based on their statewide overall socio-economic progress? @grok
+4. [2026-11-28T17:09:28.000Z] https://x.com/i/status/2126725171201679500
+   Puthanpalli Perunnal Ambu Thrissur
 
-5. [2026-11-29T17:48:28.000Z] https://x.com/i/status/2127097374313234844
-   Do this for all 14 districts of Kerala
+5. [2026-11-28T01:14:18.000Z] https://x.com/i/status/2126484795706446329
+   Fresh Sunrise From #Kochi Keralam
 
-6. [2026-11-29T17:49:28.000Z] https://x.com/i/status/2127097625367204057
-   Ernakulam: topper, gold star. Barely touch stick. Kochi engine runs. Alappuzha: solid 2nd. Light tap. Tourism & coir strong. Kollam: strong 3rd. Ports & cashew hum. Kottayam: bright. Light tap. Edu & rubber lead. Thrissur : cultural solid. One warning. Idukki: high PCI, terrain
+6. [2026-11-26T09:13:46.000Z] https://x.com/i/status/2125880683025576091
+   #WATCH | Thiruvananthapuram, Keralam: Northeast monsoon has been vigorous over Keralam. Rain occurred in most places in the state and at a few places in Lakshadweep. IMD Issues Yellow alert in Kozhikode , Malappuram, Ernakulam, Idukki, Kottayam, Alappuzha, Pathanamthitta, Kollam
 
-7. [2026-11-29T15:53:01.000Z] https://x.com/i/status/2127068323481522399
-   Add Malappuram, Kozhikode and Wayanad too. Full support to Kannada olatas
+7. [2025-07-06T08:31:10.000Z] https://x.com/i/status/1941776925124436469
+   Kadamakkudy in Kerala. Often listed amongst the most beautiful villages on earth… On my bucket list for this December, since I’m scheduled to be on a business trip to Kochi , which is just a half hour away… #SundayWanderer
 
-8. [2026-11-29T05:22:08.000Z] https://x.com/i/status/2126909555246510176
-   കോഴിക്കോട് 20കാരിയെ കൂട്ടബലാത്സംഗത്തിനിരയാക്കി സംഭവം; പ്രതികളെ കസ്റ്റഡിയില്‍ വാങ്ങാന്‍ പോലീസ് https:// sirajlive.com/police-to-seek -custody-of-accused-in-thamarassery-gang-rape-case.html … [ Kozhikode crime news, Kozhikode gang rape case, Kerala Police investigation, police custody application] #KozhikodeNews #KeralaPolice #CrimeNews
+8. [2026-11-26T05:00:02.000Z] https://x.com/i/status/2125816828001755533
+   He once delivered sacks of dog food on a scooter for his own failing startup. Investors wouldn't back him because he wasn't from an IIT or IIM. Years later, the company behind Naukri fully acquired his dating company for ₹127 crore. This is the story of Able Joseph from
 
-9. [2026-10-22T08:41:45.000Z] https://x.com/i/status/2113189050664505808
-   Palarum Kochi DC True DC alla enn parayunnath enthenn enik ariyilla Screen size aano prashnam ?
-
-10. [2026-11-26T14:15:16.000Z] https://x.com/i/status/2125956558282719253
-   കോഴിക്കോട്ട് സജീവമായി ആര്യ രാജേന്ദ്രന്‍; രാഷ്ട്രീയ ജീവിതത്തിൽ പുതിയ അധ്യായം ... Read more at: https:// manoramanews.com/kerala/politic s/2026/11/26/arya-rajendran-active-in-kozhikode-cpm-politics-ldf-event.html …
-
-11. [2026-11-29T04:11:35.000Z] https://x.com/i/status/2126891799667200145
-   Design of the upcoming Kumbalam - Thevara bridge in Kochi . @CMOkeralam
-
-12. [2026-11-26T05:00:20.000Z] https://x.com/i/status/2125816905785016740
-   Deloitte has opened its new office in Mangaluru, Karnataka.
+9. [2026-11-26T05:00:02.000Z] https://x.com/i/status/2125816830065365371
+   He took a job with an e-commerce company in Dubai, lived frugally, and saved to start again. At 26, he noticed something. His friends were successful, yet none of them could find a partner. At the time, matrimony sites were selling phone numbers to anyone who paid. Dating sites

@@ -473,3 +473,9 @@ render + meter done ~23:0x.
 - First world agent (7d5f3e89) burned its whole budget on planning, produced nothing
   → controller built world.tsx directly; future agent prompts: API essentials inline,
   small evidence set, "write the file first, then evidence".
+
+## ✅ RAG EVENING PASS 2026-12-03 — DONE (17:30 failure root-caused + fast-failed + 2 standing fixes)
+- **17:30 run (pid 37544) stalled in the X tier** (throttled X, 36 browser fetches, no tier budget) → 0x41301 stamp, no evening digest (D291 hard failure). **Fast-fail applied (author-approved):** killed run → X tier temporarily disabled (config backup) → clean re-run 18:01:59 (pid 21124) → **COMPLETED 18:17:24 exit 0**, audit END clean, `daily RAG complete`.
+- **Result:** news 7818 items · **79 newly indexed** · store **7986** · project 3926 chunks · HF +4 · pradhana digest updated (6/6 sources) · `digest_2026-12-03.md` fresh 18:14:34. Config restored (18+18).
+- **Standing fixes (D354):** (1) `_x_tier_within_budget()` — shared 900 s X-tier budget (`x_tier_budget_sec`), D202 skip line, compile+smoke PASS. (2) `reddit_search` tier fixed — playwright now in `rag\.venv` (was missing → broken in EVERY run since 11-30); LIVE VERIFIED (7 SERP items via CDP :9222).
+- **Next check (12-04 06:00 morning):** reddit_search lines real in scheduled.log · X within budget · no 0x41301 repeat.
