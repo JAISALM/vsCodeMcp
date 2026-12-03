@@ -66,7 +66,7 @@ T0 sheet already exists: `D:\models\shorts\tactical\arsenal_mancity_11-29_data.m
 `F:\football_made_simple\malabar_baller_barca_atm_FULL_2k.mp4` (7:38.8, 32.6 MB). Short: v1 (66.8 s)
 12:20 → first clean 90 s v2 (14:3x) → **author 14:44 rejected v2 as thin ("only the 2nd goal, missing
 both teams' tactics, last 15 s nothing, not catchy") → D351 WHOLE-MATCH standard → v3 DELIVERED
-15:09: `F:\football_made_simple\malabar_baller_barca_atm_SHORT_2k.mp4` (1440×2560, 90.0 s, 8.93 MB)** —
+15:09 → **v3.2 DELIVERED 15:29 per D353 (CTA = final 5 s + tactical density: pass chain 1-2-3, blocked-line diagram, ball numbers, PK spot/dive, numbers-game logic): `F:\football_made_simple\malabar_baller_barca_atm_SHORT_2k.mp4` (1440×2560, 90.0 s, 9.32 MB)** —
 6 beats (both shapes + 26' PK + 50' mechanism + 88' + stakes), live score strip 0-0→1-0→2-0→2-1,
 tactics to 1:20, CTA 80-90 s, catchy hook "THE WALL BENT. THE WALL BROKE." Narration v3.1
 (256 w / 78.3 s, Simeone rephrased out, Raphinya→Raffinia) · stream `voice_stream_v3.json` (249 tok,
