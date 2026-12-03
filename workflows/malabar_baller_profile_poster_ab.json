@@ -1,0 +1,1761 @@
+{
+  "id": "malabar-baller-poster-ab-0001",
+  "revision": 0,
+  "last_node_id": 138,
+  "last_link_id": 30,
+  "nodes": [
+    {
+      "id": 101,
+      "type": "UNETLoader",
+      "pos": [
+        40,
+        40
+      ],
+      "size": [
+        320,
+        82
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "unet_name",
+          "name": "unet_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "unet_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "weight_dtype",
+          "name": "weight_dtype",
+          "type": "COMBO",
+          "widget": {
+            "name": "weight_dtype"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "MODEL",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            1
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
+      "widgets_values": [
+        "krea2_turbo_fp8_scaled.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "unet_name": "krea2_turbo_fp8_scaled.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    {
+      "id": 102,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        40,
+        180
+      ],
+      "size": [
+        320,
+        82
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 1
+        },
+        {
+          "localized_name": "lora_name",
+          "name": "lora_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "strength_model",
+          "name": "strength_model",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "MODEL",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            2
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "krea2_lineart_v1_fp16.safetensors",
+        0.85
+      ],
+      "widgets_values_named": {
+        "lora_name": "Krea2-realism-V2.safetensors",
+        "strength_model": 1
+      }
+    },
+    {
+      "id": 103,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        40,
+        320
+      ],
+      "size": [
+        320,
+        82
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 2
+        },
+        {
+          "localized_name": "lora_name",
+          "name": "lora_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "strength_model",
+          "name": "strength_model",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "MODEL",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            3
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "Typnosis_Krea2.safetensors",
+        0.9
+      ],
+      "widgets_values_named": {
+        "lora_name": "Krea2_Cinematic_Artstyle.safetensors",
+        "strength_model": 0.7
+      }
+    },
+    {
+      "id": 104,
+      "type": "CLIPLoader",
+      "pos": [
+        40,
+        460
+      ],
+      "size": [
+        320,
+        106
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "clip_name",
+          "name": "clip_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "clip_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "type",
+          "name": "type",
+          "type": "COMBO",
+          "widget": {
+            "name": "type"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "device",
+          "name": "device",
+          "shape": 7,
+          "type": "COMBO",
+          "widget": {
+            "name": "device"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "CLIP",
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            4,
+            5
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen3vl_4b_fp8_scaled.safetensors",
+        "krea2",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+        "type": "krea2",
+        "device": "default"
+      }
+    },
+    {
+      "id": 105,
+      "type": "VAELoader",
+      "pos": [
+        40,
+        600
+      ],
+      "size": [
+        320,
+        58
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "vae_name",
+          "name": "vae_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "vae_name"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "VAE",
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            10
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "qwen_image_vae.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
+    },
+    {
+      "id": 106,
+      "type": "CLIPTextEncode",
+      "pos": [
+        440,
+        120
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "clip",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 4
+        },
+        {
+          "localized_name": "text",
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "CONDITIONING",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            6
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "Official 2010 FIFA World Cup South Africa poster style, bold flat 2D vector illustration, single bright yellow background, giant hand-drawn organic black block lettering: the word MALABAR on the top row and the word BALLER on the second row, both rows ending in the SAME single giant letter R on the right side inside a small cream rounded card, with two thin black arrows pointing from each word into the R, below a confident cartoon football with two round black eyes and a smirk and two stubby black arms with round white hands, one arm raised, standing on a flat cream Kerala state of India map silhouette at the bottom with a small black pentagon marker, thick confident black outlines, flat white and cream shapes, subtle halftone dot texture in the yellow, minimal composition, clean professional sports poster, square 1:1"
+      ],
+      "widgets_values_named": {
+        "text": ""
+      }
+    },
+    {
+      "id": 107,
+      "type": "CLIPTextEncode",
+      "pos": [
+        440,
+        340
+      ],
+      "size": [
+        400,
+        200
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "clip",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 5
+        },
+        {
+          "localized_name": "text",
+          "name": "text",
+          "type": "STRING",
+          "widget": {
+            "name": "text"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "CONDITIONING",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            7
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "photo, photorealistic, 3d render, plastic, blurry, watermark, signature, extra words, misspelled text, extra letters, deformed letters, gradient, drop shadow, noise"
+      ],
+      "widgets_values_named": {
+        "text": "blonde, European features, pale skin, pink skin, plastic smooth skin, beauty retouching, glamour lighting, text, watermark, extra fingers, distorted hands, adult proportions on children, heavy makeup, cartoon, 3d render, brand logos, legible printed text, visible hair on women, bare arms on women, low neckline on women, identical faces, same face repeated, symmetrical generic face, armband, sacred thread, mauli, mooli, thread tied on arm, bracelets, jewellery"
+      }
+    },
+    {
+      "id": 108,
+      "type": "KSampler",
+      "pos": [
+        800,
+        120
+      ],
+      "size": [
+        320,
+        262
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 3
+        },
+        {
+          "localized_name": "positive",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 6
+        },
+        {
+          "localized_name": "negative",
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 7
+        },
+        {
+          "localized_name": "latent_image",
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 8
+        },
+        {
+          "localized_name": "seed",
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "steps",
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "cfg",
+          "name": "cfg",
+          "type": "FLOAT",
+          "widget": {
+            "name": "cfg"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "sampler_name",
+          "name": "sampler_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "sampler_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "scheduler",
+          "name": "scheduler",
+          "type": "COMBO",
+          "widget": {
+            "name": "scheduler"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "denoise",
+          "name": "denoise",
+          "type": "FLOAT",
+          "widget": {
+            "name": "denoise"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "control_after_generate",
+          "name": "control_after_generate",
+          "type": "COMBO",
+          "widget": {
+            "name": "control_after_generate"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "LATENT",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            9
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        42,
+        "randomize",
+        10,
+        1.0,
+        "euler",
+        "simple",
+        1.0
+      ],
+      "widgets_values_named": {
+        "seed": 42,
+        "control_after_generate": "randomize",
+        "steps": 10,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1
+      }
+    },
+    {
+      "id": 109,
+      "type": "EmptyLatentImage",
+      "pos": [
+        800,
+        340
+      ],
+      "size": [
+        300,
+        100
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "localized_name": "LATENT",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            8
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        1024,
+        1024,
+        1
+      ]
+    },
+    {
+      "id": 110,
+      "type": "VAEDecode",
+      "pos": [
+        1140,
+        120
+      ],
+      "size": [
+        200,
+        60
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "samples",
+          "name": "samples",
+          "type": "LATENT",
+          "link": 9
+        },
+        {
+          "localized_name": "vae",
+          "name": "vae",
+          "type": "VAE",
+          "link": 10
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "IMAGE",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            11
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      }
+    },
+    {
+      "id": 111,
+      "type": "SaveImage",
+      "pos": [
+        1400,
+        120
+      ],
+      "size": [
+        320,
+        90
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 11
+        },
+        {
+          "localized_name": "filename_prefix",
+          "name": "filename_prefix",
+          "type": "STRING",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "poster_ab_A_krea2"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "krea2_char1_face"
+      }
+    },
+    {
+      "id": 121,
+      "type": "UNETLoader",
+      "pos": [
+        40,
+        780
+      ],
+      "size": [
+        320,
+        100
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "localized_name": "MODEL",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            12
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
+      "widgets_values": [
+        "qwen_image_2.1_bf16.safetensors",
+        "default"
+      ]
+    },
+    {
+      "id": 122,
+      "type": "CLIPLoader",
+      "pos": [
+        40,
+        920
+      ],
+      "size": [
+        320,
+        120
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "localized_name": "CLIP",
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            13,
+            14
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors",
+        "qwen_image",
+        "default"
+      ]
+    },
+    {
+      "id": 123,
+      "type": "VAELoader",
+      "pos": [
+        40,
+        1080
+      ],
+      "size": [
+        320,
+        80
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "localized_name": "VAE",
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            19
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "qwen_image_2.1_vae_bf16.safetensors"
+      ]
+    },
+    {
+      "id": 124,
+      "type": "CLIPTextEncode",
+      "pos": [
+        440,
+        620
+      ],
+      "size": [
+        360,
+        180
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "clip",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 13
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "CONDITIONING",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            15
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "Official 2010 FIFA World Cup South Africa poster style, bold flat 2D vector illustration, single bright yellow background, giant hand-drawn organic black block lettering: the word MALABAR on the top row and the word BALLER on the second row, both rows ending in the SAME single giant letter R on the right side inside a small cream rounded card, with two thin black arrows pointing from each word into the R, below a confident cartoon football with two round black eyes and a smirk and two stubby black arms with round white hands, one arm raised, standing on a flat cream Kerala state of India map silhouette at the bottom with a small black pentagon marker, thick confident black outlines, flat white and cream shapes, subtle halftone dot texture in the yellow, minimal composition, clean professional sports poster, square 1:1"
+      ]
+    },
+    {
+      "id": 125,
+      "type": "CLIPTextEncode",
+      "pos": [
+        440,
+        840
+      ],
+      "size": [
+        360,
+        180
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "clip",
+          "name": "clip",
+          "type": "CLIP",
+          "link": 14
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "CONDITIONING",
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            16
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPTextEncode"
+      },
+      "widgets_values": [
+        "photo, photorealistic, 3d render, plastic, blurry, watermark, signature, extra words, misspelled text, extra letters, deformed letters, gradient, drop shadow, noise"
+      ]
+    },
+    {
+      "id": 126,
+      "type": "EmptyLatentImage",
+      "pos": [
+        800,
+        620
+      ],
+      "size": [
+        300,
+        100
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "localized_name": "LATENT",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            17
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptyLatentImage"
+      },
+      "widgets_values": [
+        1024,
+        1024,
+        1
+      ]
+    },
+    {
+      "id": 127,
+      "type": "KSampler",
+      "pos": [
+        800,
+        840
+      ],
+      "size": [
+        320,
+        280
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 12
+        },
+        {
+          "localized_name": "positive",
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 15
+        },
+        {
+          "localized_name": "negative",
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 16
+        },
+        {
+          "localized_name": "latent_image",
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 17
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "LATENT",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            18
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        7,
+        "randomize",
+        25,
+        1.0,
+        "euler",
+        "simple",
+        1.0
+      ]
+    },
+    {
+      "id": 128,
+      "type": "VAEDecode",
+      "pos": [
+        1140,
+        840
+      ],
+      "size": [
+        220,
+        80
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "samples",
+          "name": "samples",
+          "type": "LATENT",
+          "link": 18
+        },
+        {
+          "localized_name": "vae",
+          "name": "vae",
+          "type": "VAE",
+          "link": 19
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "IMAGE",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            20
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 129,
+      "type": "SaveImage",
+      "pos": [
+        1400,
+        840
+      ],
+      "size": [
+        360,
+        280
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 20
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "poster_ab_B_qwen21"
+      ]
+    },
+    {
+      "id": 131,
+      "type": "UNETLoader",
+      "pos": [
+        40,
+        1240
+      ],
+      "size": [
+        320,
+        82
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "unet_name",
+          "type": "COMBO",
+          "link": null
+        },
+        {
+          "name": "weight_dtype",
+          "type": "COMBO",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "MODEL",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            21
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
+      "widgets_values": [
+        "minimax_h3_image_pruned_int8_convrot.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "unet_name": "krea2_turbo_fp8_scaled.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    {
+      "id": 132,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        40,
+        1380
+      ],
+      "size": [
+        320,
+        82
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "MODEL",
+          "link": 21
+        },
+        {
+          "localized_name": "lora_name",
+          "name": "lora_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "strength_model",
+          "name": "strength_model",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "MODEL",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            22
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "ig_tiktok_aesthetic_h3_lora_v1_500.safetensors",
+        0.8
+      ],
+      "widgets_values_named": {
+        "lora_name": "Krea2-realism-V2.safetensors",
+        "strength_model": 1
+      }
+    },
+    {
+      "id": 133,
+      "type": "CLIPLoader",
+      "pos": [
+        40,
+        1520
+      ],
+      "size": [
+        320,
+        106
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip_name",
+          "type": "COMBO",
+          "link": null
+        },
+        {
+          "name": "type",
+          "type": "COMBO",
+          "link": null
+        },
+        {
+          "name": "device",
+          "type": "COMBO",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "CLIP",
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            23
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen3vl_32b_minimax_h3_int8_convrot.safetensors",
+        "minimax",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_4b_fp8_scaled.safetensors",
+        "type": "krea2",
+        "device": "default"
+      }
+    },
+    {
+      "id": 134,
+      "type": "VAELoader",
+      "pos": [
+        40,
+        1660
+      ],
+      "size": [
+        320,
+        58
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "vae_name",
+          "type": "COMBO",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "VAE",
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            24,
+            29
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "minimax_h3_image_vae_fp16.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "qwen_image_vae.safetensors"
+      }
+    },
+    {
+      "id": 135,
+      "type": "MiniMaxH3ImageConditioning",
+      "pos": [
+        440,
+        1360
+      ],
+      "size": [
+        320,
+        260
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 23
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 24
+        },
+        {
+          "name": "images.image_1",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            25,
+            27
+          ]
+        },
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            26
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MiniMaxH3ImageConditioning"
+      },
+      "widgets_values": [
+        "Official 2010 FIFA World Cup South Africa poster style, bold flat 2D vector illustration, single bright yellow background, giant hand-drawn organic black block lettering: the word MALABAR on the top row and the word BALLER on the second row, both rows ending in the SAME single giant letter R on the right side inside a small cream rounded card, with two thin black arrows pointing from each word into the R, below a confident cartoon football with two round black eyes and a smirk and two stubby black arms with round white hands, one arm raised, standing on a flat cream Kerala state of India map silhouette at the bottom with a small black pentagon marker, thick confident black outlines, flat white and cream shapes, subtle halftone dot texture in the yellow, minimal composition, clean professional sports poster, square 1:1",
+        1024,
+        1024
+      ]
+    },
+    {
+      "id": 136,
+      "type": "KSampler",
+      "pos": [
+        800,
+        1360
+      ],
+      "size": [
+        320,
+        262
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 22
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 25
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 27
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 26
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "cfg",
+          "type": "FLOAT",
+          "link": null
+        },
+        {
+          "name": "sampler_name",
+          "type": "COMBO",
+          "link": null
+        },
+        {
+          "name": "scheduler",
+          "type": "COMBO",
+          "link": null
+        },
+        {
+          "name": "denoise",
+          "type": "FLOAT",
+          "link": null
+        },
+        {
+          "name": "control_after_generate",
+          "type": "COMBO",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "LATENT",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            28
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
+      "widgets_values": [
+        13,
+        "randomize",
+        6,
+        1.0,
+        "euler",
+        "simple",
+        1.0
+      ],
+      "widgets_values_named": {
+        "seed": 42,
+        "control_after_generate": "randomize",
+        "steps": 10,
+        "cfg": 1,
+        "sampler_name": "euler",
+        "scheduler": "simple",
+        "denoise": 1
+      }
+    },
+    {
+      "id": 137,
+      "type": "VAEDecode",
+      "pos": [
+        1140,
+        1360
+      ],
+      "size": [
+        210,
+        60
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 28
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 29
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            30
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 138,
+      "type": "SaveImage",
+      "pos": [
+        1400,
+        1360
+      ],
+      "size": [
+        320,
+        90
+      ],
+      "flags": {},
+      "order": null,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 30
+        },
+        {
+          "name": "filename_prefix",
+          "type": "STRING",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "poster_ab_C_h3image"
+      ],
+      "widgets_values_named": {
+        "filename_prefix": "krea2_char1_face"
+      }
+    }
+  ],
+  "links": [
+    [
+      1,
+      101,
+      0,
+      102,
+      0,
+      "MODEL",
+      "MODEL"
+    ],
+    [
+      2,
+      102,
+      0,
+      103,
+      0,
+      "MODEL",
+      "MODEL"
+    ],
+    [
+      3,
+      103,
+      0,
+      108,
+      0,
+      "MODEL",
+      "MODEL"
+    ],
+    [
+      4,
+      104,
+      0,
+      106,
+      0,
+      "CLIP",
+      "CLIP"
+    ],
+    [
+      5,
+      104,
+      0,
+      107,
+      0,
+      "CLIP",
+      "CLIP"
+    ],
+    [
+      6,
+      106,
+      0,
+      108,
+      1,
+      "CONDITIONING",
+      "CONDITIONING"
+    ],
+    [
+      7,
+      107,
+      0,
+      108,
+      2,
+      "CONDITIONING",
+      "CONDITIONING"
+    ],
+    [
+      8,
+      109,
+      0,
+      108,
+      3,
+      "LATENT",
+      "LATENT"
+    ],
+    [
+      9,
+      108,
+      0,
+      110,
+      0,
+      "LATENT",
+      "LATENT"
+    ],
+    [
+      10,
+      105,
+      0,
+      110,
+      1,
+      "VAE",
+      "VAE"
+    ],
+    [
+      11,
+      110,
+      0,
+      111,
+      0,
+      "IMAGE",
+      "IMAGE"
+    ],
+    [
+      12,
+      121,
+      0,
+      127,
+      0,
+      "MODEL",
+      "MODEL"
+    ],
+    [
+      13,
+      122,
+      0,
+      124,
+      0,
+      "CLIP",
+      "CLIP"
+    ],
+    [
+      14,
+      122,
+      0,
+      125,
+      0,
+      "CLIP",
+      "CLIP"
+    ],
+    [
+      15,
+      124,
+      0,
+      127,
+      1,
+      "CONDITIONING",
+      "CONDITIONING"
+    ],
+    [
+      16,
+      125,
+      0,
+      127,
+      2,
+      "CONDITIONING",
+      "CONDITIONING"
+    ],
+    [
+      17,
+      126,
+      0,
+      127,
+      3,
+      "LATENT",
+      "LATENT"
+    ],
+    [
+      18,
+      127,
+      0,
+      128,
+      0,
+      "LATENT",
+      "LATENT"
+    ],
+    [
+      19,
+      123,
+      0,
+      128,
+      1,
+      "VAE",
+      "VAE"
+    ],
+    [
+      20,
+      128,
+      0,
+      129,
+      0,
+      "IMAGE",
+      "IMAGE"
+    ],
+    [
+      21,
+      131,
+      0,
+      132,
+      0,
+      "MODEL",
+      "MODEL"
+    ],
+    [
+      22,
+      132,
+      0,
+      136,
+      0,
+      "MODEL",
+      "MODEL"
+    ],
+    [
+      23,
+      133,
+      0,
+      135,
+      0,
+      "CLIP",
+      "CLIP"
+    ],
+    [
+      24,
+      134,
+      0,
+      135,
+      1,
+      "VAE",
+      "VAE"
+    ],
+    [
+      25,
+      135,
+      0,
+      136,
+      1,
+      "CONDITIONING",
+      "CONDITIONING"
+    ],
+    [
+      26,
+      135,
+      1,
+      136,
+      3,
+      "LATENT",
+      "LATENT"
+    ],
+    [
+      27,
+      135,
+      0,
+      136,
+      2,
+      "CONDITIONING",
+      "CONDITIONING"
+    ],
+    [
+      28,
+      136,
+      0,
+      137,
+      0,
+      "LATENT",
+      "LATENT"
+    ],
+    [
+      29,
+      134,
+      0,
+      137,
+      1,
+      "VAE",
+      "VAE"
+    ],
+    [
+      30,
+      137,
+      0,
+      138,
+      0,
+      "IMAGE",
+      "IMAGE"
+    ]
+  ],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}
