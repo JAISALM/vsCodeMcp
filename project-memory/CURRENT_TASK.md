@@ -1,5 +1,20 @@
 # CURRENT TASK
 
+## 🔥 BAR 2-1 ATM FULL VIDEO (2026-12-03, DEADLINE = UPLOAD TODAY) — status
+**TARGET (author, verbatim):** "yesterday barcelone vs atletico game happened, so our today's goal is to analyze that game and upload the video no matter what … we need a youtube video, and a short one … today we are aiming for a upload, dont mess it up."
+**HARD TARGETS:** 16:9 YouTube video (1920×1080 → **2K 2560×1440**) + 9:16 short (60–90 s) → `F:\football_made_simple\` (files: `malabar_baller_barca_atm_FULL_2k.mp4` + short). **ASPECT RULE (author correction):** YouTube = 16:9 — the portrait Arsenal-v3 was called a miss.
+**LOCKED FACTS (source of truth):** BAR 2–1 ATM, 2026-12-02, Spotify Camp Nou, att 57,722. 26' PK (Koke foul on Yamal's right-side slalom; Raphinha chips it, Oblak dives wrong way) · 50' Yamal via Olmo release (Barrios sweeper-pivot gap) · 88' David via Álvarez 1v1 vs Jesus (subbed on 86'). BAR 42 pts top (14-0-1, 6 clear, 7-game streak) · ATM 34 pts → 3rd. `D:\models\shorts\tactical\session_tmp\baratm\findings.md` + `narr_full.txt` (1404 words, 15 paragraphs) = LOCKED.
+**BUILD STATE (2026-12-03 ~11:40 IST):**
+- [x] Narration: **Kokoro George (bm_george) — D338 author pick** → `baratm\voice_george.wav` (456.28 s, 24 kHz).
+- [x] Timing lane: whisper base.en word-timestamps → **cached `baratm\voice_stream.json`** (1428 tokens; NEVER re-transcribe) → anchors v2 + 146 caption sentences with word-level ms.
+- [x] `src\barcfull\BarcaFull.tsx` (16:9, 695 lines) — 12 scenes, real DUR map, 3 goal flashes, ScoreStrip top-right, word-level karaoke captions. **ALL QA STILL FIXES APPLIED + VERIFIED** (see D339: ScoreStrip corner · S3 fact-lock · S4 foul text · S8 arrow direction · S9 David/E.García · words_barca.ts comma bug).
+- [x] tsc: 0 barcfull errors. Final locked anchors: S1 0 · S2 377 · S3 1498 · S4 2629 · S5 3917 · S6 5231 · S7 6133 · S8 7281 · S9 8364 · S10 9182 · S11 9835 · S12 11221 · TOTAL 13763; goals 1-0@4464 · 2-0@6977 · 2-1@8706.
+- [ ] **IN FLIGHT:** full 1080p render (bg job pwsh-250: `npx remotion render BarcaFull out\barca_full_1080.mp4 --codec=h264`).
+- [ ] Then: ffmpeg lanczos 2560×1440 crf17 → mux `voice_george.wav` (`-c:v copy -c:a aac -b:a 192k`, NO -shortest) → `F:\football_made_simple\malabar_baller_barca_atm_FULL_2k.mp4`.
+- [ ] 9:16 short (60–90 s) → F:\.
+- [ ] Present both files + author review.
+**KEY COMMANDS:** anchors `& "E:\comfyUi_latest\ComfyUI_windows_portable\python_embeded\python.exe" "D:\models\shorts\remotion\src\barcfull\stage3_barca_anchors.py"` · tsc `cd D:\models\shorts\remotion; & "C:\Program Files\nodejs\npx.cmd" tsc --noEmit` · still `npx.cmd remotion still BarcaFull out\qa\<label>.png --frame=<N> --log=error` (env TEMP/TMP/TMPDIR=`D:\models\shorts\remotion-tmp`, CHROME_EXECUTABLE=`C:\Program Files\Google\Chrome\Application\chrome.exe`) · 2K `D:\ffmpeg\ffmpeg-2025-08-25-git-1b62f9d3ae-full_build\bin\ffmpeg -i in -vf "scale=2560:1440:flags=lanczos" -c:v libx264 -crf 17 -preset slow out`.
+
 ## Football channel (Malabar Baller) — content sourcing + full-match pipeline (2026-12-02)
 **AUTHOR SCOPE LOCK (D329 + D330):** EPL + La Liga + Bundesliga + Serie A + **UCL + UEL FULL MATCHES**
 (highlights are too short: YouTube ~3 min, FanCode/JioHotstar <10 min — tactical explanation needs
