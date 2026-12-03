@@ -38,3 +38,26 @@ Moving from the "Ground Reality" (First Half) to the "Mind-Trip" (Second Half).
 - **Git Safety Net (D131):** all `.md` files committed via `utilities\commit_md.ps1` (scheduled task `VsCodeMcp-MdDailyCommit`, daily 22:30). Nuked/corrupted files are restored from git history.
 - **Local RAG (D194, 2026-10-25):** `D:\models\vsCodeMcp\rag\` — chunking → embedding → vector store → search. Replaces "load all MD at once". Daily task `VsCodeMcp-RagDaily` (08:00) fetches AI news (Reddit/HF/X) + re-indexes project MD. Stack: `all-MiniLM-L6-v2` CPU embed (sentence-transformers; **Ollama NOT installed**), **FAISS-cpu** store (ChromaDB Rust bindings broken on this machine — D194). Query: `rag\.venv\Scripts\python.exe rag\query.py "<keywords>"`. Seed 2026-10-25: 1,248 project chunks + 65 news items.
 - **Batch runner (2026-11-27):** daily task `VsCodeMcp-BatchDaily` (08:00, WakeToRun + StartWhenAvailable) runs `utilities\run_batch_daily.ps1` — all batch jobs one by one, idempotent + resume + sha256-verified, logged to `batch_logs\`. Chain: IPv4 proxy prereq (8888) → RGBMocap model downloads direct-curl into `D:\RGBMoCapInstaller\toyxyz_RGBMocap\models\` (`pva` pvanet.pt 3.3GB Drive = **Drive per-file quota, auto-retries daily** · `rife49` ready · `sam31_people` ready; store = 30.1 GB verified) → **community watch** (`rag\weekly_watch.py`, daily, appends `DAILY_WATCH.md` block) → **lab watch** (`utilities\weekly_lab_diff.py`, Mondays, auto-cutoff + `rag\news\lab_watch_<date>.md`). Replaces the session reminders (deleted 11-27). No CLI (avoids app-lock collision), no GPU work (D192). RAG daily stays its own task (`VsCodeMcp-RagDaily` 08:00).
+
+## CONTENT OPERATION — 4 CHANNELS (visible to EVERY session; full details = `docs\CHANNELS_PLAN.md`)
+
+The author runs **4 content channels** (daily from 2026-11-25). Single source of truth = `docs\CHANNELS_PLAN.md` (formats, pipelines, data sources, per-channel open items). Compact map:
+
+| # | Channel | Purpose (author) | Language | Cadence |
+|---|---|---|---|---|
+| 1 | **learnhadithAndQuranDaily** | "for becoming better muslim" — daily 40 s hadith/Quran **EXPLAINERS** tied to current affairs, always a WARNING beat, **NO recitation audio** (copyright) | EN+ML (8 accounts) | Daily |
+| 2 | **pradhaana_prashnam** | revenue — punchline-first issue explainers ("the main issue"), news-scraper fed, simple-yet-effective humor | ML | weekly/daily (news-driven) |
+| 3 | **Football Talkies** (malabar baller) | revenue — **90-sec animated tactical shorts** (D342-D347): 2D team-jersey colors, extended-highlights-sourced, fast / no-repetition / attention-holding / one-mechanism, simple CTA | EN | per major match |
+| 4 | **Jaisal Cut** | "where as artist i perform" — the author's own art / cinema (Krea2/ComfyUI character lane) | — | slow-burn (cinema, own timeline) |
+
+**Shared standards:** 1080×1920 @60 · Template B v8 · **D041 HARD: no music ever** (natural sounds only) · narration = Voice Studio · SFX synthesized · distribution cuts + ffprobe verify. **Football is being rebuilt** as the 90-sec animated tactical short (D342-D347 — see `DECISIONS.md`); first production = BAR vs ATM.
+
+## AUTHOR'S FUTURE PLAN (visible to EVERY session; full detail = `project-memory\CAREER.md` — READ IT FIRST, D251)
+
+The author's whole future plan (single source of truth) = `project-memory\CAREER.md`. Compact map:
+- **The film (soul line):** the Jaisal project (two-timeline Kerala football film — his story) + his-story short film + kids' cartoon. Bespoke AI video (Krea2 refs → MiniMax H3). **Also his interview portfolio** — "one body of work, two payoffs: the film AND the job."
+- **The content operation:** the 4 channels above (① hadith/Quran = becoming a better muslim; ② pradhana + ③ football = revenue; ④ Jaisal Cut = art). "First one is for becoming better muslim, other two are for revenue."
+- **The job (deadline):** remote offer > 11 LPA by **March 2027** (by Eid/Ramzan 2027). Java + Spring + **Angular** + AI-pipeline-as-differentiator → GCC/Europe/US-remote.
+- **GOAL (re-confirmed 11-23):** ① content deadline FIRST — **50+ total video uploads + 5 completed Jaisal-Cut videos** → ② THEN Angular learning + interview-prep → ③ job by Eid al-Fitr/Ramadan 2027.
+- **Daily floors (the "ambitious and lazy syndrome" trait → FLOOR + SPRINTS):** 1 NeetCode problem/day + check-in · Quran/Arabic 30–45 min/day · pushup ladder 20→100. "The most beloved deeds are the constant ones, even if small."
+- **Current window (12-01):** TWO-WEEK channel-stabilization (→ ~12-15) before job-market prep resumes. Author verbatim: "taking things slowly putting trust in allah."
