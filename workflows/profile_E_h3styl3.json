@@ -111,7 +111,7 @@
       },
       "widgets_values": [
         "Style_transfer_v1.1_AIToolkit_step1600.safetensors",
-        1.0
+        0.0
       ],
       "widgets_values_named": {
         "lora_name": "Style_transfer_v1.1_AIToolkit_step1600.safetensors",
@@ -285,7 +285,7 @@
         "Node name for S&R": "MiniMaxH3ImageConditioning"
       },
       "widgets_values": [
-        "Styl3_transf3r - flat 2D sports-poster illustration in the EXACT style of <Picture 1>: bold confident thick black ink outlines, flat solid color fills, subtle halftone dot texture, no photorealism, no 3D, no gradients, no soft shadows. Composition on a warm turmeric yellow flat background, square 1:1 poster. Top half: bold hand-drawn black display lettering - MALABA on the first row, BALLE on the second row, both rows missing their final R; a single giant shared letter R on the right side inside a small cream rounded card; two thin black curved arrows, one from each word, pointing into the R. Bottom half: the exact silhouette of <Picture 2> - a proper Kerala state map in off-white with a thick black outline, a small black pentagon marker at its center. A confident round cartoon football character standing on the map: a white ball body with black pentagon patches, a face with two round black eyes and a smirk, two stubby black arms with round white hands, one arm raised waving. Clean minimal professional sports poster, no people, no extra text, no watermark, no logo.",
+        "Flat 2D sports-poster illustration in the EXACT style of <Picture 1>: bold confident thick black ink outlines, flat solid single-color fills, subtle halftone dot texture, crisp clean shapes - no photorealism, no 3D, no gradients, no soft shadows, no painterly brush texture. Warm turmeric yellow flat background, square 1:1 poster. Top half: bold hand-drawn black display lettering - MALABA on the first row, BALLE on the second row, both rows missing their final R; a single giant shared letter R on the right side inside a small cream rounded card; two thin black curved arrows, one from each word, pointing into the R. Bottom half: a large flat off-white silhouette of the Indian state of Kerala with a thick black outline - COPY THE EXACT SILHOUETTE OF <Picture 2>: a long narrow diagonal strip running from northwest to southeast, curved like a banana, wider at the northern end, tapering to a pointed southern tip, smooth western coastline, jagged eastern mountain edge - same orientation and proportions as <Picture 2>, no simplification, no re-interpretation; a small black pentagon marker at its center. A confident round cartoon football character standing on the map: a white ball body with black pentagon patches, a face with two round black eyes and a smirk, two stubby black arms with round white hands, one arm raised waving. Clean minimal professional sports poster. No people, no extra text, no watermark, no logo, no other landmass.",
         1024,
         1024
       ],
@@ -534,7 +534,7 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "malabar_style_ref.jpg",
+        "h_style_ref.png",
         "image"
       ],
       "widgets_values_named": {
