@@ -389,7 +389,7 @@
         }
       },
       "widgets_values": [
-        "Professional flat 2D sports-poster illustration in the EXACT art style of <Picture 2>. A large clean map of the Indian state of Kerala - the exact shape, proportions and border of the map in <Picture 1> - filled white, thick black outline, completely clean surface: NO labels, NO markers, NO dots, NO text on the map. A confident round cartoon football character stands on the map: a white ball body with black pentagon patches, a face with two round black eyes and a smirk, two stubby black arms with round white hands, one arm raised waving. Use only the colors of <Picture 3>: white, turmeric yellow, black. Bold confident thick black ink outlines, flat solid single-color fills, warm turmeric yellow background. Clean minimal professional sports poster. NO people, NO text, NO letters, NO words, NO typography, NO watermark, NO logo, nothing extra added to the composition.",
+        "Professional 2D sports-poster design in the EXACT art style of <Picture 2>. The Indian state of Kerala - the exact shape, proportions and border of the map in <Picture 1>, in the exact vertical orientation of <Picture 1> - rendered as a skateboard deck. A confident round cartoon football character stands on the map-deck riding it like a skateboard: a white ball body with black pentagon patches, a face with two round black eyes and a smirk, two stubby black arms with round white hands, one arm raised. The map is completely clean: NO labels, NO markers, NO dots, NO text on the map itself. Bold confident typography above the map: the title MALABA on the first line and BALLE on the second line in bold hand-drawn black display lettering, both lines missing their final R; a single giant shared letter R on the right side inside a small cream rounded card; two thin black curved arrows, one from each word, pointing into the R. Below the title a clean tagline bar reading TACTICAL BREAKDOWNS - 90 SECONDS. Thick black ink outlines, flat solid fills, professional poster design. NO watermark, NO logo, nothing extra added to the composition.",
         1024,
         1024
       ],
@@ -708,7 +708,7 @@
         }
       },
       "widgets_values": [
-        "kerala_map_ref.png",
+        "kerala_map_vertical.png",
         "image"
       ],
       "widgets_values_named": {
@@ -783,85 +783,6 @@
       ],
       "widgets_values_named": {
         "image": "kerala_map_ref.png",
-        "upload": "image"
-      }
-    },
-    {
-      "id": 212,
-      "type": "LoadImage",
-      "pos": [
-        1241.9508952166966,
-        3.315146928004466
-      ],
-      "size": [
-        282.798828125,
-        102
-      ],
-      "flags": {},
-      "order": 5,
-      "mode": 0,
-      "inputs": [
-        {
-          "localized_name": "image",
-          "name": "image",
-          "type": "COMBO",
-          "widget": {
-            "name": "image"
-          },
-          "link": null
-        },
-        {
-          "localized_name": "choose file to upload",
-          "name": "upload",
-          "type": "IMAGEUPLOAD",
-          "widget": {
-            "name": "upload"
-          },
-          "link": null
-        }
-      ],
-      "outputs": [
-        {
-          "localized_name": "IMAGE",
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            313
-          ]
-        },
-        {
-          "localized_name": "MASK",
-          "name": "MASK",
-          "type": "MASK",
-          "links": null
-        }
-      ],
-      "properties": {
-        "ue_properties": {
-          "version": "8.0.2",
-          "widget_ue_connectable": {},
-          "input_ue_unconnectable": {},
-          "title_regex": null,
-          "input_regex": null,
-          "group_regex": null,
-          "title_regex_invert": false,
-          "input_regex_invert": false,
-          "group_regex_invert": false,
-          "apply_to_unrepeated": 0,
-          "send_to_any": 0,
-          "string_to_combo": 0,
-          "repeated_type_rule": 0,
-          "group_restricted": 0,
-          "color_restricted": 0
-        },
-        "Node name for S&R": "LoadImage"
-      },
-      "widgets_values": [
-        "palette_white_yellow.png",
-        "image"
-      ],
-      "widgets_values_named": {
-        "image": "paint.jpg",
         "upload": "image"
       }
     }
@@ -961,14 +882,6 @@
       0,
       205,
       6,
-      "IMAGE"
-    ],
-    [
-      313,
-      212,
-      0,
-      205,
-      7,
       "IMAGE"
     ]
   ],
