@@ -55,6 +55,17 @@ morning session — BEFORE anything else:
 4. `StartWhenAvailable=True` is set (persisted 2026-11-15) — the task now
    auto-catches-up on next boot after a missed 08:00; the manual check above
    is still the verification tier.
+   **2026-12-04 NOTE (two operational findings):** (a) the rag venv is uv-managed —
+   the task's `venv\Scripts\python.exe` is a LAUNCHER that re-exec's the uv base
+   python (two PIDs, parent-child), and that re-exec DETACHES the bat's
+   `scheduled.log` redirect (12-04: zero lines all morning while the run was
+   healthy). `scheduled.log` is a best-effort bat-level copy only — the process's
+   OWN content surface is `news\logs\daily_YYYY-MM-DD.log` (opened by `daily.py`
+   itself; phase lines land when `fetch_news.run()` returns, so a header-only file
+   mid-fetch is NORMAL). (b) `reddit_html_top.py` children can linger a while AFTER
+   writing their tier files (slow browser-profile close) — before killing a
+   "stuck" tier child, check whether its sub's files were written (store folder
+   mtimes); killing is safe either way (parent continues, files already in store).
    **2026-11-28 UPDATE:** both morning tasks (`VsCodeMcp-RagDaily` +
    `VsCodeMcp-BatchDaily`) now also carry **WakeToRun=true** (verified via
    `schtasks /query /xml` output — NOTE: the CIM `Principal.WakeToRun`
