@@ -60,7 +60,8 @@
     "image model",
     "blender",
     "AI motion capture",
-    "AI short drama"
+    "AI short drama",
+    "qwen4"
   ],
   "reddit_search_terms": [
     "ComfyReel",
@@ -92,7 +93,8 @@
     "gaussian splatting",
     "comfyui",
     "video generation",
-    "ltx compositing"
+    "ltx compositing",
+    "qwen4"
   ],
   "reddit_mirrors": [
     "redlib.catsarch.com",
