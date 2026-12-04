@@ -184,7 +184,7 @@
       },
       "widgets_values": [
         0,
-        "Make this a wide YouTube channel banner in the same yellow style and colors. The same football character looking at a big tactical board, with a choke piece on the board and tactical keywords written on it like sticky notes (PRESS, MARKING, LANE, OVERLAP). Keep the MALABA BALLE title in the same font style. Put the tagline TACTICAL BREAKDOWNS - 90 SECONDS and the handle @MALABARBALLER at the bottom right. Same clean flat 2D style.",
+        "Recolor this poster with a new two-color palette: (1) change the background color from the current dark yellow to little industry standard yellow and replace the black color from the text with contemporary color to the industry standard yellow, also make the map visible fully. (2) Remove the black pentagon dots from the Kerala map so it is a clean white silhouette with only its black outline. Keep everything else EXACTLY as it is: the football character, the cream R card, the two curved arrows, the layout and the composition. Do NOT change anything else.",
         false,
         false,
         4096,
@@ -192,8 +192,8 @@
         1,
         25,
         false,
-        1344,
-        768,
+        1024,
+        1024,
         "euler",
         "simple",
         891836227295375,
@@ -206,7 +206,7 @@
       ],
       "widgets_values_named": {
         "resolution": 0,
-        "prompt": "Make this a wide YouTube channel banner in the same yellow style and colors. The same football character looking at a big tactical board, with a choke piece on the board and tactical keywords written on it like sticky notes (PRESS, MARKING, LANE, OVERLAP). Keep the MALABA BALLE title in the same font style. Put the tagline TACTICAL BREAKDOWNS - 90 SECONDS and the handle @MALABARBALLER at the bottom right. Same clean flat 2D style.",
+        "prompt": "Recolor this poster with a new two-color palette: (1) change the background color from the current dark yellow to little industry standard yellow and replace the black color from the text with contemporary color to the industry standard yellow, also make the map visible fully. (2) Remove the black pentagon dots from the Kerala map so it is a clean white silhouette with only its black outline. Keep everything else EXACTLY as it is: the football character, the cream R card, the two curved arrows, the layout and the composition. Do NOT change anything else.",
         "switch_1": false,
         "thinking": false,
         "max_length": 4096,
@@ -214,8 +214,8 @@
         "cfg": 1,
         "steps": 25,
         "switch": false,
-        "width": 1344,
-        "height": 768,
+        "width": 1024,
+        "height": 1024,
         "scheduler": "euler",
         "scheduler_1": "simple",
         "seed": 891836227295375,
@@ -258,13 +258,13 @@
       ],
       "properties": {},
       "widgets_values": [
-        "profile_cover",
+        "profile_tagline",
         "png",
         "8-bit",
         "sRGB"
       ],
       "widgets_values_named": {
-        "filename_prefix": "profile_cover",
+        "filename_prefix": "profile_tagline",
         "format": "png",
         "format.bit_depth": "8-bit",
         "format.input_color_space": "sRGB"
@@ -1117,13 +1117,13 @@
               "Node name for S&R": "EmptyLatentImage"
             },
             "widgets_values": [
-              1344,
-              768,
+              1024,
+              1024,
               1
             ],
             "widgets_values_named": {
-              "width": 1344,
-              "height": 768,
+              "width": 1024,
+              "height": 1024,
               "batch_size": 1
             }
           },
@@ -1577,14 +1577,14 @@
               "Node name for S&R": "TextEncodeQwenImage21"
             },
             "widgets_values": [
-              "Make this a wide YouTube channel banner in the same yellow style and colors. The same football character looking at a big tactical board, with a choke piece on the board and tactical keywords written on it like sticky notes (PRESS, MARKING, LANE, OVERLAP). Keep the MALABA BALLE title in the same font style. Put the tagline TACTICAL BREAKDOWNS - 90 SECONDS and the handle @MALABARBALLER at the bottom right. Same clean flat 2D style.",
+              "Recolor this poster with a new two-color palette: (1) change the background color from the current dark yellow to little industry standard yellow and replace the black color from the text with contemporary color to the industry standard yellow, also make the map visible fully. (2) Remove the black pentagon dots from the Kerala map so it is a clean white silhouette with only its black outline. Keep everything else EXACTLY as it is: the football character, the cream R card, the two curved arrows, the layout and the composition. Do NOT change anything else.",
               "",
-              768
+              1024
             ],
             "widgets_values_named": {
-              "prompt": "Make this a wide YouTube channel banner in the same yellow style and colors. The same football character looking at a big tactical board, with a choke piece on the board and tactical keywords written on it like sticky notes (PRESS, MARKING, LANE, OVERLAP). Keep the MALABA BALLE title in the same font style. Put the tagline TACTICAL BREAKDOWNS - 90 SECONDS and the handle @MALABARBALLER at the bottom right. Same clean flat 2D style.",
+              "prompt": "Recolor this poster with a new two-color palette: (1) change the background color from the current dark yellow to little industry standard yellow and replace the black color from the text with contemporary color to the industry standard yellow, also make the map visible fully. (2) Remove the black pentagon dots from the Kerala map so it is a clean white silhouette with only its black outline. Keep everything else EXACTLY as it is: the football character, the cream R card, the two curved arrows, the layout and the composition. Do NOT change anything else.",
               "negative_prompt": "",
-              "resolution": 768
+              "resolution": 1024
             }
           },
           {
