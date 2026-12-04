@@ -2,7 +2,7 @@
   "id": "flux2kv-malabar-profile",
   "revision": 0,
   "last_node_id": 692,
-  "last_link_id": 1746,
+  "last_link_id": 1748,
   "nodes": [
     {
       "id": 122,
@@ -164,12 +164,12 @@
         {
           "name": "positive",
           "type": "CONDITIONING",
-          "link": 1745
+          "link": 1747
         },
         {
           "name": "negative",
           "type": "CONDITIONING",
-          "link": 1746
+          "link": 1748
         }
       ],
       "outputs": [
@@ -292,7 +292,7 @@
         "secondTabWidth": 65
       },
       "widgets_values": [
-        "Professional 2D sports-poster design in the EXACT art style of Figure 2. The Indian state of Kerala - the exact shape, proportions and border of the map in Figure 1, in the exact vertical orientation of Figure 1 - rendered as a skateboard deck. A confident round cartoon football character stands on the map-deck riding it like a skateboard: a white ball body with black pentagon patches, a face with two round black eyes and a smirk, two stubby black arms with round white hands, one arm raised. The map is completely clean: NO labels, NO markers, NO dots, NO text on the map itself. Bold confident typography above the map: the title MALABA on the first line and BALLE on the second line in bold hand-drawn black display lettering, both lines missing their final R; a single giant shared letter R on the right side inside a small cream rounded card; two thin black curved arrows, one from each word, pointing into the R. Below the title a clean tagline bar reading TACTICAL BREAKDOWNS - 90 SECONDS. Thick black ink outlines, flat solid fills, professional poster design. NO watermark, NO logo, nothing extra added to the composition."
+        "Professional 2D sports poster in a vibrant flat graphic style. Layout: a confident round cartoon football character stands in the upper area of the poster, and directly BELOW it, on the map, its feet rest on the map of the Indian state of Kerala - the map is the EXACT shape, proportions and border of Figure 1 with NO deviation, completely clean: NO labels, NO markers, NO dots, NO text on the map. The map sits below the character like a platform, the way a skateboard deck sits under a rider. Vibrant color palette: a rich amber background, the character a white ball body with black pentagon patches, two round black eyes and a smirk, two stubby black arms with round white hands, one arm raised; bold black ink outlines throughout; a vivid red-orange accent for small details. Bold confident typography above the map: the title MALABA on the first line and BALLE on the second line in bold hand-drawn display lettering, both lines missing their final R; a single giant shared letter R on the right side inside a small cream rounded card; around the R card several small dots and thin connecting lines, like a tactical diagram, so the R card reads as tactical; two thin curved arrows, one from each word, pointing into the R. Below the title a clean tagline bar reading TACTICAL BREAKDOWNS - 90 SECONDS. NO watermark, NO logo, NO other characters, nothing extra added to the composition."
       ],
       "color": "#232",
       "bgcolor": "#353"
@@ -809,100 +809,6 @@
       ]
     },
     {
-      "id": 131,
-      "type": "ImageScaleToTotalPixels",
-      "pos": [
-        560,
-        1860
-      ],
-      "size": [
-        280,
-        150
-      ],
-      "flags": {},
-      "order": 11,
-      "mode": 0,
-      "inputs": [
-        {
-          "name": "image",
-          "type": "IMAGE",
-          "link": 216
-        }
-      ],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            210
-          ]
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "ImageScaleToTotalPixels",
-        "cnr_id": "comfy-core",
-        "ver": "0.8.2",
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65
-      },
-      "widgets_values": [
-        "lanczos",
-        1,
-        1
-      ]
-    },
-    {
-      "id": 81,
-      "type": "LoadImage",
-      "pos": [
-        70,
-        1510
-      ],
-      "size": [
-        330,
-        490
-      ],
-      "flags": {},
-      "order": 5,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [
-        {
-          "name": "IMAGE",
-          "type": "IMAGE",
-          "links": [
-            216
-          ]
-        },
-        {
-          "name": "MASK",
-          "type": "MASK",
-          "links": null
-        }
-      ],
-      "properties": {
-        "Node name for S&R": "LoadImage",
-        "cnr_id": "comfy-core",
-        "ver": "0.8.2",
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65
-      },
-      "widgets_values": [
-        "reference1.jpg",
-        "image"
-      ]
-    },
-    {
       "id": 76,
       "type": "LoadImage",
       "pos": [
@@ -988,19 +894,15 @@
       ],
       "outputs": [
         {
-          "label": "positive",
           "name": "CONDITIONING",
-          "type": "CONDITIONING",
           "links": [
-            212
+            1747
           ]
         },
         {
-          "label": "negative",
           "name": "CONDITIONING_1",
-          "type": "CONDITIONING",
           "links": [
-            213
+            1748
           ]
         }
       ],
@@ -1064,76 +966,6 @@
       ],
       "color": "#222",
       "bgcolor": "#000"
-    },
-    {
-      "id": 132,
-      "type": "93041a64-452a-477a-9447-40330b7c1136",
-      "pos": [
-        1060,
-        1860
-      ],
-      "size": [
-        250,
-        144
-      ],
-      "flags": {},
-      "order": 18,
-      "mode": 0,
-      "inputs": [
-        {
-          "label": "positive",
-          "name": "conditioning",
-          "type": "CONDITIONING",
-          "link": 212
-        },
-        {
-          "label": "negative",
-          "name": "conditioning_1",
-          "type": "CONDITIONING",
-          "link": 213
-        },
-        {
-          "name": "pixels",
-          "type": "IMAGE",
-          "link": 210
-        },
-        {
-          "name": "vae",
-          "type": "VAE",
-          "link": 211
-        }
-      ],
-      "outputs": [
-        {
-          "label": "positive",
-          "name": "CONDITIONING",
-          "type": "CONDITIONING",
-          "links": [
-            1745
-          ]
-        },
-        {
-          "label": "negative",
-          "name": "CONDITIONING_1",
-          "type": "CONDITIONING",
-          "links": [
-            1746
-          ]
-        }
-      ],
-      "properties": {
-        "proxyWidgets": [],
-        "cnr_id": "comfy-core",
-        "ver": "0.8.2",
-        "enableTabs": false,
-        "tabWidth": 65,
-        "tabXOffset": 10,
-        "hasSecondTab": false,
-        "secondTabText": "Send Back",
-        "secondTabOffset": 80,
-        "secondTabWidth": 65
-      },
-      "widgets_values": []
     }
   ],
   "links": [
@@ -1282,44 +1114,12 @@
       "VAE"
     ],
     [
-      210,
-      131,
-      0,
-      132,
-      2,
-      "IMAGE"
-    ],
-    [
       211,
       127,
       0,
       132,
       3,
       "VAE"
-    ],
-    [
-      212,
-      134,
-      0,
-      132,
-      0,
-      "CONDITIONING"
-    ],
-    [
-      213,
-      134,
-      1,
-      132,
-      1,
-      "CONDITIONING"
-    ],
-    [
-      216,
-      81,
-      0,
-      131,
-      0,
-      "IMAGE"
     ],
     [
       219,
@@ -1354,16 +1154,16 @@
       "CONDITIONING"
     ],
     [
-      1745,
-      132,
+      1747,
+      134,
       0,
       138,
       1,
       "CONDITIONING"
     ],
     [
-      1746,
-      132,
+      1748,
+      134,
       1,
       138,
       2,
