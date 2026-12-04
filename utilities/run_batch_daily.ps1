@@ -160,6 +160,21 @@ if (Select-String -Path $dw -Pattern ("^## {0} " -f $today) -ErrorAction Silentl
   Log "[watch] DAILY_WATCH.md already has today's entry - skip watches"
 } else {
   Log "[watch] community watch (rag\weekly_watch.py)..."
+  # 2026-12-04 (author: "we are missing it"): the 06:00 batch historically ran BEFORE
+  # RagDaily's fetch finished (~06:40), so the watch read YESTERDAY's store only
+  # (the "reddit 50+: 0" streak was a timing artifact, not a wall). Wait for today's
+  # store dir + digest (up to 50 min); proceed best-effort if the RAG run is missing.
+  $storeToday = "D:\models\vsCodeMcp\rag\news\$today"
+  $digestToday = "D:\models\vsCodeMcp\rag\news\digest_$today.md"
+  $storeReady = (Test-Path $storeToday) -and (Test-Path $digestToday)
+  $waited = 0
+  while (-not $storeReady -and $waited -lt 3000) {
+    Start-Sleep -Seconds 60
+    $waited += 60
+    $storeReady = (Test-Path $storeToday) -and (Test-Path $digestToday)
+  }
+  if ($storeReady) { Log "[watch] today's store + digest ready (waited ${waited}s) - watch includes today's fetch" }
+  else { Log "[watch] today's store/digest still missing after ${waited}s - watch proceeds with window as-is (RAG daily may have failed; named in digest per D202)" }
   $sw2 = [Diagnostics.Stopwatch]::StartNew()
   $wout = (& $pyWatch "D:\models\vsCodeMcp\rag\weekly_watch.py" 2>&1 | Out-String)
   $wcode = $LASTEXITCODE
@@ -178,8 +193,14 @@ if (Select-String -Path $dw -Pattern ("^## {0} " -f $today) -ErrorAction Silentl
   } else {
     Log "[labwatch] not Monday - skip (runs Mondays only)"
   }
-  $entry = "## $today (auto - VsCodeMcp-BatchDaily)`n- community watch: $wsummary (details: rag\news\weekly_watch_$today.md)"
-  if ($isMonday) { $entry += "`n- lab watch: $lfresh (details: rag\news\lab_watch_$today.md)" }
+  $entry = "## $today (auto - VsCodeMcp-BatchDaily)`n- community watch: $wsummary"
+  if ($isMonday) { $entry += "`n- lab watch: $lfresh" }
+  # 2026-12-04 (author): FULL details inline in the rolling DAILY_WATCH.md itself
+  # (reddit posts + X items with date/handle/title + HF lists) - not just a pointer.
+  $ww = "D:\models\vsCodeMcp\rag\news\weekly_watch_$today.md"
+  if (Test-Path $ww) { $entry += "`n" + (Get-Content $ww -Raw -Encoding UTF8) }
+  $lw = "D:\models\vsCodeMcp\rag\news\lab_watch_$today.md"
+  if ($isMonday -and (Test-Path $lw)) { $entry += "`n" + (Get-Content $lw -Raw -Encoding UTF8) }
   Add-Content -Path $dw -Value $entry -Encoding UTF8
   Log "[watch] DAILY_WATCH.md entry appended for $today"
 }

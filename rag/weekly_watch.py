@@ -54,7 +54,7 @@ def main():
         for fn in sorted(os.listdir(os.path.join(NEWS_DIR, d))):
             if not fn.endswith(".md"):
                 continue
-            meta, _ = parse_frontmatter(os.path.join(NEWS_DIR, d, fn))
+            meta, body = parse_frontmatter(os.path.join(NEWS_DIR, d, fn))
             src = meta.get("source", "")
             entry = {
                 "date": d, "file": fn, "id": meta.get("id", fn),
@@ -76,6 +76,12 @@ def main():
             elif src == "hf/datasets-trending":
                 hf_datasets.append(entry)
             elif src.startswith("x/"):
+                entry["created_at"] = meta.get("created_at", "")
+                body_lines = [l.strip() for l in body.splitlines()
+                              if l.strip() and not l.strip().startswith(("---", "#"))]
+                if body_lines:
+                    t = body_lines[0]
+                    entry["title"] = (t[:90] + "...") if len(t) > 90 else t
                 x_items.append(entry)
             elif src.startswith("civitai/"):
                 entry["kind"] = src.split("/", 1)[1]
@@ -107,8 +113,13 @@ def main():
             f.write(f"- {e['id']} https://huggingface.co/datasets/{e['id']}\n")
         f.write(f"\n## X accounts — {len(x_items)}\n\n")
         if x_items:
-            for e in x_items:
-                f.write(f"- {e['id']} {e['url']}\n")
+            for e in sorted(x_items, key=lambda x: x.get("created_at", ""), reverse=True):
+                handle = e["url"].split("x.com/", 1)[1].split("/", 1)[0] if "x.com/" in e["url"] else e["id"]
+                date = (e.get("created_at") or e["date"])[:10]
+                line = f"- {date} {handle} {e['url']}"
+                if e.get("title"):
+                    line += f" — {e['title']}"
+                f.write(line + "\n")
         else:
             f.write("NONE CAPTURED (HTTP 429 engine-blocked — best-effort source).\n")
         f.write(f"\n## Civitai — {len(civitai)} items (hot/newest/ComfyWorkflows/new LoRAs)\n\n")
