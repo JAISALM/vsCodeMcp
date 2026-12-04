@@ -526,3 +526,8 @@ render + meter done ~23:0x.
 - **HOLD 2 days** for benchmarks + llama.cpp settings (card = "being finalized"; unsloth MTP/Engram guides + r/LocalLLaMA 1ycc36w thread = where the flags land). qwen4 added to RAG hf+x watch terms. **Checkpoint reminder set 12-06 ~12:30 IST.**
 - **Fit verdict (locked):** Q4_K_XL = recommended (23-24 GB, fits 32 GB VRAM w/ headroom, est 400-700 tok/s MTP-on) · Q5_K_XL tight · Q6 doesn't fit (31 GB -> split, ~60-150 tok/s). Current 27B NVFP4-MTP ~170 tok/s.
 - **When approved:** edit session_tmp\dl_qwen4_a3b.py FILES to chosen quant (resume-safe) -> D:\models\qwen4\ -> bake-off one working day as session model; 27B NVFP4 stays fallback.
+## PROFILE PICTURE v4 (2026-12-04 - HYBRID LANE, D366)
+- Author verdict on all gen lanes = "picsart 8yr old" -> single-pass T2I structurally can't draw Kerala's map / exact typography.
+- **v4 hybrid:** REAL Kerala border (Natural Earth 50m, 95-pt SVG from shp) + procedural oil-paint yellow bg + v3 wordmark/shared-R/arrows/tagline/vector ball. Component D:\models\shorts\remotion\src\profilepic\ProfilePicV4.tsx (v3 intact) + ProfilePicV4 comp in Root.tsx. Render: cmd /c "npx remotion still ProfilePicV4 out\profile_v4.png --frame=0" -> out\profile_v4.png (v4.2 current: HOME callout + pointer, cluster left-shift, ball clears frame).
+- **AWAITING AUTHOR:** approve v4 base / swap Krea2 ball (design-B angry ball) / try h_ double-arrow layout (MALABA->R + BALLE->R).
+- QI2.1 chains (design_A + poster_ab_B) = noise bug (wiring), inspect when next touched.
