@@ -184,11 +184,11 @@
       },
       "widgets_values": [
         0,
-        "Recolor this poster with a new two-color palette and add the tagline: (1) change the background color from the current dark yellow to a little industry standard yellow and replace the black color from the text with a contemporary color that matches the industry standard yellow, also make the map visible fully. (2) Add a tagline at the bottom reading TACTICAL BREAKDOWNS - 90 SECONDS in bold lettering, placed directly on the background with NO border, NO box, NO panel behind the text. (3) The tagline may sit in the area below the map's end, but the Kerala map must stay COMPLETE and FULLY VISIBLE - its bottom tip must not be cut, covered or hidden by the tagline or by any background shape. (4) Remove the black pentagon dots from the Kerala map so it is a clean white silhouette with only its black outline. Keep everything else EXACTLY as it is: the football character, the cream R card, the two curved arrows, the layout and the composition. Do NOT change anything else.",
+        "Recolor this poster with a new two-color palette: (1) change the background color from the current dark yellow to little industry standard yellow and replace the black color from the text with contemporary color to the industry standard yellow, also make the map visible fully. (2) Remove the black pentagon dots from the Kerala map so it is a clean white silhouette with only its black outline. Keep everything else EXACTLY as it is: the football character, the cream R card, the two curved arrows, the layout and the composition. Do NOT change anything else.",
         false,
         false,
         4096,
-        "panel behind text, border or box around the tagline, text covering the map, cut-off map, missing bottom of map, changed font, changed layout, moved elements, changed character, watermark, logo, extra characters, 3d render, photo elements, blurry",
+        "",
         1,
         25,
         false,
@@ -206,11 +206,11 @@
       ],
       "widgets_values_named": {
         "resolution": 0,
-        "prompt": "Recolor this poster with a new two-color palette and add the tagline: (1) change the background color from the current dark yellow to a little industry standard yellow and replace the black color from the text with a contemporary color that matches the industry standard yellow, also make the map visible fully. (2) Add a tagline at the bottom reading TACTICAL BREAKDOWNS - 90 SECONDS in bold lettering, placed directly on the background with NO border, NO box, NO panel behind the text. (3) The tagline may sit in the area below the map's end, but the Kerala map must stay COMPLETE and FULLY VISIBLE - its bottom tip must not be cut, covered or hidden by the tagline or by any background shape. (4) Remove the black pentagon dots from the Kerala map so it is a clean white silhouette with only its black outline. Keep everything else EXACTLY as it is: the football character, the cream R card, the two curved arrows, the layout and the composition. Do NOT change anything else.",
+        "prompt": "Recolor this poster with a new two-color palette: (1) change the background color from the current dark yellow to little industry standard yellow and replace the black color from the text with contemporary color to the industry standard yellow, also make the map visible fully. (2) Remove the black pentagon dots from the Kerala map so it is a clean white silhouette with only its black outline. Keep everything else EXACTLY as it is: the football character, the cream R card, the two curved arrows, the layout and the composition. Do NOT change anything else.",
         "switch_1": false,
         "thinking": false,
         "max_length": 4096,
-        "negative_prompt": "panel behind text, border or box around the tagline, text covering the map, cut-off map, missing bottom of map, changed font, changed layout, moved elements, changed character, watermark, logo, extra characters, 3d render, photo elements, blurry",
+        "negative_prompt": "",
         "cfg": 1,
         "steps": 25,
         "switch": false,
@@ -330,11 +330,11 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "h3styl3_profile_00002_.png",
+        "profile_tagline_00006.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "h3styl3_profile_00002_.png",
+        "image": "profile_tagline_00006.png",
         "upload": "image"
       }
     },
@@ -371,11 +371,11 @@
         "Node name for S&R": "LoadImage"
       },
       "widgets_values": [
-        "h3styl3_profile_00002_.png",
+        "profile_tagline_00006.png",
         "image"
       ],
       "widgets_values_named": {
-        "image": "h3styl3_profile_00002_.png",
+        "image": "profile_tagline_00006.png",
         "upload": "image"
       }
     },
@@ -1577,13 +1577,13 @@
               "Node name for S&R": "TextEncodeQwenImage21"
             },
             "widgets_values": [
-              "Recolor this poster with a new two-color palette and add the tagline: (1) change the background color from the current dark yellow to a little industry standard yellow and replace the black color from the text with a contemporary color that matches the industry standard yellow, also make the map visible fully. (2) Add a tagline at the bottom reading TACTICAL BREAKDOWNS - 90 SECONDS in bold lettering, placed directly on the background with NO border, NO box, NO panel behind the text. (3) The tagline may sit in the area below the map's end, but the Kerala map must stay COMPLETE and FULLY VISIBLE - its bottom tip must not be cut, covered or hidden by the tagline or by any background shape. (4) Remove the black pentagon dots from the Kerala map so it is a clean white silhouette with only its black outline. Keep everything else EXACTLY as it is: the football character, the cream R card, the two curved arrows, the layout and the composition. Do NOT change anything else.",
-              "panel behind text, border or box around the tagline, text covering the map, cut-off map, missing bottom of map, changed font, changed layout, moved elements, changed character, watermark, logo, extra characters, 3d render, photo elements, blurry",
+              "Recolor this poster with a new two-color palette: (1) change the background color from the current dark yellow to little industry standard yellow and replace the black color from the text with contemporary color to the industry standard yellow, also make the map visible fully. (2) Remove the black pentagon dots from the Kerala map so it is a clean white silhouette with only its black outline. Keep everything else EXACTLY as it is: the football character, the cream R card, the two curved arrows, the layout and the composition. Do NOT change anything else.",
+              "",
               1024
             ],
             "widgets_values_named": {
-              "prompt": "Recolor this poster with a new two-color palette and add the tagline: (1) change the background color from the current dark yellow to a little industry standard yellow and replace the black color from the text with a contemporary color that matches the industry standard yellow, also make the map visible fully. (2) Add a tagline at the bottom reading TACTICAL BREAKDOWNS - 90 SECONDS in bold lettering, placed directly on the background with NO border, NO box, NO panel behind the text. (3) The tagline may sit in the area below the map's end, but the Kerala map must stay COMPLETE and FULLY VISIBLE - its bottom tip must not be cut, covered or hidden by the tagline or by any background shape. (4) Remove the black pentagon dots from the Kerala map so it is a clean white silhouette with only its black outline. Keep everything else EXACTLY as it is: the football character, the cream R card, the two curved arrows, the layout and the composition. Do NOT change anything else.",
-              "negative_prompt": "panel behind text, border or box around the tagline, text covering the map, cut-off map, missing bottom of map, changed font, changed layout, moved elements, changed character, watermark, logo, extra characters, 3d render, photo elements, blurry",
+              "prompt": "Recolor this poster with a new two-color palette: (1) change the background color from the current dark yellow to little industry standard yellow and replace the black color from the text with contemporary color to the industry standard yellow, also make the map visible fully. (2) Remove the black pentagon dots from the Kerala map so it is a clean white silhouette with only its black outline. Keep everything else EXACTLY as it is: the football character, the cream R card, the two curved arrows, the layout and the composition. Do NOT change anything else.",
+              "negative_prompt": "",
               "resolution": 1024
             }
           },
