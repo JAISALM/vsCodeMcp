@@ -32,21 +32,57 @@ B = 631 s, A = 653 s, D = 22.2 s/it i2v-only (not full ref2va).
   `simple`/8 · `MiniMaxH3SigmaShift` 12/3 · **VSA sparse attention**
   (`BlockSparseAttention vsa` — ~2× faster than int8 backend at 1 MP/15 s)
 - **pika ref2va**: UNET `ref2va_pruned_int8_convrot` + `LoraLoaderModelOnly
-  pika_h3_flex\pika_h3_flex_ref2va_v1_bf16 @1.0` · `lcm` · **ManualSigmas**
+  pika_h3_flex_ref2va_v1_bf16 @1.0` (flat copy in live `loras\` — mirrored 12-04) ·
+  **H3MemoryOptimization → H3SparseAttention (video_budget 0.15, denser_early_late_steps
+  true) — the kitchen fast chain (D205)** · `lcm` · **ManualSigmas**
   `1.0, 0.972973, 0.923077, 0.8, 0.571429, 0.333333, 0.0` (6 NFE — the official pika
   contract; never hand-edit a generic 6-step sampler for pika)
-- **pika t2v**: UNET `fl2va_pruned_int8_convrot` + `pika_h3_flex\pika_h3_flex_fl2va_v1_bf16
-  @1.0` (the official t2v template is built on the fl2va base + fl2va adapter) · `lcm` ·
-  same ManualSigmas
+- **pika t2v**: UNET `fl2va_pruned_int8_convrot` + `pika_h3_flex_fl2va_v1_bf16 @1.0`
+  (flat copy in live `loras\` — mirrored 12-04) · **same H3MemoryOptimization →
+  H3SparseAttention chain spliced into the subgraph model chain** · `lcm` · same
+  ManualSigmas (the official t2v template is built on the fl2va base + fl2va adapter)
+
+## The optimized pika route (v2, 12-04 — author: "we are missing something")
+
+The v1 pika files used the **raw official templates = default dense attention** → author's
+first run measured **180–263 s/it at 1 MP / 362 frames** (cancelled at ~8 min, 2/6
+steps; "Comfy model compiler graph breaks: 0, rogues: 0"). Root cause: the official
+template carries NO attention-backend node, while C's template runs the kitchen fast
+path. The D205 kitchen graph (`movies\motion\pika_h3_flex_ref2va_kitchen_LOCAL.json`) is
+the proven local optimized route:
+
+- **Chain:** `UNETLoader → LoraLoader → H3MemoryOptimization (auto/auto/4096/…) →
+  H3SparseAttention (0.15, denser_early) → BasicGuider`
+- **H3SparseAttention** (H3-Optimizations pack, base-model route — "use H3 Sparse
+  Attention for the base model"): fixed-density sparse attention; "backend auto prefers
+  native Kitchen INT8, then Sparse Sage, BF16 Triton, FP8 FlexAttention, and finally
+  dense". Text/ref/audio stay dense; only target-video tokens go sparse → the win grows
+  with resolution + duration (15 s / 1 MP = exactly where it pays).
+- **Do NOT** apply `H3VSAAttention` to pika — it is FastH3-only ("errors on checkpoints
+  without VSA gate layers"). Experimental alternatives if more speed is ever needed:
+  `H3SLAAttention` (PlagueKind block-sparse), `SolAttnMiniMax` (Sol-Attn, bf16+head_dim
+  128 only, "below ~12k tokens dense is usually faster").
+- Both v2 E-test files carry the chain (ref2va rebuilt ON the kitchen graph; t2v spliced
+  into the subgraph model chain). Re-validated 0/0, version 0.4 float, repo-mirrored.
+- **480p production variant** (not part of the fair A/B):
+  `movies\motion\pika_h3_flex_ref2va_kitchen_480p_LOCAL.json` — 864×480 (0.41 MP),
+  per D205 notes ~40–45 s for 5 s / ~75–90 s for 15 s, then an upscale pass
+  (H3 latent upscaler or SeedVR2) for the final 2K.
+- **t2v lora fix (v1 didn't run):** the official t2v template's lora slot = bare flat
+  `pika_h3_flex_fl2va_v1_bf16.safetensors` — no flat copy existed in live `loras\`
+  (only the `pika_h3_flex\` subfolder copy). Flat fl2va LoRA mirrored 12-04 (1.82 GB,
+  size-verified); t2v slot set to the bare flat name.
 - All: CLIP `qwen3vl_32b_minimax_h3_nvfp4_awq` · VAE pair `video_vae_int8_convrot` +
   `audio_vae_fp32`
 
 ## Model readiness (live tree, mirrored 12-04 — Phase 3 first pieces)
 
 Mirrored old→live, size-verified: `fasth3_omniref_8step` 20.69 GB · `fl2va_pruned` 19.53 GB ·
-`video_vae_int8_convrot` 2.62 GB · pika ref2va LoRA flat copy 1.82 GB. Already live:
-`audio_vae_fp32`, `nvfp4_awq` CLIP, `ref2va_pruned` UNET, pika LoRAs under
-`models\loras\pika_h3_flex\` subfolder (template lora_name slots point there).
+`video_vae_int8_convrot` 2.62 GB · pika ref2va LoRA flat copy 1.82 GB · **pika fl2va LoRA
+flat copy 1.82 GB (12-04 v2 — the t2v lora fix)**. Both pika LoRAs now have flat copies in
+live `models\loras\` (the v2 files use the bare flat names); the `pika_h3_flex\` subfolder
+copies remain live as well. Already live: `audio_vae_fp32`, `nvfp4_awq` CLIP,
+`ref2va_pruned` UNET.
 Inputs verified in live `input\`: `char1_sheet.png` (2.4 MB) + `distracted_guide.mp4` (1.2 MB).
 
 ## Run protocol (author queues — D192)

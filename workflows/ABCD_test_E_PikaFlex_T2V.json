@@ -1,7 +1,7 @@
 {
   "id": "e3f2b845-8f2c-4b5a-9caf-eac1029d3e7e",
   "revision": 0,
-  "last_node_id": 150,
+  "last_node_id": 140,
   "last_link_id": 248,
   "nodes": [
     {
@@ -1323,7 +1323,7 @@
                 "name": "MODEL",
                 "type": "MODEL",
                 "links": [
-                  256
+                  263
                 ]
               }
             ],
@@ -1340,11 +1340,11 @@
               ]
             },
             "widgets_values": [
-              "pika_h3_flex\\pika_h3_flex_fl2va_v1_bf16.safetensors",
+              "pika_h3_flex_fl2va_v1_bf16.safetensors",
               1
             ],
             "widgets_values_named": {
-              "lora_name": "pika_h3_flex\\pika_h3_flex_fl2va_v1_bf16.safetensors",
+              "lora_name": "pika_h3_flex_fl2va_v1_bf16.safetensors",
               "strength_model": 1
             }
           },
@@ -1598,6 +1598,184 @@
               "value": 0,
               "control_after_generate": "fixed"
             }
+          },
+          {
+            "id": 151,
+            "type": "H3MemoryOptimization",
+            "pos": [
+              -1490,
+              5560
+            ],
+            "size": [
+              384,
+              340
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 263
+              },
+              {
+                "localized_name": "Legacy QKV projection optimization",
+                "name": "fused_qkv",
+                "type": "COMBO",
+                "widget": {
+                  "name": "fused_qkv"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "MLP memory optimization",
+                "name": "mlp_memory",
+                "type": "COMBO",
+                "widget": {
+                  "name": "mlp_memory"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "Activation chunk rows",
+                "name": "chunk_rows",
+                "type": "INT",
+                "widget": {
+                  "name": "chunk_rows"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "preserve_precision",
+                "name": "preserve_precision",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "preserve_precision"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "Precision mode",
+                "name": "precision_mode",
+                "type": "COMBO",
+                "widget": {
+                  "name": "precision_mode"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "QKV streaming",
+                "name": "qkv_streaming_mode",
+                "type": "COMBO",
+                "widget": {
+                  "name": "qkv_streaming_mode"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "Legacy embedding memory",
+                "name": "embedding_memory_mode",
+                "type": "COMBO",
+                "widget": {
+                  "name": "embedding_memory_mode"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "Attention memory mode",
+                "name": "kitchen_v_memory_mode",
+                "type": "COMBO",
+                "widget": {
+                  "name": "kitchen_v_memory_mode"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "MODEL",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  264
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "h3-optimizations",
+              "Node name for S&R": "H3MemoryOptimization"
+            },
+            "widgets_values": [
+              "auto",
+              "auto",
+              4096,
+              true,
+              "Auto",
+              "Auto",
+              "Auto",
+              "Standard"
+            ]
+          },
+          {
+            "id": 152,
+            "type": "H3SparseAttention",
+            "pos": [
+              -1070,
+              5560
+            ],
+            "size": [
+              384,
+              84
+            ],
+            "flags": {},
+            "order": 0,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 264
+              },
+              {
+                "localized_name": "Video attention budget",
+                "name": "video_budget",
+                "type": "FLOAT",
+                "widget": {
+                  "name": "video_budget"
+                },
+                "link": null
+              },
+              {
+                "localized_name": "Denser Early ramp",
+                "name": "denser_early_late_steps",
+                "type": "BOOLEAN",
+                "widget": {
+                  "name": "denser_early_late_steps"
+                },
+                "link": null
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "MODEL",
+                "name": "MODEL",
+                "type": "MODEL",
+                "links": [
+                  256
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "h3-optimizations",
+              "Node name for S&R": "H3SparseAttention"
+            },
+            "widgets_values": [
+              0.15,
+              true
+            ]
           }
         ],
         "groups": [
@@ -1877,7 +2055,7 @@
           },
           {
             "id": 256,
-            "origin_id": 134,
+            "origin_id": 152,
             "origin_slot": 0,
             "target_id": 126,
             "target_slot": 0,
@@ -1938,6 +2116,22 @@
             "target_id": 148,
             "target_slot": 0,
             "type": "INT"
+          },
+          {
+            "id": 263,
+            "origin_id": 134,
+            "origin_slot": 0,
+            "target_id": 151,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 264,
+            "origin_id": 151,
+            "origin_slot": 0,
+            "target_id": 152,
+            "target_slot": 0,
+            "type": "MODEL"
           }
         ],
         "extra": {}
