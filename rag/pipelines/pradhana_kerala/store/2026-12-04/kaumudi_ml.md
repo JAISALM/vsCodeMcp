@@ -1,42 +1,42 @@
 # kaumudi_ml — https://www.keralakaumudi.com/ — 2026-12-04 (tier: requests)
 
-1. ലോകോത്തര ജനസഭ ഇനി ഇന്ത്യയിൽ ; മണ്ഡല പുനർനിർണയ ബിൽ രാജ്യസഭയും കടന്നു, പാസായത് 65നെതിരെ 177 വോട്ടിന്
-   https://www.keralakaumudi.com/news-360/national/national-1832942
-2. ന്യൂഡൽഹി: മണ്ഡല പുനർനിർണയ ബിൽ രാജ്യസഭയും മൂന്നിൽ രണ്ട് ഭൂരിപക്ഷത്തിൽ പാസാക്കി. ഇതോടെ പാർലമെന്റ് കടന്ന ചരിത്ര നിയോഗം യാഥാർത്ഥ്യത്തിലേക്ക്.
-   https://www.keralakaumudi.com/news-360/national/national-1832942
-3. മണ്ണിനടിയിൽ പുരാതന കെട്ടിടാവശിഷ്ടം: അലക്‌സാണ്ടറുടെ ശവകുടീരം കണ്ടെത്തിയെന്ന് ഗവേഷക
-   https://www.keralakaumudi.com/kerala/general/siva-1832941
-4. ഗവർണറുടെ ആവശ്യത്തിന് 20 കോടി വരെ അതിവേഗം, ഫയൽ വിവിധ വകുപ്പുകളിൽ പോകില്ല, മുഖ്യമന്ത്രിക്ക് നേരിട്ട് പാസാക്കാം
+1. 'ആ കളിയൊന്നും ഇങ്ങോട്ട് എടുക്കരുത്,​ ഞാൻ നല്ല ചാണക സംഘിയാണ്,​ അതിൽ അഭിമാനം മാത്രം'
+   https://www.keralakaumudi.com/kerala/general/suresh-gopi-chana-sanghi-parliament-gesture-controversy-response-1833115
+2. കൊച്ചി: വിവാദമായ പാർലമെന്റിലെ ആംഗ്യപ്രകടനത്തെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾക്ക് മറുപടിയുമായി കേന്ദ്രമന്ത്രി സുരേഷ് ഗോപി.
+   https://www.keralakaumudi.com/kerala/general/suresh-gopi-chana-sanghi-parliament-gesture-controversy-response-1833115
+3. പൈലറ്റില്ലാ യുദ്ധവിമാനങ്ങൾ മുതൽ റോബോട്ട് സൈനികർ വരെ; ഭാവിയിലെ യുദ്ധങ്ങൾക്കായി ചൈനയുടെ പടയൊരുക്കം
+   https://www.keralakaumudi.com/news-360/defence/unmanned-jets-robots-soldiers-china-future-war-technology-1833091
+4. 'എന്റെ വീഡിയോസ് ഇഷ്ടപ്പെട്ടെന്ന് പറഞ്ഞു, ഫോൺ നമ്പർ ചോദിച്ച് ഷാൽബിൻ മെസേജ് അയച്ചു': വെളിപ്പെടുത്തലുമായി ആർജെ ബിൻസി
+   https://www.keralakaumudi.com/cinema/news/rj-bincy-shalbin-vinayan-message-1833081
+5. സ്ഫോടനത്തിൽ ലിഫ്റ്റ് താഴേക്കുപതിച്ചു, മൃതദേഹങ്ങൾ ചിന്നിച്ചിതറിയ നിലയിൽ; പൊട്ടിത്തെറിക്ക് കാരണം ഗ്യാസ് മാത്രമാണോ?
+   https://www.keralakaumudi.com/kerala/general/guruvayur-massive-explosion-incident-1833102
+6. ആദ്യദിനം തന്നെ ബിജെപിയിൽ ചേർന്നത് അബദ്ധമായി തോന്നിയെന്ന് അമരീന്ദർ; സ്വന്തം വീട്ടിലേക്ക് സ്വാഗതമെന്ന് രാഹുൽ
+   https://www.keralakaumudi.com/news-360/national/amarinder-singh-returns-to-congress-1833105
+7. 'ഞാനും മക്കളും ബിജെപിയിൽ തന്നെ തുടരും': അമരീന്ദർ സിംഗ് കോൺഗ്രസിലേക്ക് മടങ്ങിയതിൽ പ്രതികരിച്ച് ഭാര്യ പ്രണീത് കൗർ
+   https://www.keralakaumudi.com/news-360/national/preneet-kaur-amarinder-singh-congress-bjp-1833111
+8. ഗുരുവായൂർ ഫ്ളാറ്റിലെ പൊട്ടിത്തെറി; മരിച്ചത് കോഴിക്കോട് സ്വദേശികളായ സഹോദരങ്ങൾ, ബന്ധുവിന് ഗുരുതര പരിക്ക്
+   https://www.keralakaumudi.com/kerala/general/guruvayur-flat-explosion-siblings-killed-1833088
+9. ശ്രീലങ്കൻ പരമ്പരയ്ക്കുള്ള ഇന്ത്യൻ ടീമിനെ ഇന്നറിയാം; ശ്രദ്ധാകേന്ദ്രമായി വൈഭവ് സൂര്യവംശി, ശ്രേയസ് അയ്യർക്ക് സ്ഥാന മാറ്റം?
+   https://www.keralakaumudi.com/news-360/sports/india-squad-announcement-sri-lanka-series-vaibhav-sooryavanshi-shreyas-iyer-1833089
+10. പ്രശാന്ത് പഡോലെയുടെ വാഹനാപകടം നാടകമോ? നിർണായക വോട്ടെടുപ്പിൽ നിന്ന് വിട്ടുനിന്നതിൽ കോൺഗ്രസിന് സംശയം
+   https://www.keralakaumudi.com/news-360/national/prashant-padole-accident-congress-probe-delimitation-vote-1833074
+11. ഇന്ത്യയിൽ പ്ലാസ്റ്റിക്ക് നോട്ടുകൾ വരുന്നു? കള്ളനോട്ട് തടയാൻ സുരക്ഷാ സംവിധാനങ്ങൾ; പ്രഖ്യാപനവുമായി ആർബിഐ ഗവർണർ
+   https://www.keralakaumudi.com/news-360/business/rbi-plastic-polymer-currency-notes-india-1833085
+12. ഈ നാളുകാർക്ക് നാളെ രാജയോഗം,​ ആഗ്രഹങ്ങൾ സഫലമാകും; വിവാഹം, തൊഴിൽ, സാമ്പത്തിക നേട്ടം എന്നിവ തേടിയെത്തും
+   https://www.keralakaumudi.com/astro/yours-tomorrow/tomorrow-horoscope-27-nakshatra-rajayoga-marriage-career-money-luck-1833119
+13. കണ്ടാൽ ഭയക്കണം! അപൂർവയിനം അണലി, കടിച്ചാൽ മരുന്നില്ല; ജീവൻ പോലും നഷ്‌ടപ്പെട്ടേക്കാം
+   https://www.keralakaumudi.com/kerala/snake-master/hump-nosed-pit-viper-snake-bite-kerala-1833090
+14. 'ഞാൻ നെപ്പോ കിഡ് തന്നെയാണ്, ആ റോളിൽ എന്നെ എടുക്കേണ്ടായിരുന്നുവെന്ന് സംവിധായകർ പറയുന്നത് കേട്ടിട്ടുണ്ട്'
+   https://www.keralakaumudi.com/cinema/news/kalidas-jayaram-nepotism-nepo-kid-statement-1833075
+15. സ്വർണം പൊതിഞ്ഞ 'മുറുക്കാൻ', വില 5,000 രൂപ! റിങ്കു സിംഗിന്റെ വിവാഹത്തിന് അതിഥികൾക്കായി അമ്പരിപ്പിക്കുന്ന രുചിഭേദങ്ങൾ
+   https://www.keralakaumudi.com/news-360/sports/rinku-singh-wedding-gold-plated-paan-5000-rupees-special-food-menu-1833110
+16. ബാക്കിവന്ന ചോറ് ഇനി കളയേണ്ട; പഞ്ഞിപോലുള്ള സോഫ്റ്റ് പുട്ട് എളുപ്പത്തിൽ തയ്യാറാക്കാം
+   https://www.keralakaumudi.com/lifestyle/food/leftover-rice-soft-puttu-easy-recipe-1833065
+17. ആദിവാസി യുവതിയുടെ മരണം മതിയായ ചികിത്സ ലഭിച്ചില്ലെന്ന് പരാതി
+   https://www.keralakaumudi.com/kerala/general/kerala-1832997
+18. ഗവർണറുടെ ആവശ്യത്തിന് 20 കോടി വരെ അതിവേഗം, ഫയൽ വിവിധ വകുപ്പുകളിൽ പോകില്ല, മുഖ്യമന്ത്രിക്ക് നേരിട്ട് പാസാക്കാം
    https://www.keralakaumudi.com/kerala/general/governor-1832803
-5. സ്കൂൾ കലോത്സവത്തിൽ ജേതാവാകാൻ കോഴ, രണ്ടു ലക്ഷം ചോദിച്ച അദ്ധ്യാപകൻ അറസ്റ്റിൽ
-   https://www.keralakaumudi.com/kerala/general/school-1832930
-6. ദിക്ഷലിന്റെ ഓർമ്മകൾ ഈ വീട്ടിൽ സ്പന്ദിക്കും, മന്ത്രി ചെന്നിത്തല താക്കോൽ കൈമാറി
-   https://www.keralakaumudi.com/kerala/special/special-1832933
-7. യു.എ.ഇക്കും വേണം ഇന്ത്യൻ ബ്രഹ്മോസ് , 6,700 കോടിയുടെ വൻ ഇടപാട്
-   https://www.keralakaumudi.com/news-360/national/national-1832932
-8. കേരളത്തിൽ എയിംസ് പരിഗണനയിലില്ല,​ ഹൈക്കോടതിയിൽ കേന്ദ്രത്തിന്റെ മറുപടി
-   https://www.keralakaumudi.com/kerala/general/aims-1832934
-9. കാലടിയിലെ 16 വിദ്യാർത്ഥികൾ വീണ്ടും സസ്പെൻഷനിൽ, സിംഗിൾബെഞ്ച് ഉത്തരവ് റദ്ദാക്കി , പ്രത്യേക പരീക്ഷയുമില്ല
-   https://www.keralakaumudi.com/kerala/general/kalady-1832808
-10. വാട്സ്ആപ്പിന് കേന്ദ്ര സർക്കാരിന്റെ അന്ത്യശാസനം
-   https://www.keralakaumudi.com/news-360/national/national-1832926
-11. മൂലമറ്റം പവർഹൗസിൽ കാറുമായി അതിക്രമിച്ചുകയറി യുവാവ്: അറസ്റ്റ്
-   https://www.keralakaumudi.com/kerala/general/%E0%B4%AE%E0%B5%82%E0%B4%B2%E0%B4%AE%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B4%82-%E0%B4%AE%E0%B5%82%E0%B4%B2%E0%B4%AE%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B4%82-%E0%B4%AD%E0%B5%82%E0%B4%97%E0%B5%BC%E0%B4%AD-%E0%B4%B5%E0%B5%88%E0%B4%A6%E0%B5%8D%E0%B4%AF%E0%B5%81%E0%B4%A4%E0%B4%BF-%E0%B4%A8%E0%B4%BF%E0%B4%B2%E0%B4%AF%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%BF%E0%B4%A8%E0%B5%81%E0%B4%B3%E0%B5%8D%E0%B4%B3%E0%B4%BF%E0%B5%BD-%E0%B4%95%E0%B4%BE%E0%B4%B1%E0%B5%81%E0%B4%AE%E0%B4%BE%E0%B4%AF%E0%B4%BF-%E0%B4%AF%E0%B5%81%E0%B4%B5%E0%B4%BE%E0%B4%B5%E0%B5%8D-%E0%B4%85%E0%B4%A4%E0%B4%BF%E0%B4%95%E0%B5%8D%E0%B4%B0%E0%B4%AE%E0%B4%BF%E0%B4%9A%E0%B5%8D%E0%B4%9A%E0%B5%81-%E0%B4%95%E0%B4%9F%E0%B4%A8%E0%B5%8D%E0%B4%A8%E0%B5%81.-%E0%B4%B5%E0%B5%8D%E0%B4%AF%E0%B4%BE%E0%B4%9C-%E0%B4%AC%E0%B5%80%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%BA-%E0%B4%B2%E0%B5%88%E0%B4%B1%E0%B5%8D%E0%B4%B1%E0%B5%81%E0%B4%82-%E0%B4%AA%E0%B5%8D%E0%B4%B0%E0%B4%A4%E0%B4%BF%E0%B4%B0%E0%B5%8B%E0%B4%A7-%E0%B4%B5%E0%B4%95%E0%B5%81%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%BF%E0%B4%A8%E0%B5%8D%E0%B4%B1%E0%B5%86-%E0%B4%B5%E0%B5%8D%E0%B4%AF%E0%B4%BE%E0%B4%9C-%E0%B4%AC%E0%B5%8B%E0%B5%BC%E0%B4%A1%E0%B5%81%E0%B4%82-%E0%B4%98%E0%B4%9F%E0%B4%BF%E0%B4%AA%E0%B5%8D%E0%B4%AA%E0%B4%BF%E0%B4%9A%E0%B5%8D%E0%B4%9A-%E0%B4%B5%E0%B4%BE%E0%B4%B9%E0%B4%A8%E0%B4%B5%E0%B5%81%E0%B4%AE%E0%B4%BE%E0%B4%AF%E0%B5%86%E0%B4%A4%E0%B5%8D%E0%B4%A4%E0%B4%BF%E0%B4%AF-%E0%B4%A4%E0%B5%8A%E0%B4%9F%E0%B5%81%E0%B4%AA%E0%B5%81%E0%B4%B4-%E0%B4%A4%E0%B5%86%E0%B4%95%E0%B5%8D%E0%B4%95%E0%B5%81%E0%B4%82%E0%B4%AD%E0%B4%BE%E0%B4%97%E0%B4%82-%E0%B4%B5%E0%B5%86%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%81%E0%B4%95%E0%B4%BE%E0%B4%9F%E0%B5%8D%E0%B4%9F%E0%B5%8D-1832923
-12. ഞണ്ടിനെ വളർത്താം, ചെറു പെട്ടിയിലും; പുതിയ കണ്ടുപിടിത്തത്തിനു പിന്നിൽ ദമ്പതികൾ
-   https://www.keralakaumudi.com/kerala/general/ss-1832797
-13. പഠിക്കുന്തോറും ആവേശം, ഡിഗ്രികൾ വാരിക്കൂട്ടി ഹജ്ജ് കമ്മിറ്റി ചെയർമാൻ
-   https://www.keralakaumudi.com/kerala/special/special-1832872
-14. ഒപ്പം നിന്നവർക്ക് നന്ദി ; സന്തോഷമുണ്ട്, തൃപ്തിയും
-   https://www.keralakaumudi.com/kerala/general/valarmathi-1832900
-15. വിഴിഞ്ഞത്തിന്റെ നേട്ടം കൊല്ലത്തിനും ,​ ഡ്രൈ പോർട്ടായി തുറമുഖം വികസിപ്പിക്കും
-   https://www.keralakaumudi.com/kerala/special/vizhinjam-benefits-kollam-port-dry-port-development-1833012
-16. 10ഉം 12ഉം വയസിൽ ആരംഭിച്ച സംരംഭം; ഇന്ന് കൈയിലെത്തുന്നത് 20 ലക്ഷത്തോളം രൂപ, ഹിറ്റായി കുട്ടികളുടെ ഐഡിയ
-   https://www.keralakaumudi.com/news-360/explainer/patiala-sisters-goat-farming-business-1832910
-17. കാത്തിരുന്നിട്ട് കാര്യമില്ല!​ അടുത്തൊന്നും കേരളത്തിലേക്ക് എയിംസ് ഇല്ല; നിലപാട് ഹൈക്കോടതിയെ അറിയിച്ച് കേന്ദ്രം
-   https://www.keralakaumudi.com/kerala/general/kerala-aiims-delay-no-approval-before-2031-suresh-gopi-1832678
-18. കാലടി സർവകലാശാലയിലെ വിദ്യാർത്ഥികൾക്ക് തിരിച്ചടി; നി‌ർണായക വിധിയുമായി ഹൈക്കോടതി ഡിവിഷൻ ബെഞ്ച്
-   https://www.keralakaumudi.com/kerala/general/kalady-sanskrit-university-students-suspension-high-court-verdict-1832694
-19. ബിരിയാണി ചലഞ്ചിന് പിന്നാലെ വിദ്യാർത്ഥികൾക്ക് ഭക്ഷ്യവിഷബാധ: പ്രധാന അദ്ധ്യാപികയ്ക്ക് സസ്‌പെൻഷൻ
-   https://www.keralakaumudi.com/kerala/general/biryani-challenge-food-poisoning-students-1832682
-20. ഡ്രൈവിംഗ് സ്കൂളുകൾക്ക് പണിവരുന്നു? പരിശീലന വാഹങ്ങൾക്ക് ഫിറ്റ്നസ് നിർബന്ധം, ഉദ്യോഗസ്ഥരുടെ മിന്നൽ പരിശോധന, നിർദേശവുമായി മോട്ടോർ വാഹനവകുപ്പ്
-   https://www.keralakaumudi.com/kerala/general/driving-school-vehicle-fitness-inspection-1832672
+19. കെഎസ്‌ആർടിസി ബസിൽ നഗ്നതാ പ്രദർശനം; ബിസിനസ് മീറ്റിംഗിനെത്തിയ പ്രതി പഞ്ചനക്ഷത്ര ഹോട്ടലിൽ നിന്ന് പിടിയിൽ
+   https://www.keralakaumudi.com/case-diary/kerala/ksrtc-bus-sexual-harassment-60-year-old-detained-1833071
+20. ഡോ. ജഗന്നാഥ് നായക് ചുമതലയേറ്റു
+   https://www.keralakaumudi.com/news-360/national/national-1832980

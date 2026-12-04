@@ -2,111 +2,96 @@
 
 ## query: Kerala
 
-1. [2026-11-29T02:58:03.000Z] https://x.com/i/status/2126873292640329756
-   A beautiful story from Kerala ! Hamdan, a Muslim boy from Malappuram, was injured in an accident. His father Hindu friend Pramod from Thrissur made a nercha (vow) to visit Sabarimala, praying for Hamdan’s speedy recovery. Yesterday, Pramod fulfilled that vow and visited
+1. [2026-11-29T05:49:50.000Z] https://x.com/i/status/2126916524065816708
+   Malayalis are free to practise and PROPAGATE any religion in Kerala Malayali Sanghis, INSECURE about their religion, are now threatening Malayali Christians for exercising their right to PROPAGATE their religion under Article 25 Is this the Navakeralam promised by @vdsatheesan
 
-2. [2026-12-03T15:04:23.000Z] https://x.com/i/status/2128505633108587005
-   . @7negiashish
+2. [2026-12-04T05:36:17.000Z] https://x.com/i/status/2128725055786139854
+   Positive reviews for Sallu Bhai's #Maathrubhumi . Feels like bro is really back!
 
-3. [2026-11-27T17:26:44.000Z] https://x.com/i/status/2126367129717142011
-   #AakasamLoOkaTara TN Advance booking > Kerala Advance booking for tomorrow. Tamil Makkals for DQ Anna
+3. [2026-12-04T01:51:30.000Z] https://x.com/i/status/2128668485308010801
+   Puthukkolli Sree Shiva Temple is an ancient, serene Hindu shrine in Chembrasseri (near Pandikkad), Malappuram district, Kerala , best known for its unique sanctum surrounded by perennial water. Forward video & credits to respective owner
 
-4. [2026-11-27T17:27:11.000Z] https://x.com/i/status/2126367242296471970
-   ഇടപ്പള്ളിയിൽ ഇനി വലത്തോട്ട് തിരിയാനാകില്ല | Edappally junction: no right turn ഇടപ്പള്ളി ജൻഷനിൽ വരാൻ പോകുന്ന മാറ്റം...
+4. [2026-12-04T05:58:01.000Z] https://x.com/i/status/2128730523224985645
+   Dear @BJP4India
 
-5. [2026-12-02T14:48:30.000Z] https://x.com/i/status/2128139247626694732
-   Exclusive - Nivin Pauly on #Vijayam
+5. [2026-12-04T03:47:00.000Z] https://x.com/i/status/2128697551818010705
+   Kerala , 100% literacy state,where an old narcissist man caught assaulting a Women.What a disgrace.
 
-6. [2026-11-27T07:04:58.000Z] https://x.com/i/status/2126210657695773038
-   A railway station in Malappuram, Kerala
+6. [2026-12-04T07:32:31.000Z] https://x.com/i/status/2128754307193618875
+   Katmullah is only in Kerala, right?
 
-7. [2026-11-29T06:46:07.000Z] https://x.com/i/status/2126930690575114717
-   In Kerala , both the ruling and opposition fronts stand together against the delimitation Bill. Kerala has only 20 LS seats, while TN has 39, including 22 DMK MPs. Kerala alone cannot stop this Bill. Tamil Nadu's support is crucial. Stalin should reconsider his decision.
+7. [2026-12-04T05:19:35.000Z] https://x.com/i/status/2128720852724392002
+   Keralam: ₹48 lakh suspected hawala money seized in Malappuram.
 
-8. [2026-12-03T15:44:07.000Z] https://x.com/i/status/2128515631536570573
-   Blame Nehru in Delhi. Blame Pinarayi in Kerala .
+8. [2026-12-02T04:49:13.000Z] https://x.com/i/status/2127988436128940106
+   Imagine a state that crowdfunds ₹46 crore for the treatment of three children Kerala
 
-9. [2026-12-02T16:47:27.000Z] https://x.com/i/status/2128169184249233831
-   We didn't hate Zamorins enough for the Islamisation of north kerala
-
-10. [2026-12-02T10:02:25.000Z] https://x.com/i/status/2128067254562750477
-   Sad day for Keralam
-
-11. [2026-12-03T14:50:37.000Z] https://x.com/i/status/2128502169125167480
-   A selfie on duty with the Kerala Chief Minister during a train journey Always a pleasure serving alongside Shri @vdsatheesan
+9. [2026-12-01T14:02:21.000Z] https://x.com/i/status/2127765248702824870
+   Thanks to the based ppl of Thrissur, Keralam will not have the ignominy of all its MPs voting against 1/3rd reservation for women in LS and assemblies
 
 ## query: കേരളം
 
-1. [2026-11-21T08:52:33.000Z] https://x.com/i/status/2124063405707522060
-   #OM celebration Kerala മമ്മൂട്ടിയെ ആഘോഷിക്കുന്നു കേരളം പോസിറ്റീവ് വന്നെങ്കിൽ ഏത് ലെവൽ അടിച്ചേനെ Kerala #Mammootty Fort കാതലും ബ്രഹ്മയുഗം റോഷക്ക് കണ്ണൂർ സ്‌ക്വാഡ് ഒന്നുമല്ല മമ്മൂട്ടിയെ ആഘോഷിക്കാൻ പറ്റുന്ന ഒരു പടം വന്നാൽ അന്ന് Mollywood Boxoffice Shutter ഇടും
+1. [2026-11-27T07:20:08.000Z] https://x.com/i/status/2126214473115709859
+   കേരളം ഇപ്പോഴും ഫാന്റസി വേൾഡിലോ? ബിജെപി വോട്ട് ബാങ്കും കോൺഗ്രസിന്റെ മാറ്റവും | Vayujith & Nilin | Podcast with Vayujith
 
-2. [2026-11-30T08:18:16.000Z] https://x.com/i/status/2127316268579709400
-   ഭാരതത്തിന്റെ ജനാധിപത്യഭൂപടത്തിൽ നിർണായകമായ മാറ്റങ്ങൾക്ക് വഴിയൊരുക്കുന്ന ചരിത്രപരമായ തീരുമാനത്തിനാണ് പാർലമെന്റ് സാക്ഷ്യം വഹിക്കുന്നത്... ചരിത്രബിൽ പാർലമെന്റിൽ അവതരിപ്പിച്ച കേന്ദ്രനിയമമന്ത്രി ശ്രീ. അർജുൻ റാം മേഘ്‌വാൾ ജി യോടൊപ്പം... വികസിത ഭാരതത്തിനൊപ്പം വികസിത കേരളം …
+2. [2026-11-28T05:46:07.000Z] https://x.com/i/status/2126553203420672419
+   500 മെഗാവാട്ട് അധിക വൈദ്യുതി അനുവദിക്കണം; കേന്ദ്രസഹായം തേടി കേരളം
 
-3. [2026-12-02T13:01:53.000Z] https://x.com/i/status/2128112418358460744
+3. [2026-11-25T05:34:19.000Z] https://x.com/i/status/2125463068255936539
+   മലയാള സിനിമക്ക് കേരളം കഴിഞ്ഞാൽ മാർക്കറ്റ് ഉള്ള സ്ഥലം ആണ് Overseas. Doomsday,Dune പോലെ ഉള്ള വമ്പൻ ഹോളിവുഡ് പടം, കൂടെ srk ടെ പടവും. നല്ല മെയിൻ ഏത് സ്ക്രീൻ കിട്ടാൻ ആണ് Gcc, uk, NA, Aus -Nz, ജർമ്മനി ഒക്കെ . @AVDdxb
+
+4. [2026-12-04T09:44:00.000Z] https://x.com/i/status/2128787396552728755
+   സ. ഇ കെ നായനാർ മുഖ്യമന്ത്രിയായിരുന്നപ്പോൾ 1980 ലെ ഇടതുമുന്നണി മന്ത്രിസഭയാണ് മാസം അറുപതു രൂപവീതം നൽകുന്ന കർഷകത്തൊഴിലാളി പെൻഷൻ തുടങ്ങുന്നത്. അന്ന് വലതുപക്ഷത്തിൻ്റെ വിമർശനം ഭയങ്കരമായിരുന്നു. അറുപതു വയസ്സു കഴിഞ്ഞവർക്കു കൊടുക്കുന്ന പെൻഷൻ ഉൽപ്പാദനപരമല്ല! നായനാരോട് ഇങ്ങനൊക്കെ പറഞ്ഞാൽ
+
+5. [2026-12-03T07:28:07.000Z] https://x.com/i/status/2128390808722456967
+   മണ്ഡല പുനർനിർണയ ബില്ലിൽ ഭിന്നത; ഇടതുപക്ഷത്തിനൊപ്പം ഉറച്ചുനിൽക്കുമെന്ന് എൻസിപി കേരളം #ddnewsmalayalam #ncp #bills #keralam #delimitationbill #pcchacko
+
+6. [2026-12-02T13:01:53.000Z] https://x.com/i/status/2128112418358460744
    സ്വകാര്യ സർവകലാശാലകൾക്ക് നിയന്ത്രണം വേണം; വിദ്യാഭ്യാസം കച്ചവടമാകരുത് | അഡ്വ.ബേബി കാസ്ട്രോ | സമകാലികം നിയമം മാറിയാൽ കേരളം നോളജ് വാലി ആകുമോ? LIVE: സമകാലികം #ddnewsmalayalam #KnowledgeValley #PrivateUniversityBill #RojiMJohn #keralapolitics
 
-4. [2026-12-03T17:38:32.000Z] https://x.com/i/status/2128544428445110546
-   കെ.പി.സി.സി ന്യൂനപക്ഷ വകുപ്പ് കൊല്ലം ജില്ലാ കമ്മിറ്റിയുടെ നേതൃസംഗമത്തിൽ പങ്കെടുത്ത് സംസാരിക്കാൻ അവസരം ലഭിച്ചു. ഒരുമയിലൂടെ മുന്നേറ്റം... മതേതരത്വത്തിലൂടെ കരുത്തുറ്റ കേരളം ! #KPCC #MinorityDepartment #Kollam #Congress #Secularism
+7. [2026-12-02T14:54:46.000Z] https://x.com/i/status/2128140824059994281
+   സതീഷേട്ടന്റെ അടുത്ത നുണ നിയമസഭയിൽ: "കഴിഞ്ഞ സർക്കാർ കാലത്ത് വിലക്കയറ്റം 9.04%, ഇപ്പോൾ 6.22%. ഞങ്ങൾ കുറച്ചു" അണികളിൽ നിന്ന് കൈ അടി കിട്ടി....പക്ഷേ പറഞ്ഞത് പച്ചയായ നുണ തെളിവ് സഹിതം ആ നുണ പൊളിക്കുന്നു ത്രെഡ്
 
-5. [2026-12-01T06:34:20.000Z] https://x.com/i/status/2127652500685922704
-   Even the BJP supporters are now accepting how filty trivandrum is under new mayor
+8. [2026-12-02T14:54:52.000Z] https://x.com/i/status/2128140850417013196
+   3/ പുതിയ അളവ് തുടങ്ങിയ മാസം: ജനുവരി 2026, LDF ഭരണം: കേരളം = 3.67% MoSPI-യുടെ ആദ്യ റിപ്പോർട്ട് 3% ആയത് LDF ഭരണകാലത്ത്. UDF വരുന്നതിന് 4 മാസം മുമ്പ്.
 
-6. [2026-12-01T07:01:33.000Z] https://x.com/i/status/2127659348159611342
-   സത്യത്തിൽ ഇവിടെ പുതിയ ചവറൊന്നും ഇല്ല, പഴേ പോലൊക്കെ തന്ന. നമ്മൾ പൊതുവെ കാണുന്ന സിറ്റിയിൽ കുഴപ്പമൊന്നുമില്ല. ഇനി ഏതേലും സ്ഥലം specific ആയിട്ടാണോ എന്ന് അറിയില്ല.
-
-7. [2026-12-01T07:02:29.000Z] https://x.com/i/status/2127659585905578293
-   അതായത് ഒരു വിദേശി കേരളം നല്ലതാണെന്ന് പറഞ്ഞു. അത് കേട്ടപ്പോൾ അണ്ണന് സഹിച്ചില്ല. നീ തിരുവനന്തപുരത്ത് വാടാ എന്ന് പറഞ്ഞു. അവിടെ ഇപ്പോൾ ബിജെപി ആണെന്ന കാര്യം പുള്ളി മറന്നു പോയി
-
-8. [2026-12-01T03:56:59.000Z] https://x.com/i/status/2127612900236034211
-   അതെ ബിജെപി വർഗ്ഗീയതയാണ് പക്ഷെ ഇത്രയും കാലം മറ്റേതരക്കാർ കേരളം പറിച്ചിട്ടും ഇന്നും ഒരു സ്റ്റേജിൽ കേറിയാൽ സവർണ്ണൻ അവർണ്ണൻ എന്നും പറഞ്ഞ് അങ്ങ് നീട്ടി വിളിക്കാൻ നടക്കുന്നത് അരിവാളി പാർട്ടി തന്നെയാണ്
-
-9. [2026-11-27T05:24:29.000Z] https://x.com/i/status/2126185369276481953
-   ചിന്നക്കട - ഇടമണ്‍ പാത നാലുവരിയാക്കും.. ഭൂമിയേറ്റെടുക്കാന്‍ കേരളം , ഫണ്ട് കേന്ദ്രം തരും #kerala #NationalHighway #OneindiaMalayalam #OIMalayalam
-
-10. [2026-12-02T00:24:05.000Z] https://x.com/i/status/2127921711152861255
-   മൂന്ന് കുരുന്നുകളുടെ ജീവിതത്തിൽ പ്രതീക്ഷയുടെ വെളിച്ചം പകരാൻ കേരളം കൈകോർത്തപ്പോൾ 46 ദിവസംകൊണ്ട് സമാഹരിക്കാനായത് 46.22 കോടി രൂപ
-
-11. [2026-11-30T04:46:52.000Z] https://x.com/i/status/2127263066631110918
-   മുരളീധരൻ പറഞ്ഞപോലൊരു പിതൃ ശൂന്യ പ്രസ്താവനയും അതിനു ശേഷം അയാളെ രക്ഷിക്കാൻ അയാൾ തന്നെ അയാളുടെ ഈഗോ വച്ച് പറഞ്ഞതും വല്ല ഇടത് പക്ഷ പ്രവർത്തകനും ആണെങ്കിൽ പോലും ഈ നേരം കൊണ്ട് കേരളം കത്തിച്ചേനെ മാപ്രകൾ.
-
-12. [2026-11-28T15:59:01.000Z] https://x.com/i/status/2126707443812159762
-   രാഷ്ട്രീയ ഭൂപടം മാറുമോ? ഹലോ കേരളം നാളെ രാവിലെ 7 മണിക്ക്.. #hellokeralam #delimationbill #ManoramaNews
+9. [2026-12-02T14:54:56.000Z] https://x.com/i/status/2128140867949183351
+   4/ ഇനി ഒരേ അളവിൽ നോക്കാം: ജനുവരി 2026 (LDF): 3.67% ഓഗസ്റ്റ് 2026 (UDF): 4.67% സെപ്റ്റംബർ 2026 (UDF): 5.26% ഒക്ടോബർ 2026 (UDF): 6.22% കുറഞ്ഞതല്ല. തുടർച്ചയായി കൂടുന്നു. LDF കാലത്ത് തന്നെ കേരളം ഒന്നാം സ്ഥാനത്ത് നിന്ന് 6-ആം സ്ഥാനത്തേക്ക് താഴ്ന്നു
 
 ## query: Kochi OR Thrissur OR Kozhikode
 
-1. [2026-11-29T17:49:28.000Z] https://x.com/i/status/2127097625367204057
-   Ernakulam: topper, gold star. Barely touch stick. Kochi engine runs. Alappuzha: solid 2nd. Light tap. Tourism & coir strong. Kollam: strong 3rd. Ports & cashew hum. Kottayam: bright. Light tap. Edu & rubber lead. Thrissur : cultural solid. One warning. Idukki: high PCI, terrain
+1. [2026-12-01T04:10:14.000Z] https://x.com/i/status/2127616234258940121
+   I love Kerala!
 
-2. [2026-12-03T09:27:40.000Z] https://x.com/i/status/2128420897312965060
-   Kozhikode top 3 biriyani spot parayuvo (Reels nokkan vayya )
+2. [2026-12-01T04:36:17.000Z] https://x.com/i/status/2127622791285637309
+   If you visit kerala 1) You have munnar nice hill station ,2)Ooty though its in Tamil Nadu 2) Beaches in thrissur area , and Athrapally water fall3) Kochi area visit fort kochi , 4) Back waters .5)Again lot of beaches all beaches every where .. But be careful of the heat..when
 
-3. [2026-11-30T11:21:48.000Z] https://x.com/i/status/2127362453407441231
-   After years of deliberation on Kerala’s sociopolitical landscape, one thing has become crystal clear to me: Thrissur is the greatest district in Kerala. (Suresh Gopi is a huge blackmark though) Thiruvananthapuram, Kochi , Kozhikode okke pinne.
+3. [2026-12-02T07:05:35.000Z] https://x.com/i/status/2128022750929559671
+   Cockroaches in Kerala! See you this Sunday at 11 am.
 
-4. [2026-12-01T03:59:41.000Z] https://x.com/i/status/2127613580573130949
-   Nothing beats the Škoda Kodiaq in this price range. 2.0 TSI + DQ381 is stupidly smooth, cabin is proper European, DCC is a cheat code. No proper electric replacement for this in India yet. Wish I could just own an Enyaq when it eventually comes. Receipts like this are the only
+4. [2026-11-28T13:02:11.000Z] https://x.com/i/status/2126662942976516110
+   Take it from me the benefits of Vizhinjam will be reaped more by Kochi and Thoothukudi than Trivandrum (unfortunate af).
 
-5. [2026-12-01T10:21:03.000Z] https://x.com/i/status/2127709555761242278
-   All that glorious engg for 40kmph avg speed
+5. [2026-12-02T01:21:23.000Z] https://x.com/i/status/2127936129790046607
+   അവിടെയാണ് പ്രശ്നം. ഒന്നും കാണാതെ 50% സീറ്റുകൾ കൂട്ടി തരും എന്ന് തോന്നുന്നുണ്ടോ? അതിർത്തി മാറ്റി വരക്കുമ്പോൾ ഈസി. പിന്നെ ഇതോടെ സൗത്തിന്റെ റെലെവൻസി തന്നെ നല്ല രീതിയിൽ കുറയും. നേരത്തെ തന്നെ കുറവ് ഇനി വില പോലും ഉണ്ടാവില്ല.
 
-6. [2026-12-01T10:36:32.000Z] https://x.com/i/status/2127713449614758155
-   40 km/h average on Cbe- Kochi is normal because of Thrissur , Angamaly and the Kochi approaches. Doesn’t mean the whole run is crawling. If your standard is “only buy a car if you can do 120 the entire way,” most of India should be driving base hatchbacks.
+6. [2026-12-02T04:45:04.000Z] https://x.com/i/status/2127987388031041552
+   ഒന്ന്‌ അഞ്ചാക്കാൻ‌ പറ്റില്ലല്ലോ. അധികാരത്തിലെ പാർട്ടീടെ ഉഡായിപ്പ് സീറ്റ് വിഭജനത്തിൽ കാണും.‌മുമ്പും ഉണ്ടാരുന്ന്. ബട്ട്‌‌ ലിമിറ്റുണ്ടല്ലോ. അതിപ്പൊ ഏത് ഫോർമുല വെച്ച് സീറ്റുകൾ കൂട്ടിയാലും ഉണ്ടാവുമല്ലോ.
 
-7. [2026-11-27T03:40:40.000Z] https://x.com/i/status/2126159244668047528
-   Idukki flaunting it's beauty to Kochi -ites Even @lulutechpark
+7. [2026-12-02T04:58:03.000Z] https://x.com/i/status/2127990657998639598
+   Bjpkk chanculla area okke kooduthal divide cheyyum, like trivandrum, thrissur etc. Vote share remains same but seats will be increased . Trivandrum, Kozhikode corporation electionil nadannath pole.
 
-8. [2026-12-02T09:25:42.000Z] https://x.com/i/status/2128058015660056899
-   Thiruvananthapuram and Kozhikode among the cities which will host Werner Herzog in January.
+8. [2026-12-02T09:45:59.000Z] https://x.com/i/status/2128063120027648510
+   100% this. Position it as a premium express service, and I’d strongly suggest extending the line to cover the Kozhikode - Kochi -Alappuzha corridor.
 
-9. [2026-12-03T05:59:05.000Z] https://x.com/i/status/2128368406634397885
-   Christmas season is already up in Kochi , Christmas Star in every alternate houses , Wine distribution , Plum Cakes & what not !!! Perfect time to visit Kerala & Kochi IMO .
+9. [2026-12-02T08:52:04.000Z] https://x.com/i/status/2128049547683447167
+   A little indulgence in ancestral pride. My maternal family tharavad has stood for centuries, and the wood and stone craftsmanship of old Travancore remains extraordinary. Some of these architectural details were exclusively reserved for households that enjoyed the patronage of
 
-10. [2026-12-01T02:29:13.000Z] https://x.com/i/status/2127590813014368369
-   കൊച്ചിയിൽ ഊബർ ഡ്രൈവറെ മതപരമായി അധിക്ഷേപിച്ച സംഭവം; യാത്രക്കാരനെതിരെ കേസെടുത്ത് പൊലീസ് #UberDriver #ReligiousDiscrimination #TaxiService #Kochi
+10. [2026-12-02T11:22:12.000Z] https://x.com/i/status/2128087330355650649
+   Trivandrum alla, we aren’t native to TVM, although my family have a home there and base in Pune.
 
-11. [2026-12-01T06:37:39.000Z] https://x.com/i/status/2127653336300290264
-   Edinburgh, Scotland
+11. [2026-12-02T11:28:57.000Z] https://x.com/i/status/2128089028398559407
+   Appo moola kudumbam evideya? I'm Travancorean too, but northern side (Idukki). Presently in Kochi :)
 
-12. [2026-12-01T14:19:20.000Z] https://x.com/i/status/2127769518927953962
-   @Grok
+12. [2026-12-04T09:12:45.000Z] https://x.com/i/status/2128779532194771379
+   VIDEO | Kerala: A blast at a flat in this temple town in Thrissur district left at least four people injured on Friday, officials said. Citing preliminary information, Fire and Rescue Services officials said a loud explosion was heard from the apartment complex housing the flat
