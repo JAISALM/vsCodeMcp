@@ -110,12 +110,12 @@
         "Node name for S&R": "LoraLoaderModelOnly"
       },
       "widgets_values": [
-        "Style_transfer_v1.1_AIToolkit_step1600.safetensors",
-        0.0
+        "isofi_h3image_ep14.safetensors",
+        0.9
       ],
       "widgets_values_named": {
-        "lora_name": "Style_transfer_v1.1_AIToolkit_step1600.safetensors",
-        "strength_model": 1.0
+        "lora_name": "isofi_h3image_ep14.safetensors",
+        "strength_model": 0.9
       }
     },
     {
