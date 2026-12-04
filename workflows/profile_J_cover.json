@@ -184,11 +184,11 @@
       },
       "widgets_values": [
         0,
-        "A college classroom scene, professional look, warm light yellow walls. A cute black-and-white football character - a soccer ball with a smiling face, arms and legs - standing at the front like a coach, holding a pointer stick and explaining tactics, gesturing at a big tactical board HUNG ON THE WALL. The board is a REALISTIC tactical breakdown pitch: dark green pitch with white lines, red and blue player dots, yellow arrows showing passing lanes, and small yellow sticky notes with tactical keywords (gegen pressing, cover shadow, overload, line breaking) pinned on it. The ONLY text in the image: the tagline TACTICAL BREAKDOWNS - 90 SECONDS and the handle @MALABARBALLER, cleanly placed at the bottom right. No title, no other text.",
+        "A college classroom scene, professional look, warm light yellow walls. A cute black-and-white football character - a soccer ball with a smiling face, arms and legs - standing at the front like a coach, holding a pointer stick and explaining tactics, gesturing at a big tactical board HUNG ON THE WALL. The board is a REALISTIC tactical breakdown pitch: dark green pitch with white lines, red and blue player dots, yellow arrows showing passing lanes, and exactly TWO small yellow sticky notes pinned on it: GEGEN PRESSING and COVER SHADOW. The ONLY text in the image: the tagline TACTICAL BREAKDOWNS - 90 SECONDS and the handle @MALABARBALLER, cleanly placed at the bottom right. No title, no other text, no other sticky notes.",
         false,
         false,
         4096,
-        "garbled text, misspelled words, distorted letters, wrong spelling, extra text, extra words, more than four sticky notes, extra sticky notes, many notes, cluttered board, title, watermark, extra characters, flat horizontal board",
+        "garbled text, misspelled words, distorted letters, wrong spelling, extra text, extra words, more than two sticky notes, extra sticky notes, many notes, cluttered board, title, watermark, extra characters, flat horizontal board",
         1,
         25,
         false,
@@ -206,11 +206,11 @@
       ],
       "widgets_values_named": {
         "resolution": 0,
-        "prompt": "A college classroom scene, professional look, warm light yellow walls. A cute black-and-white football character - a soccer ball with a smiling face, arms and legs - standing at the front like a coach, holding a pointer stick and explaining tactics, gesturing at a big tactical board HUNG ON THE WALL. The board is a REALISTIC tactical breakdown pitch: dark green pitch with white lines, red and blue player dots, yellow arrows showing passing lanes, and small yellow sticky notes with tactical keywords (gegen pressing, cover shadow, overload, line breaking) pinned on it. The ONLY text in the image: the tagline TACTICAL BREAKDOWNS - 90 SECONDS and the handle @MALABARBALLER, cleanly placed at the bottom right. No title, no other text.",
+        "prompt": "A college classroom scene, professional look, warm light yellow walls. A cute black-and-white football character - a soccer ball with a smiling face, arms and legs - standing at the front like a coach, holding a pointer stick and explaining tactics, gesturing at a big tactical board HUNG ON THE WALL. The board is a REALISTIC tactical breakdown pitch: dark green pitch with white lines, red and blue player dots, yellow arrows showing passing lanes, and exactly TWO small yellow sticky notes pinned on it: GEGEN PRESSING and COVER SHADOW. The ONLY text in the image: the tagline TACTICAL BREAKDOWNS - 90 SECONDS and the handle @MALABARBALLER, cleanly placed at the bottom right. No title, no other text, no other sticky notes.",
         "switch_1": false,
         "thinking": false,
         "max_length": 4096,
-        "negative_prompt": "garbled text, misspelled words, distorted letters, wrong spelling, extra text, extra words, more than four sticky notes, extra sticky notes, many notes, cluttered board, title, watermark, extra characters, flat horizontal board",
+        "negative_prompt": "garbled text, misspelled words, distorted letters, wrong spelling, extra text, extra words, more than two sticky notes, extra sticky notes, many notes, cluttered board, title, watermark, extra characters, flat horizontal board",
         "cfg": 1,
         "steps": 25,
         "switch": false,
@@ -1577,13 +1577,13 @@
               "Node name for S&R": "TextEncodeQwenImage21"
             },
             "widgets_values": [
-              "A college classroom scene, professional look, warm light yellow walls. A cute black-and-white football character - a soccer ball with a smiling face, arms and legs - standing at the front like a coach, holding a pointer stick and explaining tactics, gesturing at a big tactical board HUNG ON THE WALL. The board is a REALISTIC tactical breakdown pitch: dark green pitch with white lines, red and blue player dots, yellow arrows showing passing lanes, and small yellow sticky notes with tactical keywords (gegen pressing, cover shadow, overload, line breaking) pinned on it. The ONLY text in the image: the tagline TACTICAL BREAKDOWNS - 90 SECONDS and the handle @MALABARBALLER, cleanly placed at the bottom right. No title, no other text.",
-              "garbled text, misspelled words, distorted letters, wrong spelling, extra text, extra words, more than four sticky notes, extra sticky notes, many notes, cluttered board, title, watermark, extra characters, flat horizontal board",
+              "A college classroom scene, professional look, warm light yellow walls. A cute black-and-white football character - a soccer ball with a smiling face, arms and legs - standing at the front like a coach, holding a pointer stick and explaining tactics, gesturing at a big tactical board HUNG ON THE WALL. The board is a REALISTIC tactical breakdown pitch: dark green pitch with white lines, red and blue player dots, yellow arrows showing passing lanes, and exactly TWO small yellow sticky notes pinned on it: GEGEN PRESSING and COVER SHADOW. The ONLY text in the image: the tagline TACTICAL BREAKDOWNS - 90 SECONDS and the handle @MALABARBALLER, cleanly placed at the bottom right. No title, no other text, no other sticky notes.",
+              "garbled text, misspelled words, distorted letters, wrong spelling, extra text, extra words, more than two sticky notes, extra sticky notes, many notes, cluttered board, title, watermark, extra characters, flat horizontal board",
               768
             ],
             "widgets_values_named": {
-              "prompt": "A college classroom scene, professional look, warm light yellow walls. A cute black-and-white football character - a soccer ball with a smiling face, arms and legs - standing at the front like a coach, holding a pointer stick and explaining tactics, gesturing at a big tactical board HUNG ON THE WALL. The board is a REALISTIC tactical breakdown pitch: dark green pitch with white lines, red and blue player dots, yellow arrows showing passing lanes, and small yellow sticky notes with tactical keywords (gegen pressing, cover shadow, overload, line breaking) pinned on it. The ONLY text in the image: the tagline TACTICAL BREAKDOWNS - 90 SECONDS and the handle @MALABARBALLER, cleanly placed at the bottom right. No title, no other text.",
-              "negative_prompt": "garbled text, misspelled words, distorted letters, wrong spelling, extra text, extra words, more than four sticky notes, extra sticky notes, many notes, cluttered board, title, watermark, extra characters, flat horizontal board",
+              "prompt": "A college classroom scene, professional look, warm light yellow walls. A cute black-and-white football character - a soccer ball with a smiling face, arms and legs - standing at the front like a coach, holding a pointer stick and explaining tactics, gesturing at a big tactical board HUNG ON THE WALL. The board is a REALISTIC tactical breakdown pitch: dark green pitch with white lines, red and blue player dots, yellow arrows showing passing lanes, and exactly TWO small yellow sticky notes pinned on it: GEGEN PRESSING and COVER SHADOW. The ONLY text in the image: the tagline TACTICAL BREAKDOWNS - 90 SECONDS and the handle @MALABARBALLER, cleanly placed at the bottom right. No title, no other text, no other sticky notes.",
+              "negative_prompt": "garbled text, misspelled words, distorted letters, wrong spelling, extra text, extra words, more than two sticky notes, extra sticky notes, many notes, cluttered board, title, watermark, extra characters, flat horizontal board",
               "resolution": 768
             }
           },
