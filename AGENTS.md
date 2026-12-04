@@ -57,12 +57,14 @@ morning session — BEFORE anything else:
    is still the verification tier.
    **2026-12-04 NOTE (two operational findings):** (a) the rag venv is uv-managed —
    the task's `venv\Scripts\python.exe` is a LAUNCHER that re-exec's the uv base
-   python (two PIDs, parent-child), and that re-exec DETACHES the bat's
-   `scheduled.log` redirect (12-04: zero lines all morning while the run was
-   healthy). `scheduled.log` is a best-effort bat-level copy only — the process's
-   OWN content surface is `news\logs\daily_YYYY-MM-DD.log` (opened by `daily.py`
+    python (two PIDs, parent-child). MEASURED CONSEQUENCE (12-04 06:00 run):
+    `scheduled.log` carried ZERO lines for the first ~40 min while the run was
+    healthy, then received 164 KB at END (06:40) - the bat redirect works but is
+    delayed/unreliable mid-run. Do NOT read "no scheduled.log lines yet" as "run
+    dead": the process's OWN content surface is `news\logs\daily_YYYY-MM-DD.log`
+    (opened by `daily.py`
    itself; phase lines land when `fetch_news.run()` returns, so a header-only file
-   mid-fetch is NORMAL). (b) `reddit_html_top.py` children can linger a while AFTER
+   mid-fetch is NORMAL. DIGEST NOTE: `digest_YYYY-MM-DD.md` lives in `news\`, NOT `news\logs\`. (b) `reddit_html_top.py` children can linger a while AFTER
    writing their tier files (slow browser-profile close) — before killing a
    "stuck" tier child, check whether its sub's files were written (store folder
    mtimes); killing is safe either way (parent continues, files already in store).
