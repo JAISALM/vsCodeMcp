@@ -371,6 +371,30 @@ with the user's UI work and the LLM and bottleneck everything.
 what to check. The user runs it themselves in the ComfyUI UI when convenient.
 
 ---
+# CRITICAL: NO Creative Decisions for the Author (2026-12-04, user HARD rule — D367)
+
+**"do not fucking make creative decision for me until or unless i specifically asked for
+it"** — author, 2026-12-04, after the GTA6-LoRA incident (D366u8: a speculative ranking of
+a PAID style LoRA he never named became a 3-hour dig).
+
+The agent must NOT make creative decisions — including but not limited to:
+- style / art-direction choices (which LoRA, style, or look to use — or set as a default)
+- model selection (which image/video model for a task)
+- design choices (composition, typography, layout, colors)
+- prompt content (creative wording)
+- A/B defaults (which variant to wire in, which to "start with")
+- naming, aesthetics, or any "I think X is closest" ranking presented as a choice
+
+**Instead:** (1) present the options + the data (what each is, what it does, cost:
+free/paid/credits); (2) label any recommendation as a *recommendation*, never as a
+decision; (3) wait for the author's choice — wire/build ONLY what he names.
+If he ASKS "which is better?", a data-backed recommendation is fine — he asked.
+If he has NOT asked: no rankings-as-choices, no defaults, no speculative prioritization,
+no paid assets in the plan.
+Mechanical/engineering work (build, wire, validate, download, memory, commits) is NOT
+affected — do it without asking.
+
+---
 # Web Search & Fetch Defaults (2026-10-24, user directive)
 
 **Never use the built-in `web_search` tool** — it is the DeepSeek-backed provider
