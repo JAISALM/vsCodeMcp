@@ -10,21 +10,31 @@ agent builds/validates only, author queues).
 569.8 s with-video (fastest of A/B/C/D) + author's favorite quality.
 B = 631 s, A = 653 s, D = 22.2 s/it i2v-only (not full ref2va).
 
-## The 4 runs (all on live :8188, all validated 0/0)
+## The 4 runs — v4 MATRIX (i2v + ref2v, all on live :8188, all validated 0/0)
+
+**Author 12-04 v4 re-scope:** "ref 2 video can have one image and one video, i2v we will
+check only image to video" — the zero-ref t2v drops OUT of the matrix (files kept on disk:
+`ABCD_test_E_PikaFlex_T2V.json` + `special\ABCD_test_C_FastH3_OmniRef_TEMPLATE_t2v.json`).
+i2v = cleaner than t2v for the comparison: both modes share `char1_sheet.png` (identity
+hold), the only variable = video ref present or not.
 
 | # | File | Route | Mode |
 |---|------|-------|------|
-| 1 | `special\ABCD_test_C_FastH3_OmniRef_TEMPLATE.json` (existing, 10-30) | C | ref (char1_sheet + distracted_guide) |
-| 2 | `special\ABCD_test_C_FastH3_OmniRef_TEMPLATE_t2v.json` (NEW) | C | t2v (zero refs) |
-| 3 | `ABCD_test_E_PikaFlex_Ref2VA.json` (NEW) | pika | ref (char1_sheet + distracted_guide + its audio) |
-| 4 | `ABCD_test_E_PikaFlex_T2V.json` (NEW) | pika | t2v (zero refs) |
+| 1 | `special\ABCD_test_C_FastH3_OmniRef_TEMPLATE.json` (existing, 10-30) | C | **ref2v**: image (`char1_sheet.png`) + video (`distracted_guide.mp4` + audio) |
+| 2 | `special\ABCD_test_C_FastH3_OmniRef_TEMPLATE_novideo.json` (existing) | C | **i2v**: image (`char1_sheet.png`) only |
+| 3 | `ABCD_test_E_PikaFlex_Ref2VA.json` (v2, kitchen chain) | pika | **ref2v**: image + video + its audio |
+| 4 | `ABCD_test_F_PikaFlex_I2V.json` (NEW v4, kitchen chain) | pika | **i2v**: image only |
 
 ## Identical across all 4 (the fair part)
 
 - 15 s = 362 frames @ 24 fps · 1344×768 (1 MP) · seed `363275252574302` fixed
-- Same prompt body (Jaisal city-street walk, D041 no-music statement baked in)
-- Ref mode = `char1_sheet.png` + `distracted_guide.mp4` (video + its audio wired to
+- Same prompt body (Jaisal city-street walk, D041 no-music statement baked in) — the
+  i2v pair use the image-only body **verbatim from the C `_novideo` graph** (no
+  `<Video 1>` clause); the ref2v pair use the `<Picture 1>` + `<Video 1>` body
+- ref2v mode = `char1_sheet.png` + `distracted_guide.mp4` (video + its audio wired to
   `ref_videos.ref_video_0` / `ref_video_audios.ref_video_audio_0`)
+- i2v mode = `char1_sheet.png` on `ref_images.ref_image_0` only (both routes use the
+  same `MiniMaxH3ReferenceToVideo` node → like-for-like)
 
 ## Native per-route stacks (do NOT touch — each route's community construction)
 
@@ -110,3 +120,9 @@ Inputs verified in live `input\`: `char1_sheet.png` (2.4 MB) + `distracted_guide
   nodes), seed/duration set, fl2va LoRA slot → subfolder-qualified.
 - `special\ABCD_test_C_FastH3_OmniRef_TEMPLATE_t2v.json` — C's `_novideo` graph with the
   image ref node removed (true zero-ref t2v), prompt `<Picture 1>` clause dropped.
+  (OUT of the v4 matrix; kept on disk.)
+- `ABCD_test_F_PikaFlex_I2V.json` (NEW v4) — the E ref2va kitchen graph minus the
+  video-ref pair (nodes 200/201 + links 303/304/305 + the two added 136 inputs):
+  `char1_sheet.png` image ref only, image-only prompt taken **verbatim from the C
+  `_novideo` graph** (exact body parity), prefix `F_PikaFlex_I2V`. 23 nodes, validated
+  0/0.
