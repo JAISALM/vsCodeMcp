@@ -1,5 +1,17 @@
 # Experiments
 
+## 2026-12-05 — ComfyUI frontend v1.58.5 widget-value mapping decoded (the C "CFG=euler" saga, settled)
+- **Goal:** explain why `C_CCS_JAISAL.json`'s generator displayed `CFG=euler / 采样器=simple / 步数=1` in the UI while the file carries `[42, 25, 1.0, "euler", "simple"]` (sampler combo red-bordered).
+- **Method:** (1) file forensics — on-disk values + all 5 widget markers verified, mtime 11:19:48 (agent's last patch) = never UI re-saved; (2) pack source — `CharacterCardGeneratorSingle` (simple_nodes.py L292) INPUT_TYPES: seed plain INT (no `control_after_generate`), settings + reference_image = forceInput widgets → hidden-widget-shift theory RULED OUT; (3) frontend source read — `comfyui_frontend_package` 1.58.5 (`static/assets/vendor-other-*.js`, CRDT store): `widgetOrderForValues` computes the widget order from the SERVER's object_info type definition and maps array `widgets_values` positionally over it, skipping linked widget inputs (settings/reference_image).
+- **Result/verdict:** a FRESH canvas maps the current file 1:1 correctly (seed=42, steps=25, cfg=1.0, sampler=euler, scheduler=simple). The author's canvas showed `[42, 1, "euler", "simple", "simple"]` = values that do NOT exist on disk → **stale in-memory canvas** (tab from the pre-marker window, never reloaded). Fix = close tab, open fresh.
+- **Lesson (standing):** when a machine-built file's values look shifted in the UI but the file + backend converter are clean, the suspect is the OPEN TAB, not the file — compare file mtime vs the canvas's values before patching the file again. `validate_workflow` checks the backend path only; it cannot see a stale canvas.
+- **Status:** author action pending (fresh C tab → verify fields → queue).
+
+## 2026-12-05 — 09j prompt-freeze (PE bypass) wired
+- **Goal (author):** reuse the good 9258-char PE expansion as-is to cut prompt-generation time + kill run-to-run variation.
+- **What was done:** `utilities\patch_09j_frozen_prompt.py` — node 600 `PrimitiveStringMultiline` (frozen text) → link 999 → 459 slot 0 (replacing 558→459 link 985); PE maker kept for next-character regeneration. Validated 0 errors, 23/23.
+- **Open result:** author queues 09j (fresh tab) → verdict on turnaround + clothing quality decides the sheet strategy (Qwen-only 1-ref route vs A/B + clothing-workflow 2-ref route).
+
 ## 2026-12-03 — BAR 2-1 ATM full (7:38) + short (67 s) — DELIVERED ON DEADLINE, QUALITY BELOW AUTHOR'S MARK (POSTMORTEM)
 - **Goal (author, verbatim):** "yesterday barcelone vs atletico game happened, so our today's goal is to analyze that game and upload the video no matter what … we need a youtube video, and a short one … today we are aiming for a upload, dont mess it up." Targets: 16:9 YouTube (2K) + 9:16 short (60-90 s) → `F:\football_made_simple\`, Kokoro George voice (D338), no music (D041), no footage (D330), board = the video (D327).
 - **What we did (full pipeline, both lanes, one day):**
