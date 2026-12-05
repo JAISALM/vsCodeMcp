@@ -31,6 +31,7 @@ All speeds measured on the 5090 at the noted settings (ABCD = 15 s @1 MP fixed s
 Moving from the "Ground Reality" (First Half) to the "Mind-Trip" (Second Half).
 
 **ACTIVE LANE (2026-12-05, resumed 12-05 05:55 IST):** character master-sheet workflow (Jaisal Cut) — BUILT + validated, author runs per D192: `sheet_panels_char{1,2}.json` (5-panel identity-edit sheets) → `utilities\build_char_sheet.py` (PIL compositor, JoshDaws layout) → H3 A/B (full sheet vs `--clean` sheet) answers the height/weight question. Cast = D137 adult set governs (D370). House-prompt fix (quality-floor rewrite + hero plate) and 360-pano plan await author's call. **RESUME POINT = `CURRENT_TASK.md` movie section (~line 534, incl. the SESSION HANDOFF block).**
+**PARALLEL LANE (2026-12-05 13:0x, D372):** Qwen4-35B-A3B uncensored (synthetic0x Heretic-Q5_K_M) animation-skill bake-off vs Heretic-27B @8108 — downloads running (pwsh-298/299/300) into `D:\models\qwen\qwen4\` + b12977 zip in `D:\llama\` (author extracts manually).
 
 ## Current Status
 - **Setting:** Kerala village, 2026.
