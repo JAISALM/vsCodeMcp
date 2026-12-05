@@ -28,7 +28,9 @@ All speeds measured on the 5090 at the noted settings (ABCD = 15 s @1 MP fixed s
 
 ## Current Objective (2026-10-14)
 **The Movie Project: Episode 1.**
-Moving from the "Ground Reality" (First Half) to the "Mind-Trip" (Second Half). 
+Moving from the "Ground Reality" (First Half) to the "Mind-Trip" (Second Half).
+
+**ACTIVE LANE (2026-12-05, resumed 12-05 05:55 IST):** character master-sheet workflow (Jaisal Cut) — BUILT + validated, author runs per D192: `sheet_panels_char{1,2}.json` (5-panel identity-edit sheets) → `utilities\build_char_sheet.py` (PIL compositor, JoshDaws layout) → H3 A/B (full sheet vs `--clean` sheet) answers the height/weight question. Cast = D137 adult set governs (D368). House-prompt fix (quality-floor rewrite + hero plate) and 360-pano plan await author's call. **RESUME POINT = `CURRENT_TASK.md` movie section (~line 534, incl. the SESSION HANDOFF block).**
 
 ## Current Status
 - **Setting:** Kerala village, 2026.
