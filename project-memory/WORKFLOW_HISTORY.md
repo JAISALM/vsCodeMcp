@@ -4,6 +4,18 @@ Newest changes first.
 
 ---
 
+## 2026-12-05 — `sheet_panels_char{1,2}.json` (Jaisal Cut CHARACTER MASTER SHEET — 5-panel turnaround, JoshDaws-style; author 12-05: "the important thing is to get started")
+
+**Purpose:** the character-sheet workflow upgrade (author: "we dont have character sheet that has this much details") — JoshDaws "4K Reference Sheet Rule" system (see EXPERIMENTS 2026-12-05 entry): 5-panel master sheet + spec block + height ruler; the height/weight effectiveness question ("not sure whether minimax will be treating those details … we need to see") = open A/B.
+**Builder:** `utilities\build_sheet_workflow.py` (deterministic; `--char char1|char2 --ref <face_ref.png>`; rebuild anytime). **Compositor:** `utilities\build_char_sheet.py` (PIL, AUTHOR RUNS: the 5 panel outputs → 3840×2160 sheet, JoshDaws layout = title + 5 labeled panels (FACE CLOSE UP / FRONT / BACK / LEFT PROFILE / RIGHT PROFILE) + NAME/AGE/HEIGHT/WEIGHT/GENDER/COSTUME spec block under the face panel + height ruler on the 4 full-body panels; `--clean` = panels-only A/B variant; `--height/--height-cm/--weight` fill the spec — height/weight default TBD = author's call).
+**Chain (per file, 34 nodes / 56 links, validated 0/0):** `UNETLoader(krea2_turbo_fp8_scaled)` → `LoraLoader(krea2_identity_edit_v1_2 @1.0)` → `LoraLoader(RawGirlV3 @1.2)` → `Krea2EditModelPatch(ref_boost 4, ref_boost_a 1, fit)` (source from `VAEEncode` of the face ref; `target_latent` = panel-1 latent) · **5 parallel panel chains** (face / front / back / left / right profile): `EmptySD3LatentImage(1024×1408)` + `Krea2EditGroundedEncode(panel instruction, grounding_px 768)` + `KSampler(10 steps, cfg 1, euler/simple, denoise 1, seed randomize)` → `VAEDecode` → `SaveImage(sheet_{char}_{panel})` · shared negative encode (cfg 1 = barely used, shape requires the link) · one queue = 5 outputs.
+**Panel prompts:** D137 descriptions (char1 = wavy black hair, slim, plain black t-shirt; char2 = top bun, slim, plain white t-shirt) + "ONLY ONE person, no duplicates" (D137 duplication quirk → 5 SEPARATE chains = 5 images, more robust than one 5-in-1 image; 5-in-1 stays as a future test) + plain gray studio background.
+**Face refs:** `krea2_char{1,2}_face_c_00001_.png` (c = rainy-street frontal, 2026-10-08 canonical set) — override with `--ref`.
+**Validated:** both `valid:true` 0/0, `converted_node_count` 34/34, version 0.4 numeric, no `widgets_values_named`. Compositor render tested in-memory (full variant has spec ink; clean variant panels-only).
+**Status:** AUTHOR RUNS (D192): open `sheet_panels_char1.json` in a FRESH tab → Queue → `output\sheet_char1_{face,front,back,left,right}_*.png` → `python build_char_sheet.py --char char1` (then `--clean` for the A/B). **A/B question:** same H3 shot with the full sheet vs the clean sheet → does the text (spec block/ruler) matter? **Knobs:** pants = "dark casual trousers" (D137 only defines the t-shirt — one-word change), RawGirlV3 @1.2 (photoreal), grounding_px 768 (lower if doubled/split compositions), panel res 1024×1408 (compositor upscales to 4K output — native-4K sheet = the separate H3-image route, D288).
+
+---
+
 ## 2026-12-03 — `malabar_baller_profile.json` (D356 — LANE D: words-only QI2.1 T2I + BSAI PE enhancer, Malabar Baller profile)
 
 **Purpose:** 4th profile lane — the author's "let qwen give the design from words" lane with the BSAI prompt-enhancer ("style node") doing the design-in-words expansion: `BSAI_Qwen_Prompt_Enhancer` (pack `BSAI-Qwen-Prompt-Enhancer`, internal id `comfyui_fearnworksnodes`) official-PE backend → `TextEncodeQwenImage21` → Qwen Image 2.1 T2I.
