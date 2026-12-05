@@ -79,6 +79,39 @@ sound included). `Geiru Hybrid Windows` + `Geiru Window Director` = the long-ren
 **Clip lengths must be multiples of 3: 141 / 192 / 243 / 294 / 345 frames** (other
 lengths put the held audio off H3's audio grid).
 
+## Node-level audit (2026-12-05, live object_info = 5,807 nodes) — what we ALREADY have
+
+**Suite CONTEXT PLUMBING = already live as CORE H3 nodes (zero install):**
+
+| Geiru suite node | Already-live equivalent (verified in object_info) |
+|---|---|
+| Geiru Context (hold prev shot's tail) | `MiniMaxH3MotionContext` (core) + `H3Context` + `MiniMaxH3ContextWindows` + `MiniMaxH3LongVideoContext{Load,Save}T8` + `MiniMaxH3ContinuationContextsEXPT8` |
+| Geiru Chain / Save Latent / Load Latent | `MiniMaxH3MotionContext{Chain,SaveLatent,LoadLatent}` (core — the suite's versions are literal copies of these) |
+| Geiru Context Trim | `MiniMaxH3MotionContextTrim` + `H3ContextTrim` |
+| Geiru Hybrid Windows | `MiniMaxH3Hybrid{PairInspector,ArtifactBuilder,ModelLoader,ArtifactMaintenance}T8Advanced` + the `H3Relay*` window chain (Plan/Inputs/AppendWindow/FinishWindows/ReviewWindows/Assemble/Attention/CacheManager/EditWindow/EnhanceShot) |
+| Geiru Anchoring (end→next start) | `H3BlockTailAnchor` ("Clown Anchoring", installed pack `h3_clown_anchoring`) + `H3RepackAVLatent` |
+| Seam joining | `H3ContinuousSeamlessJoinV11` + `H3ContinuousSeamlessJoinV14` (installed) + `SeamlessLoopBlender` + `MiniMaxH3MotionContextSeamProbe` |
+| Multishot | `H3MultishotSampler` + `H3MultishotMemorySampler` (Gambino's pack — what our seamless 15s/30s rigs use) |
+| Face-refine windows | `MiniMaxH3FaceRefineWindow{Plan,Extract,StudioStart,StudioCommit,StudioCompose}T8Advanced` (core) |
+
+**Truly Geiru-specific + NOT live (what installing the pack adds — only 5 unique nodes):**
+`Geiru Keystone` (clip 1's frame 0 pinned into every shot's latent 0) · `Geiru Keystone Attention`
+(the attention re-split on the 13 lighting blocks — the brightness engine) · `Geiru Context Noise`
+(ethanfel's) · `Geiru Window Director` (per-window build/replace + protection settings) ·
+`Geiru Late Lock`. The rest of the suite's nodes are renamed duplicates of core nodes (its own
+README: "copied in as Geiru X"), so the install cost = the 5 unique nodes + restart.
+
+**Our production-experiment / minimax workflow folders (author's "some items are there"):**
+`workflows\movies\motion\` = 25 H3 production rigs — `minimaxH315SecondSeamlessMulti_v11` +
+`minimaxH330SecondSeamlessImage_v13` (the suite's JOIN mechanism already implemented via
+Gambino's Multishot + H3ContinuousSeamlessJoin) · `minimaxH3Camera_v20` ·
+`minimaxH3BackgroundSwap_v21a_LOCAL` · `MiniMax-H3-Character-Swap-Mask_LOCAL` ·
+`minimax_h3_sam_r2v_{2char_cinematic,cinematic}` (SAM3 tracking) · `video_minimax_h3_r2v(+turbo)` ·
+`workflows\h3image_vyrekai\minimax_h3_image_16gb_vram.json` (low-VRAM H3 image rig) ·
+`special\` (MiniMax H3 Fizgig, NativeAudio_MusicVideo, 2Pass_MusicVideo, boar_grave_talking).
+The suite's remaining gap-fill = the degradation-PROTECTION layer (Keystone family +
+Window Director) on top of the continuity machinery we already run.
+
 ## What we ALREADY have (verified live, ComfyUI v0.46.4, 2026-11-28 core)
 
 - **Core H3 long-video node family (no pack needed):** `MiniMaxH3MotionContext` ("carries
