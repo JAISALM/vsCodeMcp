@@ -188,3 +188,11 @@ integrity check.** Exit 0 = all good, 1 = any broken.
 | `utilities\fix_mojibake.ps1` | Repairs CP1252/CP437 double-encoded (mojibake) text: per non-ASCII run, round-trips the bytes through CP1252 (then CP437) → UTF-8 and keeps the result only if every character is on the document whitelist (arrows/em-dashes/×/°/Malayalam/⚠…). Safe for mixed files (clean runs untouched), never writes partial results. Dry-run by default; `-Apply` writes. Used 2026-10-14 on the 6 `data/` files that survived the session-nuke. |
 
 **Restore a nuked/corrupted `.md` file:** `git log --oneline -- <file>` → `git checkout <commit> -- <file>`.
+
+---
+
+## Character-sheet staging (2026-12-05, D374)
+
+| Script | What it does |
+|---|---|
+| `stage_09j_sheet.py` | Stages the newest 09j character sheet into `input\` for H3 reference tests: copies the newest `E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI\output\charsheet\QWEN21_JAISAL_*.png` (by mtime) → `input\QWEN21_JAISAL_sheet.png` — the exact filename `test_h3_run_09j_sheet.json` (LoadImage node 149) loads. Run after every 09j sheet run: `& "E:\comfyUi_latest\ComfyUI_windows_portable\python_embeded\python.exe" "D:\models\vsCodeMcp\utilities\stage_09j_sheet.py"`. Exits 1 with a message if no sheet exists yet (run 09j first). |
