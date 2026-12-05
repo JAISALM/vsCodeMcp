@@ -404,3 +404,125 @@ share it. The helper auto-solves the JS challenge and persists the new cookie
 3. Download missing models/packs, wire the LOCKED v6 sheets (`input\char1_sheet.png` /
    `char2_sheet.png`) as references, then run — with explicit user confirmation.
 4. Bring the ComfyUI server back up (currently down) — also needs the user's go-ahead.
+## Local sheet-methods research + author direction (2026-12-05)
+
+**AUTHOR DIRECTION (2026-12-05 07:35-07:52, verbatim core):** the existing Qwen 2.1
+sheet workflows for jaisal/zidane are **KEPT, not deleted** ("dont just remove the
+existing qwen 2.1 workflows ... lets take inspiration from them and create a better
+one"). Target format = the attached "4K Reference Sheet Rule" set: (1) base 4K
+5-panel turnaround (FACE CLOSE UP | FRONT | BACK | LEFT PROFILE | RIGHT PROFILE) +
+height ruler (0'0" to 5'2"/157cm) + metadata block (NAME/AGE/HEIGHT/WEIGHT/GENDER[/
+AFFILIATION/ROLE/ABILITIES]); (2) wardrobe detail sheet (2x4 close-up crops); (3)
+weather & lighting sheet (frosted variants); (4) expression variants (grinning vs
+neutral); all "UPSCALE EVERY SHEET TO 4K" / native 4K. Qwen 2.1 liked for
+face/features/detail; **H3 far better for side view** (author's own assessment).
+Local first; free-tier top models only if local fails. JoshDaws X post
+2128843204409610358 = his reference sheet system (subagent c6a03a1b fetching).
+
+**RESEARCH FINDINGS (subagent f2d30960, Civitai API + GitHub search, 2026-12-05):**
+- **Engine ranking for profile/turnaround accuracy: H3 > Qwen 2.1 > Krea2** - matches
+  author's assessment; the whole 2026 sheet ecosystem is H3-first.
+- **H3-Character-Sheet-Designer** (ukr8b3g-cmyk, GitHub 634 star / Civitai 2983933):
+  native H3 IMAGE conditioning, up to 13 views, **Standard-5 view** =
+  face+front+back+left+right (the exact target format), Head-6, All-13 presets,
+  v1.5.4 Expressions (neutral/joyful/surprised/angry/sad/frightened), "Use Layout
+  Image" guide-panel placement, **native up to 16 MP (3840x1536 = 4K)**,
+  Euler/Simple 6 steps CFG 1 denoise 1. "MiniMax H3 Image" route (needs ComfyUI
+  0.45.0+) = minimax_h3_image_pruned_int8_convrot + minimax_h3_image_vae_fp16 +
+  qwen3vl_32b_minimax_h3_nvfp4_awq; "P-H3" route = fl2va (HAVE) + p-h3-image_*
+  (missing).
+- **AusBoss "MiniMax H3 Character Sheet | Turnaround From One Photo"** (Civitai
+  3022612, 7942 DL): 1 photo to front/3-quarter/side/back on 3072x1536 (768x1536
+  views) + SeedVR2 2x to 6144x3072; "what the photo doesn't show" box; Fast/Upscale/
+  Save-each-view/Close-ups row/Expressions/Redraw-each-view switches; ~45 s/sheet on
+  RTX 5090. Models: ref2va (HAVE) + qwen3vl_32b (HAVE) + minimax_h3_video_vae_fp16
+  (missing live tree; present in E:\ComfyUI_windows_portable tree) +
+  seedvr2_3b_int8_convrot (3.46 GB) + seedvr2_ema_vae_fp16 (501 MB); needs AusBoss
+  nodes 2.24.0+ + ComfyUI 0.30+.
+- **JGRFW/ComfyUI-CharacterCardStudio** (GitHub 200 star): Qwen 2.1 one-click card,
+  per-cell generation to auto-slice 768x768 cells to panel_order rearrange;
+  templates fiveref (5-cell front/back) / head_body_6 / expr_body_8 / school_ref /
+  xianxia_ref / scene_six_view; **right-side cells auto-mirrored so left/right
+  profiles are correct without relying on model direction** (sidesteps Qwen's
+  profile-direction weakness); **zero extra deps (Pillow/NumPy/torch)** - uses
+  exactly our Qwen 2.1 files.
+- **AusBoss Qwen 2.1 twin** (Civitai 3036114): 1344x768, ~7 s/sheet on 5090,
+  SeedVR2 to 2688x1536, needs Qwen-Image-2.1-viggle-turbo-v0.3-6step-lora-r128
+  (680 MB) - weakest profiles of the set.
+- **Wardrobe detail (8-crop):** H3-Designer part refs (front/back clothing, paired
+  hands, paired feet/footwear, up to 3 optional part refs) . CharacterCardStudio
+  per-cell to 8 uniform crops to AssetComposer . ladaagency "Clothing Sheet - Qwen
+  Image 2.1 Edit LoRA" (Civitai 3000995, 3x2 grid of close-ups, LoRA @1.0, 25
+  steps, CFG 1, Qwen 2.1 base only).
+- **Expression variants:** H3-Designer v1.5.4 built-in (6 front-facing portraits) .
+  ladaagency "Expressions" LoRA (Civitai 3000993) . our Qwen 2.1 i2i pattern.
+- **Costume-variant face-lock (ranked):** 2BZ NiceKriss (Civitai 2901167; v1.1
+  build-bleed fix - names attributes that must NOT transfer from the outfit donor:
+  shoulder width, muscle mass, height, limb thickness, body shape; Stage-1 seed
+  pinned to reroll only bad panels; known issues: props repeat, back-view hair
+  flat, pose transfer unsolved) > AusBoss "what the photo doesn't show" > Qwen 2.1
+  multi-photo (photo1=person, photo2=outfit) > our Krea2 identity edit v1.2
+  (ref_boost 4.0).
+- **Orbit vs single-frame (definitive):** continuous 360 deg orbit = WORST (H3
+  rotation ceiling ~40 deg/s to model rolls/tumbles); angle-by-angle-from-text =
+  drifts; winner = **5-6 hard-cut locked-off static tripod shots** (full body to
+  face to left profile to right profile to back; ComfyUI-OrbitSheets
+  lumosai8/lumos675, Civitai 2971481).
+- **TEXT-RENDERING GAP (key structural finding):** NO community sheet generator
+  renders a height ruler or a NAME/AGE/HEIGHT/WEIGHT/GENDER metadata column - all
+  are pure visual panels; H3 even renders UNWANTED text (view IDs/coordinates) as
+  captions (they suppress it); Qwen 2.1 = best diffusion text renderer but
+  structured key-value metadata still garbles. **to ruler + metadata must be
+  COMPOSITED, not generated:** (1) layout/guide image (draw the ruler strip +
+  labeled metadata box, generate panels into the remaining cells - the "Use Layout
+  Image" pattern), (2) post-composite node overlay (CharacterCardStudio
+  AssetComposer, Muse "Character Sheet Compositor"), (3) HTML/vector overlay for
+  exact digits (most reliable).
+- **4K reality:** native 4K = H3 IMAGE route (3840x1536, up to 16 MP) or T=1
+  image-VAE route (4096x1536); AusBoss routes emit 3072x1536 then SeedVR2 to
+  6144x3072 / 2688x1536; CharacterCardStudio slices 768x768 cells (upscale after).
+- **Utility packs:** serhiiyashyn-sf/comfyui-face-aligned-center (face
+  size/position alignment across multi-angle sheets) . SilentLuxRay/
+  ComfyUI-Furrey-TurnaroundSplitter (auto-split turnaround into per-view crops) .
+  sepiablue-ai/comfyui-qwen21-h3-fl2v (+ -3scene) . The5toryofthe5ecret5tar5ystem/
+  5tar5ystem-MMH3-Character-Sheet-Builder (12 star, GPL-3.0).
+- **cgpixel23 & PoopMan333** = X-side handles only (Civitai 404 / X login-walled) -
+  their technique = H3 video diffusion in single-frame T=1 image mode + T=1 image
+  VAE to native 4096x1536 stills (documented via NiceKriss 2-stage).
+
+**MODEL INVENTORY RE-VERIFIED (2026-12-05, live tree E:\comfyUi_latest):**
+HAVE: qwen3vl_32b_minimax_h3_nvfp4_awq (text_encoders) . **minimax_h3_image_pruned_
+int8_convrot (diffusion_models)** . **minimax_h3_image_vae_fp16 (vae)** .
+**minimax_h3_t1_image_vae_step1597 (vae)** . **gemma4_e4b_it_fp8_scaled
+(text_encoders)** - the last four were marked MISSING in the earlier P3/2BZ
+checklist; **they are now PRESENT** (downloaded since 2026-10-18) .
+minimax_h3_ref2va_pruned_int8_convrot + minimax_h3_fl2va_pruned_int8_convrot
+(diffusion_models) . minimax_h3_ref2v_turbo_4step (loras) . Qwen 2.1 set
+(qwen_image_2.1_bf16 + qwen3vl_8b_int8_convrot + qwen_image_2.1_vae_bf16) .
+minimax_h3_audio_vae_fp32.
+STILL MISSING: seedvr2_3b_int8_convrot . seedvr2_ema_vae_fp16 .
+minimax_h3_video_vae_fp16 (present in E:\ComfyUI_windows_portable tree - copyable)
+. Qwen-Image-2.1-viggle-turbo-v0.3-6step-lora-r128.
+**Packs (live tree custom_nodes):** toobusy YES INSTALLED (2BZ requirement -
+overrides the earlier "toobusy MISSING" note) . ComfyUI-Fizgig-H3-Still YES .
+ComfyUI-Fizgig-H3-Tweaks YES . MISSING: pysssss (2BZ needs MathExpression +
+ImageConcanate) . AusBoss nodes . H3-Character-Sheet-Designer . CharacterCardStudio
+. ladaagency LoRA. **Live ComfyUI = 0.46.4** (verified via comfyui_version in the
+portable python) - satisfies H3-Designer's 0.45.0+ gate.
+**Bottom line:** the H3-Character-Sheet-Designer "MiniMax H3 Image" route =
+**ZERO model downloads (all three models present) - only a pack install** (git
+clone ukr8b3g-cmyk/H3-Character-Sheet-Designer into custom_nodes, restart).
+2BZ route = only the pysssss pack missing. AusBoss route = 3 model downloads +
+1 pack.
+
+**WHAT THE NEW SHEET SYSTEM KEEPS FROM THE JAISAL/ZIDANE QWEN 2.1 WORKFLOWS
+(author: "take inspiration from them"):** (1) the 10-section "Character Sheet
+Prompt Architect" contract (identity-preservation section = the consistency
+engine) . (2) the i2i reference-conditioning pattern (LoadImage to
+ImageResizeKJv2 to images.image_1, empty latent, denoise 1) . (3) typography
+discipline ("no text other than the quoted strings") . (4) quality tiers
+(ResolutionSelector 1.0/3.4/6.0 MP) . (5) SaveImageAdvanced + ImageStitch
+compositing. **WHAT'S NEW:** split into simple items (master / wardrobe /
+expression / weather) . master sheet on H3 (profile-accurate) . 5-panel + height
+ruler + metadata target format . ruler/metadata as a composited template layer .
+native 4K . per-view redraw instead of whole-sheet reroll.
