@@ -1,5 +1,8 @@
 # CURRENT TASK
 
+## ⏰ HARD DEADLINE — MOVIE RELEASE 2026-12-15 (author, 2026-12-05: "by dec 15th we are going to release this movie thats hard deadline")
+**10 days.** Priority order (author, same turn): (1) **FIX + CONFIRM THE CHARACTER SHEETS look good** (his runs: 09j fresh tab → judge; C fresh tab → verify 25/1.0/euler → queue), (2) **BACKGROUND/ENVIRONMENT setup for the movie** (location first-pick + his reference screenshots pending — S1 paddy vs L08 match ground), (3) video shots, (4) sound/edit. Standing performance rule from the author (same turn: "youre missing or snubbing the questions i have asked"): **EVERY numbered question in a message gets a direct numbered answer in the same reply — no question left unaddressed.**
+
 ## 🎨 MALABAR BALLER PROFILE PICTURE (2026-12-03, author 18:46 IST) — status
 **AUTHOR SPEC (verbatim intent):** 2010 World Cup poster style, Malabar edition · "malabar baller can be written in like this" (his sketch: **Malaba[r]** / **Balle[r]** with the final **R COMMON to both words, arrow-marked** — the shared letter = the tactical-page signal) · **Kerala map at the bottom** · **football with eyes + hands (character)** · reference = Maheshinte Prathikaaram poster · **theme yellow + white** · 2D, conveying + simple · 1:1 · "check the styling etc from our models available in comfyui, check and set it out".
 **BUILD STATE:**
