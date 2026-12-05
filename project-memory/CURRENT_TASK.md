@@ -590,3 +590,16 @@ render + meter done ~23:0x.
 - **PACK WEB JS** (web\character_card_studio.js) only hooks AICG3D_CharacterCardStudio (one-click node, card_state widget) - NO widget injection on the generator (ruled out as shift cause).
 - **FIX = stale canvas, not file:** author's tab held the pre-patch canvas (he had hand-edited cfg/sampler in-UI before). Instruction given: close the C tab fully, open fresh from Workflows tab, verify node 3 shows cfg=1.0 / steps=25 / sampler=euler + settings wire connected, then queue.
 - **AUTHOR ASKED why a Chinese pack** - explained: he approved the C route (Qwen 2.1 per-cell card), this is the implementing pack; Chinese = developer's display labels only. Alternative = his own Qwen 2.1 sheet rig (jaisal/zidane architecture, 10-section prompt, not 5-panel auto-layout).
+
+## 2026-12-05 10:45-11:00 - ROUND 3: ALL-ENGLISH C + TEST BATCH READY (author: "i dont know chinese, fix A,B,C, i will test all in one go")
+- **C PACK ENGLISH LABELS** (utilities\patch_routes_round3.py, all exact-match asserted):
+  - simple_nodes.py display names -> "1 Card/Scene Layout Settings · 9 layouts" / "2 Qwen Image 2.1 Model Selector" / "3 Per-Cell Generate + Layout · One-Click"
+  - nodes.py -> "Character/Scene Card Workbench · Qwen Image 2.1" / "One-Click Character/Scene Card Prompts" / "Character/Scene Card Auto-Splitter · No Setup"
+  - templates.py + web JS fallback: 9 template labels EN (e.g. fiveref = "5-panel · front & back", head_body_6 = "6-panel · 3-view", scene = "Scene · 360-degree orbit").
+  - C file: template widget -> "fiveref | 5-panel · front & back", character_prompt + style widgets -> ENGLISH (slim build, wavy black hair, trimmed short beard, black t, dark trousers).
+  - **fit_mode widget values stay Chinese on purpose** (code reads literal values): 完整显示 = show whole figure no crop / 填满裁切 = fill cell, edges may crop.
+- **B file: node 112 ("what the photo doesn't show") PREFILLED with the lean build note** (same words as A's part_prompts.other) so B matches A's lean fix.
+- **VALIDATION:** A 0/0 14/14 · A_floral 0/0 14/14 · B 0/0 47/47 · D 0 errors (39 known pruned warnings) · C = 1 TRANSIENT error only (template combo value "fiveref | 5-panel · front & back" not in the RUNNING server's pre-restart options - resolves after restart; 7/7 nodes convert).
+- **TEST BATCH (author queues all, fresh tabs each):** A_J3Designer_JAISAL (lean+photo) · A_J3Designer_JAISAL_floral · B_AusBoss_JAISAL (ref jaialV3 + lean prefill) · C_CCS_JAISAL (EN labels + 25 steps cfg 1) · 2BZ D as-is.
+- **REQUIRED: ONE ComfyUI RESTART before the batch** (pack re-import = English labels + template names live). Then open each file in a FRESH tab (close old tabs - stale canvas = the round-2 C widget-shift error).
+- A file verified intact (mtime = round-2 patch): part_prompts.other = lean, style = photo, ref = jaialV3.png.
