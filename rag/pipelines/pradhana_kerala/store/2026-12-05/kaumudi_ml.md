@@ -1,42 +1,42 @@
 # kaumudi_ml — https://www.keralakaumudi.com/ — 2026-12-05 (tier: requests)
 
-1. ഭവന,​ വാഹന വായ്പാഭാരമേറും; റിപ്പോ അരശതമാനം ഉയർത്തി
-   https://www.keralakaumudi.com/news-360/national/national-1833220
-2. കൊച്ചി: വിലക്കയറ്റത്തിൽ വലയുന്ന സാധാരണക്കാർക്ക് റിസർവ് ബാങ്കിന്റെ പലിശ ഷോക്കും. ബാങ്കുകൾക്ക് നൽകുന്ന ഹ്രസ്വകാല വായ്പകളുടെ പലിശയായ റിപ്പോ നിരക്ക് ആറു ശതമാനമാക്കി.
-   https://www.keralakaumudi.com/news-360/national/national-1833220
-3. തിരുപ്പതിയിൽ മോദിയുടെ വൻ റോഡ് ഷോ,​ 'നല്ല കാര്യങ്ങൾക്ക് കോൺഗ്രസ് തടസം'
-   https://www.keralakaumudi.com/news-360/national/national-1833181
-4. വിദേശത്തടക്കം ഓപ്പറേഷന് ദൗത്യസംഘം,​ ലഹരി എത്തിക്കുന്ന വൻസ്രാവുകളെ പൂട്ടും
-   https://www.keralakaumudi.com/kerala/general/toofan-1833283
-5. ഗുരുവായൂരിലെ ഫ്‌ളാറ്റിൽ പൊട്ടിത്തെറി; 3 മരണം
-   https://www.keralakaumudi.com/kerala/general/e-1833256
-6. പാൽ വില കൂട്ടില്ല, അളവ് കുറയ്ക്കും; 500 മില്ലി പായ്ക്കറ്റിൽ നിന്ന് 50 മില്ലി കുറയും
-   https://www.keralakaumudi.com/kerala/general/m-1833207
-7. ശബരിമല : പ്രതിദിനം 90,000 പേർക്ക് ദർശനം,​ ബുക്കിംഗ് 10000 കൂട്ടി
-   https://www.keralakaumudi.com/kerala/general/s-1833215
-8. യു.എ.ഇയിൽ മലയാളി യുവതിക്ക് 63 കോടി ബമ്പർ
-   https://www.keralakaumudi.com/kerala/general/b-1833184
-9. പൊളളിച്ച് പകൽ; മഴ കുറയും, ഇന്നും നാളെയും മൂന്ന് ഡിഗ്രി വരെ ഉയർന്നേക്കും
-   https://www.keralakaumudi.com/kerala/special/h-1833188
-10. പാർ‌ലമെന്റ് ശൈത്യകാല സമ്മേളനം 21 മുതൽ
-   https://www.keralakaumudi.com/news-360/national/national-1833194
-11. നീറ്റ് പി.ജി കട്ട് ഓഫ് മാർക്ക് കുറയ്‌ക്കില്ല,​ ഹർജി സുപ്രീംകോടതി തള്ളി
-   https://www.keralakaumudi.com/news-360/national/national-1833213
-12. ഇടുക്കി ഡാം ചുറ്റാം ചങ്ങാടത്തിൽ, വിനോദസഞ്ചാരികൾക്ക് പുത്തൻ യാത്രാനുഭവം ഒരുക്കി വനംവകുപ്പ്
-   https://www.keralakaumudi.com/kerala/special/i-1833218
-13. ക്രിസ്‌മസ് കാലമാകുന്നതോടെ ഈ പഴത്തിന് ഡിമാൻഡ് കുത്തനെകൂടി, പേശിവേദനയും സൈനസ് പ്രശ്‌നവും അകറ്റുന്നതിന് ഉത്തമം
-   https://www.keralakaumudi.com/kerala/special/pineapple-market-active-december-fruit-prices-1833343
-14. വഴിയോരങ്ങളിൽ കൂണു പോലെ മുളച്ചുപൊന്തുന്നു,​ കണ്ണുംപൂട്ടി വാങ്ങി കുടിച്ചാൽ 'പണി' കിട്ടും
-   https://www.keralakaumudi.com/kerala/special/roadside-drinks-health-safety-warning-1833364
-15. 76 അടി നീളം,​ 50 അടി വീതി,​ അലങ്കാരത്തിനായി 50,​000 എൽഇഡി ലൈറ്റുകൾ,​ നിങ്ങളെ ഞെട്ടിക്കും ഈ ക്രിസ്‌മസ് ട്രീ
-   https://www.keralakaumudi.com/lifestyle/kauthukam/rockefeller-center-christmas-tree-lighting-new-york-1833279
-16. കുട്ടികളുടെ സ്വകാര്യത സംരക്ഷിക്കാൻ ആരോഗ്യവകുപ്പ്; ആശുപത്രിയിൽ ദൃശ്യങ്ങളെടുക്കാൻ രക്ഷിതാവ് അനുവദിക്കണം
-   https://www.keralakaumudi.com/kerala/special/childens-privacy-1833323
-17. അമിത ലഹരി ഉപയോഗിച്ച് പിതാവ് മരിച്ചു; ഒരാഴ്ച വീട്ടിൽ തനിച്ചായ ഓട്ടിസം ബാധിതനായ നാലുവയസുകാരൻ പട്ടിണി കിടന്ന് മരിച്ചു
-   https://www.keralakaumudi.com/news-360/america/father-dies-drug-overdose-autistic-boy-starves-to-death-1833080
-18. ജി. സഞ്ജീവ റെഡ്ഡി വീണ്ടും ഐ.എൻ.ടി.യു.സി അദ്ധ്യക്ഷൻ #ആർ.ചന്ദ്രശേഖരൻ ഉപാദ്ധ്യക്ഷൻ
-   https://www.keralakaumudi.com/news-360/national/national-1833366
-19. അമരീന്ദർ സിംഗ് വീണ്ടും കോൺ​ഗ്രസിൽ; മടക്കം പഞ്ചാബ് നിയമസഭാ തിരഞ്ഞെടുപ്പ് പടിവാതിൽക്കൽ നിൽക്കെ
-   https://www.keralakaumudi.com/news-360/national/amarinder-singh-congress-return-rahul-gandhi-sonia-gandhi-1833068
-20. ഇന്ത്യയിൽ കിൻഡിൽ ഇ - ബുക്ക് സ്റ്റോർ പൂട്ടുന്നു
-   https://www.keralakaumudi.com/news-360/national/national-1833301
+1. പി ടി ഉഷയ്ക്ക് പകരക്കാരനായി ഗഗൻ നരംഗ്; ഐഒഎയുടെ തലപ്പത്തെത്തുന്ന ആദ്യ ഒളിമ്പിക് മെഡൽ ജേതാവ്
+   https://www.keralakaumudi.com/news-360/national/gagan-narang-succeeds-pt-usha-as-ioa-president-first-olympic-medallist-1833459
+2. ന്യൂഡൽഹി: ഇന്ത്യൻ ഒളിമ്പിക് അസോസിയേഷന്റെ (ഐഒഎ) പുതിയ അദ്ധ്യക്ഷനായി മുൻ ഷൂട്ടിംഗ് താരം ഗഗൻ നരംഗ്.
+   https://www.keralakaumudi.com/news-360/national/gagan-narang-succeeds-pt-usha-as-ioa-president-first-olympic-medallist-1833459
+3. സഞ്ജുവിനെ കൈവിട്ടോ! 21 തവണ പൂജ്യത്തിന് പുറത്തായാലും ടീമിൽ നിർത്തുമെന്ന് നൽകിയ ഉറപ്പ് എവിടെ?
+   https://www.keralakaumudi.com/news-360/sports/sanju-samson-gambhir-21-ducks-team-selection-promise-dropped-1833397
+4. മണ്ഡല പുനർനിർണയം; കൂടുതലായി എത്തുന്ന എംപിമാർക്കായി ഫ്ളാറ്റ്, 54 ഏക്കർ സ്ഥലം കണ്ടെത്തി
+   https://www.keralakaumudi.com/news-360/national/-lok-sabha-seats-850-delimitation-bill-1833452
+5. യുഎഇയിൽ ഇന്ത്യൻ എണ്ണ ടാങ്കറിനുനേരെ ആക്രമണം; കപ്പലിന് തീപിടിച്ചു
+   https://www.keralakaumudi.com/news-360/gulf/indian-oil-tanker-attacked-in-fujairah-uae-1833427
+6. സൗദി അറേബ്യയിൽ വാഹനാപകടം; ഉംറ കഴിഞ്ഞ് മടങ്ങിയ നാല് മലയാളികൾ മരിച്ചു, എട്ടുപേർക്ക് പരിക്ക്
+   https://www.keralakaumudi.com/news-360/gulf/saudi-umrah-accident-four-malayalis-killed-1833436
+7. രണ്ടുപേരെ കൊന്ന കടുവ മൃഗശാലയിൽ നിന്ന് ചാടിപ്പോയി, ചെന്നൈയിൽ അതീവ ജാഗ്രതാ നിർദേശം
+   https://www.keralakaumudi.com/news-360/national/man-eating-tiger-escapes-chennai-zoo-1833418
+8. ഗൾഫിൽ കാലാവസ്ഥ മാറുന്നു; പ്രവാസികൾ ശ്രദ്ധിക്കണം, താപനിലയിൽ ഉണ്ടാകുന്നത് വലിയ മാറ്റം
+   https://www.keralakaumudi.com/news-360/gulf/gulf-weather-december-temperature-drop-rain-fog-expats-1833451
+9. ശബരിമല സ്പോട്ട് ബുക്കിംഗ്; കൗണ്ടറുകൾ കുറഞ്ഞതല്ല, സ്ളോട്ട് വേഗം തീരുന്നതാണ് പ്രശ്നമെന്ന് ദേവസ്വം ബോര്‍ഡ് പ്രസിഡന്റ്
+   https://www.keralakaumudi.com/kerala/general/sabarimala-spot-booking-slots-devaswom-board-president-clarification-1833444
+10. ഗാസയിൽ ബോംബുകൾക്ക് പകരം സമ്മാനപ്പൊതികൾ;​ ഇസ്രായേൽ ഡ്രോണുകളിൽ എത്തിക്കുന്നത് സിഗരറ്റും കാപ്പിയും
+   https://www.keralakaumudi.com/news-360/world/gaza-israel-drones-cigarettes-coffee-gifts-instead-of-bombs-1833440
+11. ഗുരുവായൂർ സ്‌ഫോടനം; ഫ്ലാറ്റിൽ എൻഎസ്‌ജിയുടെ വിദഗ്ദ്ധ സംഘം പരിശോധന നടത്തി
+   https://www.keralakaumudi.com/kerala/general/guruvayur-flat-explosion-nsg-investigation-1833421
+12. 'സാമ്പത്തികമായി ആശ്വാസം, കുടുംബത്തോടൊപ്പം സന്തോഷകരമായ സമയം ചെലവഴിക്കും, മനസിന് സമാധാനം'
+   https://www.keralakaumudi.com/astro/yours-tomorrow/december-6-2026-daily-nakshatra-horoscope-1833458
+13. 30 വർഷം വരെ ജീവിക്കുന്ന ജീവി, മണം പിടിക്കുന്നത് നാവുകൊണ്ട്; മൂർഖന്റെ കണ്ണ് നീല നിറമാകുമ്പോൾ അറിയേണ്ടത്
+   https://www.keralakaumudi.com/kerala/snake-master/cobra-rescue-thiruvananthapuram-1833429
+14. സാന്താക്ലോസിന്റെ വീട് ഇവിടെയാണ്; ഈ ഗ്രാമത്തിൽ എത്തുന്നവരെ കാത്തിരിക്കുന്നത് വിസ്മയക്കാഴ്ചകൾ
+   https://www.keralakaumudi.com/lifestyle/travel/finland-santa-claus-village-lapland-travel-guide-1833441
+15. മുളവന്ന ഒരു കിഴങ്ങ് മതി, ഉരുളക്കിഴങ്ങിന് പകരക്കാരനെ വീട്ടിൽ വളർത്താം; ഗ്രോബാഗിലും ചാക്കിലും കൃഷി ചെയ്യാം
+   https://www.keralakaumudi.com/lifestyle/agriculture/air-potato-cultivation-at-home-grow-bag-potato-alternative-1833437
+16. 'പുറമേ സുഖം പ്രാപിച്ചതായി തോന്നും, എന്റെ ശരീരത്തോട് എനിക്കിന്ന് ഏറെ നന്ദിയുണ്ട്'; പ്രസവ ശേഷമുള്ള ആദ്യചിത്രം പങ്കുവച്ച് സാമന്ത
+   https://www.keralakaumudi.com/cinema/news/samantha-ruth-prabhu-postpartum-health-update-1833389
+17. വൈദ്യുതി ഉത്പാദനം കക്കയത്ത് 1000 മെഗാവാട്ടിന്റെ പമ്പ്ഡ് സ്‌റ്റോറേജ് പദ്ധതി
+   https://www.keralakaumudi.com/kerala/general/kseb-1833370
+18. മുൻ ഇന്ത്യൻ ക്രിക്കറ്റ് താരം വിനോദ് കാംബ്‌ളിയെ ആശുപത്രിയിൽ പ്രവേശിപ്പിച്ചു
+   https://www.keralakaumudi.com/news-360/national/vinod-kambli-admitted-to-hospital-neurological-problems-1833137
+19. ഓപ്പറേഷൻ തൂഫാൻ: പ്രചാരണ വീഡിയോ പുറത്തിറക്കി
+   https://www.keralakaumudi.com/kerala/general/toofan-1833277
+20. അപൂർവ രോഗ ചികിത്സാരംഗത്ത് പുതിയ ചുവടുവയ്പ്പ്; തിരുവനന്തപുരം മെഡിക്കൽ കോളേജിൽ മെഡിക്കൽ ജനറ്റിക്സ് വകുപ്പ് വരുന്നു
+   https://www.keralakaumudi.com/kerala/general/thiruvananthapuram-medical-college-genetics-department-1833442
