@@ -2851,3 +2851,17 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - **Result:** V2 master rendered + delivered direct to the author (D383, no gates). Post-delivery polish list left open (verifier owner-mapped): golden-grade overshoot, rise foam/steel lighting, stray golden-water dashes, card two-tone, v2s_1200 xfade-head spot in the 2K.
 
 **Sheet workflow BUILT (12-05, author "the important thing is to get started"):** `sheet_panels_char{1,2}.json` (5-panel identity-edit sheets — face/front/back/left/right, 34 nodes/56 links each, validated **valid:true 0/0, converted 34/34**) + `utilities\build_sheet_workflow.py` (deterministic builder, `--char/--ref`) + `utilities\build_char_sheet.py` (PIL compositor → 3840×2160 JoshDaws layout: title + 5 labeled panels + spec block + height ruler; `--clean` = panels-only A/B variant). **AUTHOR RUNS** (D192): queue the workflow → `output\sheet_{char}_{panel}_*.png` → `python build_char_sheet.py --char char1` (+ `--clean`). **A/B question (author's "we need to see"):** same H3 shot with full sheet vs clean sheet → does H3 treat the spec-block text/ruler? Cast flag RESOLVED this turn: D137 adults govern (author: "this is false" on the 11-y description; episode1 11-y files = stale). Full entry = WORKFLOW_HISTORY.md 2026-12-05.
+
+## 2026-12-06 — Whisper large-v3 on Malayalam refs: FAILED (draft uncorrectable)
+- Goal: draft transcripts of Midhun ML refs for author correction.
+- Config: faster-whisper large-v3, local dir (FW_WHISPER_MODEL), cuda float16; language="ml" forced; knobs tried: vad_filter on/off, condition_on_previous_text on/off, initial_prompt="മലയാളം", repetition_penalty/no_repeat_ngram available.
+- Result: MIXED-SCRIPT garbage (Malayalam + Gurmukhi + Telugu lines), repetition loops, hallucinated Latin tokens. Confidence p=1.00 regardless — confidence is NOT a quality signal here.
+- Conclusion: whisper large-v3 unusable for ML draft correction workflow. Author takes the words himself ("i will check the writing"). Do not retry whisper for ML.
+- Next: Higgs/VoiceStudio clone transcript source = author-written words; Higgs no-transcript clone test (reference_text="") still untested — engine default allows it.
+
+## 2026-12-06 — Higgs Audio v3 standalone: FIRST SUCCESSFUL ML GENERATION
+- Goal: plain (no-clone) Malayalam TTS audition outside ComfyUI (D192-clean).
+- Config: D:\tts-higgs venv torch 2.11.0+cu128 (cu126 had NO sm_120 kernels for 5090 — "no kernel image" error; cu128 fix proven), transformers 5.20.2, pack native runtime via importlib shell; folder_paths stub (models_dir, folder_names_and_paths, add_model_folder_path, get_system_user_directory) + TTS-Audio-Suite root on sys.path for its utils pkg; weights 8878.6MB curl-resumed (hf-xet stalled).
+- Result: bf16 sdpa load OK; 2 sentences in ~10s at ~33 it/s; higgs_plain_s1/s2.wav written.
+- Conclusion: standalone Higgs path WORKS on this machine end-to-end. Clone path + tagged stylization (PROMPTING.md 43 tags) untested; reference transcript quality = author-written.
+- Next: author ear-test; then clone pass with his corrected transcript; RVC remains the film-dialogue path (D050).
