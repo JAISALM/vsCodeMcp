@@ -1,0 +1,42 @@
+# news18_ml — https://malayalam.news18.com/ — 2026-12-06 (tier: requests)
+
+1. സ്വർണവിലയിലെ തകർച്ചയിൽ ആശങ്കപ്പെടണോ? മറുപടിയുമായി നിർമല സീതാരാമൻ
+   https://malayalam.news18.com/news/india/nirmala-sitharaman-reaction-gold-price-crash-rbi-gold-auction-rules-mm-797694.html
+2. &#x27;അടുത്ത സെൻസസ് വരെ കാത്തിരുന്നിരുന്നെങ്കിൽ വനിതാ ബിൽ നടപ്പിലാകുമായിരുന്നില്ല&#x27;: മന്ത്രി നിർമലാ സീതാരാമൻ
+   https://malayalam.news18.com/news/india/womens-reservation-bill-would-not-have-been-implemented-if-waited-until-the-next-census-the-says-finance-minister-nirmala-sitharaman-nkn-ws-l-797683.html
+3. മോദി മന്ത്രിസഭയിൽ അഴിച്ചുപണിക്ക് നീക്കമോ? നിലപാട് വ്യക്തമാക്കി നിതിൻ നബിൻ
+   https://malayalam.news18.com/news/india/modi-cabinet-reshuffle-expansion-nitin-nabin-reaction-pm-modi-final-decision-mm-797659.html
+4. &#x27;ഹിന്ദു വിഗ്രഹങ്ങള്‍ സ്വയംഭൂവാകാം; കുരിശ് അങ്ങനെയല്ല&#x27;; ലിംഗമലൈ കുന്നിലെ കുരിശ് നീക്കാന്‍ മദ്രാസ് ഹൈക്കോടതി
+   https://malayalam.news18.com/news/india/hindu-idols-can-be-swayambhu-a-cross-is-not-like-that-madras-high-court-orders-removal-of-cross-from-lingamalai-hill-nkn-ws-l-797700.html
+5. സൂപ്പർസ്റ്റാർ മമിത! സൂര്യയെയും ആലിയയെയും പിന്നിലാക്കി; 2026ലെ പ്രശസ്ത താരങ്ങളുടെ ഐഎംഡിബി പട്ടിക പുറത്ത്
+   https://malayalam.news18.com/news/film/mamitha-surpasses-suriya-and-alia-in-imdbs-most-popular-stars-of-2026-list-srr-ws-l-797647.html
+6. &#x27;കെ. രാധാകൃഷ്ണനെതിരെ വ്യാജപ്രചാരണം അവസാനിപ്പിക്കണം&#x27;; സിപിഎം നേതാവിന് വേണ്ടി കൊടിക്കുന്നില്‍ സുരേഷ്
+   https://malayalam.news18.com/news/kerala/congress-chief-whip-kodikunnil-suresh-asks-to-stop-campaign-against-cpm-leader-k-radha-krishnan-nkn-ws-l-797678.html
+7. ശബരിമലയിലെ മൈൽക്കുറ്റിയിലിരുന്ന് പരിഹാസ പോസ്റ്റ്; കണ്ണൂർ സ്വദേശി അറസ്റ്റിൽ
+   https://malayalam.news18.com/news/kerala/kannur-youth-arrested-for-communal-hatred-for-a-picture-with-milestone-in-sabarimala-srr-ws-l-797644.html
+8. ഗുരുവായൂർ സ്ഫോടനത്തിൽ മരിച്ചത് ജ്യേഷ്ഠൻ്റെ ഒന്നാം ചരമവാർഷിക ചടങ്ങിൽ പങ്കെടുക്കാനെത്തിയ മൂന്ന് സഹോദരങ്ങൾ
+   https://malayalam.news18.com/news/kerala/three-siblings-died-in-guruvayoor-blast-as-they-joined-for-first-death-anniversary-of-elder-brother-srr-ws-l-797637.html
+9. പാകിസ്ഥാനിലെ ഖനിക്ക് നേരെ ബലൂച് വിഘടനവാദികളുടെ ആക്രമണം;50-ലധികം പേർ കൊല്ലപ്പെട്ടു,വിദേശികളെ ബന്ദികളാക്കി
+   https://malayalam.news18.com/news/world/baloch-separatists-attack-pakistans-largest-mine-over-50-killed-foreigners-taken-hostage-nkn-ws-l-797688.html
+10. ഗുരുവായൂർ ഫ്ലാറ്റിലെ പൊട്ടിത്തെറി;ഒരു കൂടി ജീവൻ നഷ്ടമായി: മരണം മൂന്നായി
+   https://malayalam.news18.com/news/kerala/guruvayur-flat-explosion-death-toll-rises-to-three-gas-leak-suspected-srr-ws-l-797636.html
+11. ശബരിമലയിൽ ദിവസേന 10,000 പേർക്ക് കൂടി ദർശനം അനുവദിക്കാൻ ഹൈക്കോടതി അനുമതി
+   https://malayalam.news18.com/news/kerala/high-court-nod-to-allow-10-000-more-daily-for-sabarimala-darshan-cv-797632.html
+12. തിരുപ്പതിയിൽ മോദിയുടെ റോഡ് ഷോയ്ക്ക് ആവേശകരമായ വരവേൽപ്പ്; നാരീശക്തി ഹാരതി ആഘോഷം
+   https://malayalam.news18.com/news/india/prime-minister-narendra-modi-tirupati-visit-roadshow-nari-shakti-harathi-celebrations-mm-797621.html
+13. ഗുരുവായൂർ ഫ്‌ളാറ്റിലെ സ്‌ഫോടനം; മരിച്ചത് ഫ്ലാറ്റുടമയും സഹോദരനും, മറ്റൊരു സഹോദരന് ഗുരുതര പരിക്ക്...
+   https://malayalam.news18.com/news/kerala/deceased-identified-in-guruvayoor-flat-blast-cv-mm-797628.html
+14. GTA 6 ആവേശം; ചാമ്പ്യൻസ് ലീഗ് യാത്രയിൽ 14 പ്ലേസ്റ്റേഷനുകളുമായി ബാഴ്‌സലോണ താരങ്ങൾ
+   https://malayalam.news18.com/news/sports/gta-6-excitement-barcelona-players-bring-14-playstations-on-champions-league-trip-nkn-ws-l-797697.html
+15. തിരുവനന്തപുരത്ത് അമ്മയ്ക്കൊപ്പം കുളിക്കാനെത്തിയ ഏഴുവയസ്സുകാരി നദിയിൽ വീണു മരിച്ചു
+   https://malayalam.news18.com/news/kerala/seven-year-old-girl-who-had-gone-to-bathe-with-her-mother-fell-into-a-river-and-died-in-thiruvananthapuram-nkn-ws-l-797701.html
+16. സിനിമയ്ക്കായി പതിനാറടി ഉയരമുള്ള നടരാജ ശില്പം, അഘോരി ക്ഷേത്രം, ഫാന്റസി ഗ്രാമം സെറ്റുകൾ; മലയാള ചിത്രം &#x27;മൊയ്റ&#x27;
+   https://malayalam.news18.com/news/film/moira-malayalam-mythological-fantasy-horror-thriller-movie-kn-baiju-mm-797696.html
+17. കൊൽക്കത്തയിൽ പ്രദർശനാനുമതി നൽകാതിരുന്ന &#x27;സത്യപ്പുല്ല് - ദ മാജിക്കൽ ഗ്രാസ്&#x27; ജാഫ്ന അന്താരാഷ്ട്ര ചലച്ചിത്രോത്സവത്തിലേക്
+   https://malayalam.news18.com/news/film/jaffna-international-cinema-festival-ramdas-kadavallur-film-sathyappullu-mm-797691.html
+18. സംവിധായകന്റെ ഹോട്ടലിൽ പാറ്റ; നടിയുടെ ഹോട്ടലിൽ പഴകിയ എണ്ണ! ലൈസൻസ് റദ്ദാക്കി അധികൃതർ
+   https://malayalam.news18.com/news/film/karan-johar-neuma-malaika-arora-scarlett-house-cafe-food-safety-licence-cancelled-mumbai-mm-797679.html
+19. യുവ നടന്റെ ഹോട്ടൽ മുറിയിലെത്തിയത് മുതിർന്ന സ്ത്രീകൾ? കരൺ ജോഹറിന്റെ വെളിപ്പെടുത്തലിന് താരത്തിന്റെ മറുപടി
+   https://malayalam.news18.com/photogallery/film/lakshya-lalwani-attraction-towards-older-women-karan-johar-koffee-with-karan-mm-797646.html
+20. കൊല്ലം കരുനാഗപ്പള്ളിയിൽ മണൽ എടുത്ത കുഴിയിൽ വീണ് രണ്ട് യുവാക്കൾ മുങ്ങിമരിച്ചുകടലിനും കായലിനും ഇടയിലുള്ള മണൽക്കുഴിയിൽ ഇവർ താഴ്ന്നുപോകുകയായിരുന്നു
+   https://malayalam.news18.com/news/kerala/men-died-after-falling-into-a-pit-left-by-sand-extraction-in-karunagappally-kollam-nkn-ws-l-797704.html
