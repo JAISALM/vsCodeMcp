@@ -2,105 +2,105 @@
 
 ## query: Kerala
 
-1. [2026-11-29T02:58:03.000Z] https://x.com/i/status/2126873292640329756
-   A beautiful story from Kerala ! Hamdan, a Muslim boy from Malappuram, was injured in an accident. His father Hindu friend Pramod from Thrissur made a nercha (vow) to visit Sabarimala, praying for Hamdan’s speedy recovery. Yesterday, Pramod fulfilled that vow and visited
+1. [2026-12-05T02:44:42.000Z] https://x.com/i/status/2129044263132606502
+   Serene and spiritual mornings in a quiet corner of Kerala . Happy Weekend
 
-2. [2026-11-30T06:15:36.000Z] https://x.com/i/status/2127285397114020268
-   Keralam Looks like speed governor needed for private cars too/Route Speed Limiter… @DriveSmart_IN
+2. [2026-11-28T12:40:22.000Z] https://x.com/i/status/2126657451625755065
+   VD Satheeshan casually strolling around tea shops in Kerala during his hectic political life and meeting new people. What a guy!
 
-3. [2026-12-01T01:59:49.000Z] https://x.com/i/status/2127583417399497096
-   Ladies and Gentlemen Do you know this lady ??? She is BJP district President Kasargod , Kerala Man she is at Israel and Gaza border ! Whats cooking Modi ji Direct Kerala se Bhej dia Let the FUCKING meltdown begin
+3. [2026-12-04T09:11:58.000Z] https://x.com/i/status/2128779332940353982
+   Anandaraj in #Scene was
 
-4. [2026-12-01T14:38:48.000Z] https://x.com/i/status/2127774418286076196
-   The real loser delimitation is Karnataka bigger state , bigger revenue , more population than Keralam but still few seats more than Keralam
+4. [2026-12-05T03:55:22.000Z] https://x.com/i/status/2129062044653781409
+   Keralam: Christmas decorations light up the festive season in Kottayam.
 
-5. [2026-11-29T15:02:51.000Z] https://x.com/i/status/2127055695250182480
-   Mammuka as Gulan/Kunjmon Entertainer version of Mammuka is always #Mammootty
+5. [2026-12-06T03:05:35.000Z] https://x.com/i/status/2129411905760670012
+   Keralam : Devotee reaches Sabarimala after 1,500-km, 48-day foot pilgrimage from Maharashtra. Originally from Palakkad, Radhakrishnan grew up and completed his education in Bengaluru. He previously headed the finance department of a prominent IT company before turning towards
 
-6. [2026-12-03T09:59:37.000Z] https://x.com/i/status/2128428938204463134
-   Then why was your lone MP from Kerala , Suresh Gopi, repeatedly assuring the people that AIIMS would definitely come to Keralam? He even staked his political career on that promise! If the Modi government has no intention of approving it, why make such repeated assurances? A
+6. [2026-12-03T18:07:38.000Z] https://x.com/i/status/2128551749388828782
+   Think #NikhilaVimal was mild. Compare how much #Tamil films like #Leo #Jailer #Jailer2 or even #Goat or #Jananayagan collected from #Keralam , that too un-dubbed, and compare it with how much #Malayalam films especially super star films or even Industry hits [except
 
-7. [2026-12-04T04:25:37.000Z] https://x.com/i/status/2128707270875992279
-   Keralam, Charummoodu Disturbing Visuals Undivided Narrow Routes + Curve + Distracted Driving adding up max road risks for all road users… Force Urbania driver seems distracted on curve, rammed auto, auto toppled… @DriveSmart_IN
+7. [2026-12-04T16:00:26.000Z] https://x.com/i/status/2128882125692895507
+   There is a small Muslim hotel near my place which makes some amazing Kerala parotha. The language the owner used today for @asadowaisi
 
-8. [2026-12-04T08:27:14.000Z] https://x.com/i/status/2128768077554938110
-   മുണ്ടും മടക്കി കുത്തി ഈ റോഡിലൂടെ നടന്ന ഒരാളെ നിങ്ങൾ മുഖ്യമന്ത്രി ആക്കിയാൽ ഇങ്ങനെ ഇരിക്കും @vdsatheesan
+8. [2026-12-06T07:50:45.000Z] https://x.com/i/status/2129483669697925618
+   #AvengersDoomsday advance bookings in Kerala have been suspended due to disagreements over revenue-sharing terms and second-week shows. The distributors are now demanding a higher share percentage, which the Kerala theatre associations are unwilling to agree to. Talks are
 
-9. [2026-12-04T08:48:04.000Z] https://x.com/i/status/2128773319566807418
+9. [2026-12-05T19:26:53.000Z] https://x.com/i/status/2129296468200562774
+   Why did #Sanskrit education decline in India? Was it the British? The 1908 Kerala Assembly records show that Ezhavas were denied admission to the Sanskrit College in Travancore. It was kept out of reach of Dalits and other marginalised communities by caste. 1/4
+
+10. [2026-12-04T08:48:04.000Z] https://x.com/i/status/2128773319566807418
    Kerala leads India with 3.4M watch hours of ISL on YouTube. Kerala Blasters lead all clubs on watch hours (3.11M) and played in 5 of the top 10 most-watched matches, including the top 3. #IndianFootball #KBFC @KhelNow
 
-10. [2026-12-01T18:31:35.000Z] https://x.com/i/status/2127833002084646932
-   ഈ gov വന്നു രണ്ടു ദിവസം കഴിഞ്ഞപ്പോ പ്രിയദർശിനി ഫ്രീ കിട്ടിയില്ല എന്ന് പറഞ്ഞു കടിപിടി ഉണ്ടാക്കിയ ടീംസ് അല്ലേ. Below 50 IQ dehatis of Keralam
+11. [2026-12-04T14:47:39.000Z] https://x.com/i/status/2128863811717509415
+   Kerala saaaar, 100% literacy saaar! The 1971 freeze fixes the shares of states in Lok Sabha, roughly as 14.7% for UP, 3.6% for Kerala , based on population. The same freeze continues now, with UP still getting 14.7% and Kerala 3.6%. Since every state gets a flat 50% rise in
+
+12. [2026-12-05T13:22:02.000Z] https://x.com/i/status/2129204654429118789
+   He is trying to create a terrorist angle to it so that all his Godi media colleagues can start attacking Kerala Govt & the people of Kerala ! Life lost is because of a gas tragedy, but people are busy playing politics over it. May their soul rest in peace
 
 ## query: കേരളം
 
-1. [2026-12-03T00:30:36.000Z] https://x.com/i/status/2128285739234308433
-   താങ്കളുടെ ബുദ്ധി അപാരം തന്നെ. ബ്രെയിൻ ഉപ്പിലിട്ടു വക്കണമേ! വിസ്തീർണം: കേരളം : 15000 SqMiles UP : 94000 SqMiles UP >6xKerala ജനസംഖ്യ: കേരളം : 36 million UP : 241 million UP ~6.7xKerala MPs: കേരളം : 20 UP : 80 UP =4xKerala (only) "Delimitation is bad for Kerala." കമ്മിയാണോ?
+1. [2026-12-05T05:38:00.000Z] https://x.com/i/status/2129087873987285285
+   @pinarayivijayan
 
-2. [2026-12-04T05:58:10.000Z] https://x.com/i/status/2128730562609512826
-   നിരവധി സേവനങ്ങൾ ഇനി നമ്മുടെ കേരളം ആപ്പ് വഴി!!! ഉടൻ ഡൌൺലോഡ് ചെയ്യൂ നമ്മുടെ കേരളം മൊബൈൽ ആപ്പ് !!
+2. [2026-12-04T18:19:12.000Z] https://x.com/i/status/2128917049867149821
+   കൊണ്ടോട്ടിഫീക്കെഷന്‍ ഓഫ് കേരളം ആണ് ഇപ്പൊ നടക്കുന്നത്
 
-3. [2026-11-29T19:11:54.000Z] https://x.com/i/status/2127118370919289021
-   മലപ്പുറത്തെ കുറിച്ച് പറയുമ്പോൾ ഹാഷമിക്ക് ഇത്ര പൊള്ളുന്നത് എന്തിനാണ് അതെ ഹാഷമി മലപ്പുറം കേരളത്തിലാണ് അത് പോല്ലേ കേരളം ഇന്ത്യയിൽ ആണ് അത് മറക്കരുത്..
+3. [2026-12-04T03:58:16.000Z] https://x.com/i/status/2128700386219622680
+   നോർത്ത് പറവൂരിൽ ഗ്രീൻ കേരളം ക്ലീൻ കേരളം ഉത്‌ഘാടനം ചെയ്യാൻ മുഖ്യമന്ത്രി
 
-4. [2026-11-30T02:11:31.000Z] https://x.com/i/status/2127223972806951099
-   തെക്കൻ കേരളം ജനസംഖ്യാ നിയന്ത്രണം നടത്തിയപ്പോൾ, വടക്കൻ കേരളം കൂട്ടി, അത് കേരളത്തിൽ പറയാൻ പാടില്ല മതേതരത്വം തകരും
+4. [2026-12-02T03:29:02.000Z] https://x.com/i/status/2127968254182482087
+   എത്ര മാന്യനാണ് ഈ പറയുന്നത് 10 കൊല്ലം കേരളം കണ്ടതല്ലേ
 
-5. [2026-12-05T14:51:03.000Z] https://x.com/i/status/2129227053203705987
-   Aims വന്നാൽ പിതൃത്വം ഏറ്റെടുക്കാൻ 19 വാഴകളും ചാടിവീഴും 31വരെ വരില്ലെന്ന് പറഞ്ഞപ്പോ എല്ലാ പഴിയും സുരേഷ് ഗോപിക്ക് മാത്രം കേന്ദ്ര സർക്കാരിൽ നിന്ന് അനുകൂല്യങ്ങൾ വാങ്ങിയെടുക്കുന്നത് സുരേഷ് ഗോപിയുടെ മാത്രം പണിയാണെങ്കിൽ കേരളം എന്തിന് വേണ്ടിയാണ് ബാക്കി 19എംപിമാരെ ജയിപ്പിച്ച് വിട്ടത്
+5. [2026-12-04T01:33:41.000Z] https://x.com/i/status/2128664003325112378
+   ഇന്ന് ഡിസംബർ 4. ഇന്ത്യൻ നാവികസേനാ ദിനം. 1971-ലെ ഇന്ത്യ–പാക് യുദ്ധകാലത്ത്, ഡിസംബർ 4-ന്റെ രാത്രിയിൽ നമ്മുടെ നാവികസേന നടത്തിയ 'ഓപ്പറേഷൻ ട്രൈഡന്റ്' എന്ന ധീരമായ ആക്രമണത്തിന്റെ ഓർമ്മയ്ക്കായാണ് ഈ ദിനം ആചരിക്കുന്നത്. ചെറിയ മിസൈൽ ബോട്ടുകളുമായി കറാച്ചി തുറമുഖത്തേക്ക് കടന്നുചെന്ന നമ്മുടെ
 
-6. [2026-12-01T04:57:54.000Z] https://x.com/i/status/2127628230924571015
-   മത്തേതര കേരളം
+6. [2026-12-06T08:16:59.000Z] https://x.com/i/status/2129490270773514668
+   Marco ഒക്കെ ഇത്രെയും ഇടത്തു മാർക്കറ്റ് ഓപ്പൺ ചെയ്തോ ചുമ്മാതല്ല കേരള സുടാപ്പി കൾക്ക് ഇത്ര കടി ഇവന്മാരുടെ നടനെ ഒന്നും കേരളം വിട്ടാൽ ആരും തിരിഞ്ഞു പോലും നോക്കില്ലല്ലോ
 
-7. [2026-12-01T03:18:56.000Z] https://x.com/i/status/2127603326049296449
-   മൂന്ന് കുഞ്ഞുങ്ങൾക്കായി കേരളം കൈകോർത്തു: 44 കോടി സമാഹരിച്ചു; ജീവിതത്തിന് പ്രതീക്ഷ
+7. [2026-12-04T17:00:45.000Z] https://x.com/i/status/2128897305621479517
+   ഒരു കൂട്ടം അഴിമതി വീരന്മാരെ ഭരണം ഏൽപ്പിച്ചാൽ എല്ലാം ഭംഗി ആയി നടന്നു പൊക്കോളും എന്ന് വിചാരിച്ച മണ്ടന്മാർ ആയ പ്രബുദ്ധ കുണ്ണകളുടെ കേരളം
 
-8. [2026-12-05T10:48:18.000Z] https://x.com/i/status/2129165964562632777
-   മൈൽ കുറ്റിയിൽ ഇരുന്നു ഫോട്ടോ എടുത്തത് എങ്ങനെയാണ് വിശ്വാസത്തിന് എതിരെ ആവുന്നത് @chennithala
+8. [2026-12-01T11:03:26.000Z] https://x.com/i/status/2127720222794944803
+   ഇത് കേൾക്കാൻ ആയിട്ടുള്ളതുണ്ട് കേട്ട് നോക്കൂ പൊളിച്ചടുക്കി വിട്ടിട്ടുണ്ട് പൂക്കി മേനോനെയും എരണം കെട്ടവൻ നാട് ഭരിച്ചാൽ കേരളം മുടിയും എന്ന് പറഞ്ഞ.. മന്ത്രിയെയും ബാക്കിയുള്ളവന്മാരെയും #സഖാവ്__പി_എ_മുഹമ്മദ്_റിയാസ്
 
-9. [2026-11-29T08:05:14.000Z] https://x.com/i/status/2126950600592294203
-   ഡീലിമിറ്റേഷൻ അഥവാ മണ്ഡല പുനർനിർണയ ബിൽ ബിജെപിയുടെ തിരഞ്ഞെടുപ്പ് രാഷ്ട്രീയത്തിന് എങ്ങനെ അനുകൂലമാകുമെന്ന് AAP നേതാവ് @Saurabh_MLAgk
+9. [2026-12-03T17:19:44.000Z] https://x.com/i/status/2128539694682018012
+   കാണാത്ത കേരളം തേടി ബെന്നീസ് ടൂർസ്; റോഡ് ട്രിപ്പിന് തുടക്കമായി|Bennys Royal Tours #BennysRoyalTours #KanathaKeralam #KeralaRoadTrip #KeralaTourism #LalJose #KeralaPiravi #TravelKerala #RoadTrip #Kanyakumari #Kasaragod #BigTV #BigTVMalayalam #BigTV24x7 #BigTVLive
 
-10. [2026-12-02T04:37:32.000Z] https://x.com/i/status/2127985494747402581
-   കാക്കനാട്ടേക്ക് പോണ സ്ത്രീയെ ഈ ബംഗാളി തെറി വിളിക്കണ കേട്ടോ ഇതാണ് നാളത്തെ കേരളം
-
-11. [2026-12-03T10:35:17.000Z] https://x.com/i/status/2128437911771337171
-   സുവർണ്ണ കേരളം ഭാ​ഗ്യക്കുറി #സുവർണ്ണ #കേരളം #ഭാ ​ഗ്യക്കുറി
+10. [2026-12-05T15:05:50.000Z] https://x.com/i/status/2129230776000720903
+   അണ്ടർ 23 ദേശീയ ട്വന്റി 20 ചാമ്പ്യൻഷിപ്പിൽ കർണാടകക്കെതിരെ കേരളത്തിന് ഒരു റൺ ജയം. ആദ്യം ബാറ്റ് ചെയ്ത കേരളം 20 ഓവറിൽ ഏഴ് വിക്കറ്റ് നഷ്ടത്തിൽ 153 റൺസെടുത്തു. #keralacricket #keralavskarnataka #u23nationalchampionship
 
 ## query: Kochi OR Thrissur OR Kozhikode
 
-1. [2026-12-05T06:32:49.000Z] https://x.com/i/status/2129101671045460291
-   walked for 15 mins in this heat and im the only person in this restaurant
+1. [2026-12-04T09:12:45.000Z] https://x.com/i/status/2128779532194771379
+   VIDEO | Kerala: A blast at a flat in this temple town in Thrissur district left at least four people injured on Friday, officials said. Citing preliminary information, Fire and Rescue Services officials said a loud explosion was heard from the apartment complex housing the flat
 
-2. [2026-12-05T07:37:10.000Z] https://x.com/i/status/2129117864913485924
-   parents fc wont let me use a bike + dont have a 2 wheeler license
+2. [2026-12-06T03:27:29.000Z] https://x.com/i/status/2129417416581296436
+   Shashi Tharoor Flags Rs 38,000 Delhi- Kochi Airfares, Calls Situation 'Awful' https:// ndtv.com/india-news/sha shi-tharoor-flags-rs-38-000-delhi-kochi-airfares-calls-situation-awful-12423842 …
 
-3. [2026-12-05T12:05:30.000Z] https://x.com/i/status/2129185391567946166
-   Kochi is the least walkable city in Kerala brah how do you do this, I felt suffocated
-
-4. [2026-12-05T10:42:14.000Z] https://x.com/i/status/2129164438616064468
-   ഗുരുവായൂർ സ്ഫോടനം; സ്ഫോടനത്തിന്റെ ഉറവിടം തേടി NSG, ക്ഷേത്രപരിസരത്ത് കനത്ത സുരക്ഷ #Guruvayur #Flat #Blast #Keralapolice #Thrissur
-
-5. [2026-12-05T05:40:15.000Z] https://x.com/i/status/2129088440335839472
-   Following the curtain raiser hosted at @ShashiTharoor
-
-6. [2026-12-02T08:52:04.000Z] https://x.com/i/status/2128049547683447167
-   A little indulgence in ancestral pride. My maternal family tharavad has stood for centuries, and the wood and stone craftsmanship of old Travancore remains extraordinary. Some of these architectural details were exclusively reserved for households that enjoyed the patronage of
-
-7. [2026-12-02T11:22:12.000Z] https://x.com/i/status/2128087330355650649
-   Trivandrum alla, we aren’t native to TVM, although my family have a home there and base in Pune.
-
-8. [2026-12-02T11:28:57.000Z] https://x.com/i/status/2128089028398559407
-   Appo moola kudumbam evideya? I'm Travancorean too, but northern side (Idukki). Presently in Kochi :)
-
-9. [2026-12-05T19:35:18.000Z] https://x.com/i/status/2129298586521514428
-   Creating slides for today's devfest kochi
-
-10. [2026-11-29T01:36:52.000Z] https://x.com/i/status/2126852862319960209
-   New weekly Mangaluru-Kollam special 06231/06232 for the Sabarimala-Christmas rush. Fridays from Mangaluru 5.55 pm (4-25 Dec), Saturdays from Kollam 9.15 am (5-26 Dec). Stops incl Kannur, Kozhikode , Shoranur, Thrissur . Just 4 round trips.
-
-11. [2026-12-04T15:04:45.000Z] https://x.com/i/status/2128868113009750262
-   See you all tomorrow at Hortus! Subhash Park 5-6 PM. Kochi .
-
-12. [2026-11-29T17:52:49.000Z] https://x.com/i/status/2127098468426727677
+3. [2026-11-29T17:52:49.000Z] https://x.com/i/status/2127098468426727677
    Do the same for all districts of Kerala. @grok
+
+4. [2026-11-29T17:53:36.000Z] https://x.com/i/status/2127098665382690878
+   Ernakulam: Class topper. Front seat, gold stars, zero stick. Tops per capita GDDP, commercial hub. Alappuzha, Kollam, Kottayam: High performers. Occasional tap for more industry. Thrissur , TVM, Idukki: Solid. Keep it up. Kannur, Kozhikode , Pathanamthitta: Average. Extra
+
+5. [2026-12-05T17:36:34.000Z] https://x.com/i/status/2129268709458108819
+   What's the problem? What happened?
+
+6. [2026-12-06T06:57:42.000Z] https://x.com/i/status/2129470318905639245
+   You have defo not been to kochi if you think we have the worst drivers ‍
+
+7. [2026-12-06T07:13:19.000Z] https://x.com/i/status/2129474249157165306
+   Kochi is a Tier 2 Metropolitan City and cannot be compared with Tier 1 Cities like Chennai / Kolkata / New Delhi / Mumbai
+
+8. [2026-12-06T08:12:06.000Z] https://x.com/i/status/2129489044664930681
+   CJP’s Saurav Das and Ashutosh Ranka attend ‘Kya Bolti Keralam’ event in Kochi
+
+9. [2026-11-30T03:30:00.000Z] https://x.com/i/status/2127243722123337876
+   He landed in Brazil in 1974 on a six-month tourist visa, looking for a job. He stayed 40 years. Today, 4 km beneath the Amazon, a 6,000 km flow of water carries his name. The world knows it as Rio Hamza. This is the story of Dr. Valiya Mannathal Hamza, the Malayali scientist
+
+10. [2026-11-30T03:30:01.000Z] https://x.com/i/status/2127243728028897601
+   Within days, the news was on the BBC, in The Guardian and on Al Jazeera. It had a name. It was called Rio Hamza. His students had decided to name it after him. He said he was not the one who named it, and that the name was not official. But it travelled the world, and reached
+
+11. [2026-11-30T03:30:01.000Z] https://x.com/i/status/2127243728762888437
+   In 2012, he came home to Kozhikode for the first time after the news. The district gave him a reception, and the hall was packed. He told them Brazil had given Kerala tapioca and cashew. He was glad, he said, that he could pay it back.

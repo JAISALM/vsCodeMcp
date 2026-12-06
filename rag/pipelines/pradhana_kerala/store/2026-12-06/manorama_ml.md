@@ -2,23 +2,23 @@
 
 1. പലതരം ചായകൾ, വിവിധ രുചികൾ , ഒരേ വികാരം! നിങ്ങളും ഇങ്ങനെയാണോ ചായ ഉണ്ടാക്കുന്നത്?
    https://www.manoramaonline.com/cooking/food-news/2025/05/20/how-to-make-perfect-tea.html
-2. MANORAMA HORTUS ഹോർത്തൂസിൽ ഇന്ന് (06–12–2026); വേദികളും പരിപാടികളും
-   https://www.manoramaonline.com/district-news/ernakulam/2026/12/06/manorama-hortus-event-venues-timings.html
-3. തിരക്കേറി ശബരിമല: പൊരിവെയിലിൽ മണിക്കൂറുകളുടെ കാത്തിരിപ്പ്; വലഞ്ഞ് തീർഥാടകർ
-   https://www.manoramaonline.com/news/latest-news/2026/12/06/sabarimala-faces-heavy-pilgrim-rush-and-long-waiting-hours.html
-4. സൗദിയിൽ അപകടം: 4 മലയാളി ഉംറ തീർഥാടകർക്ക് ദാരുണാന്ത്യം, മരിച്ചവരിൽ 6 മാസം പ്രായമുള്ള രണ്ട് കു‍ഞ്ഞുങ്ങളും
-   https://www.manoramaonline.com/news/latest-news/2026/12/06/tragic-road-accident-claims-four-malayalam-lives-near-riyadh-after-umrah.html
-5. സ്കൂൾ കലോത്സവത്തിന് എത്തിയ വിദ്യാർഥിനികളെ പ്രലോഭിപ്പിച്ച് മദ്യം നൽകി; യുവാവ് അറസ്റ്റിൽ
-   https://www.manoramaonline.com/news/latest-news/2026/12/05/thiruvalla-youth-festival-alcohol-case-youth-arrested.html
-6. സമരകാലത്ത് ഒളിത്താവളമൊരുക്കി സംരക്ഷിച്ച വീട്ടിലേക്ക് വർഷങ്ങൾക്കിപ്പുറം മുഖ്യമന്ത്രി എത്തി; അപൂർവ സ്നേഹസംഗമം
-   https://www.manoramaonline.com/district-news/ernakulam/2026/12/05/vd-satheesan-thrippunithura-hideout-visit.html
-7. ശ്രേയസ്സ് ‘തെറിച്ചത്’ എന്തുകൊണ്ട്? കാരണമുണ്ട്: നിർണായക നീക്കത്തിന് ബിസിസിഐ; ഏകദിന ടീമിൽനിന്ന് പുറത്തായത് 7 പേർ
-   https://www.manoramaonline.com/sports/cricket/2026/12/05/why-did-bcci-remove-shreyas-iyer-from-odi-vice-captaincy-reason-bcci-drops-7-players-in-major-overhaul.html
-8. ഇന്ത്യൻ ക്രിക്കറ്റിൽനിന്നു വീണ്ടുമൊരു ‘വിവാഹവിശേഷം’; കിവീസ് പര്യടനത്തിനിടെ ‘പ്രപ്പോസ്’ ചെയ്ത് താരം; കാമുകിയും കായികതാരം
-   https://www.manoramaonline.com/sports/cricket/2026/12/05/devdutt-padikkal-announces-relationship-with-romantic-proposal-who-is-devdutt-padikkals-girlfriend-riyanjali-nanjappa.html
-9. നേതാവിനൊപ്പം വേദിയിലേക്ക് തള്ളിക്കയറി അനുയായികൾ, തൂക്കിയെടുത്ത് ഉദ്യോഗസ്ഥർ, റിങ്കുവിന്റെ വിവാഹത്തിൽ നാടകീയ രംഗങ്ങൾ
-   https://www.manoramaonline.com/sports/cricket/2026/12/05/rinku-singh-priya-saroj-wedding-reception-ruckus.html
-10. സഞ്ജുവിന്റെ ലോകകപ്പ് വിജയത്തിനും മുകളിലോ വൈഭവിന്റെ 204 റൺസ്? ബാറ്റിങ്ങിലെ സ്ഥാനത്യാഗം തിരിച്ചടിച്ചു!
-   https://www.manoramaonline.com/sports/cricket/2026/12/05/vaibhav-suryavanshi-replaces-sanju-samson-in-t20-against-sri-lanka.html
-11. ‘ലോകകപ്പ് ജയിച്ചിട്ടും പ്ലേയർ ഓഫ് ദ് മാച്ചായിട്ടും സഞ്ജുവിന് ഇതു സംഭവിക്കുന്നു, ചിലപ്പോൾ അകത്ത്, ചിലപ്പോൾ പുറത്ത്’
-   https://www.manoramaonline.com/sports/cricket/2026/12/05/aakash-chopra-on-sanju-samson-snub-india-vs-sri-lanka-t20-series-squad.html
+2. സർവീസ് വയർ ഉയർത്തിക്കെട്ടുന്നതിനിടെ ഷോക്കേറ്റു; കെഎസ്ഇബി കരാർ ജീവനക്കാരന് ദാരുണാന്ത്യം
+   https://www.manoramaonline.com/district-news/kollam/2026/12/06/kseb-contract-worker-electrocuted-kollam-ayur.html
+3. കുളത്തൂപ്പുഴ-അഞ്ചൽ പാതയിൽ മിനി വാൻ ഓട്ടോയിലിടിച്ച് അപകടം; രണ്ടുപേർക്ക് പരുക്കേറ്റു
+   https://www.manoramaonline.com/district-news/kollam/2026/12/06/kollam-mini-van-accident-kulathupuzha.html
+4. സമൃദ്ധി ലോട്ടറി SM-84 നറുക്കെടുപ്പ് ഫലം: ഒന്നാം സമ്മാനം 1 കോടി രൂപ MX 649132 എന്ന നമ്പറിന് |Samrudhi Lottery Results
+   https://www.manoramaonline.com/district-news/kerala-lottery-results/2026/12/06/samrudhi-sm-84-lottery-results-kerala-1-crore-first-prize-list-winners-live.html
+5. ചിറയിൻകീഴ് ആശുപത്രിയിൽ ലിഫ്റ്റിൽ കുടുങ്ങിയ രോഗി മരിച്ചു
+   https://www.manoramaonline.com/news/latest-news/2026/12/06/chirayinkeezhu-hospital-patient-dies-after-lift-incident.html
+6. ഇനി ആവർത്തിക്കില്ലെന്ന് ഉറപ്പു നൽകണം; കാലടിയിലെ വിദ്യാർഥികളുടെ സസ്പെൻഷൻ പിൻവലിക്കാൻ ഉപാധികൾ
+   https://www.manoramaonline.com/news/latest-news/2026/12/06/kalady-sree-sankaracharya-university-students-suspension-revoked-syndicate-decision.html
+7. Manorama Hortus ‘ടീമിൽ ഇടമില്ലാത്തതിന് ഞാൻ കരഞ്ഞിട്ടില്ല, സഞ്ജു ഡയലോഗ് അടിക്കുന്നുണ്ടല്ലോ, പുറത്താകാൻ കാരണവും പറയട്ടെ’
+   https://www.manoramaonline.com/sports/cricket/2026/12/06/sreesanth-on-sanju-samson-comeback-sweet-revenge-harbhajan-singh.html
+8. കോലി വേണ്ടെന്നു വച്ച വമ്പൻ ഡീൽ, ഇനി ‘സൂര്യപ്രഭ’യിൽ പ്യൂമ! വൈഭവുമായുള്ള കരാർ വൻ തുകയ്ക്ക്; പ്രതിവർഷം കിട്ടുന്ന തുക ഇതാണ്
+   https://www.manoramaonline.com/sports/cricket/2026/12/06/how-much-will-vaibhav-sooryavanshi-get-from-puma-deal-vaibhav-net-worth.html
+9. തുടക്കം ബെഞ്ചില്‍നിന്നും ഇന്ത്യക്കാരുടെ നെഞ്ചിലേക്ക്, വർഷാവസാനം ടീമിന് പുറത്ത്; സഞ്ജുവിന്റെ രാജ്യാന്തര കരിയർ അവസാനിച്ചോ?
+   https://www.manoramaonline.com/sports/cricket/2026/12/06/year-ender-2026-sanju-samson-world-cup-glory-his-future-in-2027.html
+10. തലച്ചോറിൽ രക്തം കട്ടപിടിച്ചു: വിനോദ് കാംബ്ലി ആശുപത്രിയിൽ തുടരുന്നു; നാലു വർഷമായി മദ്യമോ സിഗരറ്റോ ഉപയോഗിച്ചിട്ടില്ലെന്ന് ഭാര്യ
+   https://www.manoramaonline.com/sports/cricket/2026/12/06/vinod-kambli-hospitalised-brain-clot-wife-says-quit-alcohol-smoking.html
+11. ഐപിഎലിൽ വീണ്ടും വമ്പൻ താരകൈമാറ്റം: ഇന്ത്യൻ ടീമിലെ പുത്തൻ താരോദയത്തിന് ഇനി പുതിയ ടീം; പ്രതിഫലം ‘കോടി’ ആക്കി യുവതാരം
+   https://www.manoramaonline.com/sports/cricket/2026/12/06/gujarat-titans-punjab-kings-huge-ipl-2027-trade-deal-gurnoor-brar-joins-pbks-suryansh-shedge-moves-to-gt.html
