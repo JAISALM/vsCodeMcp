@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Malayalam speech-to-text — LOCAL Whisper (no cloud, no API keys, private).
+r"""Malayalam speech-to-text — LOCAL Whisper (no cloud, no API keys, private).
 
 Usage:
     python transcribe_malayalam.py <file.wav|folder> [more files...]
