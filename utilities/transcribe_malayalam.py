@@ -56,7 +56,21 @@ def get_transcriber():
 
 
 def transcribe_file(model, path: Path) -> Path:
-    segments, info = model.transcribe(str(path), language="ml", beam_size=5, vad_filter=True)
+    # Env knobs (2026-12-06): first ML draft misfired to Gurmukhi script + repetition
+    # loop. FW_VAD=0 / FW_COND_PREV=0 / FW_INITIAL_PROMPT=<ml text> bias the decoder
+    # back to Malayalam script and break the repeat degeneration.
+    import os
+    vad = os.environ.get("FW_VAD", "1") != "0"
+    cond = os.environ.get("FW_COND_PREV", "1") != "0"
+    init = os.environ.get("FW_INITIAL_PROMPT", "") or None
+    rep = float(os.environ.get("FW_REP_PENALTY", "1"))
+    ngram = int(os.environ.get("FW_NO_REPEAT_NGRAM", "0"))
+    kw = dict(repetition_penalty=rep) if rep > 1 else {}
+    if ngram > 0:
+        kw["no_repeat_ngram_size"] = ngram
+    segments, info = model.transcribe(str(path), language="ml", beam_size=5,
+                                      vad_filter=vad, condition_on_previous_text=cond,
+                                      initial_prompt=init, **kw)
     lines = []
     for seg in segments:
         ts = f"{int(seg.start // 60):02d}:{int(seg.start % 60):02d}"

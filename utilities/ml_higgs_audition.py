@@ -19,7 +19,31 @@ SENTENCES = [
 ]
 
 
+def _stub_folder_paths():
+    # The pack's downloader module imports ComfyUI's folder_paths at import time.
+    # We pass model_path explicitly (weights already on disk), so a minimal stub
+    # with the models_dir attribute satisfies the import without ComfyUI running.
+    if "folder_paths" not in sys.modules:
+        import os as _os
+        fp = types.ModuleType("folder_paths")
+        _models = r"E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI\models"
+        fp.models_dir = _models
+        fp.folder_names_and_paths = {"TTS": [[_os.path.join(_models, "TTS")], set()]}
+        def _add(folder_type, path, is_default=True):
+            entry = fp.folder_names_and_paths.setdefault(folder_type, [[], set()])
+            if path not in entry[0]:
+                entry[0].append(path)
+        fp.add_model_folder_path = _add
+        fp.get_system_user_directory = lambda name: _os.path.join(_os.path.expanduser("~"), ".tts_audio_suite")
+        sys.modules["folder_paths"] = fp
+    # The pack also imports its own utils package (utils.hf_download_logging) —
+    # make the suite root importable so `import utils...` resolves.
+    if str(SUITE) not in sys.path:
+        sys.path.insert(0, str(SUITE))
+
+
 def load_engine_pkg():
+    _stub_folder_paths()
     spec = importlib.util.spec_from_file_location(
         "h3pkg", str(ENGINE_DIR / "__init__.py"), submodule_search_locations=[str(ENGINE_DIR)])
     mod = importlib.util.module_from_spec(spec)
