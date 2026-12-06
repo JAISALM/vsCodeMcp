@@ -250,3 +250,69 @@ The user will **think of the dialogue + write a script**, then we build the vide
 - **D045:** do NOT run LatentSync (18 GB VRAM) while ComfyUI is active — close ComfyUI first.
 - **STOP ON FAILURE:** if a dep/model/inference fails — inspect the error, consult the repo docs, explain, propose the smallest fix, wait for confirmation before destructive env changes.
 - **No batch automation** until ONE complete shot (TTS → process → lip-sync → verify) succeeds.
+
+---
+
+# CONSOLIDATED AUDIO STATE — 2026-12-06 (author-directed documentation pass)
+
+**Why this section exists:** author (2026-12-06): "i want you to do proper documentation of the state we are in now... we would be having a audio related file already for movie pipeline — if not create a new one and get the details copied there." This file IS that file; everything fetched for the F3 Malayalam-audio hunt is consolidated here so no session loses it.
+
+## 1. PRIORITY AND GOAL (author, 2026-12-06)
+- F3 (Kerala SSLC listicle) REQUIRES Malayalam audio — English narration was wrong ("its not in malayalam... its our impoprtant check").
+- Ultimate goal = YouTube revenue (author jobless; revenue funds art work). Content strategy: short, grippy, retention-first.
+- F3 visuals: author rejected the flat listicle ("completely wrong"); direction = 3D/2D/2.5D animation, details pending from him.
+- Free-only audio models: "i want free version no paid ones" — paid cloud APIs (Sarvam etc.) stay deprecated.
+
+## 2. WHAT ALREADY EXISTS AND WORKS ON THIS MACHINE (measured)
+| Asset | Path / status | Role |
+|---|---|---|
+| IndicF5 (ai4bharat, ML-native F5-TTS) | venv d:\models\ai-movie\envs\indicf5 (py3.14.2, transformers 5.16.1, torch cu128); outputs in out_indicf5_v1: ml test 18.74s, ref8s clones | ML-NATIVE TTS **with zero-shot reference cloning** — model(text, ref_audio, ref_text). THE existing ML candidate nobody's research agent saw; license NOT yet verified — check before monetized use |
+| OpenVoice V1 (MyShell) | d:\models\ai-movie\tools\openvoice (py3.10.11) | Timbre-only swap; VERIFIED 2026-09-08: English clear, **Malayalam words garbled** (v4 lesson) — not an ML narrator |
+| RVC (retrieval-based VC) | repo D:\models\ai-movie\repos\rvc-webui; setup scripts\setup_rvc.ps1 (py3.12 venv envs\rvc, torch<2.8) | Movie voice path (D050): user dubs all 15 characters, VC changes timbre only -> emotion + correct ML pronunciation preserved; TRAINED per character = clearer ML words than TTS |
+| Fish S2 Pro / Sarvam | working but PARKED / DEPRECATED | Fish ML sounds non-native; Sarvam = cloud (rejected) |
+| edge-tts 7.4.2 (remotion venv) | 317 voices incl ml-IN-MidhunNeural (M), ml-IN-SobhanaNeural (F); audition wavs out/ml_audition/ml_sobhana.wav + ml_midhun.wav | Free baseline ML narrator; zero new machinery |
+| VoiceStudio / OmniVoice Studio 0.5.2 | D:\models\VoiceStudio MSI + C:\Users\user\AppData\Local\com.debpalash.omnivoice-studio\project (editable omnivoice 0.5.3) | In-context cloning (ref + transcript); author's past ML clone success; ML = NOMINAL coverage |
+| TTS-Audio-Suite (ComfyUI pack) | E:\comfyUi_latest\...\custom_nodes\TTS-Audio-Suite | Engines incl higgs_audio_v3 (ML "polished"), rvc training stack, omnivoice adapter; docs\LANGUAGE_SUPPORT.md = license-relevant matrix |
+| voice_notes (author's voice references) | D:\voice_notes: Jaisal_audio\jaisal_1..10.ogg; mithun_audio\ MITHUN_AUDIO_ENGLISH_1..3.ogg + MITHUN_AUDIO_MALAYALAM_1..2.ogg; reference.ogg + reference_2.ogg | Character/reference library for cloning + RVC training (Midhun references also at D:\models\ai-movie\references\mithun\, 5 clips 56-124s) |
+| clean_dub.py / clean_audio.py / collect_references.py / convert_multi_ref.py | D:\models\vsCodeMcp\utilities + ai-movie\tools | Reference prep: Demucs clean, 12-18s clips, multi-ref LIST (never concatenated), convert per reference |
+
+## 3. RESEARCH RESULTS — FREE ML TTS LANDSCAPE (subagent d918988f, Dec 2026; full report session_tmp\malayalam_tts_research_2026-12.md)
+- **ai4bharat/indic-parler-tts** — Apache-2.0 (clean), native ML, 3.75GB, gated:auto (needs HF login + agree). NO cloning; style via prompt_description; prosody flat-ish risk; transformers MUST be <5.
+- **bosonai/higgs-tts-3-4b (Higgs Audio v3)** — ML in official list; 4.65B BF16 ~9.3GB; best prosody; ZERO-SHOT CLONING + [SPEAKER] multi-speaker; repo gated:false (no login). License = "Boson Higgs TTS 3 Research and Non-Commercial License" BUT Creator Use Grant permits monetized owned-channel content WITH visible attribution line; grant can change prospectively.
+- **License traps (fail commercial gate):** Meta MMS-TTS + MMS-1B = CC-BY-NC; SeamlessM4T/Expressive = CC-BY-NC; Coqui XTTS-v2 = CPML NC and no ML; Spark-TTS-Malayalam fine-tunes inherit CC-BY-NC-SA base despite misleading apache tags; OpenVoice v2 = MIT but no ML base speaker.
+- **Piper (piper1-gpl)** now ships ML voices ml_IN arjun (M) + meera (F), 63MB ONNX, CPU-fast, --length_scale — training corpus license UNSTATED; fallback only after verification.
+- Sarvam: no open TTS. AI4Bharat official ML TTS = indic-parler-tts (but IndicF5 above predates and clones). Kathaa/Dhvani: not open models.
+
+## 4. VOICESTUDIO / OMNIVOICE — LEGITIMACY, VERSION, MECHANISM, USAGE
+- **Not pirated:** app = debpalash/VoiceStudio, LICENSE = GNU AGPL-3.0 (read from repo); model = k2-fsa/OmniVoice (Xiaomi Corp), LICENSE = Apache-2.0. Local = official MSI 0.5.2 (installed 2026-09-12) + editable omnivoice 0.5.3 source. AGPL bites only on modifying + network-serving/distributing the app; generated audio/video output is NOT a covered work -> channel use clean.
+- **Version:** local 0.5.2 (project CHANGELOG tops out at 0.5.3, 2026-09-17); GitHub latest = **v0.5.8 (2026-11-12)**. No local .git repo (MSI + bundled project copy) so "git pull" has nothing to pull — update path = new installer: VoiceStudio-0.5.8-win-x64.exe (232MB) downloaded to D:\models\VoiceStudio with SHA256SUMS verify (background job pwsh-114). 0.5.3 changelog highlights: Electron desktop app, one-page Model Catalogue, one-click engine installs (VoxCPM2, MOSS-TTS-Nano, CosyVoice 3), local-first cloning, model packs, repair agents.
+- **Mechanism (why timbre good but delivery drifts):** in-context cloning — reference WAV tokenized + reference transcript prefixed as prompt to a diffusion LM. Timbre copied mechanically from reference tokens; pronunciation/prosody from the model's TRAINED text front-end (thin for ML). Amplifiers: long text auto-chunked at 15s, each chunk generated independently + cross-faded (seams eat words); wrong/auto (Whisper) ML transcript poisons alignment; cross-lingual reference drags accent.
+- **Fix checklist (full 14 items in DECISIONS.md D385):** same-language ML reference; 3-10s single-sentence reference in target style; quiet room 15-20cm 44.1/48k WAV; clean_dub.py for echo/room; MANUAL word-exact ML transcript (never Whisper-auto); language=ml explicit; spell out numbers/symbols as ML words; self-chunk script <=15s speech per generation; speed=1.0; rephrase around garbled ML sandhi/tense clusters; 2-3 gens per line, fixed seed; listen-back verify; post-clean; decision gate (>20% re-roll rate after 2 reference variants => ML marginal on VoiceStudio).
+- **Film character-library recipe:** per-character folders golden/ (ONE 3-10s ML reference reused for ALL lines), refs/ (2-3 takes per emotional register, char_role_register_takeN.wav), transcript.txt word-exact, meta.md (settings/seeds that worked), prompts/ (precomputed VoiceClonePrompt .pt). Record one character's library in ONE session; TTS-Audio-Suite [CharacterName] / [lang:ml:Char] tags for multi-character scenes.
+- **Usage how-to:** Electron app; Model Catalogue page lists engine families + weights; engines install one-click into own environments; cloning = reference audio + transcript + language select; models dir + voice previews under Settings -> Storage; HF mirror under Network.
+
+## 5. RVC PLAN FOR THE MOVIE (author re-confirmed 2026-12-06: "i would still love to get RVC which will properly imitate the audio and clearer malayalam words because for a film the emotion is essential")
+- RVC converts TIMBRE of an existing performance; pronunciation/prosody/emotion come from the source audio -> weak ML TTS front-ends never matter. This is the answer to VoiceStudio's "sometimes not working properly" worry for film dialogue.
+- Training sources: Midhun references (D:\models\ai-movie\references\mithun\ 5 clips 56-124s; voice_notes\mithun_audio\), Jaisal references (voice_notes\Jaisal_audio\ 10 clips), reference.ogg/reference_2.ogg.
+- Pipeline per character: collect_references.py (12-18s clips) -> train RVC (F0 rmvpe, --protect 0.3-0.5, --alpha 0.1-0.2) -> convert dubs or accepted ML TTS source -> clean_dub gate/normalize -> mix. D050 rule stands: user performs all 15 characters; VC only changes identity.
+- ComfyUI TTS-Audio-Suite also bundles a full local RVC training stack (engines\rvc\training) + [CharacterName] tag system — alternative training home if the ai-movie repo venv is inconvenient.
+
+## 6. TTS AUDITION PLAN — STATUS (2026-12-06)
+- venvs: D:\tts-ml (py3.10, torch 2.14.1+cu126, transformers 4.57.6) for Parler; D:\tts-higgs (latest transformers) for Higgs v3 (its higgs_multimodal_qwen3 architecture is NOT recognized by transformers<5 — probe proved it).
+- Higgs v3 weights: downloading to E:\comfyUi_latest\...\models\TTS\higgs_audio_v3 (background pwsh-109; config/tokenizer done, 9.3GB safetensors transferring).
+- Parler: gated:auto — BLOCKED on author's HF login + gate agree (machine has no token). Audition script ready: D:\models\vsCodeMcp\utilities\ml_parler_audition.py (2 sentences x 2 narrator descriptions, ffmpeg concat).
+- edge-tts ML samples already on the table for the author's ear (ml_sobhana / ml_midhun wavs).
+- Decision gate (author's ear): Parler = clean-license narrator baseline; Higgs v3 = quality/cloning pick IF attribution line acceptable; IndicF5 = re-test as ML-native clone option (license check first); RVC = film dialogue path.
+
+## 7. F2 STATUS (Chelsea essay) — 2026-12-06
+- Author feedback: sound "not that good" (wind = stadium bed removed -> voice-only masters, D385-era fix), "explanation feels off, non grippy", doubt on two-part approach.
+- DECISION: keep two parts at ~80s EACH (160s total), voice-only audio. Cut list APPROVED by author and delegated to the F2 fork (background): P1 drops lines 3/6/12; P2 drops lines 4/5/9/11/15/18/19/23/24. Fork runs stage3 -> retime -> render -> stage4 -> mux -> QA and reports; if a part breaks twice it stops and reports instead of improvising.
+- Known flaws carried for future rework: script grip ("non grippy"), per-line rate pacing, and the abandoned F1-style detail depth issue.
+
+## 8. OPEN AUTHOR ACTIONS
+1. HF login + gate-agree on ai4bharat/indic-parler-tts + read-token (unblocks Parler download/audition).
+2. Accept attribution line in video descriptions IF Higgs v3 audio ships (Creator Use Grant condition).
+3. Run (or authorize silent run of) VoiceStudio-0.5.8-win-x64.exe when download verifies.
+4. Ear-check: edge-tts ML samples vs Parler vs Higgs vs IndicF5 re-test when auditions land.
+5. RVC training session for Midhun/Jaisal character models when he records/collects references.
+6. F3 visual direction details (3D/2.5D grammar) when ready.
