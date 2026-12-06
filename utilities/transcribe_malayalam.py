@@ -46,8 +46,13 @@ def get_transcriber():
             device, compute = "cuda", "float16"
     except ImportError:
         pass  # CPU int8 path
-    print(f"Loading whisper large-v3 on {device} ({compute})...")
-    return WhisperModel("large-v3", device=device, compute_type=compute)
+    import os
+    # FW_WHISPER_MODEL = local model dir (config.json + model.bin + tokenizer/vocab/
+    # preprocessor) when the HF hub download stalls — hf-xet transfers stalled
+    # 2026-12-06 while plain curl resume worked. Default = hub "large-v3".
+    model_path = os.environ.get("FW_WHISPER_MODEL", "large-v3")
+    print(f"Loading whisper {model_path} on {device} ({compute})...")
+    return WhisperModel(model_path, device=device, compute_type=compute)
 
 
 def transcribe_file(model, path: Path) -> Path:

@@ -50,7 +50,7 @@ The author runs **4 content channels** (daily from 2026-11-25). Single source of
 |---|---|---|---|---|
 | 1 | **learnhadithAndQuranDaily** | "for becoming better muslim" — daily 40 s hadith/Quran **EXPLAINERS** tied to current affairs, always a WARNING beat, **NO recitation audio** (copyright) | EN+ML (8 accounts) | Daily |
 | 2 | **pradhaana_prashnam** | revenue — punchline-first issue explainers ("the main issue"), news-scraper fed, simple-yet-effective humor | ML | weekly/daily (news-driven) |
-| 3 | **Football Talkies** (malabar baller) | revenue — **90-sec animated tactical shorts** (D342-D347): 2D team-jersey colors, extended-highlights-sourced, fast / no-repetition / attention-holding / one-mechanism, simple CTA | EN | per major match |
+| 3 | **Football Talkies** (malabar baller) | revenue — house football grammar (pieceboard essays + 90-sec tactical shorts): 2D team-jersey colors, one-mechanism, voice-only masters since 2026-12-06. **F2 Chelsea re-cut CLOSED ("f2 is fine"): P1 78.00s + P2 77.87s finals delivered.** Channel record = `docs\CHANNELS_PLAN.md` §Channel 3 | EN | per major match |
 | 4 | **Jaisal Cut** | "where as artist i perform" — the author's own art / cinema (Krea2/ComfyUI character lane) | — | slow-burn (cinema, own timeline) |
 
 **Shared standards:** 1080×1920 @60 · Template B v8 · **D041 HARD: no music ever** (natural sounds only) · narration = Voice Studio · SFX synthesized · distribution cuts + ffprobe verify. **Football is being rebuilt** as the 90-sec animated tactical short (D342-D347 — see `DECISIONS.md`); first production = BAR vs ATM.

@@ -98,6 +98,28 @@ Layer-1 animation (PIL tactics board from the data + stat callouts — D253) →
 not in malayalam").**
 **Open:** first match (OPEN_ITEMS 3.1) → data fetch (3.2) → PIL board renderer (3.3).
 
+**CURRENT STATE (2026-12-06) — the lane evolved; this section is the channel's living record:**
+- **Format evolution:** 90-sec animated tactical shorts (D342-D347) → **house football grammar**
+  (pieceboard-not-highlights: `src/arsenal90` + `src/arsenalfull` family — Player2D kits, dot/arrow
+  primitives, score chip, stat band, TTS-verified narration) = the malabar_baller style the author ships.
+- **Delivered (all `F:\football_made_simple\`, ffprobe-verified):** Barça-Atlético FULL 2K (7:38.8) +
+  SHORT v3.2 (90.0s); Arsenal-ManCity FULL v3 + 90-sec final; **F2 Chelsea 3-0 Liverpool two-part essay
+  RE-CUT 2026-12-06: `chelif_p1_2k_final.mp4` 78.00s + `chelif_p2_2k_final.mp4` 77.87s (1440×2560@30,
+  voice-only masters — stadium bed/swells/thud removed per author "wind sound irritation… keep the
+  voice simple"; I −14.2 LUFS / TP −0.9 both; QA clean; cut list author-approved: P1 −3 lines, P2 −9
+  lines to hit ~80s each). Author verdict 2026-12-06: "f2 is fine" — F2 CLOSED, no further F2 work.**
+- **Voice:** F2 = en-US-AvaNeural + fragment prosody (per-line rates, pitch cycle, fragment pauses).
+  ML narration auditions pending (F3/other channels): edge-tts ml samples on table; IndicF5 / Parler /
+  Higgs v3 / RVC routes documented in `project-memory\AUDIO_PIPELINE_PLAN.md` (consolidated 2026-12-06).
+- **Channel identity (D355/D358/D366):** profile picture = hybrid lanes; author's spec = 2010 WC poster
+  style, shared-R device, ball character, Kerala map, yellow+white, 2D flat. Lanes A-F built + validated
+  (author runs per D192); first-upload gate = profile pic before channel art goes live.
+- **Revenue context (author, 2026-12-06):** channel revenue funds his art work; strategy = retention +
+  YPP thresholds (Shorts: 1k subs + 10M Shorts views/90d, or 4k watch hours). Content/topic picks =
+  author's (D367); agent presents options + data only.
+- **Standing rules:** EN narration final (D254); D041 no music; D316 verbatim captions; no watermarks/
+  handles; one review round per video (13-round lesson).
+
 ## Channel 4 — Jaisal Cut
 
 User's own art channel — no pipeline needed from the agent beyond the existing
