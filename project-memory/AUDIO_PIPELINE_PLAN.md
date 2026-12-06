@@ -297,22 +297,21 @@ The user will **think of the dialogue + write a script**, then we build the vide
 - Pipeline per character: collect_references.py (12-18s clips) -> train RVC (F0 rmvpe, --protect 0.3-0.5, --alpha 0.1-0.2) -> convert dubs or accepted ML TTS source -> clean_dub gate/normalize -> mix. D050 rule stands: user performs all 15 characters; VC only changes identity.
 - ComfyUI TTS-Audio-Suite also bundles a full local RVC training stack (engines\rvc\training) + [CharacterName] tag system — alternative training home if the ai-movie repo venv is inconvenient.
 
-## 6. TTS AUDITION PLAN — STATUS (2026-12-06)
-- venvs: D:\tts-ml (py3.10, torch 2.14.1+cu126, transformers 4.57.6) for Parler; D:\tts-higgs (latest transformers) for Higgs v3 (its higgs_multimodal_qwen3 architecture is NOT recognized by transformers<5 — probe proved it).
-- Higgs v3 weights: downloading to E:\comfyUi_latest\...\models\TTS\higgs_audio_v3 (background pwsh-109; config/tokenizer done, 9.3GB safetensors transferring).
-- Parler: gated:auto — BLOCKED on author's HF login + gate agree (machine has no token). Audition script ready: D:\models\vsCodeMcp\utilities\ml_parler_audition.py (2 sentences x 2 narrator descriptions, ffmpeg concat).
-- edge-tts ML samples already on the table for the author's ear (ml_sobhana / ml_midhun wavs).
-- Decision gate (author's ear): Parler = clean-license narrator baseline; Higgs v3 = quality/cloning pick IF attribution line acceptable; IndicF5 = re-test as ML-native clone option (license check first); RVC = film dialogue path.
+## 6. TTS AUDITION PLAN — STATUS (2026-12-06 night, FINAL for this round)
+- **NARRATION-LANE AUDITION CLOSED (author's ears, 2026-12-06):** Higgs v3 = "plain bad" (15:5x) → demoted · IndicF5 (after 8-fix unblock, real speech out) = **"doesnt speak malayalam, its not malayalam ... no way we are going that route"** (20:2x) → DROPPED for ML lane (engine fix retained in D389/EXPERIMENTS for other Indic lanes) · Parler = still blocked on HF login (deprioritized — cloning lane won) · edge-tts ml-IN-MidhunNeural/ml-SobhanaNeural = **stand as the liked stock baseline for info content** (D386 Pradhana lane).
+- **MOVIE-LANE PRIORITY (author 20:2x, governs): (1) VoiceStudio/OmniVoice** — in-context clone (ref + word-exact transcript + language=ml); his prior ML success; 14-item checklist (D385) + decision gate stand; app 0.5.8 installed (`C:\Users\user\AppData\Local\Programs\VoiceStudio`), author runs UI. **Kit staged 20:3x:** `D:\voice_notes\voicestudio_kit\` — midhun_ml(2: 79.2s/126.2s) · midhun_en(1: 62.9s) · jaisal(5: 6-14.2s) · ref_a(17.8s) · ref_b(19.5s), all 44.1k mono WAV. (2) **RVC** — trained timbre-swap, author re-confirmed want ("properly imitate ... emotion is essential"); corpus on hand: Midhun ~6 min (5 clips), Jaisal ~2.4 min (10 clips); recipe rmvpe/protect 0.3-0.5/alpha 0.1-0.2; env `d:\models\ai-movie\envs\rvc` + repo `D:\models\ai-movie\repos\rvc-webui`.
+- **NEXT GATE (author, in flight):** he returns with a **30s+ reference audio + his proper word-exact transcript** (D387) → VoiceStudio run on his voice first (2-3 gens, fixed seed, ≤15s chunks, listen-back) → verdict → if >20% re-roll after 2 ref variants, RVC takes over as primary (good outcome — most robust film route).
+- venvs kept: D:\tts-ml (Parler) · D:\tts-higgs (Higgs) · `d:\models\ai-movie\envs\indicf5ml` (IndicF5, now load-correct per D389) — all reusable if lanes reopen.
 
 ## 7. F2 STATUS (Chelsea essay) — 2026-12-06
 - Author feedback: sound "not that good" (wind = stadium bed removed -> voice-only masters, D385-era fix), "explanation feels off, non grippy", doubt on two-part approach.
 - DECISION: keep two parts at ~80s EACH (160s total), voice-only audio. Cut list APPROVED by author and delegated to the F2 fork (background): P1 drops lines 3/6/12; P2 drops lines 4/5/9/11/15/18/19/23/24. Fork runs stage3 -> retime -> render -> stage4 -> mux -> QA and reports; if a part breaks twice it stops and reports instead of improvising.
 - Known flaws carried for future rework: script grip ("non grippy"), per-line rate pacing, and the abandoned F1-style detail depth issue.
 
-## 8. OPEN AUTHOR ACTIONS
-1. HF login + gate-agree on ai4bharat/indic-parler-tts + read-token (unblocks Parler download/audition).
-2. Accept attribution line in video descriptions IF Higgs v3 audio ships (Creator Use Grant condition).
-3. Run (or authorize silent run of) VoiceStudio-0.5.8-win-x64.exe when download verifies.
-4. Ear-check: edge-tts ML samples vs Parler vs Higgs vs IndicF5 re-test when auditions land.
-5. RVC training session for Midhun/Jaisal character models when he records/collects references.
-6. F3 visual direction details (3D/2.5D grammar) when ready.
+## 8. OPEN AUTHOR ACTIONS (2026-12-06 night, re-prioritized)
+1. **IN FLIGHT (author, tonight):** return with a **30s+ reference audio (clean, single speaker) + his word-exact transcript** (D387) → first VoiceStudio run on his voice. A 30s+ clip serves BOTH lanes at once: VoiceStudio (we extract the 3-10s golden sentence for the ref slot) and RVC (training corpus, more is better).
+2. **DUB SESSION (author's confirmed plan — "i will prepare a text in malayalam, and ask people to read the malayalam text and record themself and send it to me"):** per voice/actor: (a) author prepares the Malayalam text (script lines + a few neutral sentences); (b) each person records reading it — quiet room, mic 15-20cm, no music/echo/traffic, phone OK if clean (44.1k+ if possible), one person = one file, clearly named; (c) they send the audio; (d) author verifies content + provides/keeps the word-exact text. **Why the SAME text for everyone:** identical content = clean A/B comparison across voices AND one transcript covers all references. Per-voice yield: VoiceStudio in-context ref (3-10s sentence + transcript) · RVC training data (30s+ minimum to start, 10+ min ideal) · and the dubs themselves are candidate FINAL dialogue (zero conversion).
+3. **VoiceStudio runs (author runs the 0.5.8 UI)** with staged kit + his new ref — 2-3 gens/line, fixed seed, listen-back per D385 gate (>20% re-roll after 2 ref variants = ML marginal there → RVC primary).
+4. RVC training session per accepted voice (corpus on hand: Midhun ~6 min, Jaisal ~2.4 min; recipe rmvpe/protect 0.3-0.5/alpha 0.1-0.2).
+5. F3 visual direction details (3D/2.5D grammar) when ready.
+6. Parked: Parler (HF login) — only if a lane reopens.
