@@ -73,7 +73,11 @@ this lens before acting:
 - **Consistency:** the "1 month on, 6 months off" pattern is the disease; the
   one-line daily check-in is the cure (the floor).
 
-## CURRENT STATE — updated 2026-12-07 (23:5x)
+## CURRENT STATE — updated 2026-12-08 (00:3x)
+
+- **CHANNEL ① ENGINE — JAVA DELIVERED (D393 + D394, 12-08 00:3x):** selection contract (TOP-5 → he picks 1) + ledger (his columns, git-versioned) + interval program now exist in **BOTH** languages: `utilities\lesson_ledger.py` (agent CLI, selftest 8/8) **and** `services\lesson-api\` — **Spring Boot 4.2.0 + JDK 25 LTS** (author: "why cant u do it in java itself?" — Java is his interview stack; the service is portfolio-grade and his to own). `mvn test` 6/6 PASS (incl. his overlap case), REST smoke test GREEN, TOP-5 parity with the Python CLI proven. **Workstation rule (author, standing design principle):** PC = always-on workstation controlled from phone/laptop — **Tailscale = deployment layer** (install in progress; worst case his 30 s click tomorrow) — "lets always think from that angle". Tomorrow (12-08 day): **he picks 1 from the live TOP-5 → STYLE BAKE-OFF (Template B / hyperframes / Blender 3D) → his pick locks the base → first ① upload (0→1).**
+
+## CURRENT STATE (2026-12-07 23:5x)
 
 - **CHANNELS RE-SCOPED (author, T928, 12-07 23:3x):** **0 uploads across all 4 channels** as of 12-07.
   ① learnhadithAndQuranDaily = **THE daily automation anchor** ("the fully automated channel") —
