@@ -1,0 +1,14 @@
+server:
+  port: 8090
+
+lesson:
+  # L0 TRUTH — the SAME files the Python agent CLI (utilities/lesson_ledger.py)
+  # reads/writes. One source of truth, two thin clients, zero divergence (D393).
+  ledger: D:/models/vsCodeMcp/data/lesson/ledger.jsonl
+  corpus: D:/models/vsCodeMcp/data/lesson/corpus.json
+  csv-export: D:/models/vsCodeMcp/data/lesson/ledger_export.csv
+
+logging:
+  level:
+    root: INFO
+    com.jaisal: INFO
