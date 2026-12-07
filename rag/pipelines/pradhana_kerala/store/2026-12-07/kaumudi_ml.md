@@ -1,42 +1,42 @@
 # kaumudi_ml — https://www.keralakaumudi.com/ — 2026-12-07 (tier: requests)
 
-1. നെൽക്കർഷകർക്ക് നേരിട്ട് പണം : പി.ആർ.എസ് വായ്പ ഉപേക്ഷിക്കും, സംഭരണത്തിന് പുതിയ നയം
-   https://www.keralakaumudi.com/kerala/special/paddy-1833946
-2. തിരുവനന്തപുരം: സംഭരിക്കുന്ന നെല്ലിന്റെ വില കർഷകർക്ക് നേരിട്ടു നൽകാൻ പദ്ധതിയുമായി സിവിൽ സപ്ലൈസ് വകുപ്പ്. നിലവിൽ പി.ആർ.എസ് വായ്പയായി ബാങ്കുകളിൽ നിന്നാണ് നൽകുന്നത്. കർഷകരെ വലയ്ക്കുന്ന ഈ സമ്പ്രദായം ഉപേക്ഷിക്കും. പുതുതായി രൂപീകരിക്കുന്ന നെല്ല് സംഭരണ നയത്തിൽ ഇത് ഉൾപ്പെടുത്തും. വകുപ്പ് സെക്രട്ടറിയുടെ നേതൃത്വത്തിലാണ് നയത്തിന് രൂപം നൽകുന്നത്.
-   https://www.keralakaumudi.com/kerala/special/paddy-1833946
-3. ഇസ്രയേലിൽ ഐസൻകോട്ട് സർക്കാർ അധികാരത്തിലേക്ക്,​ അറബ് പാർട്ടികൾ പുറത്ത് നിന്ന് പിന്തുണയ്ക്കും
-   https://www.keralakaumudi.com/news-360/world/israel-eisenkot-new-government-1834057
-4. 'സാംസ്കാരിക ചരിത്രം അറിയാത്ത ഒരാൾ അക്കാഡമി അദ്ധ്യക്ഷനായിരിക്കരുത് '
-   https://www.keralakaumudi.com/kerala/general/academy-1834006
-5. ദീപം തടയാൻ ശ്രമിച്ചവർക്ക് മാപ്പില്ല : മോദി,​ തിരുപ്പരൻകുണ്ഡ്രത്ത് ശാശ്വത പരിഹാരം കാണും
-   https://www.keralakaumudi.com/news-360/national/national-1833900
-6. സന്ദീപിന്റെ തണലിൽ ഹാപ്പി തിരിച്ചെത്തി,​ ഒടിഞ്ഞ കാലുമായി 8 കിലോമീറ്റർ നടന്ന് ആ ഹോട്ടലിന് പിന്നിൽ
-   https://www.keralakaumudi.com/kerala/special/happy-1833945
-7. ശബരിമല ദർശനം: വേണം 25,000 സ്‌പോട്ട് ബുക്കിംഗ്
-   https://www.keralakaumudi.com/kerala/special/sabarimala-1833901
-8. കല്പറ്റ 'വോ കോൻ ഹെ": ആശാൻ ലോക മഹാകവിയെന്നും ടി. പദ്മനാഭൻ
-   https://www.keralakaumudi.com/kerala/general/t-padmanabhan-1833940
-9. സംസ്കൃത കലാശാല വിദ്യാർത്ഥി സസ്‌പെൻഷൻ : പിൻവലിക്കുന്നു,​ ഉപാധികളോടെ
-   https://www.keralakaumudi.com/kerala/politics/sfi-1833936
-10. 1971ലെ പാക് കീഴടങ്ങൽ ചിത്രം വീണ്ടും കരസേനാ മേധാവിയുടെ ഓഫീസിൽ
-   https://www.keralakaumudi.com/news-360/national/national-1833957
-11. ലഹരി വാങ്ങാൻ പണം നൽകിയില്ല: ഹൈക്കോടതി റിട്ട. ജഡ്ജിയെ, മകൻ ചുറ്റികയ്ക്കടിച്ചു കൊലപ്പെടുത്തി
-   https://www.keralakaumudi.com/news-360/national/national-1833959
-12. കാഴ്ചയ്ക്ക് ഭീഷണിയായേക്കാം ; സൂക്ഷിച്ച് ഉപയോഗിക്കണം തടി കുറയ്ക്കുന്ന മരുന്നുകൾ, മുന്നറിയിപ്പുമായി നേത്രരോഗ വിദഗ്ദ്ധർ
-   https://www.keralakaumudi.com/kerala/special/eye-1833817
-13. ഇന്ത്യൻ‌ പുരുഷന്മാർക്ക് വധുവിനെ കിട്ടാത്തത് എന്തുകൊണ്ട്? ശരിക്കുള്ള കാരണം വെളിപ്പെടുത്തി അമേരിക്കക്കാരൻ
-   https://www.keralakaumudi.com/lifestyle/health/indian-men-struggle-to-find-partners-in-usa-1833999
-14. ഒരു കുപ്പിക്ക് 500രൂപയെന്ന കണക്കിന് വിൽപന, റബ്ബർ കർഷകർക്ക് പുതിയ തലവേദനയായി വിരുതൻ
-   https://www.keralakaumudi.com/kerala/general/online-fertiliser-homeopathic-pills-farmers-1834025
-15. കാർ വാങ്ങുന്നെങ്കിൽ ഇപ്പോൾ വാങ്ങണം,​ ജനുവരി ഒന്നുമുതൽ വരുന്നത് വൻമാറ്റം
-   https://www.keralakaumudi.com/lifestyle/auto/car-price--hike--from-januray-1-1834041
-16. സന്ധ്യ കഴിഞ്ഞാൽ പുറത്തിറങ്ങും,​ കാട്ടുപന്നിയെക്കാൾ ഭീകരനാണ് ഈ കുഞ്ഞൻജീവി
-   https://www.keralakaumudi.com/kerala/special/african-snails-spread-farmlands-after-heavy-rain-1834045
-17. ക്രിസ്‌മസ് തലേന്ന് പാർലമെന്റ് സമ്മേളനമില്ല,​ സുരേഷ് ഗോപിയെ വിവരമറിയിച്ച് കേന്ദ്രമന്ത്രി കിരൺ റിജിജു
-   https://www.keralakaumudi.com/news-360/national/parliament-session-christmas-eve-suresh-gopi-kiren-rijiju-1833781
-18. 5 കിലോ കഞ്ചാവുമായി രണ്ട് ബംഗാൾ സ്വദേശികൾ പിടിയിൽ
-   https://www.keralakaumudi.com/case-diary/kerala/kerala-1834009
-19. 'ഭർത്താവ് ആഹാരം കഴിച്ച പാത്രം കഴുകിവയ്ക്കാൻ ഇഷ്ടമാണ്, എന്റെ ചിന്താഗതി ഇന്നത്തെ സമൂഹത്തിന് അംഗീകരിക്കാനാകില്ല'
-   https://www.keralakaumudi.com/cinema/news/swasika-husband-marriage-life-1833735
-20. നിസാന്റെ വാഹന വില്പന ഇരട്ടിയായി
-   https://www.keralakaumudi.com/news-360/business/business-1833955
+1. വീണ്ടും അപകടമുണ്ടാക്കി കുട്ടി ഡ്രൈവർ; പതിനേഴുകാരൻ ഓടിച്ച കാറിടിച്ച് ബൈക്ക് യാത്രികന് ഗുരുതര പരിക്ക്
+   https://www.keralakaumudi.com/kerala/general/kollam-minor-car-accident-bike-rider-1834149
+2. കൊല്ലം: പതിനേഴുവയസുകാരൻ ഓടിച്ച കാറിടിച്ച് അപകടം. ഇന്നലെ രാവിലെ കൊല്ലം ചന്ദനത്തോപ്പ് ഐടിഐയ്ക്ക് സമീപമായിരുന്നു അപകടമുണ്ടായത്.
+   https://www.keralakaumudi.com/kerala/general/kollam-minor-car-accident-bike-rider-1834149
+3. 'ജീവിതത്തിലെ വിലപ്പെട്ട 5 വർഷങ്ങൾ'; ഗീതുമോഹൻദാസ് ലിജു കൃഷ്ണയോട് പരസ്യമായി മാപ്പ് പറയണമെന്ന് കൈലാസ് മേനോൻ
+   https://www.keralakaumudi.com/cinema/news/kailas-menon-geethu-mohandas-liju-krishna-apology-1834105
+4. ലെക്കോൾ ചെമ്പക ഗ്രൂപ്പ് ഒഫ് സ്‌കൂൾസ് സ്ഥാപക ഡോ ഡാഫ്‌നി ഗോമസ് നിര്യാതയായി
+   https://www.keralakaumudi.com/kerala/general/dr-daphne-gomez--founder-of-l%C3%A9cole-chempaka-group-of-schools-passed-away-1834080
+5. 'രാഹുൽ ഗാന്ധിക്ക് പക്വതയില്ല, അഖിലേഷ് യാദവാണ് ആ പദവിക്ക് യോഗ്യൻ'; രൂക്ഷ വിമർശനവുമായി ആർജെഡി നേതാവ്
+   https://www.keralakaumudi.com/news-360/national/rahul-gandhi-akhilesh-yadav-india-bloc-leader-1834116
+6. ഗോകുലിന്റെ വിവാഹം നടക്കുന്നയിടത്ത് ഇന്റലിജൻസ് വിഭാഗമെത്തി, ഉള്ളിൽ 200 വർഷം പഴക്കമുള്ള വീട്
+   https://www.keralakaumudi.com/cinema/news/gokul-suresh-wedding-arrangements-1834118
+7. സൗദി തലസ്ഥാനത്ത് ഹൂതികളുടെ ആക്രമണം,​ പ്രവാസികൾക്ക് ആശങ്ക; ശക്തമായി അപലപിച്ച് ബഹ്റൈൻ
+   https://www.keralakaumudi.com/news-360/gulf/houthis-drone-attack-riyadh-saudi-arabia-expatriates-bahrain-condemns-1834129
+8. സംസ്ഥാനത്ത് ചൂട് കൂടുന്നു: താപനില രണ്ടുമുതൽ മൂന്ന് ഡിഗ്രി സെൽഷ്യസ് വരെ ഉയരാം, ജാഗ്രതാ നിർദേശങ്ങൾ
+   https://www.keralakaumudi.com/kerala/general/kerala-temperature-rise-heat-alert-1834122
+9. അടിസ്ഥാന ശമ്പളം 3.33 ലക്ഷം; കേന്ദ്ര സർക്കാർ ജീവനക്കാർക്ക് 'ലോട്ടറി', എട്ടാം ശമ്പളക്കമ്മിഷൻ നടപ്പാക്കിയാൽ സംഭവിക്കുന്നത്
+   https://www.keralakaumudi.com/lifestyle/finance/eighth-pay-commission-basic-salary-hike-central-employees-1834090
+10. വാറന്റ് നടപടിക്കെത്തിയ കോടതി ജീവനക്കാരനെ ചുറ്റികകൊണ്ട് തലയ്ക്കടിച്ചു; പ്രതി കസ്റ്റഡിയിൽ
+   https://www.keralakaumudi.com/case-diary/kerala/court-bailiff--hammer-attack--thiruvananthapuram-1834140
+11. മോദിയും ഇടപെട്ടു; സ്വകാര്യ മേഖലയിലെ ജീവനക്കാരുടെ ശമ്പളം വർദ്ധിപ്പിക്കണം, കേന്ദ്രം നിർണായക നീക്കം നടത്തിയേക്കും
+   https://www.keralakaumudi.com/lifestyle/finance/private-sector-employees-salary-hike-central-government-move-1834077
+12. പിങ്ക് സാരിയും പൂക്കൾ ചൂടിയ മുടിയും; വിവാഹവേദിയിൽ രാജകീയ ലുക്കിൽ സാറ, കണ്ണെടുക്കാനാകാതെ ആരാധകർ!
+   https://www.keralakaumudi.com/lifestyle/beauty/sara-tendulkar-pink-saree-floral-hairstyle-udaipur-wedding-look-1834143
+13. ആറുവർഷംകൊണ്ട് ഒട്ടനേകം ജോലികൾ അപ്രത്യക്ഷമാകും; കാഷ്യറും നഴ്‌സുമെല്ലാം പട്ടികയിൽ
+   https://www.keralakaumudi.com/info/career/world-economic-forum-future-jobs-2032-1834142
+14. ഭാഗ്യം ഒപ്പമുള്ള നാല് നക്ഷത്രക്കാർ; ഇവർ ആഗ്രഹിച്ചതെല്ലാം നടക്കും, തൊഴിലിൽ ശോഭിക്കും
+   https://www.keralakaumudi.com/astro/viswasam/astrology-viswasam-1834120
+15. പൂജയും വഴിപാടുമില്ല; ആരാധിക്കുന്നത് ജീവനുള്ള 60 പെരുമ്പാമ്പുകളെ, അപൂർവ ക്ഷേത്രം
+   https://www.keralakaumudi.com/lifestyle/kauthukam/temple-of-pythons-1834124
+16. മാസം ലഭിച്ചിരുന്നത് പതിനായിരം രൂപ; ഒരുകൊല്ലം പിന്നിട്ടപ്പോൾ ഡെലിവറി ബോ‌യിയുടെ പ്രതിമാസ വരുമാനം ഒന്നര ലക്ഷം
+   https://www.keralakaumudi.com/news-360/offbeat/delivery-boy-success-story-1834128
+17. 11കാരനെ ചൂരൽകൊണ്ട് തല്ലിയ അദ്ധ്യാപകൻ അറസ്റ്റിൽ
+   https://www.keralakaumudi.com/case-diary/kerala/kerala-1834042
+18. പ്ലസ് ടു വിദ്യാർത്ഥിനി തൂങ്ങിമരിച്ച നിലയിൽ
+   https://www.keralakaumudi.com/kerala/general/death-1833968
+19.  പി.ടി.എ ഫണ്ടുകൾക്ക് പൂട്ട് ഇടപാടുകൾ ബാങ്ക് വഴി മാത്രം ലംഘിച്ചാൽ പിരിച്ചുവിടും
+   https://www.keralakaumudi.com/kerala/general/kerala-1834044
+20. മധുരയിൽ മുരുകന് 'ഹരോഹര' വിളിച്ച് പ്രധാനമന്ത്രി, കോൺഗ്രസും സഖ്യകക്ഷികളും ഭരണഘടനയെയും സുപ്രീംകോടതിയെയും അവഹേളിച്ചെന്ന് ആരോപണം
+   https://www.keralakaumudi.com/news-360/national/narendra-modi-madurai-temple-visit-karthigai-deepam-controversy-1833775
