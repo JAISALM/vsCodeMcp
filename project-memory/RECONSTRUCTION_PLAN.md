@@ -135,8 +135,21 @@ A  CONTEXT SCAN (daily, agent — subagent allowed for depth)
                 never guesses. Standing context 12-07: today ≈ RAJAB 1449 (sacred month, days remain);
                 next major hook = ISRA & MI'RAJ, 27 Rajab ≈ early Jan 2027 = special-episode candidate
            (iii) author's optional steer (his voice wins always)
-   output: 2–3 candidate lines, each with a one-line "why it fits TODAY" (data, not a pick — D367)
-B  SELECT (AUTHOR — D367): picks the verse / hadith / story, or names his own. The agent never picks.
+   output: the DAY'S CONTEXT = 2–4 context tags (e.g. hardship, palestine, comfort) + a one-line
+           "why today" — the lens the pool is scored against (author T929: "explain in the given
+           context which the user selected that day")
+A2 LEDGER GATE (utilities\lesson_ledger.py — the "interval program", T929):
+   pool = data\lesson\corpus.json (37 seed items: 20 verses / 10 hadiths / 3 stories / 4 calendar
+           hooks — ALL flagged reviewed:false = AUTHOR'S REVIEW QUEUE, D367)
+   hard gates = exact-repeat interval (verse 30d / hadith 45d / story 60d / calendar 21d) +
+           SAME-SURAH OVERLAP (author's case: explained 7:25-28 → 7:23-27 later OK only if ≥ 14d)
+   soft = same-surah disjoint −0.5 · same-context within 7d −1.0  (KNOBS in one place, tunable)
+   SELFTEST 8/8 PASS 12-07 — incl. his exact overlap case (21d = allowed / 5d = blocked)
+   truth = data\lesson\ledger.jsonl (a versioned TABLE in the repo — git + 22:30 MdDailyCommit →
+           GitHub = the backup; seeded with the shipped ubu episode, bukhari:1, 2026-11-25)
+B  SELECT (AUTHOR — D367): the agent presents THE BEST 5 (scored, each with its reason line) —
+   **HE PICKS 1 FROM THOSE 5** (his words: "that's the selection i will do, not the entire quran
+   or hadith"). He may name his own item outside the 5. The agent never picks.
 C  SCRIPT (agent draft → author approves): 40 s, 4 beats per CHANNELS_PLAN.md spec
    (scenario 0–5 / THE WORD + exact source card 5–13 / explanation 13–32 / WARNING 32–40) · EN + ML ·
    D250 no recitation (narration of meaning only) · comfort-first, NON-ASSERTIVE · source cited exactly
@@ -144,6 +157,12 @@ D  PRODUCE (mechanical — agent runs, D367-exempt):
    base    = Template B engine (utilities\lesson_shorts_template_b.py — offline, 1080×1920@60, 7
              palettes rotate by weekday D244; per-episode content script lesson_shorts_<slug>.py —
              the ubu_al_amal pattern)
+   freshness = author T929: "shuffle design on different days so that viewer get freshness in not
+             only in topics but visual as well" → D244 weekday palette rotation (ALREADY LIVE) +
+             WEEKLY layout/motion variant (engine already supports type/slide/fade + card positions)
+   bake-off = 12-08 (author: "tomorrow we will pick one topic and try with different style and pick
+             one"): after his pick from the 5, the SAME episode in 2–3 styles (Template B / hyperframes
+             / Blender 3D) → his pick LOCKS the base style
    2D-rich = hyperframes skill (HTML→video: kinetic type, overlays, ~450 blocks — no 5090)
    3D hero = Blender MCP (live in this session)
    special = ComfyUI + anime LoRA / MiniMax H3 (the "cool" lane for longer stories; author runs — D192)
@@ -156,14 +175,31 @@ E  PACKAGE (agent): master 40 s + 2×20 s cuts + ffprobe verify (D240) → data\
    author uploads (8 accounts — his action, D250 handle learnhadithAndQuranDaily)
 ```
 
-**Verification (author: "we need to run it again to verify things") — 12-07:**
-- Last proven state: 11-19 (ubu 48 s render + `data\daily\2026-11-25\` package: master + bed.wav +
-  part1/part2 + sfx variants). Idle since 11-26 (CAREER.md 12-01 entry).
-- **Re-run IN PROGRESS this turn:** `lesson_shorts_ubu_al_amal.py` (job pwsh-52) — verifies engine +
-  ffmpeg + fonts + encode path end-to-end. Result = below in §1.4-style status when collected.
-- Remaining human gates: B (pick) · D audio+font+lane choices · E upload.
+**Verification (author: "we need to run it again to verify things") — DONE 12-07:**
+- **RE-RUN PASS:** `lesson_shorts_ubu_al_amal.py` — 2880 frames @ 60 fps, EXIT 0,
+  `data\refanim\ubu_al_amal.mp4` (1.64 MB, fresh 12-07 23:40). Engine + ffmpeg + fonts + encode =
+  GREEN. The channel went silent 11-26 on SELECTION + UPLOAD, not the engine.
+- **Ledger + interval rules + TOP-5 selector: BUILT + SELFTEST 8/8 PASS** (lesson_ledger.py; his
+  exact overlap case 7:25-28→7:23-27 covered).
+- Remaining human gates: B (his pick from the 5) · D audio + font + lane choices · E upload.
 
-### 2.2 Ladder (unchanged — CAREER.md GOAL)
+### 2.2 ARCHITECTURE VERDICT (author's question: "java interval program as api? hosted + db? free
+hosting? what's overkill, what's overengineering?") — senior call, recorded D393:
+
+| Layer | What | Verdict |
+|---|---|---|
+| **L0 TRUTH** | `data\lesson\ledger.jsonl` — a versioned TABLE (date/type/verse_ref/surah/ayah_from/ayah_to/source/context/title/file/status) in the repo; git + 22:30 → GitHub | **RIGHT-SIZED.** JSON = zero-decay format; ~1000 rows in 2 years = trivial; durability = the git pattern we already run (the 2026-10-14 wipe lesson) |
+| **L1 RULES** | `lesson_ledger.py` — knobs + overlap math + scorer + TOP-5 + CSV export + self-test (stdlib only) | **The "interval program" he asked for** — rules are DATA + MATH, not language; portable as-is into the Java service |
+| **L2 API (his Java)** | Spring Boot, localhost, thin REST over the same contract: `GET /candidates?context=&n=5` · `POST /episodes` · `GET /episodes?since=&ref=` · `GET /stats` | **Right as Layer 2, not Layer 1** — localhost = zero ops; portfolio-grade (his > 11 LPA stack); the agent + author run fine on L0+L1 TODAY, so it's optional, not a blocker |
+| L3 hosting | free tiers (Render/Railway/Fly) or a static dashboard in the repo | **Deployment decision, not architecture** — only if he wants phone/second-machine access; defer (local-first) |
+| Overkill | **MongoDB** (fixed rows + a second service to run/host), microservices, queues, k8s | **CUT** — scale math: 365 episodes/yr → ~1000 rows in 2 years; even SQLite handles millions |
+| Underkill | bare xlsx as the system (no schema, no concurrency with the agent, no history, merge hell) | **A view, never the truth** — CSV export provided for his eyes |
+
+Longevity ("till life ends in sha allah"): durability = format stability + redundancy + ONE source
+of truth. JSONL-in-git gives all three with zero new ops. If ever outgrown: JSONL → Postgres (same
+SQL semantics) is a 1-week task at this scale — **buy reversibility, not scale you don't have.**
+
+### 2.3 Ladder (unchanged — CAREER.md GOAL)
 50+ total uploads + 5 Jaisal-Cut videos → Angular → job > 11 LPA by March 2027 (Eid al-Fitr).
 
 ## PHASE 3 (after 2) — workflow/efficiency reconstruction
