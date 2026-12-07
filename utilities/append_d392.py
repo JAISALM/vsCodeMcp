@@ -1,0 +1,19 @@
+import io
+p = r'D:\models\vsCodeMcp\project-memory\DECISIONS.md'
+t = io.open(p, encoding='utf-8').read()
+marker = '## D391'
+i = t.find(marker)
+assert i > 0, 'D391 anchor not found'
+entry = '''
+## D392 — v3 sheet gemma layer = 26B wired + qwen4 archived to F + inkling :8104 set up (2026-12-07 08:2x, author: "we will go with 26B wire it up and give me the workflow" + "i have unsloth inkling q8 on F drive … we can move that[qwen4] file to f drive for now, keep all the configuration as is … Inkling-2-Mini-UD-Q8_K_XL is here on F drive, i want you set it up for me")
+- **Sheet gemma layer = 26B (AUTHOR PICK):** node 25 (CLIPLoader, was already enabled) `clip_name` = `Gemma4-26B-A4B-Uncensored-HauhauCS-Balanced-Q4_K_M.gguf` (15.6 GB, copied from `D:\\models\\Gemma` into the live tree's `models\\text_encoders`), `type` = `stable_diffusion` (template author had `krea2` for their 6.4 GB e4b model — 26B is a different model; if the gemma nodes' output looks broken, the author's UI knob = node 25's `type` dropdown). 11 nodes un-bypassed (77/78/79/124 gemma layer + 81/82/83 semantic-ref gates + 22/57/58/59 LoadImages), the 4 template links restored EXACTLY as the backup had them (129/131/133 = semantic-ref **slot 1** = STRING text output → 88/89/90 string_b; 235 = 124 slot0 → 95 string_a). Validate = 0 structural errors, 1 EXPECTED error (below) + 1 benign warning (109/108 IMAGE→IMAGE,MASK, template's own subgraph wiring).
+- **The 1 expected error = server cache:** the live ComfyUI (started 06:22) caches its model-list at startup — the 26B file is ON DISK in `models\\text_encoders` but not in node 25's combo yet. **Fix = ONE ComfyUI restart** (author's action: kill the ComfyUI process + `run_nvidia_gpu.bat`), after which the file appears in the dropdown and the error clears. **No-restart fallback:** the template author's original model `gemma4_e4b_it_fp8_scaled.safetensors` (6.4 GB) is already in the running server's list — one-line switch if the author wants to run immediately (author's call).
+- **LoadImage slots 22/57/58/59** carry the template author's filenames (PS15022100122.jpg / k2…jfif / grasshopper… / RiderKids… — NOT in `input\\`): the author drops his own prop/environment/extra-prop/pose images into `input\\` and picks them in the UI (creative = his, D367).
+- **qwen4 archived to F (author: "move that file to f drive for now, keep all the configuration as is, so that whenever i need that model i can just copy from f drive"):** `Qwen4-35B-A3B-Heretic-Q5_K_M.gguf` (36.8 GB) MOVED `D:\\models\\qwen\\qwen4\\` → `F:\\Qwen4-35B-A3B-Heretic-Q5_K_M.gguf` (verified 39,557,738,208 bytes on F). **Bat `start_qwen4_8110.bat` LEFT UNCHANGED** (still points at the D path — the author's explicit "keep configuration as is"): to use qwen4 again = copy the file back from F to `D:\\models\\qwen\\qwen4\\`, the bat then works as-is. MTP (1.2 GB) + mmproj (0.8 GB) stayed on D (small).
+- **Inkling-2-Mini set up (author: "Inkling-2-Mini-UD-Q8_K_XL is here on F drive, i want you set it up for me"):** new bat `D:\\models\\inkling\\start_inkling_8104.bat` — port 8104 (the inkling route), `-m F:\\Inkling-2-Mini-UD-Q8_K_XL.gguf` (21.3 GB, stays on F), config = the qwen4 bat's base (ctx 131072, flash-attn, -b/-ub 2048, q4_0 KV cache, temp 1.0 / top-p 0.95 / top-k 20, parallel 1, metrics), TEXT-ONLY = **nothing else to download** (no mmproj/MTP needed for the coding+reasoning bake-off; vision would need the mmproj separately).
+- **Status:** APPLIED + VALIDATED (modulo the restart-dependent combo entry). Author's actions: (1) restart ComfyUI once (or choose the e4b no-restart path), (2) drop his 4 images into `input\\` + pick them in nodes 22/57/58/59, (3) open the sheet in a FRESH tab, (4) run `start_inkling_8104.bat` when testing inkling (one model at a time — 32 GB VRAM).
+
+'''
+t = t[:i] + entry + t[i:]
+io.open(p, 'w', encoding='utf-8').write(t)
+print('D392 appended')
