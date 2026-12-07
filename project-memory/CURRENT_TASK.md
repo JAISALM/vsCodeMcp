@@ -1,5 +1,11 @@
 # CURRENT TASK
 
+## ⚙️ Turn 892 — thinking-level yml change DONE + author's restart assumption confirmed (2026-12-07 10:0x, author: "do the changes and capture the details in the md file. after ur changes i will re run the dsh bat and i will see an extra option for thinking level — is my assumption right?")
+**DONE:** `C:\Users\user\.dsh\profiles\web\cordis.patch.yml` → `heretic-analysis` model entry now carries `reasoningEfforts: { 'off': null, high: 'high' }` (add-only, re-read before edit, pyyaml-validated — all 11 providers intact).
+**GOTCHA (caught by validation):** unquoted `off` = YAML 1.1 boolean `false` → the level map key becomes `false`, breaking the `.off` lookup — the key MUST be quoted (`'off'`).
+**AUTHOR'S ASSUMPTION = CORRECT:** re-run the DSH bat → profile reloads → the thinking-level selector offers `off` / `high` for the heretic entry (PER-MODEL — visible when the heretic model is picked in the dropdown) → pick **high**. The qwen-local (:8100 brain) entry has NO `reasoningEfforts` yet — if the author wants the option on the brain too, same one-line add.
+**Details captured:** `docs\MODEL_ONBOARDING.md` (the "Uncensored models + thinking level" section — updated to DONE status with the quoted-'off' gotcha) + this turn section.
+
 ## ✅ Turn 891 — thinking-level question closed (author: "the simple question take 4 iteration to answer gives u the proof of low thinking mtp model")
 **The clean answer (4 iterations of agent wording = author's frustration, acknowledged):**
 - Heretic (:8108) HAS thinking — the ability is in the Qwen3.8-27B weights (abliteration removes only the refusal direction; thinking mode intact).

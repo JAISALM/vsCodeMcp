@@ -69,18 +69,22 @@ before starting a new one (32 GB VRAM). ComfyUI (8188) can stay running.
   clarified turn 891 from the DSH source at `D:\dsh`) — two places, both in the
   harness: (1) **`cordis.patch.yml` per-model `reasoningEfforts` field** = what
   DECLARES the levels a model offers + the wire value each maps to
-  (e.g. `reasoningEfforts: { off: null, high: 'high' }`) — the heretic entry
-  currently has NO such field = no levels declared yet, so there is nothing to
-  pick; (2) **DSH web GUI thinking-level selector** (code name
-  `reasoningEffort` / the `thinking_level_switch` control, per model — the same
-  area the model is picked in) = where the author PICKS high. Operation: add
-  the yml `reasoningEfforts` field to the model entry (agent, add-only) → DSH
-  reload → pick high in the GUI selector. **NO Hugging Face download needed** —
-  no separate "high-thinking" model file exists; thinking is a mode of the same
-  model we already have (both the :8100 NVFP4-MTP-LOW brain and the :8108
-  heretic carry it; abliteration only removed the refusal direction). Reality
-  check: local llama.cpp models are also template-driven (Qwen3.8 thinks by
-  default) — the declaration makes the level available/selectable in DSH.
+  (e.g. `reasoningEfforts: { 'off': null, high: 'high' }`); (2) **DSH web GUI
+  thinking-level selector** (code name `reasoningEffort` / the
+  `thinking_level_switch` control, per model — the same area the model is
+  picked in) = where the author PICKS high. **DONE (turn 892):** `reasoningEfforts:
+  { 'off': null, high: 'high' }` added to the `heretic-analysis` model entry
+  (add-only; pyyaml-validated — all 11 providers intact). **GOTCHA:** the
+  `off` key MUST be quoted (`'off'`) — unquoted, YAML 1.1 parses it as the
+  boolean `false` and the level map breaks. Author flow: re-run the DSH bat →
+  profile reloads → the thinking-level selector offers `off` / `high` for the
+  heretic entry (per-model — visible when the heretic model is picked) → pick
+  **high**. **NO Hugging Face download needed** — no separate "high-thinking"
+  model file exists; thinking is a mode of the same model we already have (both
+  the :8100 NVFP4-MTP-LOW brain and the :8108 heretic carry it; abliteration
+  only removed the refusal direction). Reality check: local llama.cpp models
+  are also template-driven (Qwen3.8 thinks by default) — the declaration makes
+  the level available/selectable in DSH.
 - **Usage flow**: `D:\models\qwen\swap_to_heretic.bat` (stops :8100 → starts
   :8108 → DSH chat drops, expected; the bat health-checks :8108 before
   reporting ready) → pick the heretic model in the DSH dropdown → back with
