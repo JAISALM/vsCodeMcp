@@ -15,8 +15,8 @@ Created 2026-12-07 (author turn 895) from two Reddit posts + both GitHub repos
 
 | Pack | Author | State | Notes |
 |---|---|---|---|
-| `ComfyUI-H3-Motion-Context` | NikoDemon80 | **INSTALLED v0.8.0** (commit 949d3e5, 2026-11-28, tag v0.8.0) | v0.9 released ~1 day before this turn (post `1ydv04x`) — **UPDATE PENDING (author call)** |
-| Geiru Context Suite (`geiru_context_suite`) | roycho87 | **NOT INSTALLED** (no Geiru nodes in live tree beyond H3MC's own `geiru_drop` widget) | install = ComfyUI-Manager or `git clone https://github.com/roycho87/geiru_context_suite`; no extra Python packages |
+| `ComfyUI-H3-Motion-Context` | NikoDemon80 | **INSTALLED v0.9.2** (a2bc959, 2026-12-06 — updated from v0.8.0 on turn 897, git pull, fast-forward clean) | example workflows: `H3-Motion-Context v0.9 fl2va.json` + `Ref2va.json` (35 nodes each) |
+| Geiru Context Suite (`geiru_context_suite`) | roycho87 | **INSTALLED (turn 897, git clone, verified)** | example workflows incl. `geiru_toneido_default.json` (the README's "start here"), `long_chain_keystone_and_late_lock`, `long_chain_keystone_attention_and_context_noise`, `hybrid_windows_60_second_simple`, `default_geiru_context_degradation_protection_workflow`, `join_clips_into_one_video` (+ 11 playfully-named variants) |
 | `h3_clown_anchoring` | (Clown Anchoring pack) | INSTALLED | separate ecosystem pack: pins the END of an H3 gen to the START of the next shot using the next shot's real saved latents; built for in-between shots (gen shots 1 & 3, then shot 2 ending exactly on shot 3). `tail_frames` 39 usual, `drop_frames` 17 default (steps of 17). NOT the Geiru suite (former "Clown Context Suite" ≠ this pack) |
 | `Comfyui-MMH3-UltimateUpscale`, `Comfyui_Minimax_h3_latent_Upscaler`, `seedvr2_videoupscaler` | — | INSTALLED | existing H3 upscale options (context) |
 | `ComfyUI-H3-Disk-Upscale` | — | not installed | README says remove if present (replaced by H3MC) — nothing to do |
@@ -184,15 +184,58 @@ continuity without degradation.
 5. **Smoothness** → 48 fps (RIFE/FILM, hard cuts held, +1–2%).
 6. **Output** → Save button / "Save Copies" → `output/video`, numbered.
 
-**Pending decisions (author's — D367):**
-- [ ] H3MC **v0.8.0 → v0.9 update** (git pull in the LIVE tree
-  `E:\comfyUi_latest\...\custom_nodes\ComfyUI-H3-Motion-Context`) — do at the
-  next ComfyUI restart (the same restart already needed for the 26B
-  `clip_name`). Mechanical = agent executes on author's word.
-- [ ] **Geiru Context Suite install** (git clone, no extra Python packages) —
-  needed for the Keystone method + the v0.9 upscale-protection hook.
-- [ ] After update: existing Motion Context workflows may need fresh nodes
-  (widget reorder → NaN) — rewire only the ones that error.
+**Setup DONE (turn 897, author: "lets set it up, both"):**
+- [x] H3MC **v0.8.0 → v0.9.2** (git pull in the live tree; fast-forward clean,
+  tags v0.9.0/v0.9.1/v0.9.2 present; HEAD a2bc959 2026-12-06).
+- [x] **Geiru Context Suite installed** (git clone into live custom_nodes,
+  `__init__.py` verified).
+- [x] **Workflow copies kept in both places (author: "keep the workflow copy
+  in our production experiments and in the comfyui workflow"):** 8 files, all
+  validated UI-format (nodes parse): `workflows\production\motion_continuity\`
+  (production experiments) AND
+  `E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI\user\default\workflows\motion_continuity\`
+  (ComfyUI Workflows tab): H3MC v0.9 fl2va + Ref2va · geiru_toneido_default ·
+  degradation_protection · keystone_and_late_lock ·
+  keystone_attention_and_context_noise · hybrid_windows_60_second_simple ·
+  join_clips_into_one_video.
+- [x] **Environment-clubbing made available (author's question, answered YES):**
+  `E:\minimax_workflow\consistent_environment\MyRoom_Experiment_Refmod.safetensors`
+  (467 KB room LoRA — "Refmod") copied into the live tree `models\loras\`
+  (availability only — picking it at run time stays the author's call, D367).
+- [ ] **ComfyUI restart** (loads v0.9.2 + Geiru nodes) — same restart already
+  needed for the 26B `clip_name`; author's timing.
+- [ ] After restart: existing Motion Context workflows may need fresh nodes
+  (v0.9 widget reorder → NaN) — swap in a fresh node per errored node only.
+
+## 6. Clubbing with `E:\minimax_workflow\consistent_environment` (author's question, answered)
+
+**YES — that's exactly the composition.** The consistent_environment folder
+holds the "given environment details" technique: **three real photos
+(`IMG_7058/7069/7070.JPG` + `image (1).png`) of the author's room + the
+`MyRoom_Experiment_Refmod.safetensors` LoRA** (467 KB, trained from those
+photos) + `workflow.png` (screenshot of the experiment workflow). The parent
+`E:\minimax_workflow\` is the author's H3 archive — the continuity-relevant
+pieces there: `minimaxH315SecondSeamlessMulti_v11.json` (seamless multi),
+`Ep29 MiniMaxH3_Continuation_Workflow.json` (continuation),
+`h3_refmod_cinematic.json` (refmod = the "Refmod" naming match),
+`minimax-h3-guided-consistent-characters-via-reference-identity-face-body-cloths`,
+`2BZ_H3_character_sheet_2stage_v1_EN.json` (our sheet approach).
+
+**The movie-construction equation (author: "we can construct movies so easily
+with given environment details"):**
+- **Character continuity** → our H3 jaisal v3 sheet (face/identity lock).
+- **Environment continuity** → consistent_environment: room LoRA (Refmod) +
+  the real photos as references — the room stays THE room across every shot.
+- **Motion/audio continuity without degradation** → H3MC v0.9.2 chain (latent
+  carry, Geiru drop rule) + Geiru Keystone (clip-1 first frame anchor) +
+  Chain Upscale + 48 fps.
+- **Result:** single-shot characters (the author's words) — one continuous
+  take of the characters moving through a consistent real environment, no
+  drift, no seams, no re-rolls to fix the environment. That is the one-click
+  vlogger → movie pipeline under the umbrella: **continuity without
+  degradation.**
+- Runtime note: to load the room photos in a workflow, they must be in
+  ComfyUI's `input` folder at run time (author's call when running).
 
 **Standing rules from the posts:** ONE RULE (Geiru drop same for the whole
 chain; last clip → Trim `last_clip` ON) · masked hold default · keep the
