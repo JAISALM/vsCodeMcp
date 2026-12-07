@@ -1,0 +1,21 @@
+subject_definitions:
+<Subject 1> is the young Indian man shown in <Picture 1>: ~26 years old, shoulder-length dark brown curly hair with loose center-parted fringe, warm brown round eyes, medium tan skin, light upper-lip stubble, slim athletic build, wearing the team kit exactly as shown in <Picture 1>: plain royal blue short-sleeve t-shirt with the small white circular clenched-fist emblem on the left chest, royal blue track pants with a single white stripe down each side, clean white sprint shoes. His exact face is the man in <Picture 2>, retained in every frame.
+<Subject 2> is the three other male sprinters in lanes 2, 3, and 5, each in a plain different-colored sprint kit, all in full running stride for the entire duration.
+<Picture 1>: used as the sole identity and wardrobe reference.
+<Picture 2>: used as the sole face reference for <Subject 1>.
+
+summary:
+[reference generation] One continuous 10-second low-angle trackside take: <Subject 1> in the royal blue kit sets on the white starting blocks in lane 4, the starting gun cracks, he explodes out of the blocks and sprints at full speed for the entire rest of the clip, the starting blocks and starting line falling farther behind him with every second - one action only, launch and full sprint, and he ends the clip deep into his stride, far past the blocks, still accelerating. <Subject 1> and <Subject 2> are preserved across the entire clip.
+
+retention_analysis:
+<Subject 1>: identity, hair, face and the complete royal blue team kit fully_preserved from <Picture 1>; exact face fully_preserved from <Picture 2>; in every frame.
+<Subject 2>: all three in full running stride the whole clip, never static.
+
+detailed_description:
+[Shot 1] At 00:00.000 A single continuous low-angle trackside camera at knee height in lane 4 of a red synthetic Olympic athletics track, crisp white lane lines, white starting blocks, the packed stadium crowd soft and blurred behind. <Subject 1> in the royal blue kit crouches on the white starting blocks, hands on the track, face in three-quarter profile, eyes locked ahead, coiled and focused. The three sprinters in lanes 2, 3, and 5 are set beside him in plain different-colored kits.
+[Shot 2] At 00:01.500 The starting gun cracks and all four sprinters explode off their blocks in the same instant: <Subject 1> launches out of the blocks, arms pumping with full extension, legs driving hard, body surging forward, his face snapping into effort - jaw clenched, eyes narrowed, mouth opening into hard breathing - and is in full sprint stride for the entire rest of the clip, the camera tracking alongside him at the same speed, low and close.
+[Shot 3] At 00:05.000 The tracking shot holds at hip level just behind <Subject 1> as he hits full sprint through the middle of the straight: stride lengthening, the starting blocks and starting line visibly falling farther behind him, the three sprinters in lanes 2, 3, and 5 running beside or slightly behind him in full stride, one closing the gap but staying behind, the crowd a roar of blurred color under flat overcast stadium light, a bead of sweat flying off his temple. By 00:10.000 he is deep into his full stride, far past the starting line, still accelerating.
+overall_soundscape:
+Large stadium ambience with a rising crowd roar. The sharp crack of the starting gun at 1.5s. Hard fast footfalls slapping the red synthetic track, loud and close throughout the sprint. Heavy breathing from <Subject 1> as the effort builds. Wind rushing past the low camera. Natural ambient sounds only.
+non_diegetic_music:
+NO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.
