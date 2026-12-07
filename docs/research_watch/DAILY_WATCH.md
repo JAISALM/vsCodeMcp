@@ -2725,3 +2725,481 @@ Window: last 2 day(s) (2026-12-05 .. 2026-12-06)
 
 NONE CAPTURED this window.
 
+## 2026-12-07 (auto - VsCodeMcp-BatchDaily)
+- community watch: reddit 50+: 61; hf trending: 7; hf downloads: 2; datasets: 3; civitai: 0; x: 265
+- lab watch: written D:\models\vsCodeMcp\utilities\..\rag\news\lab_watch_2026-12-07.md (fresh items: 41)
+# Weekly watch — 2026-12-07
+Window: last 2 day(s) (2026-12-06 .. 2026-12-07)
+
+## Reddit — 61 posts with 50+ upvotes
+
+- **2112** award_despair_2 (2026-12-06) https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal
+- **2003** t3_1y9pnfw (2026-12-06) https://www.xda-developers.com/nvidia-linux-driver-rewritten-in-rust-ai/
+- **583** t3_1yb4d32 (2026-12-07) https://i.redd.it/ikhb2rwoi65i1.png
+- **549** t3_1y9610l (2026-12-07) https://v.redd.it/mr7pwe8njq4i1
+- **476** t3_1ydbzor (2026-12-07) https://i.redd.it/7vw1ldda2p5i1.png
+- **457** t3_1y9l0p7 (2026-12-07) https://www.reddit.com/r/StableDiffusion/comments/1y9l0p7/philip_emanuel_weidmann_also_known_as_the/
+- **445** t3_1ydbzor (2026-12-06) https://i.redd.it/7vw1ldda2p5i1.png
+- **406** t3_1ycpsqz (2026-12-07) https://v.redd.it/oz2fc8ka0k5i1
+- **397** t3_1yedmpg (2026-12-07) https://v.redd.it/41esnpt9iy5i1
+- **361** t3_1yafojs (2026-12-07) https://v.redd.it/lxdtm686m05i1
+- **359** t3_1ycnskj (2026-12-06) https://inews.co.uk/news/world/huangs-breathtaking-takedown-has-united-america-in-its-disgust-except-for-one-person-4948574
+- **356** t3_1y86les (2026-12-06) https://v.redd.it/ns6fuj4wkh4i1
+- **300** t3_1ydu5el (2026-12-06) https://www.reddit.com/r/LocalLLaMA/comments/1ydu5el/qwen_4_35b_is_amazing/
+- **298** t3_1ycylh7 (2026-12-06) https://i.redd.it/p52ggvyyrl5i1.jpeg
+- **292** t3_1ybc081 (2026-12-06) https://v.redd.it/7qkk0plqx75i1
+- **266** award_free_mindblown (2026-12-06) https://v.redd.it/cz8wt3937j5i1
+- **253** t3_1yb1vdy (2026-12-07) https://i.redd.it/56nijlji265i1.png
+- **229** t3_1ydstpg (2026-12-06) https://i.redd.it/umst7r5w7t5i1.png
+- **218** t3_1y9o6m9 (2026-12-07) https://www.reddit.com/gallery/1y9o6m9
+- **206** t3_1y9a9jr (2026-12-07) https://i.redd.it/76n8x85ykr4i1.png
+- **206** t3_1ydeavv (2026-12-07) https://i.redd.it/uz3u2oworp5i1.gif
+- **199** t3_1y9idtz (2026-12-06) https://v.redd.it/hi6m5bgg3t4i1
+- **194** t3_1ycnndz (2026-12-06) https://www.reddit.com/gallery/1ycnndz
+- **194** t3_1ydloy1 (2026-12-06) https://v.redd.it/vryhkyxior5i1
+- **191** award_thanks_3 (2026-12-06) https://v.redd.it/d5tnywmvgl5i1
+- **190** t3_1ydeavv (2026-12-06) https://i.redd.it/uz3u2oworp5i1.gif
+- **190** award_free_heartwarming (2026-12-07) https://www.reddit.com/r/StableDiffusion/comments/1yasmlj/i_made_qwen_omni_model_free_to_download_people/
+- **184** t3_1ycjx1g (2026-12-06) https://inferometer.fyi/gallery?view=compare&models=Qwen4-35B-A3B%2CInkling+2+Mini%2CQwen3.6-35B-A3B%2CQwen3.8-Flash-Next+GSQ-RCO%2CQwen3.8-Flash-Next
+- **183** t3_1ye6nd5 (2026-12-07) https://www.reddit.com/gallery/1ye6nd5
+- **173** t3_1y9s51l (2026-12-07) https://sitback.tv/riverside-news
+- **153** t3_1yaifqd (2026-12-07) https://huggingface.co/baidu/Unlimited-SVG
+- **152** award_obsessed_2 (2026-12-06) https://www.reddit.com/r/LocalLLaMA/comments/1ydxtgx/basalt_070_qwen435ba3b_up_to_1099_toks_struct/
+- **147** t3_1yd7vzq (2026-12-06) https://i.redd.it/27iacsl2vn5i1.png
+- **146** t3_1ydmxmg (2026-12-06) https://doug.sh/posts/qwen4-35b-a3b-r9700-benchmarks/
+- **139** t3_1ycr3p2 (2026-12-07) https://v.redd.it/dwijkzypak5i1
+- **132** t3_1ycr3p2 (2026-12-06) https://v.redd.it/dwijkzypak5i1
+- **127** t3_1ya19pz (2026-12-07) https://v.redd.it/yykxdy1oqx4i1
+- **122** t3_1ydppgw (2026-12-06) https://v.redd.it/whxdxjx5js5i1
+- **115** t3_1ydsgyd (2026-12-06) https://www.reddit.com/gallery/1ydsgyd
+- **109** t3_1ydlsv6 (2026-12-06) https://github.com/microsoft/FreeHand
+- **107** t3_1yctnnr (2026-12-06) https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop
+- **105** t3_1ydmhk9 (2026-12-06) https://v.redd.it/9plfgis7ur5i1
+- **96** t3_1ycwoc3 (2026-12-06) https://v.redd.it/yprv5eyzdl5i1
+- **96** t3_1ycq1qh (2026-12-06) https://huggingface.co/Qwen/Qwen4-35B-A3B
+- **83** t3_1y8hw16 (2026-12-06) https://v.redd.it/yoy1aq29kk4i1
+- **80** t3_1ybzbaf (2026-12-06) https://v.redd.it/qo3msvf8md5i1
+- **78** t3_1ycwr80 (2026-12-06) https://v.redd.it/0h1oif9oel5i1
+- **77** t3_1yb01j6 (2026-12-06) https://www.reddit.com/gallery/1yb01j6
+- **74** t3_1ydoqjp (2026-12-06) https://www.reddit.com/r/StableDiffusion/comments/1ydoqjp/introducing_xeiron_a_new_quantization_method_that/
+- **73** t3_1yagq13 (2026-12-07) https://www.reddit.com/r/comfyui/comments/1yagq13/comfyui_v0470/
+- **72** t3_1ycvrw2 (2026-12-06) https://i.redd.it/2a6zv4iy6l5i1.png
+- **65** t3_1yd57kn (2026-12-06) https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf
+- **61** t3_1ydtsa9 (2026-12-06) https://v.redd.it/6lxtsfijdt5i1
+- **60** t3_1yd6ctz (2026-12-07) https://www.reddit.com/r/comfyui/comments/1yd6ctz/i_benchmarked_every_8step_minimax_h3_merge_the/
+- **59** t3_1yd6ctz (2026-12-06) https://www.reddit.com/r/comfyui/comments/1yd6ctz/i_benchmarked_every_8step_minimax_h3_merge_the/
+- **59** t3_1ye01cb (2026-12-06) https://v.redd.it/uqawp4auzu5i1
+- **59** t3_1ya91y1 (2026-12-07) https://www.reddit.com/r/comfyui/comments/1ya91y1/new_decoding_without_a_decoder_dwd_implementation/
+- **57** t3_1yd9us7 (2026-12-06) https://v.redd.it/ffwnmbcgfo5i1
+- **57** t3_1ydhjr6 (2026-12-06) https://v.redd.it/nqbg7ht4qq5i1
+- **57** t3_1yaunnt (2026-12-07) https://www.reddit.com/gallery/1yaunnt
+- **55** t3_1ydt516 (2026-12-06) https://www.reddit.com/r/LocalLLaMA/comments/1ydt516/what_exactly_is_everyone_doing_with_their_llm/
+
+## HuggingFace trending models — 7
+
+- ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (likes 527, downloads 0) https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+- OBLITERATUS/Qwen4-35B-A3B-OBLITERATED (likes 338, downloads 88533) https://huggingface.co/OBLITERATUS/Qwen4-35B-A3B-OBLITERATED
+- OpenUncensored/Qwen4-35B-A3B-Uncensored (likes 293, downloads 3018) https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored
+- black-forest-labs/flung-8b (likes 217, downloads 621) https://huggingface.co/black-forest-labs/flung-8b
+- strata-engine/Qwen4-35B-A3B-Strata (likes 195, downloads 273879) https://huggingface.co/strata-engine/Qwen4-35B-A3B-Strata
+- sliderforthewin/Looped-Qwen4-35B-A3B (likes 157, downloads 0) https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B
+- ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF (likes 150, downloads 0) https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF
+
+## HuggingFace top-download models — 2
+
+- unsloth/Qwen4-35B-A3B-GGUF (downloads 11246009) https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+- unsloth/Qwen4-35B-A3B-GGUF (downloads 11246009) https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF
+
+## HuggingFace trending datasets — 3
+
+- commoncrawl/atlantic-cc-v1.0 https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0
+- facedev0/cs2-chat-toxicity-5m https://huggingface.co/datasets/facedev0/cs2-chat-toxicity-5m
+- LiquidAI/audio-fc https://huggingface.co/datasets/LiquidAI/audio-fc
+
+## X accounts — 265
+
+- Wed Sep 18 SD_Tutorial https://x.com/SD_Tutorial/status/1836313282845573281 — source: x/SD_Tutorial
+- Wed Sep 03 Machinedelusion https://x.com/Machinedelusion/status/1963030969918640637 — source: x/Machinedelusion
+- Wed Nov 25 GoogleDeepMind https://x.com/GoogleDeepMind/status/2125694207197110560 — source: x/GoogleDeepMind
+- Wed Nov 23 rainisto https://x.com/rainisto/status/1595411295708250113 — source: x/rainisto
+- Wed May 29 Machinedelusion https://x.com/Machinedelusion/status/1795671259361181866 — source: x/Machinedelusion
+- Wed Jun 05 Machinedelusion https://x.com/Machinedelusion/status/1798341624168358147 — source: x/Machinedelusion
+- Wed Jun 05 Machinedelusion https://x.com/Machinedelusion/status/1798174245857775938 — source: x/Machinedelusion
+- Wed Jul 24 SD_Tutorial https://x.com/SD_Tutorial/status/1816030835180724367 — source: x/SD_Tutorial
+- Wed Feb 05 rainisto https://x.com/rainisto/status/1887017268803997763 — source: x/rainisto
+- Wed Dec 21 rainisto https://x.com/rainisto/status/1605609728314429440 — source: x/rainisto
+- Wed Dec 02 GoogleDeepMind https://x.com/GoogleDeepMind/status/2128248771276341728 — source: x/GoogleDeepMind
+- Wed Dec 02 GoogleDeepMind https://x.com/GoogleDeepMind/status/2128176062198661539 — source: x/GoogleDeepMind
+- Wed Dec 02 GoogleDeepMind https://x.com/GoogleDeepMind/status/2128176059686248660 — source: x/GoogleDeepMind
+- Wed Dec 02 GoogleDeepMind https://x.com/GoogleDeepMind/status/2128087112587370863 — source: x/GoogleDeepMind
+- Wed Aug 17 rainisto https://x.com/rainisto/status/1559851212899581953 — source: x/rainisto
+- Wed Aug 14 Machinedelusion https://x.com/Machinedelusion/status/1823856367129780742 — source: x/Machinedelusion
+- Tue Sep 03 SD_Tutorial https://x.com/SD_Tutorial/status/1831000043752665225 — source: x/SD_Tutorial
+- Tue Oct 25 rainisto https://x.com/rainisto/status/1584879548529020929 — source: x/rainisto
+- Tue Nov 24 GoogleDeepMind https://x.com/GoogleDeepMind/status/2125371062880022536 — source: x/GoogleDeepMind
+- Tue Nov 24 GoogleDeepMind https://x.com/GoogleDeepMind/status/2125328724380049900 — source: x/GoogleDeepMind
+- Tue Nov 24 GoogleDeepMind https://x.com/GoogleDeepMind/status/2125311868168515603 — source: x/GoogleDeepMind
+- Tue Nov 24 GoogleDeepMind https://x.com/GoogleDeepMind/status/2125286872134111495 — source: x/GoogleDeepMind
+- Tue Nov 24 GoogleDeepMind https://x.com/GoogleDeepMind/status/2125286866496671873 — source: x/GoogleDeepMind
+- Tue Nov 24 GoogleDeepMind https://x.com/GoogleDeepMind/status/2125205629128077598 — source: x/GoogleDeepMind
+- Tue Nov 24 GoogleDeepMind https://x.com/GoogleDeepMind/status/2125201709852934598 — source: x/GoogleDeepMind
+- Tue Nov 01 rainisto https://x.com/rainisto/status/1587355512001134592 — source: x/rainisto
+- Tue Mar 25 rainisto https://x.com/rainisto/status/1904620022816780517 — source: x/rainisto
+- Tue Mar 25 Machinedelusion https://x.com/Machinedelusion/status/1904459587488563393 — source: x/Machinedelusion
+- Tue Jul 23 Machinedelusion https://x.com/Machinedelusion/status/1815780013263990788 — source: x/Machinedelusion
+- Tue Feb 25 rainisto https://x.com/rainisto/status/1894459724331929979 — source: x/rainisto
+- Tue Dec 26 SD_Tutorial https://x.com/SD_Tutorial/status/1739747772704936210 — source: x/SD_Tutorial
+- Tue Dec 01 GoogleDeepMind https://x.com/GoogleDeepMind/status/2127810443485851867 — source: x/GoogleDeepMind
+- Tue Dec 01 GoogleDeepMind https://x.com/GoogleDeepMind/status/2127810446451421617 — source: x/GoogleDeepMind
+- Tue Aug 12 Machinedelusion https://x.com/Machinedelusion/status/1955377488122744839 — source: x/Machinedelusion
+- Thu Sep 12 rainisto https://x.com/rainisto/status/1834144098334196167 — source: x/rainisto
+- Thu Oct 05 rainisto https://x.com/rainisto/status/1709901053053854097 — source: x/rainisto
+- Thu Nov 17 Machinedelusion https://x.com/Machinedelusion/status/1593326111705931779 — source: x/Machinedelusion
+- Thu Mar 21 Machinedelusion https://x.com/Machinedelusion/status/1770643322790715536 — source: x/Machinedelusion
+- Thu Mar 07 SD_Tutorial https://x.com/SD_Tutorial/status/1765640773771366484 — source: x/SD_Tutorial
+- Thu Feb 27 Machinedelusion https://x.com/Machinedelusion/status/1894904886686257521 — source: x/Machinedelusion
+- Thu Dec 03 GoogleDeepMind https://x.com/GoogleDeepMind/status/2128562411980423406 — source: x/GoogleDeepMind
+- Thu Dec 03 GoogleDeepMind https://x.com/GoogleDeepMind/status/2128562410038399436 — source: x/GoogleDeepMind
+- Thu Dec 03 GoogleDeepMind https://x.com/GoogleDeepMind/status/2128537845342130452 — source: x/GoogleDeepMind
+- Thu Dec 03 GoogleDeepMind https://x.com/GoogleDeepMind/status/2128536778009108496 — source: x/GoogleDeepMind
+- Thu Dec 03 GoogleDeepMind https://x.com/GoogleDeepMind/status/2128281145846399263 — source: x/GoogleDeepMind
+- Thu Aug 22 Machinedelusion https://x.com/Machinedelusion/status/1826757096710570213 — source: x/Machinedelusion
+- Thu Aug 15 Machinedelusion https://x.com/Machinedelusion/status/1824138204834140431 — source: x/Machinedelusion
+- Thu Apr 18 SD_Tutorial https://x.com/SD_Tutorial/status/1780894618126778815 — source: x/SD_Tutorial
+- Thu Apr 04 SD_Tutorial https://x.com/SD_Tutorial/status/1775797055837069451 — source: x/SD_Tutorial
+- Sun Oct 16 rainisto https://x.com/rainisto/status/1581702751452508160 — source: x/rainisto
+- Sun Oct 01 Machinedelusion https://x.com/Machinedelusion/status/1708381472120578514 — source: x/Machinedelusion
+- Sun Nov 17 Machinedelusion https://x.com/Machinedelusion/status/1858113087091433858 — source: x/Machinedelusion
+- Sun Nov 07 rainisto https://x.com/rainisto/status/1457460619863527430 — source: x/rainisto
+- Sun Nov 02 Machinedelusion https://x.com/Machinedelusion/status/1984860284541157852 — source: x/Machinedelusion
+- Sun May 05 SD_Tutorial https://x.com/SD_Tutorial/status/1787150769524748710 — source: x/SD_Tutorial
+- Sun Jul 07 Machinedelusion https://x.com/Machinedelusion/status/1809885928435122238 — source: x/Machinedelusion
+- Sun Jul 07 SD_Tutorial https://x.com/SD_Tutorial/status/1809860015274226094 — source: x/SD_Tutorial
+- Sun Jan 08 rainisto https://x.com/rainisto/status/1612227073363386368 — source: x/rainisto
+- Sun Dec 06 ComfyUI https://x.com/ComfyUI/status/2129612670701912100 — source: x/ComfyUI
+- Sun Aug 21 Machinedelusion https://x.com/Machinedelusion/status/1561493901420142592 — source: x/Machinedelusion
+- Sun Apr 14 SD_Tutorial https://x.com/SD_Tutorial/status/1779577486197899339 — source: x/SD_Tutorial
+- Sat Oct 07 Machinedelusion https://x.com/Machinedelusion/status/1710604448840745419 — source: x/Machinedelusion
+- Sat Nov 30 rainisto https://x.com/rainisto/status/1862922415275159730 — source: x/rainisto
+- Sat Nov 23 rainisto https://x.com/rainisto/status/1860284587974213699 — source: x/rainisto
+- Sat Nov 01 Machinedelusion https://x.com/Machinedelusion/status/1984590760600354999 — source: x/Machinedelusion
+- Sat May 04 SD_Tutorial https://x.com/SD_Tutorial/status/1786656890060935311 — source: x/SD_Tutorial
+- Sat Mar 02 SD_Tutorial https://x.com/SD_Tutorial/status/1763955260890980663 — source: x/SD_Tutorial
+- Sat Jun 29 SD_Tutorial https://x.com/SD_Tutorial/status/1806980345855984059 — source: x/SD_Tutorial
+- Sat Jun 15 SD_Tutorial https://x.com/SD_Tutorial/status/1801978512481411327 — source: x/SD_Tutorial
+- Sat Jul 09 rainisto https://x.com/rainisto/status/1545836794440290304 — source: x/rainisto
+- Sat Jan 27 SD_Tutorial https://x.com/SD_Tutorial/status/1751306222618497178 — source: x/SD_Tutorial
+- Sat Jan 27 SD_Tutorial https://x.com/SD_Tutorial/status/1751175255262171204 — source: x/SD_Tutorial
+- Sat Jan 13 SD_Tutorial https://x.com/SD_Tutorial/status/1746085013299319016 — source: x/SD_Tutorial
+- Sat Feb 03 rainisto https://x.com/rainisto/status/1753754640171126905 — source: x/rainisto
+- Sat Dec 05 ComfyUI https://x.com/ComfyUI/status/2129102724449149116 — source: x/ComfyUI
+- Sat Aug 03 SD_Tutorial https://x.com/SD_Tutorial/status/1819614008036806992 — source: x/SD_Tutorial
+- Mon Sep 25 Machinedelusion https://x.com/Machinedelusion/status/1706244542922686826 — source: x/Machinedelusion
+- Mon Sep 16 SD_Tutorial https://x.com/SD_Tutorial/status/1835719701172756592 — source: x/SD_Tutorial
+- Mon Nov 30 rainisto https://x.com/rainisto/status/2127517672812511236 — source: x/rainisto
+- Mon Nov 30 GoogleDeepMind https://x.com/GoogleDeepMind/status/2127447570523820439 — source: x/GoogleDeepMind
+- Mon Nov 23 GoogleDeepMind https://x.com/GoogleDeepMind/status/2124959312606818597 — source: x/GoogleDeepMind
+- Mon Nov 23 GoogleDeepMind https://x.com/GoogleDeepMind/status/2124911075875258776 — source: x/GoogleDeepMind
+- Mon Nov 18 rainisto https://x.com/rainisto/status/1858381959254188537 — source: x/rainisto
+- Mon Mar 11 SD_Tutorial https://x.com/SD_Tutorial/status/1767117952074080402 — source: x/SD_Tutorial
+- Mon Jun 17 rainisto https://x.com/rainisto/status/1802706250393678156 — source: x/rainisto
+- Mon Jun 09 rainisto https://x.com/rainisto/status/1932108597493948661 — source: x/rainisto
+- Mon Jul 22 Machinedelusion https://x.com/Machinedelusion/status/1815480411402977494 — source: x/Machinedelusion
+- Mon Jul 15 SD_Tutorial https://x.com/SD_Tutorial/status/1812873026675048662 — source: x/SD_Tutorial
+- Mon Jul 08 SD_Tutorial https://x.com/SD_Tutorial/status/1810402970246484066 — source: x/SD_Tutorial
+- Mon Dec 23 Machinedelusion https://x.com/Machinedelusion/status/1871270382592045365 — source: x/Machinedelusion
+- Mon Dec 12 rainisto https://x.com/rainisto/status/1602232675493978113 — source: x/rainisto
+- Mon Aug 15 rainisto https://x.com/rainisto/status/1559107726420152320 — source: x/rainisto
+- Mon Apr 21 rainisto https://x.com/rainisto/status/1914337433182744878 — source: x/rainisto
+- Fri Sep 16 rainisto https://x.com/rainisto/status/1570791805180088323 — source: x/rainisto
+- Fri May 10 SD_Tutorial https://x.com/SD_Tutorial/status/1789008373750321400 — source: x/SD_Tutorial
+- Fri Jun 21 Machinedelusion https://x.com/Machinedelusion/status/1803959435150397769 — source: x/Machinedelusion
+- Fri Dec 04 GoogleDeepMind https://x.com/GoogleDeepMind/status/2128949248779833491 — source: x/GoogleDeepMind
+- Fri Aug 23 Machinedelusion https://x.com/Machinedelusion/status/1827060227969314887 — source: x/Machinedelusion
+- Fri Apr 12 SD_Tutorial https://x.com/SD_Tutorial/status/1778691095410696585 — source: x/SD_Tutorial
+- Fri Apr 05 SD_Tutorial https://x.com/SD_Tutorial/status/1776349038348238968 — source: x/SD_Tutorial
+- 2026-11-30 PixelAigc https://x.com/PixelAigc/status/2127402191417917653 — source: x/PixelAigc
+- 2026-11-30 PixelAigc https://x.com/PixelAigc/status/2127402186879668619 — source: x/PixelAigc
+- 2026-11-30 PixelAigc https://x.com/PixelAigc/status/2127340532741644393 — source: x/PixelAigc
+- 2026-11-30 PixelAigc https://x.com/PixelAigc/status/2127321360523567116 — source: x/PixelAigc
+- 2026-11-30 PixelAigc https://x.com/PixelAigc/status/2127310336940523528 — source: x/PixelAigc
+- 2026-11-30 PixelAigc https://x.com/PixelAigc/status/2127298145277415697 — source: x/PixelAigc
+- 2026-11-30 PixelAigc https://x.com/PixelAigc/status/2127245186422198694 — source: x/PixelAigc
+- 2026-11-30 PixelAigc https://x.com/PixelAigc/status/2127245183045840903 — source: x/PixelAigc
+- 2026-11-30 PixelAigc https://x.com/PixelAigc/status/2127222253347840431 — source: x/PixelAigc
+- 2026-11-30 PixelAigc https://x.com/PixelAigc/status/2127194093268975916 — source: x/PixelAigc
+- 2026-11-29 PixelAigc https://x.com/PixelAigc/status/2127061784901402686 — source: x/PixelAigc
+- 2026-11-29 PixelAigc https://x.com/PixelAigc/status/2127061555598811553 — source: x/PixelAigc
+- 2026-11-29 PixelAigc https://x.com/PixelAigc/status/2126976183011328378 — source: x/PixelAigc
+- 2026-11-28 Machinedelusion https://x.com/Machinedelusion/status/2126763809423675649 — source: x/Machinedelusion
+- 2026-11-28 Machinedelusion https://x.com/Machinedelusion/status/2126724550964424895 — source: x/Machinedelusion
+- 2026-11-28 Machinedelusion https://x.com/Machinedelusion/status/2126560177524748772 — source: x/Machinedelusion
+- 2026-11-28 Machinedelusion https://x.com/Machinedelusion/status/2126520707618156850 — source: x/Machinedelusion
+- 2026-11-28 Machinedelusion https://x.com/Machinedelusion/status/2126502084849942751 — source: x/Machinedelusion
+- 2026-11-28 Machinedelusion https://x.com/Machinedelusion/status/2126482958945010040 — source: x/Machinedelusion
+- 2026-11-28 Machinedelusion https://x.com/Machinedelusion/status/2126468330425114948 — source: x/Machinedelusion
+- 2026-11-27 Machinedelusion https://x.com/Machinedelusion/status/2126460309661524361 — source: x/Machinedelusion
+- 2026-11-27 Machinedelusion https://x.com/Machinedelusion/status/2126456400578850976 — source: x/Machinedelusion
+- 2026-11-27 Machinedelusion https://x.com/Machinedelusion/status/2126439170411290778 — source: x/Machinedelusion
+- 2026-11-26 PixelAigc https://x.com/PixelAigc/status/2125975935719715303 — source: x/PixelAigc
+- 2026-11-26 PixelAigc https://x.com/PixelAigc/status/2125940742518681943 — source: x/PixelAigc
+- 2026-11-26 PixelAigc https://x.com/PixelAigc/status/2125940739293216834 — source: x/PixelAigc
+- 2026-11-26 PixelAigc https://x.com/PixelAigc/status/2125933959242731952 — source: x/PixelAigc
+- 2026-11-26 PixelAigc https://x.com/PixelAigc/status/2125881953362833544 — source: x/PixelAigc
+- 2026-11-26 Machinedelusion https://x.com/Machinedelusion/status/2125795931916476485 — source: x/Machinedelusion
+- 2026-11-25 PixelAigc https://x.com/PixelAigc/status/2125738201088495946 — source: x/PixelAigc
+- 2026-11-25 PixelAigc https://x.com/PixelAigc/status/2125738204263514516 — source: x/PixelAigc
+- 2026-11-25 PixelAigc https://x.com/PixelAigc/status/2125617188895895693 — source: x/PixelAigc
+- 2026-11-25 PixelAigc https://x.com/PixelAigc/status/2125536163859689744 — source: x/PixelAigc
+- 2026-11-25 PixelAigc https://x.com/PixelAigc/status/2125536160969797839 — source: x/PixelAigc
+- 2026-11-25 PixelAigc https://x.com/PixelAigc/status/2125490675315867893 — source: x/PixelAigc
+- 2026-11-25 PixelAigc https://x.com/PixelAigc/status/2125463224707645644 — source: x/PixelAigc
+- 2026-11-23 PixelAigc https://x.com/PixelAigc/status/2124899495716823281 — source: x/PixelAigc
+- 2026-11-23 PixelAigc https://x.com/PixelAigc/status/2124899492420071478 — source: x/PixelAigc
+- 2026-11-23 PixelAigc https://x.com/PixelAigc/status/2124891632743195114 — source: x/PixelAigc
+- 2026-11-23 PixelAigc https://x.com/PixelAigc/status/2124889441160634573 — source: x/PixelAigc
+- 2026-11-23 PixelAigc https://x.com/PixelAigc/status/2124870016780976365 — source: x/PixelAigc
+- 2026-11-23 PixelAigc https://x.com/PixelAigc/status/2124869105450918342 — source: x/PixelAigc
+- 2026-11-23 PixelAigc https://x.com/PixelAigc/status/2124832359594054120 — source: x/PixelAigc
+- 2026-11-16 Machinedelusion https://x.com/Machinedelusion/status/2122448656855093560 — source: x/Machinedelusion
+- 2026-11-16 Machinedelusion https://x.com/Machinedelusion/status/2122422067572429193 — source: x/Machinedelusion
+- 2026-11-16 Machinedelusion https://x.com/Machinedelusion/status/2122415155049029834 — source: x/Machinedelusion
+- 2026-11-16 Machinedelusion https://x.com/Machinedelusion/status/2122375896506183768 — source: x/Machinedelusion
+- 2026-11-16 Machinedelusion https://x.com/Machinedelusion/status/2122172053381959831 — source: x/Machinedelusion
+- 2026-11-16 Machinedelusion https://x.com/Machinedelusion/status/2122158322694721967 — source: x/Machinedelusion
+- 2026-11-16 Machinedelusion https://x.com/Machinedelusion/status/2122134304448778487 — source: x/Machinedelusion
+- 2026-11-06 SD_Tutorial https://x.com/SD_Tutorial/status/2118615774277578855 — source: x/SD_Tutorial
+- 2026-11-06 SD_Tutorial https://x.com/SD_Tutorial/status/2118614850964439178 — source: x/SD_Tutorial
+- 2026-11-05 SD_Tutorial https://x.com/SD_Tutorial/status/2118446917986496669 — source: x/SD_Tutorial
+- 2026-11-04 MaxLiu09 https://x.com/MaxLiu09/status/2118051299476611332 — source: x/MaxLiu09
+- 2026-11-04 MaxLiu09 https://x.com/MaxLiu09/status/2118044912235270253 — source: x/MaxLiu09
+- 2026-11-03 SD_Tutorial https://x.com/SD_Tutorial/status/2117520590823383413 — source: x/SD_Tutorial
+- 2026-11-03 SD_Tutorial https://x.com/SD_Tutorial/status/2117517871593226637 — source: x/SD_Tutorial
+- 2026-11-01 SD_Tutorial https://x.com/SD_Tutorial/status/2116945869329338610 — source: x/SD_Tutorial
+- 2026-11-01 SD_Tutorial https://x.com/SD_Tutorial/status/2116943323776901401 — source: x/SD_Tutorial
+- 2026-10-30 SD_Tutorial https://x.com/SD_Tutorial/status/2116204382870204472 — source: x/SD_Tutorial
+- 2026-10-30 SD_Tutorial https://x.com/SD_Tutorial/status/2116200059562041748 — source: x/SD_Tutorial
+- 2026-10-28 BennyDaBall_OG https://x.com/BennyDaBall_OG/status/2115476072556814586 — source: x/BennyDaBall_OG
+- 2026-10-28 BennyDaBall_OG https://x.com/BennyDaBall_OG/status/2115446191345246707 — source: x/BennyDaBall_OG
+- 2026-10-28 BennyDaBall_OG https://x.com/BennyDaBall_OG/status/2115445573587251655 — source: x/BennyDaBall_OG
+- 2026-10-27 ComfyUI https://x.com/ComfyUI/status/2115157520746749970 — source: x/ComfyUI
+- 2026-10-27 ComfyUI https://x.com/ComfyUI/status/2115157519006093430 — source: x/ComfyUI
+- 2026-10-27 BennyDaBall_OG https://x.com/BennyDaBall_OG/status/2115084757239300291 — source: x/BennyDaBall_OG
+- 2026-10-27 BennyDaBall_OG https://x.com/BennyDaBall_OG/status/2115084654877266141 — source: x/BennyDaBall_OG
+- 2026-10-24 SD_Tutorial https://x.com/SD_Tutorial/status/2114050067405644274 — source: x/SD_Tutorial
+- 2026-10-23 SD_Tutorial https://x.com/SD_Tutorial/status/2113554926303584682 — source: x/SD_Tutorial
+- 2026-10-22 SD_Tutorial https://x.com/SD_Tutorial/status/2113367686310989838 — source: x/SD_Tutorial
+- 2026-10-22 SD_Tutorial https://x.com/SD_Tutorial/status/2113360655915069758 — source: x/SD_Tutorial
+- 2026-10-22 SD_Tutorial https://x.com/SD_Tutorial/status/2113356802540888072 — source: x/SD_Tutorial
+- 2026-10-22 SD_Tutorial https://x.com/SD_Tutorial/status/2113197334490444283 — source: x/SD_Tutorial
+- 2026-10-22 SD_Tutorial https://x.com/SD_Tutorial/status/2113193929344717060 — source: x/SD_Tutorial
+- 2026-10-22 SD_Tutorial https://x.com/SD_Tutorial/status/2113191677578154188 — source: x/SD_Tutorial
+- 2026-10-20 BennyDaBall_OG https://x.com/BennyDaBall_OG/status/2112585437160374497 — source: x/BennyDaBall_OG
+- 2026-09-30 GoogleDeepMind https://x.com/GoogleDeepMind/status/2105388084154056939 — source: x/GoogleDeepMind
+- 2026-09-30 GoogleDeepMind https://x.com/GoogleDeepMind/status/2105388087367127256 — source: x/GoogleDeepMind
+- 2026-09-24 runwayml https://x.com/runwayml/status/2103170293179048296 — source: x/runwayml
+- 2026-09-24 runwayml https://x.com/runwayml/status/2103117694761378277 — source: x/runwayml
+- 2026-09-24 runwayml https://x.com/runwayml/status/2103117692941296110 — source: x/runwayml
+- 2026-09-23 runwayml https://x.com/runwayml/status/2102834721340211571 — source: x/runwayml
+- 2026-09-23 runwayml https://x.com/runwayml/status/2102834722636194141 — source: x/runwayml
+- 2026-09-23 GoogleDeepMind https://x.com/GoogleDeepMind/status/2102781530867126505 — source: x/GoogleDeepMind
+- 2026-09-23 GoogleDeepMind https://x.com/GoogleDeepMind/status/2102781533274734801 — source: x/GoogleDeepMind
+- 2026-09-23 runwayml https://x.com/runwayml/status/2102751601077498061 — source: x/runwayml
+- 2026-09-17 GoogleDeepMind https://x.com/GoogleDeepMind/status/2100586763341222176 — source: x/GoogleDeepMind
+- 2026-09-17 GoogleDeepMind https://x.com/GoogleDeepMind/status/2100586760036143330 — source: x/GoogleDeepMind
+- 2026-09-15 GoogleDeepMind https://x.com/GoogleDeepMind/status/2099907447313899684 — source: x/GoogleDeepMind
+- 2026-09-15 GoogleDeepMind https://x.com/GoogleDeepMind/status/2099907440422830269 — source: x/GoogleDeepMind
+- 2026-09-14 GoogleDeepMind https://x.com/GoogleDeepMind/status/2099575049929802053 — source: x/GoogleDeepMind
+- 2026-09-13 rainisto https://x.com/rainisto/status/2099029382878646330 — source: x/rainisto
+- 2026-09-12 rainisto https://x.com/rainisto/status/2098758080481705992 — source: x/rainisto
+- 2026-09-12 rainisto https://x.com/rainisto/status/2098758077130428678 — source: x/rainisto
+- 2026-09-12 rainisto https://x.com/rainisto/status/2098663336229339235 — source: x/rainisto
+- 2026-09-12 rainisto https://x.com/rainisto/status/2098661650798698885 — source: x/rainisto
+- 2026-09-11 rainisto https://x.com/rainisto/status/2098483970245558781 — source: x/rainisto
+- 2026-09-10 rainisto https://x.com/rainisto/status/2097996339753701690 — source: x/rainisto
+- 2026-09-09 rainisto https://x.com/rainisto/status/2097775187743670462 — source: x/rainisto
+- 2026-09-09 rainisto https://x.com/rainisto/status/2097731256737730893 — source: x/rainisto
+- 2026-09-09 rainisto https://x.com/rainisto/status/2097534642781884825 — source: x/rainisto
+- 2026-09-02 GoogleDeepMind https://x.com/GoogleDeepMind/status/2095196708254658820 — source: x/GoogleDeepMind
+- 2026-09-02 GoogleDeepMind https://x.com/GoogleDeepMind/status/2095196704769237137 — source: x/GoogleDeepMind
+- 2026-06-16 Nekodificador https://x.com/Nekodificador/status/2066930773823787400 — source: x/Nekodificador
+- 2026-06-09 Nekodificador https://x.com/Nekodificador/status/2064436794725462497 — source: x/Nekodificador
+- 2026-06-09 Nekodificador https://x.com/Nekodificador/status/2064396395964928084 — source: x/Nekodificador
+- 2026-06-09 Nekodificador https://x.com/Nekodificador/status/2064396193568784730 — source: x/Nekodificador
+- 2026-06-04 Nekodificador https://x.com/Nekodificador/status/2062519726736072958 — source: x/Nekodificador
+- 2026-06-04 Nekodificador https://x.com/Nekodificador/status/2062489222422933799 — source: x/Nekodificador
+- 2026-06-03 Nekodificador https://x.com/Nekodificador/status/2062244697733742840 — source: x/Nekodificador
+- 2026-06-03 Nekodificador https://x.com/Nekodificador/status/2062185152382476492 — source: x/Nekodificador
+- 2026-06-02 Nekodificador https://x.com/Nekodificador/status/2061836110062375065 — source: x/Nekodificador
+- 2026-06-02 Nekodificador https://x.com/Nekodificador/status/2061824335233364165 — source: x/Nekodificador
+- 2026-05-30 Nekodificador https://x.com/Nekodificador/status/2060767654885859585 — source: x/Nekodificador
+- 2026-05-28 Nekodificador https://x.com/Nekodificador/status/2060001887403815011 — source: x/Nekodificador
+- 2026-04-16 Nekodificador https://x.com/Nekodificador/status/2044843366588862754 — source: x/Nekodificador
+- 2026-02-17 ReflctWillie https://x.com/ReflctWillie/status/2023673269560504775 — source: x/ReflctWillie
+- 2026-02-16 ReflctWillie https://x.com/ReflctWillie/status/2023338494807167365 — source: x/ReflctWillie
+- 2026-02-10 ReflctWillie https://x.com/ReflctWillie/status/2021161407069188219 — source: x/ReflctWillie
+- 2026-02-09 ReflctWillie https://x.com/ReflctWillie/status/2020988532576473523 — source: x/ReflctWillie
+- 2026-01-21 akatz_ai https://x.com/akatz_ai/status/2013851741695992309 — source: x/akatz_ai
+- 2026-01-16 akatz_ai https://x.com/akatz_ai/status/2011957003657097272 — source: x/akatz_ai
+- 2026-01-16 akatz_ai https://x.com/akatz_ai/status/2011956965648568518 — source: x/akatz_ai
+- 2026-01-15 akatz_ai https://x.com/akatz_ai/status/2011949802909569193 — source: x/akatz_ai
+- 2026-01-13 akatz_ai https://x.com/akatz_ai/status/2011184933877006373 — source: x/akatz_ai
+- 2026-01-13 akatz_ai https://x.com/akatz_ai/status/2011184663453409441 — source: x/akatz_ai
+- 2026-01-01 akatz_ai https://x.com/akatz_ai/status/2006584582611849601 — source: x/akatz_ai
+- 2026-01-01 akatz_ai https://x.com/akatz_ai/status/2006583155390845304 — source: x/akatz_ai
+- 2025-12-23 akatz_ai https://x.com/akatz_ai/status/2003374202477576464 — source: x/akatz_ai
+- 2025-12-23 akatz_ai https://x.com/akatz_ai/status/2003373999951347865 — source: x/akatz_ai
+- 2025-12-14 akatz_ai https://x.com/akatz_ai/status/2000057832159494209 — source: x/akatz_ai
+- 2025-12-11 akatz_ai https://x.com/akatz_ai/status/1999262577751368034 — source: x/akatz_ai
+- 2025-11-15 akatz_ai https://x.com/akatz_ai/status/1989833541291839662 — source: x/akatz_ai
+- 2025-11-07 akatz_ai https://x.com/akatz_ai/status/1986653468145356848 — source: x/akatz_ai
+- 2025-09-10 huggingface https://x.com/huggingface/status/1965829197903048794 — source: x/huggingface
+- 2025-08-31 xieenze_jr https://x.com/xieenze_jr/status/1962183996886167774 — source: x/xieenze_jr
+- 2025-08-20 huggingface https://x.com/huggingface/status/1958163027238223985 — source: x/huggingface
+- 2025-08-20 huggingface https://x.com/huggingface/status/1958163029331181683 — source: x/huggingface
+- 2025-08-20 xieenze_jr https://x.com/xieenze_jr/status/1957987963956301922 — source: x/xieenze_jr
+- 2025-08-19 xieenze_jr https://x.com/xieenze_jr/status/1957953981730439642 — source: x/xieenze_jr
+- 2025-08-14 huggingface https://x.com/huggingface/status/1956062776134095262 — source: x/huggingface
+- 2025-08-05 huggingface https://x.com/huggingface/status/1952808813213696216 — source: x/huggingface
+- 2025-08-05 huggingface https://x.com/huggingface/status/1952783810220741033 — source: x/huggingface
+- 2025-08-01 xieenze_jr https://x.com/xieenze_jr/status/1951131171955572790 — source: x/xieenze_jr
+- 2025-07-24 xieenze_jr https://x.com/xieenze_jr/status/1948480817379864749 — source: x/xieenze_jr
+- 2025-07-12 huggingface https://x.com/huggingface/status/1944155602583691492 — source: x/huggingface
+- 2025-06-26 huggingface https://x.com/huggingface/status/1938061024411951375 — source: x/huggingface
+- 2025-06-04 huggingface https://x.com/huggingface/status/1930343480573997189 — source: x/huggingface
+- 2025-04-30 huggingface https://x.com/huggingface/status/1917593993891684416 — source: x/huggingface
+- 2025-04-30 huggingface https://x.com/huggingface/status/1917592519526998304 — source: x/huggingface
+- 2024-04-22 huggingface https://x.com/huggingface/status/1782555634799448516 — source: x/huggingface
+- 2024-04-22 huggingface https://x.com/huggingface/status/1782555633050345684 — source: x/huggingface
+- 2024-04-12 huggingface https://x.com/huggingface/status/1778847929295679713 — source: x/huggingface
+- 2024-03-24 huggingface https://x.com/huggingface/status/1772012375123612148 — source: x/huggingface
+- 2024-03-18 huggingface https://x.com/huggingface/status/1769755868436783123 — source: x/huggingface
+- 2024-03-13 huggingface https://x.com/huggingface/status/1767871145800237198 — source: x/huggingface
+- 2024-03-10 huggingface https://x.com/huggingface/status/1766839995162083593 — source: x/huggingface
+- 2024-03-03 huggingface https://x.com/huggingface/status/1764389608119230835 — source: x/huggingface
+- 2024-02-29 huggingface https://x.com/huggingface/status/1763027833855582457 — source: x/huggingface
+- 2024-02-28 huggingface https://x.com/huggingface/status/1762954032312639702 — source: x/huggingface
+- 2024-02-15 huggingface https://x.com/huggingface/status/1758138942052839451 — source: x/huggingface
+- 2015-05-03 diodiogod https://x.com/diodiogod/status/594821340877598720 — source: x/diodiogod
+- 2015-05-03 diodiogod https://x.com/diodiogod/status/594820263029575680 — source: x/diodiogod
+- 2015-05-03 diodiogod https://x.com/diodiogod/status/594724502077972481 — source: x/diodiogod
+
+## Civitai — 0 items (hot/newest/ComfyWorkflows/new LoRAs)
+
+NONE CAPTURED this window.
+
+weekly lab diff — cutoff 2026-11-30
+
+======================================================================
+[Qwen] top by lastModified: <<< FRESH
+   *NEW* Qwen/Qwen4-35B-A3B-FP8  dl=62978  2026-12-04
+   *NEW* Qwen/Qwen4-35B-A3B  dl=102783  2026-12-04
+         Qwen/Qwen2-VL-2B-Instruct  dl=893632  2026-11-20
+         Qwen/Qwen3.6-27B  dl=1891492  2026-11-20
+         Qwen/Qwen3.5-27B  dl=1382171  2026-11-20
+======================================================================
+[MiniMaxAI] top by lastModified:
+         MiniMaxAI/MiniMax-H3  dl=5474325  2026-11-24
+         MiniMaxAI/MiniMax-M2  dl=92503  2026-11-19
+         MiniMaxAI/MiniMax-M2.1  dl=12339  2026-11-19
+         MiniMaxAI/MiniMax-M2.5  dl=178121  2026-11-19
+         MiniMaxAI/MiniMax-M3  dl=376964  2026-11-19
+======================================================================
+[black-forest-labs] top by lastModified: <<< FRESH
+   *NEW* black-forest-labs/flung-8b  dl=1456  2026-12-04
+         black-forest-labs/FLUX.1-schnell  dl=299625  2026-11-19
+         black-forest-labs/FLUX.1-schnell-onnx  dl=0  2026-11-19
+         black-forest-labs/FLUX.1-dev  dl=330224  2026-11-19
+         black-forest-labs/FLUX.1-Fill-dev  dl=50135  2026-11-19
+======================================================================
+[meta-llama] top by lastModified:
+         meta-llama/Prompt-Guard-86M  dl=20650  2025-11-12
+         meta-llama/Meta-Llama-3-8B-Instruct  dl=540249  2025-06-18
+         meta-llama/Meta-Llama-3-70B-Instruct  dl=49050  2025-06-18
+         meta-llama/Llama-4-Maverick-17B-128E-Instruct  dl=20845  2025-05-22
+         meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8  dl=5565  2025-05-22
+======================================================================
+[stabilityai] top by lastModified: <<< FRESH
+   *NEW* stabilityai/stable-diffusion-3.5-medium_m1.0_npu  dl=0  2026-11-30
+   *NEW* stabilityai/sdxl-base_m1.0_npu  dl=0  2026-11-30
+   *NEW* stabilityai/sdxl-turbo_m1.0_npu  dl=0  2026-11-30
+   *NEW* stabilityai/stable-diffusion-3.5-medium-amdnpu  dl=0  2026-11-30
+   *NEW* stabilityai/stable-diffusion-3-medium-amdnpu  dl=74  2026-11-30
+======================================================================
+[mistralai] top by lastModified: <<< FRESH
+   *NEW* mistralai/Mistral-Multimodal-Embed-1B  dl=7498  2026-12-01
+   *NEW* mistralai/Voxtral-Mini-4B-Realtime-Arabic  dl=2961  2026-12-01
+         mistralai/Mistral-Small-4-119B-2603-eagle  dl=505  2026-11-24
+         mistralai/Leanstral-2603  dl=193  2026-11-24
+         mistralai/Leanstral-1.5-119B-A6B  dl=911  2026-11-24
+======================================================================
+[deepseek-ai] top by lastModified:
+         deepseek-ai/DeepSeek-V4.1-Flash-1017  dl=534811  2026-11-10
+         deepseek-ai/DeepSeek-V4.1-Flash  dl=573699  2026-10-16
+         deepseek-ai/DeepSeek-V4-Flash-Vision-Exp  dl=20676  2026-09-01
+         deepseek-ai/DeepSeek-V4-Pro-0813  dl=38198  2026-08-13
+         deepseek-ai/DeepSeek-V4-Flash-0731  dl=919876  2026-08-01
+======================================================================
+[facebook] top by lastModified: <<< FRESH
+   *NEW* facebook/OMol25  dl=0  2026-12-04
+   *NEW* facebook/ActionMesh  dl=255  2026-12-02
+   *NEW* facebook/MobileLLM-R2-2.5B-base  dl=20  2026-12-01
+   *NEW* facebook/MobileLLM-R2-2.5B  dl=210  2026-12-01
+   *NEW* facebook/DeFormer  dl=0  2026-12-01
+======================================================================
+[fishaudio] top by lastModified:
+         fishaudio/drama-3  dl=97913  2026-10-29
+         fishaudio/drama-3-int4  dl=10778  2026-10-14
+         fishaudio/s2-pro  dl=33498  2026-03-11
+         fishaudio/s1-mini  dl=2488  2026-02-06
+         fishaudio/fish-speech-1.5  dl=6317  2025-03-25
+======================================================================
+[Comfy-Org] top by lastModified: <<< FRESH
+   *NEW* Comfy-Org/BiRefNet-v2  dl=654  2026-12-05
+   *NEW* Comfy-Org/Ming-Image  dl=364078  2026-12-02
+         Comfy-Org/Pixal3D  dl=1263062  2026-11-29
+         Comfy-Org/SeedVR2  dl=1061131  2026-11-29
+         Comfy-Org/Qwen3.8-27B  dl=62329  2026-11-25
+======================================================================
+[Lightricks] top by lastModified: <<< FRESH
+   *NEW* Lightricks/LTX-2.5-Diffusers  dl=41301  2026-11-30
+         Lightricks/LTX-2.5-Pre-Trained  dl=202  2026-11-26
+         Lightricks/LTX-2.3-22b-IC-LoRA-Deblur  dl=2229  2026-11-26
+         Lightricks/LTX-2.5-22b-IC-LoRA-Colorization  dl=158615  2026-11-26
+         Lightricks/LTX-2.3-22b-IC-LoRA-Clean-Plate  dl=4029  2026-11-26
+======================================================================
+[meituan-longcat] top by lastModified:
+         meituan-longcat/LongCat-Video-Avatar-1.6  dl=9359  2026-11-13
+         meituan-longcat/LongCat-Next  dl=842  2026-11-12
+         meituan-longcat/LongCat-2.5-W4A4  dl=1267  2026-11-10
+         meituan-longcat/LongCat-2.5  dl=5473  2026-11-10
+         meituan-longcat/LongCat-Flash-Lite-Sparse  dl=995  2026-08-04
+======================================================================
+[Wan-AI] top by lastModified:
+         Wan-AI/Wan2.2-Animate-2-14B-Diffusers  dl=33868  2026-08-13
+         Wan-AI/Wan2.2-Animate-2-14B-Distilled-Diffusers  dl=17628  2026-08-13
+         Wan-AI/Wan2.2-Animate-2-14B  dl=0  2026-08-09
+         Wan-AI/Wan-Dancer-14B  dl=5804  2026-07-17
+         Wan-AI/Wan2.2-Animate-14B-Diffusers  dl=3591  2025-11-13
+======================================================================
+[google] top by lastModified: <<< FRESH
+   *NEW* google/medgemma-2-26B-A4B-it  dl=5446  2026-12-03
+   *NEW* google/medgemma-2-E4B-it  dl=4575  2026-12-03
+   *NEW* google/cellgemma-e4b  dl=14517  2026-12-01
+         google/timesfm-3.0-pytorch  dl=304116  2026-11-27
+         google/diffusiongemma-26B-A4B-it  dl=271375  2026-11-16
+======================================================================
+[tencent] top by lastModified: <<< FRESH
+   *NEW* tencent/WeMM-Decision-35B-A3B  dl=0  2026-12-06
+   *NEW* tencent/WeMM-Decision-27B  dl=0  2026-12-06
+   *NEW* tencent/WeMM-Decision-9B  dl=0  2026-12-06
+   *NEW* tencent/WeMM-Decision-4B  dl=0  2026-12-06
+   *NEW* tencent/Hy-Embodied-Apexio-1.0-s-umt5  dl=0  2026-12-03
+======================================================================
+[nvidia] top by lastModified: <<< FRESH
+   *NEW* nvidia/Nemotron-Labs-Sigma-distill-8B-nfe16  dl=1981  2026-12-06
+   *NEW* nvidia/Nemotron-Labs-Sigma-distill-8B-nfe8  dl=2077  2026-12-06
+   *NEW* nvidia/Nemotron-Labs-Sigma-distill-8B-nfe4  dl=1834  2026-12-06
+   *NEW* nvidia/Nemotron-Labs-Sigma-distill-8B-nfe2  dl=1667  2026-12-06
+   *NEW* nvidia/Nemotron-Labs-Sigma-distill-3B-nfe16  dl=1582  2026-12-06
+
