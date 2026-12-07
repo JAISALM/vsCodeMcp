@@ -1,0 +1,73 @@
+﻿{
+ "account": "huggingface",
+ "tweets": [
+  {
+   "id": "1782555633050345684",
+   "text": "Hugging Face is hosting a demo site for @iclr_conf",
+   "date": "2024-04-22T23:42:35.000Z",
+   "url": "https://x.com/huggingface/status/1782555633050345684"
+  },
+  {
+   "id": "1782555634799448516",
+   "text": "demo:",
+   "date": "2024-04-22T23:42:36.000Z",
+   "url": "https://x.com/huggingface/status/1782555634799448516"
+  },
+  {
+   "id": "1778847929295679713",
+   "text": "Cohere's Command R+ at 111 tokens/s",
+   "date": "2024-04-12T18:09:30.000Z",
+   "url": "https://x.com/huggingface/status/1778847929295679713"
+  },
+  {
+   "id": "1772012375123612148",
+   "text": "Sakana AIが、モデルマージを自動化・高度化する進化的モデルマージ（Evolutionary Model Merge）を発表しました。 この手法によるモデルやデモが公開されています。試してみてください！",
+   "date": "2024-03-24T21:27:27.000Z",
+   "url": "https://x.com/huggingface/status/1772012375123612148"
+  },
+  {
+   "id": "1769755868436783123",
+   "text": "This feature has been requested for the longest time You can now define granular access control to repositories inside your organization on HF. (This is a Enterprise Hub feature ) Is this useful to you?",
+   "date": "2024-03-18T16:00:54.000Z",
+   "url": "https://x.com/huggingface/status/1769755868436783123"
+  },
+  {
+   "id": "1767871145800237198",
+   "text": "Welcome @CohereForAI",
+   "date": "2024-03-13T11:11:41.000Z",
+   "url": "https://x.com/huggingface/status/1767871145800237198"
+  },
+  {
+   "id": "1766839995162083593",
+   "text": "We're excited to collaborate with the Europan Space Agency for the release of MajorTOM, the largest ML-ready Sentinel-2 images dataset! It covers 50% of the Earth. 2.5 trillion pixels of open source! https:// huggingface.co/Major-TOM",
+   "date": "2024-03-10T14:54:15.000Z",
+   "url": "https://x.com/huggingface/status/1766839995162083593"
+  },
+  {
+   "id": "1764389608119230835",
+   "text": "The Open Source community is amazing",
+   "date": "2024-03-03T20:37:18.000Z",
+   "url": "https://x.com/huggingface/status/1764389608119230835"
+  },
+  {
+   "id": "1763027833855582457",
+   "text": "We're back up and running with temporary lower rate limits. We apologize to all impacted & will follow up with a post-mortem of what happened and how we'll improve. In the meantime, our status page is here: https:// status.huggingface.co . Thanks all for your support and understanding!",
+   "date": "2024-02-29T02:26:05.000Z",
+   "url": "https://x.com/huggingface/status/1763027833855582457"
+  },
+  {
+   "id": "1762954032312639702",
+   "text": "We're having some infra issues; we're working on it. Please send hugs! In the meantime, import os os.environ['HF_HUB_OFFLINE']=1",
+   "date": "2024-02-28T21:32:50.000Z",
+   "url": "https://x.com/huggingface/status/1762954032312639702"
+  },
+  {
+   "id": "1758138942052839451",
+   "text": "You can now directly pull and use GGUF checkpoints from the Hub! Thanks @ggerganov",
+   "date": "2024-02-15T14:39:23.000Z",
+   "url": "https://x.com/huggingface/status/1758138942052839451"
+  }
+ ],
+ "gated": false,
+ "note": ""
+}
