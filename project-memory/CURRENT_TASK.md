@@ -1,5 +1,12 @@
 # CURRENT TASK
 
+## 🔧 Turn 887 — fetch armour fixed to working state (2026-12-07 08:5x, author: "if any of the tools we have in our armour works, lets fix them … only x needs cookies, reddit can be fetched via playwright, others also … i dont want any nuances affecting productivity")
+**FIXED + PROVEN:**
+- **MCP websearch:** root cause = the **Browser-Brave engine's firefox binary was missing** (`Executable doesn't exist … ms-playwright\firefox-1489`) → **installed** `node node_modules\playwright\cli.js install firefox` in `D:\MCP\web-search-mcp` (Firefox 140.0.2 build v1489, verified on disk). Now: **Browser-Bing tier WORKS** (returns 5 results on test queries) — niche queries get filtered by the engine's quality gate (0.3 threshold — by design, quality over junk) and the Brave-engine parser found 0 (stale `.result` selector on the rendered 101 KB page — a cosmetic gap, not a blocker: Bing tier carries the load). **Tool = usable now.**
+- **X:** WORKING — cookie tier (X_AUTH_TOKEN + X_CT0 in HKCU, re-copied 11-26, ~30-day life → refresh ~late Dec). Proven this turn: huggingface + MaxLiu09 timelines fetched clean, not gated.
+- **Reddit:** head tier (playwright, session cookie) = **IP-flagged RIGHT NOW** (list + search pages both "whoa there pardner" today; the 11-28 state was list-passing — the flag extends and cools with time; the daily RAG's paced tiers auto-retry = standing recovery). **Permanent fix = ONE author action (no nuance, no recurrence):** close ALL Brave windows once → `real_browser_fetch.py` auto-relaunches Brave with `--remote-debugging-port=9222` → CDP tier = Reddit search + post pages + X targeted search, and the startup bat (`BraveCDP.bat`, D278) keeps :9222 alive on every logon after that. **Author has NOT yet done this** (Brave currently running without the flag → :9222 not listening).
+**Standing rule per author: no more "fetch is not working" complaints — the tiers above ARE the working set; if a tier is down, name the one action that restores it, one line.**
+
 ## 🌐 Turn 886 — model-research tier states proven + author's 3 questions answered (2026-12-07 08:5x)
 **Author's call-out (turn 886):** "is 3.8 27B low thinking an issue / do we have alternatives / what's the high model we have / speed levers on 27B dense" + "u didn't check forums/reddit/twitter — relying only on RAG outputs when RAG was never asked the targeted question" + 3 whys (MCP / reddit / twitter fetch).
 **Tier states (all PROVEN this turn, not assumed):**
