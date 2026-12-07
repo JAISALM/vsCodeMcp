@@ -108,16 +108,63 @@ STEP 0 of every deep-dive + pre-step of the 06:00/17:30 reminders; the proven RA
 | Numbered DEEP-DIVE tail in the digest writer (fetch_news.py:1084+ plug-in) | ⏳ iteration 2 |
 | **First live end-to-end deep-dive on an author-chosen post** (the test artifact) | ⏳ iteration 2 |
 
-## PHASE 2 (after 1) — 4 CHANNELS: 0 uploads → concrete delivery floor
+## PHASE 2 — CHANNELS (author re-scoped 2026-12-07 23:3x, T928 — ONE at a time, ① FIRST)
 
-- **State (author, 12/07 22:37):** 0 uploads across all 4 channels.
-- Lanes: ① learnhadithAndQuranDaily = daily anchor (most ready) · ② pradhana_prashnam = news-driven
-  (today's digest = raw material) · ③ Football Talkies = waiting BAR vs ATM (F2 Chelsea re-cut CLOSED:
-  P1 78.00 s + P2 77.87 s) · ④ Jaisal Cut = slow-burn film.
-- **Floor proposal (author approves — D367):** ONE upload per channel per week, ① first; new fast path =
-  **hyperframes skill** (HTML→video, ~450 blocks) for ①②③ without the 5090. Ladder (CAREER.md): 50+ uploads
-  + 5 Jaisal-Cut videos → Angular → job > 11 LPA by March 2027.
-- Concrete per-channel first-upload plan = its own iteration.
+**Author calls (T928, verbatim core):** ① = "the fully automated channel… first one [we] can have
+constant uploads" — agent looks at "the current state of world, india political conditions etc and
+the islamic calendar"; "pick quranic verse or hadith or anything which is relevant to the current
+world"; "lets not assertive… give comfort to the affected people, especially… palestinian kids, assam
+indian muslims… find quran verse which is giving strength… our whole purpose is giving comfort to the
+people who are having bad day"; "on top of that we can have hadith, and islamic history… pick
+interesting stories, and deliver it better with the animation"; "2d or 3d… instead of keeping things
+in simple vector manner"; "if the story needs a longer version… we can build comfyui workflow… anime
+lora's… minimax workflow… which will be cool". ② = "can work with authors script… same skills / items
+on both the channels". ③ = "shelve this channel… more manual effort than we thought… automating a
+tactical football channel is sound impractical… proper plan after a month". ④ = "solely for movie
+projects". "shall we build one by one? i dont want to bombard with all the tasks."
+
+**Lane order:** ① now → ② after → ③ frozen → ④ = the S1/film lane (Phase 0).
+
+### 2.1 Channel ① agent — stage contract
+
+```
+A  CONTEXT SCAN (daily, agent — subagent allowed for depth)
+   inputs: (i)  today's RAG digest (world + India news — the existing 06:00/17:30 store feeds the
+                scenario beat — CHANNELS_PLAN.md, one news fetch, two lenses)
+           (ii) Islamic calendar: hijri date + upcoming events — AGENT VERIFIES from a hijri source,
+                never guesses. Standing context 12-07: today ≈ RAJAB 1449 (sacred month, days remain);
+                next major hook = ISRA & MI'RAJ, 27 Rajab ≈ early Jan 2027 = special-episode candidate
+           (iii) author's optional steer (his voice wins always)
+   output: 2–3 candidate lines, each with a one-line "why it fits TODAY" (data, not a pick — D367)
+B  SELECT (AUTHOR — D367): picks the verse / hadith / story, or names his own. The agent never picks.
+C  SCRIPT (agent draft → author approves): 40 s, 4 beats per CHANNELS_PLAN.md spec
+   (scenario 0–5 / THE WORD + exact source card 5–13 / explanation 13–32 / WARNING 32–40) · EN + ML ·
+   D250 no recitation (narration of meaning only) · comfort-first, NON-ASSERTIVE · source cited exactly
+D  PRODUCE (mechanical — agent runs, D367-exempt):
+   base    = Template B engine (utilities\lesson_shorts_template_b.py — offline, 1080×1920@60, 7
+             palettes rotate by weekday D244; per-episode content script lesson_shorts_<slug>.py —
+             the ubu_al_amal pattern)
+   2D-rich = hyperframes skill (HTML→video: kinetic type, overlays, ~450 blocks — no 5090)
+   3D hero = Blender MCP (live in this session)
+   special = ComfyUI + anime LoRA / MiniMax H3 (the "cool" lane for longer stories; author runs — D192)
+   audio   = Mode B ambient (ControlFoley, D041 no music) OR Voice Studio narration (D239) — per episode
+   font    = GATE (open since D228): Arabic script needs a font in D:\models\vsCodeMcp\fonts\ (engine
+             override path, lesson_shorts_template_b.py:63-67). VERIFIED 12-07: fonts\ = README only,
+             NO arabic system font. Shipped ubu used romanized transliteration (safe default).
+             Author call: fetch Amiri (SIL OFL, free) or stay romanized.
+E  PACKAGE (agent): master 40 s + 2×20 s cuts + ffprobe verify (D240) → data\daily\<date>\ →
+   author uploads (8 accounts — his action, D250 handle learnhadithAndQuranDaily)
+```
+
+**Verification (author: "we need to run it again to verify things") — 12-07:**
+- Last proven state: 11-19 (ubu 48 s render + `data\daily\2026-11-25\` package: master + bed.wav +
+  part1/part2 + sfx variants). Idle since 11-26 (CAREER.md 12-01 entry).
+- **Re-run IN PROGRESS this turn:** `lesson_shorts_ubu_al_amal.py` (job pwsh-52) — verifies engine +
+  ffmpeg + fonts + encode path end-to-end. Result = below in §1.4-style status when collected.
+- Remaining human gates: B (pick) · D audio+font+lane choices · E upload.
+
+### 2.2 Ladder (unchanged — CAREER.md GOAL)
+50+ total uploads + 5 Jaisal-Cut videos → Angular → job > 11 LPA by March 2027 (Eid al-Fitr).
 
 ## PHASE 3 (after 2) — workflow/efficiency reconstruction
 

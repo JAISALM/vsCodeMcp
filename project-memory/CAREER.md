@@ -73,8 +73,18 @@ this lens before acting:
 - **Consistency:** the "1 month on, 6 months off" pattern is the disease; the
   one-line daily check-in is the cure (the floor).
 
-## CURRENT STATE — updated 2026-12-01 (15:5x)
+## CURRENT STATE — updated 2026-12-07 (23:5x)
 
+- **CHANNELS RE-SCOPED (author, T928, 12-07 23:3x):** **0 uploads across all 4 channels** as of 12-07.
+  ① learnhadithAndQuranDaily = **THE daily automation anchor** ("the fully automated channel") —
+  agent spec: world/India conditions + Islamic calendar → NON-ASSERTIVE COMFORT verse/hadith/interesting
+  Islamic-history story (comfort to the affected — Palestinian kids, Assam Indian Muslims, people with a
+  bad day); 2D/3D upgrade over "simple vector manner"; longer story = ComfyUI + anime LoRA + MiniMax
+  ("which will be cool") — full stage contract = RECONSTRUCTION_PLAN.md §2.1.
+  ② pradhana_prashnam = **author-script-driven** ("can work with author's script"), shares ①'s 2D/3D skills.
+  ③ Football Talkies = **SHELVED** (manual effort > expected; tactical automation impractical — proper plan
+  next month; F2 re-cut stays delivered+closed). ④ Jaisal Cut = **movie-only lane** (the S1/film track —
+  RECONSTRUCTION_PLAN Phase 0). **Order: one channel at a time, ① first — no bombardment (author).**
 - **CHANNEL STATUS verified 12-01 (agent):** Ch1 = videos built 11-25 + 11-26 only (idle since; upload + 8-account status UNVERIFIED — author to confirm) · Ch2 = 3-layer feed ran 11-22 → 12-01 (10 days of material) but first script unstructured (2.2 open since 11-19) · Ch3 = understat store never created (3.1 not done); Remotion football explainer 12-01 (D317) → "REACHABLE content" direction (2D flat). Pending author gates: Thames short verdict · Reddit post (he posts) · Ch1 upload/account confirmation.
 
 - **12-01 RE-PRIORITIZATION (author): TWO-WEEK CHANNEL-STABILIZATION WINDOW before job-market prep** — "mind you i need to be back on the job market, so im giving 2 weeks time before start preparing myself for jobs, and leetcode .. insha allah im taking things slowly putting trust in allah." → ~2 weeks from 12-01 (→ ~12-15): content channels get stable (football / pradhana_prashnam / learnhadithAndQuranDaily — the D258 December 3-channel target); **then the job-market + LeetCode/NeetCode floor resumes** (JOB_PREP.md spine). His own pacing words recorded verbatim: "taking things slowly putting trust in allah" — the 2 weeks are HIS explicit buffer, not a slip.

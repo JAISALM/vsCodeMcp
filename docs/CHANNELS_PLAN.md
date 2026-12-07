@@ -1,5 +1,13 @@
 # CHANNELS PLAN — 4 channels, daily from 2026-11-25 (user 2026-11-19, "thinking big")
 
+**STATUS 2026-12-07 (T928, author re-scope — 0 uploads across all 4 channels):**
+① learnhadithAndQuranDaily = **THE daily automation anchor — built FIRST** (agent spec: world/India +
+Islamic calendar → non-assertive comfort verse/hadith/story; stage contract =
+`project-memory\RECONSTRUCTION_PLAN.md` §2.1). ② pradhana_prashnam = author-script-driven, shares ①'s
+2D/3D skills. ③ football = **SHELVED** until ~Jan 2027 (manual effort > expected; tactical automation
+impractical — proper plan next month; F2 Chelsea re-cut stays delivered/closed). ④ Jaisal Cut =
+**movie-only lane** (S1/film track — RECONSTRUCTION_PLAN Phase 0). One channel at a time (author).
+
 ## The four channels (user's words, mapped)
 
 | # | Channel | Purpose (user) | Language | Cadence | Pipeline |
