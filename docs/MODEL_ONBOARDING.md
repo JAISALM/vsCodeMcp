@@ -65,13 +65,16 @@ before starting a new one (32 GB VRAM). ComfyUI (8188) can stay running.
   `agent-default-model` block points at `qwen-local` @8100 = Qwen3.8-27B
   **NVFP4-MTP-LOW** (plain/censored base). The heretic is the uncensored
   dropdown entry we swap to.
-- **Thinking level = HIGH** (author decision 2026-12-07, turn 889) — the thinking
-  level is a **per-model setting in the DSH web model dropdown (UI)** — it is NOT
-  in `cordis.patch.yml` (no thinking field exists in the profile config — verified
-  2026-12-07), NOT in the model file, NOT in the :8108 bat. **Nothing is set
-  until the author clicks it**: DSH dropdown → `heretic-analysis` entry →
-  thinking = high. (Turn-886's "DSH profile knob" = shorthand for this same
-  dropdown setting — the precise mechanism is this line.)
+- **Thinking level = HIGH** (author decision 2026-12-07, turn 889; clarified
+  turn 891) — the thinking ABILITY is in the model weights (Qwen3.8-27B is a
+  thinking model — abliteration only removes the refusal direction, thinking
+  mode is intact). The thinking LEVEL is a **harness setting = the DSH model
+  dropdown's per-model thinking-level option** (turn-889's "not in the yml"
+  meant only "not in the profile YAML file" — it IS a harness-level setting,
+  set via the dropdown UI). **NO Hugging Face download is needed** — there is
+  no separate "high-thinking" model file; thinking is a mode of the same model
+  we already have (both the :8100 NVFP4-MTP-LOW brain and the :8108 heretic
+  carry it). Operation: DSH dropdown → model entry → thinking level = high.
 - **Usage flow**: `D:\models\qwen\swap_to_heretic.bat` (stops :8100 → starts
   :8108 → DSH chat drops, expected; the bat health-checks :8108 before
   reporting ready) → pick the heretic model in the DSH dropdown → back with

@@ -1,5 +1,13 @@
 # CURRENT TASK
 
+## ✅ Turn 891 — thinking-level question closed (author: "the simple question take 4 iteration to answer gives u the proof of low thinking mtp model")
+**The clean answer (4 iterations of agent wording = author's frustration, acknowledged):**
+- Heretic (:8108) HAS thinking — the ability is in the Qwen3.8-27B weights (abliteration removes only the refusal direction; thinking mode intact).
+- Thinking LEVEL = a **harness setting = the DSH model dropdown's per-model thinking-level option** (turn-889 "not in the yml" meant only the YAML file — it IS a harness-level setting, set via the dropdown UI).
+- **NO Hugging Face download needed** — no separate "high-thinking" model file exists; thinking is a mode of the same model we already have (:8100 brain + :8108 heretic both carry it).
+- Operation: DSH dropdown → model entry → thinking level = high. **MD corrected in `docs\MODEL_ONBOARDING.md`** (the thinking-level line now states ability-in-weights / level-in-harness / no-download in one place).
+**LESSON (author's proof): the NVFP4-MTP-LOW brain's weak-digging behavior = low-thinking settings, not a model gap — the same weights think high when the level is set. 4 iterations to state this = the communication failure, not the model's.**
+
 ## 🎯 Turn 889 — uncensored model identified + thinking=HIGH recorded in DSH setup MD (2026-12-07 09:0x, author: "which uncesnored model we are using? and lets set the thinking lvele of that to high now then? and u add the details in the md file we have for our dsh setup")
 **Facts (from `C:\Users\user\.dsh\profiles\web\cordis.patch.yml` — the DSH profile, read this turn):**
 - **The uncensored model we use = `heretic-analysis` @8108** = **Qwen 3.8 27B Heretic abliterated uncensored** (`D:\models\qwen\RVN-Q4_K_M-mtp.gguf`, Q4_K_M + MTP, vision via `--mmproj mmproj-BF16.gguf`). Second uncensored option = `qwen4-uncensored` @8110 (Qwen4-35B-A3B Heretic Q5_K_M, synthetic0x).
