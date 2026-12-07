@@ -1,0 +1,360 @@
+﻿python.exe : CDP already live on :9222
+At line:1 char:129
++ ... ew($false); & "C:\Program Files\Python310\python.exe" "D:\models\vsCo ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (CDP already live on :9222:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Main
+Tasks
+Libraries
+Languages
+Licenses
+Other
+Tasks
+Text Generation
+Any-to-Any
+Image-Text-to-Text
+Image-to-Text
+Image-to-Image
+Text-to-Image
+Text-to-Video
+Text-to-Speech
++ 44
+Parameters
+< 1B
+6B
+12B
+32B
+128B
+> 500B
+< 1B
+> 500B
+Libraries
+PyTorch
+TensorFlow
+JAX
+Transformers
+Diffusers
+GGUF
+MLX
+Transformers.js
+Safetensors
++ 47
+Apps
+vLLM
+llama.cpp
+MLX LM
+LM Studio
+Ollama
+Jan
+Llama
++ 11
+Inference Providers
+DeepInfra
+Baseten
+Cerebras
+Featherless AI
+Fireworks
+fal
+Cohere
+Together AI
++ 13
+Hardware
+RTX 5090
+Ryzen Zen 5 9000 (Ryzen 9)
++
+Models
+599
+Base only
+Inference Available
+Sort:  Trending
+DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF
+Image-Text-to-Text
+•
+27B
+•
+Updated 13 days ago
+•
+1.93M
+•
+3.64k
+0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored-GGUF
+Text Generation
+•
+27B
+•
+Updated Sep 20
+•
+1.43M
+•
+979
+DavidAU/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF
+Image-Text-to-Text
+•
+27B
+•
+Updated 11 days ago
+•
+214k
+•
+207
+DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU
+Image-Text-to-Text
+•
+28B
+•
+Updated 28 days ago
+•
+5.59k
+•
+299
+llmfan46/Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-GGUF
+Image-Text-to-Text
+•
+27B
+•
+Updated 7 days ago
+•
+25.8k
+•
+7
+heretic-org/Qwen3.8-27B-heretic-ara
+Image-Text-to-Text
+•
+27B
+•
+Updated Aug 15
+•
+4.95k
+•
+75
+trohrbaugh/Qwen3.8-27B-heretic-ara
+Image-Text-to-Text
+•
+27B
+•
+Updated 13 days ago
+•
+1.15k
+•
+123
+mradermacher/Qwen3.8-27B-heretic-ara-i1-GGUF
+27B
+•
+Updated Aug 15
+•
+8.92k
+•
+27
+Bucoid/Qwen3.8-27B-Heretic-Ara-16GB-VRAM-IQ4-XS-MTP-GGUF
+27B
+•
+Updated Aug 23
+•
+22.4k
+•
+106
+0bserverx/Qwen3.8-27B-Heretic-Abliterated-Uncensored
+Text Generation
+•
+27B
+•
+Updated Sep 20
+•
+5.16k
+•
+10
+mradermacher/Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-GGUF
+27B
+•
+Updated 6 days ago
+•
+5.19k
+•
+2
+mradermacher/Qwen3.8-27B-heretic-ara-GGUF
+27B
+•
+Updated Aug 15
+•
+23.4k
+•
+19
+mradermacher/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-i1-GGUF
+27B
+•
+Updated Sep 2
+•
+5k
+•
+12
+Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-NVFP4
+Image-Text-to-Text
+•
+27B
+•
+Updated 9 days ago
+•
+187k
+•
+11
+Solstice-AI/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-mlx-oQ8e-1M
+Image-Text-to-Text
+•
+28B
+•
+Updated Oct 15
+•
+6.32k
+•
+32
+DavidAU/Qwen3.8-27B-Ultimate-Heretic-Uncensored
+Image-Text-to-Text
+•
+28B
+•
+Updated 21 days ago
+•
+4.71k
+•
+116
+mradermacher/Swift-Qwen3.8-27b-heretic-GGUF
+27B
+•
+Updated Oct 7
+•
+676
+•
+2
+jegreene/Swift-1.5-Qwen3.8-27B-heretic-GSQ-RCO-GGUF
+Image-Text-to-Text
+•
+27B
+•
+Updated Oct 28
+•
+1.36M
+•
+38
+slybase/Swift-1.5-Qwen3.8-27B-heretic-MXFP4-GPTQ
+Text Generation
+•
+28B
+•
+Updated Oct 8
+•
+564
+•
+4
+codavidgarcia/Qwen3.8-27B-Uncensored-Heretic-MTP-UD-GGUF
+Text Generation
+•
+27B
+•
+Updated Oct 10
+•
+13.4k
+•
+11
+ZombieYU/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-NINFER-V3
+Image-Text-to-Text
+•
+Updated 30 days ago
+•
+1.53k
+•
+2
+esatapedico/Qwen3.8-27B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-NVFP4-MTP-GGUF
+Text Generation
+•
+0.5B
+•
+Updated 16 days ago
+•
+6.94k
+•
+4
+richardyoung/Qwen3.8-27B-ARA-heretic-GGUF
+Text Generation
+•
+27B
+•
+Updated 11 days ago
+•
+230
+•
+1
+richardyoung/Qwen3.8-27B-SOM-heretic-GGUF
+Text Generation
+•
+27B
+•
+Updated 11 days ago
+•
+460
+•
+1
+cyanaut/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NM-DAU-oQ6h-fp16-mtp
+9B
+•
+Updated 11 days ago
+•
+217
+•
+1
+Kiyo1130/Qwen3.8-27B-QSA-Heretic-BF16
+Text Generation
+•
+28B
+•
+Updated 9 days ago
+•
+394
+•
+1
+bloodwolfb/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF-BF16
+Text Generation
+•
+0.5B
+•
+Updated 7 days ago
+•
+913
+•
+1
+llmfan46/Qwen3.8-27B-Ultra-Uncensored-Heretic-Japanese-to-English-Translator-GGUF
+Image-Text-to-Text
+•
+27B
+•
+Updated 5 days ago
+•
+4.87k
+•
+1
+llmfan46/Qwen3.8-27B-Ultra-Uncensored-Heretic-Japanese-to-English-Translator
+Image-Text-to-Text
+•
+27B
+•
+Updated 5 days ago
+•
+197
+•
+2
+mradermacher/Qwen3.8-27B-Uncensored-Heretic-Native-MTP-Preserved-v2-i1-GGUF
+27B
+•
+Updated 6 days ago
+•
+18.6k
+•
+1
+Previous
+1
+2
+3
+...
+20
+Next

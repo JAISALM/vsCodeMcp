@@ -1,5 +1,17 @@
 # CURRENT TASK
 
+## 🧪 Turn 888 — heretic verified + 2 test candidates ready + CDP tier LIVE (2026-12-07 09:0x, author: "done [brave close] … heretic qwen 27B is the dense model we have with thinking high? are u sure? where did it mentioned in huggingface? … i can try testing with inkling and heretic version of qwen … qwen4 have basalt integration and useful for animation and other stuff, i will keep that aside")
+**Heretic-27B VERIFIED (local + live CDP):**
+- :8108 file = `D:\models\qwen\RVN-Q4_K_M-mtp.gguf` (exists ✓), bat = 260K ctx, MTP draft 2-4, q8 KV, flash-attn, **NO thinking flags** — agent's earlier "thinking high" label was WRONG: "high" = the QUANT tier (RVN-Q4_K_M vs NVFP4-MTP-LOW), thinking level = per DSH profile (the "heretic-analysis" dropdown entry), not a file property.
+- HF family (live CDP fetch): DavidAU (TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP + Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO), llmfan46 (Uncensored-Heretic-Native-MTP-Preserved-v2, mradermacher mirror), heretic-org (heretic-ara), 0bserverx (Abliterated-Uncensored), Bucoid (16GB-VRAM-IQ4-XS-MTP). "Heretic" = community uncensored fine-tune naming family, not one repo.
+- Reddit (live CDP): DavidAU multi-model heretic release thread · Perplexing-Pegasus-Heretic release (unified vision + typed decider + abliterated) · **speed data: "UD-IQ4_XS Heretic + MTP on a 16 GB card = 55-68 tok/s"** (our 32 GB 5090 runs well above that).
+**Test candidates (AUTHOR'S PLAN — author runs, one model at a time, 32 GB VRAM):**
+- **Inkling @8104** = `D:\models\inkling\start_inkling_8104.bat` (F file, 128K ctx, flash-attn).
+- **Heretic @8108** = author's own `swap_to_heretic.bat` (stop :8100 → :8108 → DSH dropdown "heretic-analysis" → back via `swap_to_qwen.bat`). Swap bat's own warning: run BETWEEN tasks — stopping :8100 drops the DSH chat (expected).
+- Suggested order (agent recommendation, author's call): inkling first (unknown = new data point), heretic second (known high-quality baseline).
+- **qwen4** = stays parked on F (author: "keep that aside, i know when to use it" — Basalt :8112 route for animation/other work). Nothing touched.
+**CDP tier = LIVE (author closed all Brave windows → :9222 listening → HF search + Reddit search pages fetched through it this turn).** Reddit search + post pages + X targeted search = standing working tier (startup bat keeps :9222 alive on logon).
+
 ## 🔧 Turn 887 — fetch armour fixed to working state (2026-12-07 08:5x, author: "if any of the tools we have in our armour works, lets fix them … only x needs cookies, reddit can be fetched via playwright, others also … i dont want any nuances affecting productivity")
 **FIXED + PROVEN:**
 - **MCP websearch:** root cause = the **Browser-Brave engine's firefox binary was missing** (`Executable doesn't exist … ms-playwright\firefox-1489`) → **installed** `node node_modules\playwright\cli.js install firefox` in `D:\MCP\web-search-mcp` (Firefox 140.0.2 build v1489, verified on disk). Now: **Browser-Bing tier WORKS** (returns 5 results on test queries) — niche queries get filtered by the engine's quality gate (0.3 threshold — by design, quality over junk) and the Brave-engine parser found 0 (stale `.result` selector on the rendered 101 KB page — a cosmetic gap, not a blocker: Bing tier carries the load). **Tool = usable now.**

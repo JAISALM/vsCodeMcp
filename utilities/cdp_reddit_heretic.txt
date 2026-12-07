@@ -1,0 +1,94 @@
+﻿python.exe : CDP already live on :9222
+At line:5 char:1
++ & "C:\Program Files\Python310\python.exe" "D:\models\vsCodeMcp\utilit ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (CDP already live on :9222:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Show results from 
+all of Reddit
+
+Uncensored Multi-Model Releases Made With the Latest Version of Heretic, Scarlett Opus With MTPs, Qwen3.8-27B With MTPs, Gemma-4-31B-it and Two Models Finetuned for Improved Japanese to English Translations, All Available in GGUF Format!
+r/LocalLLaMA
+·
+6d ago
+Uncensored Multi-Model Releases Made With the Latest Version of Heretic, Scarlett Opus With MTPs, Qwen3.8-27B With MTPs, Gemma-4-31B-it and Two Models Finetuned for Improved Japanese to English Translations, All Available in GGUF Format!
+128 votes·18 comments
+By popular request: abliterated models
+r/LocalLLaMA
+·
+18d ago
+By popular request: abliterated models
+33 votes·23 comments
+Uncensored Qwen3.8 27B, Optimized for English, Code, 16GBVRAM at 100k+ Ctx
+r/LocalLLaMA
+·
+20d ago
+Uncensored Qwen3.8 27B, Optimized for English, Code, 16GBVRAM at 100k+ Ctx
+0 votes·12 comments
+[Release] Qwen3.8-27B-Perplexing-Pegasus-Heretic: Unified vision + typed decider + abliterated weights for local agent stacks (GGUF, AutoRound, NVFP4)
+r/LocalLLaMA
+·
+21d ago
+[Release] Qwen3.8-27B-Perplexing-Pegasus-Heretic: Unified vision + typed decider + abliterated weights for local agent stacks (GGUF, AutoRound, NVFP4)
+19 votes·14 comments
+Why download abliterated Flash Next models when LoRA exists?
+r/LocalLLaMA
+·
+21d ago
+Why download abliterated Flash Next models when LoRA exists?
+533 votes·157 comments
+How many of you started using AbliteratedOutTheBox(or similar options) apart from downloading Abliterated models? How is it?
+r/LocalLLaMA
+·
+22d ago
+How many of you started using AbliteratedOutTheBox(or similar options) apart from downloading Abliterated models? How is it?
+0 votes·9 comments
+These names are wild, but I love them/New Model: DavidAU Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF
+r/LocalLLaMA
+·
+27d ago
+These names are wild, but I love them/New Model: DavidAU Qwen3.8-40B-Ultimate-Heretic-Uncensored-Turbo-Brilliance-50x-AGI-NEO-GGUF
+32 votes·28 comments
+Have 8 GB of VRAM and 32 GB of RAM? You can run Qwen 3.8 Flash Next at up to 900 t/s PP and 30 t/s TG!
+r/LocalLLaMA
+·
+1mo ago
+Have 8 GB of VRAM and 32 GB of RAM? You can run Qwen 3.8 Flash Next at up to 900 t/s PP and 30 t/s TG!
+969 votes·298 comments
+Does anyone take requests to create heretic models? I want a heretic version of this qwen 3.8 27B finetune that says it’s better than swift!
+r/LocalLLaMA
+·
+2mo ago
+Does anyone take requests to create heretic models? I want a heretic version of this qwen 3.8 27B finetune that says it’s better than swift!
+0 votes·11 comments
+Qwen3.8 Flash Next on Nvidia AGX 64GB
+r/LocalLLaMA
+·
+2mo ago
+Qwen3.8 Flash Next on Nvidia AGX 64GB
+3 votes·3 comments
+Qwen3.8-27B vs Frontier vs Others
+r/LocalLLaMA
+·
+2mo ago
+Qwen3.8-27B vs Frontier vs Others
+59 votes·66 comments
+Qwen3.8-27B UD-IQ4_XS Heretic + MTP on a 16 GB card with 55-68 tok/s (24gb and 12gb versions available too)
+r/LocalLLaMA
+·
+2mo ago
+Qwen3.8-27B UD-IQ4_XS Heretic + MTP on a 16 GB card with 55-68 tok/s (24gb and 12gb versions available too)
+39 votes·22 comments
+Anyworld, a self-hosted multiplayer text RPG where a local LLM is the Dungeon Master
+r/LocalLLaMA
+·
+2mo ago
+Anyworld, a self-hosted multiplayer text RPG where a local LLM is the Dungeon Master
+104 votes·41 comments
+Using uncensored models makes working less of a headache
+r/LocalLLaMA
+·
+2mo ago
+Using uncensored models makes working less of a headache
+320 votes·102 comments
