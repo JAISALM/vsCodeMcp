@@ -55,6 +55,26 @@ backup for fresh processes only.
 Free next ports: 8111, 8113+. **ONE QWEN AT A TIME** — close the other Qwen bat
 before starting a new one (32 GB VRAM). ComfyUI (8188) can stay running.
 
+### Uncensored models + thinking level (2026-12-07, author turn 889)
+
+- **The uncensored model we use = `heretic-analysis` @8108** = **Qwen 3.8 27B
+  Heretic abliterated uncensored** (file `D:\models\qwen\RVN-Q4_K_M-mtp.gguf`,
+  Q4_K_M + MTP, vision via `--mmproj mmproj-BF16.gguf`). Second uncensored
+  option = `qwen4-uncensored` @8110 (Qwen4-35B-A3B Heretic Q5_K_M, synthetic0x).
+- **The active default brain is NOT the uncensored one** — the profile's
+  `agent-default-model` block points at `qwen-local` @8100 = Qwen3.8-27B
+  **NVFP4-MTP-LOW** (plain/censored base). The heretic is the uncensored
+  dropdown entry we swap to.
+- **Thinking level = HIGH** (author decision 2026-12-07) — the thinking level
+  is a **per-model setting in the DSH web model dropdown (UI)** — it is NOT in
+  `cordis.patch.yml` (no thinking field exists in the profile config — verified
+  2026-12-07). Set it on the `heretic-analysis` entry in the dropdown
+  (thinking = high).
+- **Usage flow**: `D:\models\qwen\swap_to_heretic.bat` (stops :8100 → starts
+  :8108 → DSH chat drops, expected; the bat health-checks :8108 before
+  reporting ready) → pick the heretic model in the DSH dropdown → back with
+  `swap_to_qwen.bat`. Run BETWEEN tasks, not mid-conversation.
+
 ---
 
 ## 3. Bat file template (author's style)

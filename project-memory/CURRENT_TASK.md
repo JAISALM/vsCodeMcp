@@ -1,5 +1,13 @@
 # CURRENT TASK
 
+## 🎯 Turn 889 — uncensored model identified + thinking=HIGH recorded in DSH setup MD (2026-12-07 09:0x, author: "which uncesnored model we are using? and lets set the thinking lvele of that to high now then? and u add the details in the md file we have for our dsh setup")
+**Facts (from `C:\Users\user\.dsh\profiles\web\cordis.patch.yml` — the DSH profile, read this turn):**
+- **The uncensored model we use = `heretic-analysis` @8108** = **Qwen 3.8 27B Heretic abliterated uncensored** (`D:\models\qwen\RVN-Q4_K_M-mtp.gguf`, Q4_K_M + MTP, vision via `--mmproj mmproj-BF16.gguf`). Second uncensored option = `qwen4-uncensored` @8110 (Qwen4-35B-A3B Heretic Q5_K_M, synthetic0x).
+- **Active default brain is NOT uncensored** — the `agent-default-model` block = `qwen-local` @8100 = Qwen3.8-27B **NVFP4-MTP-LOW** (plain/censored base — this session's brain).
+- **Thinking level = HIGH (author decision 2026-12-07)** — it is a **per-model DSH web dropdown setting (UI)** — NOT in `cordis.patch.yml` (no thinking field exists in the profile config — verified by full read this turn). Author's one action: set thinking = high on the `heretic-analysis` entry in the DSH model dropdown.
+- **Details recorded in the DSH setup MD = `docs\MODEL_ONBOARDING.md`** (new section after the port map: "Uncensored models + thinking level (2026-12-07, author turn 889)") — includes the usage flow (`swap_to_heretic.bat` → dropdown → `swap_to_qwen.bat`, between tasks only).
+**Author's pending action:** DSH dropdown → heretic-analysis entry → thinking level = high.
+
 ## 🧪 Turn 888 — heretic verified + 2 test candidates ready + CDP tier LIVE (2026-12-07 09:0x, author: "done [brave close] … heretic qwen 27B is the dense model we have with thinking high? are u sure? where did it mentioned in huggingface? … i can try testing with inkling and heretic version of qwen … qwen4 have basalt integration and useful for animation and other stuff, i will keep that aside")
 **Heretic-27B VERIFIED (local + live CDP):**
 - :8108 file = `D:\models\qwen\RVN-Q4_K_M-mtp.gguf` (exists ✓), bat = 260K ctx, MTP draft 2-4, q8 KV, flash-attn, **NO thinking flags** — agent's earlier "thinking high" label was WRONG: "high" = the QUANT tier (RVN-Q4_K_M vs NVFP4-MTP-LOW), thinking level = per DSH profile (the "heretic-analysis" dropdown entry), not a file property.
