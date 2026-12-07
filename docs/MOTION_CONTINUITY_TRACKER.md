@@ -204,6 +204,11 @@ continuity without degradation.
   (availability only — picking it at run time stays the author's call, D367).
 - [ ] **ComfyUI restart** (loads v0.9.2 + Geiru nodes) — same restart already
   needed for the 26B `clip_name`; author's timing.
+- [x] **H3-Optimizations pack v0.2.45 → v0.4.0 (turn 899, 2026-12-07):** fixed
+  the `FinalLayer.forward() missing 'sigma','sample_sigmas','grids'` crash
+  blocking `test_h3_race3_S1_fresh` (motion-part test) — stale pack called the
+  core FinalLayer with 4 args; v0.4.0 passes all 7 (verified in
+  `final_layer.py:196,232-252`). Loads on the same pending ComfyUI restart.
 - [ ] After restart: existing Motion Context workflows may need fresh nodes
   (v0.9 widget reorder → NaN) — swap in a fresh node per errored node only.
 
