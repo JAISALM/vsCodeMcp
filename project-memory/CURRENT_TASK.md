@@ -1,5 +1,14 @@
 # CURRENT TASK
 
+## 💾 Turn 898 — Inkling F: → D: move DONE + bat/yml corrected + SSD placement rule recorded (2026-12-07 10:4x, author: "the inkling model name and location is wrong and it still pointed at F drive … f is hard drive and others are ssd so we will always keep the frequently using models in ssd for fast … update both the bat file we have in our inkling folder inside models folder at D drive and cordis yml too, along with the move of inkling file from f to the inkling folder w e have in d drive")
+**DONE + VERIFIED:**
+- **Move:** `F:\Inkling-2-Mini-UD-Q8_K_XL.gguf` → `D:\models\inkling\Inkling-2-Mini-UD-Q8_K_XL.gguf` — 22,867,452,896 bytes (21.3 GB) on D, F: cleared (Test-Path False), D had 62.2 GB free before.
+- **Bat fixed:** `D:\models\inkling\start_inkling_8104.bat` → `set MODEL=D:\models\inkling\Inkling-2-Mini-UD-Q8_K_XL.gguf` (was F:).
+- **Cordis yml fixed:** `inkling-3d` entry id = `D:\models\inkling\Inkling-2-Mini-UD-Q8_K_XL.gguf` (was the stale `Inkling-2-Mini-3D-Coder-Q4_K_M.gguf`), name = `Inkling 2 Mini UD-Q8_K_XL (local)`, ctx 262144 → **131072** (matches the bat), input `[text, image]` → **`[text]`** (bat = text-only, no mmproj), pyyaml-validated, all 11 providers intact. (Author also set `reasoningEfforts` on the other model entries himself — "reasoning foremost of the models in cordis".)
+- **Stale refs fixed:** `gen\swap_inkling.bat` (yml comment + MODEL_ONBOARDING port map) — file does NOT exist; both now point at the real `start_inkling_8104.bat`.
+- **STANDING RULE recorded (DECISIONS D392 + MODEL_ONBOARDING):** frequently-used models → SSD (D/E) for speed; cold/archive → F (HDD).
+**AUTHOR'S NEXT:** "i will test the workflows related to the tests we have started morning and i will get back to you" (2MP sheet test + the new motion-continuity set — his timing; the ComfyUI restart still pending for both the 26B clip_name AND loading the v0.9.2/Geiru nodes).
+
 ## 🛠️ Turn 897 — motion-continuity stack SETUP DONE + environment-clubbing answered (2026-12-07 10:2x, author: "lets set it up, both and try to keep the workflow copy in our production experiments and in the comfyui workflow … we can club this workflow with the techniques used for E:\minimax_workflow\consistent_environment so that we can get a single shot of characters etc .. right?")
 **DONE (all verified):**
 - H3MC **v0.8.0 → v0.9.2** (git pull, live tree `E:\comfyUi_latest\...\custom_nodes\ComfyUI-H3-Motion-Context`, fast-forward clean, HEAD a2bc959 2026-12-06).

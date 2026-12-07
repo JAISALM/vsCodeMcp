@@ -43,7 +43,7 @@ backup for fresh processes only.
 | 8101 | writing-muse | Muse-Glimmer 30B heretic (260K ctx) | `D:\models\Writing\...` |
 | 8102 | writing-qwen3 | Qwen3 32B Uncensored | `D:\models\Writing\...` |
 | 8103 | writing-dolphin | Dolphin Mistral 24B Venice | `D:\models\Writing\...` |
-| 8104 | inkling-3d | Inkling 2 Mini 3D-Coder | `D:\models\inkling\gen\swap_inkling.bat` |
+| 8104 | inkling-3d | Inkling 2 Mini (UD-Q8_K_XL) | `D:\models\inkling\start_inkling_8104.bat` |
 | 8105 | writing-qwen3vl | Qwen3-VL 32B ultra-uncensored | `D:\models\Writing\...` |
 | 8106 | writing-gemma4 | Gemma4-31B-QAT HauhauCS | `D:\models\Writing\...` |
 | 8107 | writing-ortenzya | Ortenzya 31B | `D:\models\Writing\...` |
@@ -54,6 +54,13 @@ backup for fresh processes only.
 
 Free next ports: 8111, 8113+. **ONE QWEN AT A TIME** — close the other Qwen bat
 before starting a new one (32 GB VRAM). ComfyUI (8188) can stay running.
+
+**Model placement rule (author, 2026-12-07): frequently used models on SSD
+(D/E) for speed; cold/archive files on F (HDD).** `Inkling-2-Mini-UD-Q8_K_XL.gguf`
+(21.3 GB) moved F: → `D:\models\inkling\` on 2026-12-07 (verified 21.3 GB on D,
+F: cleared); bat `set MODEL` + cordis yml `id` updated to the D path, and the
+yml entry corrected to match the bat's reality (name = UD-Q8_K_XL, ctx 131072,
+text-only — no mmproj).
 
 ### Uncensored models + thinking level (2026-12-07, author turn 889)
 
