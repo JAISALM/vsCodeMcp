@@ -1,6 +1,6 @@
 
 ## 🌅 TOMORROW AGENDA (author, 2026-12-08 night — "one by one, insha allah")
-1. **LayerGen peel test on the studio** (http://127.0.0.1:8189 — if down: `E:\layergen\app\env\Scripts\python serve.py --port 8189` from `E:\layergen\app`) — peel the approved Kiarostami first (manual layer-spec, D403), judge splits + drag-drop recon · then ComfyUI ② t2i → ③ edit tests · SYSTMS combinations from `docs\research\SYSTMS_POSE.md` (48 prompts).
+1. **LayerGen peel — IN PROGRESS (T955):** first test DONE 12-09 03:0x — author: **"genuinely awesome … peak creativity on cards"** (4 splits, all on disk; perf 14–22 s after load, EasyCache 1.71x; save flows understood: `frame`→double-click→Enter / `export png` / `download original layer` / Commands menu). NEXT: relaunch via **`E:\layergen\start_layergen.bat`** (visible window = canonical host; canvas + splits intact) → live-verify `D:\models\qwen\free_layergen_vram.bat` (before Qwen) → continue: replace/move-between-images tests · then ComfyUI ② t2i → ③ edit · SYSTMS combinations (`docs\research\SYSTMS_POSE.md`).
 2. **Agents for Channel 2 + Channel 3** (setup/build — scope to be confirmed in the morning).
 3. **Audio pipelines** (continue; D041 no-music rule always).
 4. **Jaisal cut movie project** (continue).
