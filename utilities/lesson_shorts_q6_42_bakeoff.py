@@ -80,9 +80,10 @@ def spec():
                      x=W // 2, y=890),
                 dict(s="THE QURAN \u00b7 6:42", t0=32.6, t1=33.6, font="cite",
                      color="gold", align="center", x=W // 2, y=990, spacing=5),
-                dict(s="For you, and for everyone carrying a heavy load today.",
-                     t0=34.0, t1=39.4, font="caption", color="muted", align="center",
-                     x=W // 2, y=1080),
+                dict(s="For you, and for everyone", t0=34.0, t1=39.4, font="caption",
+                     color="muted", align="center", x=W // 2, y=1070),
+                dict(s="carrying a heavy load today.", t0=34.4, t1=39.4, font="caption",
+                     color="muted", align="center", x=W // 2, y=1140),
             ]),
         ],
     )
