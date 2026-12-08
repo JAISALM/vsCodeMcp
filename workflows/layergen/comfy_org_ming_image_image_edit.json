@@ -173,7 +173,7 @@
         247081603831298,
         "simple",
         12,
-        "ming_image_0.2_design_int8_convrot.safetensors",
+        "ming_image_0.2_design_layer_int8_convrot.safetensors",
         "ming_image_vae_bf16.safetensors",
         "qwen_image",
         "comfy kitchen attention"
@@ -185,7 +185,7 @@
         "noise_seed": 247081603831298,
         "scheduler": "simple",
         "steps": 12,
-        "unet_name": "ming_image_0.2_design_int8_convrot.safetensors",
+        "unet_name": "ming_image_0.2_design_layer_int8_convrot.safetensors",
         "vae_name": "ming_image_vae_bf16.safetensors",
         "type": "qwen_image",
         "attention_1": "comfy kitchen attention"
@@ -1814,7 +1814,7 @@
               ]
             },
             "widgets_values": [
-              "ming_image_0.2_design_int8_convrot.safetensors",
+              "ming_image_0.2_design_layer_int8_convrot.safetensors",
               "default"
             ],
             "widgets_values_named": {
@@ -2039,7 +2039,7 @@
               ]
             },
             "widgets_values": [
-              "ming_image_0.2_ling_mini_2.0_int8_convrot.safetensors",
+              "ming_image_0.2_ling_mini_2.0_layer_w4a8.safetensors",
               "qwen_image",
               "default"
             ],

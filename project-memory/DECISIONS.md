@@ -2845,3 +2845,8 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 - **Reason (author, verbatim core):** "dont name the md file of system pose as something else, i may not be able to find it, lets keep systm pose as name, pose rig layer -h3-reframe is misleading and reframe is different than this".
 - **Rule for future sheets:** one tool = one clearly-named sheet file; multi-tool deep-dive files keep only what their name covers (the 12-08 deep-dive retains LayerGen + ReFrame + a MOVED pointer).
 - **Status:** ACTIVE (applied 2026-12-08, T952; committed).
+
+## D402 — NO Ming-Image PE/variant downloads; Ideogram 4.6 (12-09) is the next model to evaluate (author, 2026-12-08 21:4x)
+- **Decision:** do NOT download `qwen3.8_27b_w4a8` (16.1 GB PE) or the non-layer 0.2 variants (6.2 + 19.5 GB). All three LayerGen workflows run on the on-disk 0.2 **layer set** instead (t2i with `enable_PE` OFF; edit re-pointed).
+- **Reason (author, verbatim core):** "lets not download anything then, because ideogram 4.6 is going to be available tomorrow, and its a great editing / image model, we will see that models capability too tomorrow".
+- **Status:** ACTIVE (applied 2026-12-08, T953). Revisit if the author re-opens PE after the Ideogram evaluation.

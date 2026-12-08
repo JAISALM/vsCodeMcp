@@ -141,7 +141,7 @@
         "ming_image_0.2_design_int8_convrot.safetensors",
         "ming_image_0.2_ling_mini_2.0_int8_convrot.safetensors",
         "ming_image_vae_bf16.safetensors",
-        true,
+        false,
         "qwen3.8_27b_w4a8.safetensors",
         "comfy kitchen attention"
       ],
@@ -151,10 +151,10 @@
         "value_1": 2048,
         "steps": 12,
         "noise_seed": 43,
-        "unet_name": "ming_image_0.2_design_int8_convrot.safetensors",
-        "clip_name": "ming_image_0.2_ling_mini_2.0_int8_convrot.safetensors",
+        "unet_name": "ming_image_0.2_design_layer_int8_convrot.safetensors",
+        "clip_name": "ming_image_0.2_ling_mini_2.0_layer_w4a8.safetensors",
         "vae_name": "ming_image_vae_bf16.safetensors",
-        "switch": true,
+        "switch": false,
         "clip_name_1": "qwen3.8_27b_w4a8.safetensors",
         "attention": "comfy kitchen attention"
       }
@@ -519,7 +519,7 @@
               ]
             },
             "widgets_values": [
-              "qwen3.8_27b_w4a8.safetensors",
+              "ming_image_0.2_ling_mini_2.0_layer_w4a8.safetensors",
               "stable_diffusion",
               "default"
             ],
@@ -717,7 +717,7 @@
               ]
             },
             "widgets_values": [
-              "ming_image_0.2_ling_mini_2.0_int8_convrot.safetensors",
+              "ming_image_0.2_ling_mini_2.0_layer_w4a8.safetensors",
               "qwen_image",
               "default"
             ],
@@ -775,7 +775,7 @@
               ]
             },
             "widgets_values": [
-              "ming_image_0.2_design_int8_convrot.safetensors",
+              "ming_image_0.2_design_layer_int8_convrot.safetensors",
               "default"
             ],
             "widgets_values_named": {
