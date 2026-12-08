@@ -85,15 +85,19 @@ the author judging four 6:42 versions on 2026-12-08.
    at a time at reading pace (~0.30-0.34 s per word, ~3 words/s). A long line stays
    on screen only as long as it takes to read it. The verse (beat 3) is staged as
    TWO half-verse frames, each flowing word by word, then the cite.
-    4. **Sound: birds + footsteps + grass rustle, NOTHING else (author 12-08,
-       three rounds: wind "noise", shimmer "noise", hum "like a motor sound" -
-       all rejected).** Final method (`session_tmp\synth_natural3.py`, fixed
-       seed, D041-safe): (a) sparse soft bird chirps; (b) footsteps synced to
-       the walk-cycle foot contacts (every 0.55 s, 1.0-9.0 s); (c) grass rustles
-       under every second step + a few ambient rustles. No beds, no hum, no
-       swells, no clucks. 40 s, faded in/out, muxed after the silent render with
-       ffmpeg (`-c:v copy -c:a aac`). D041 still governs: NO music, NO
-       instruments, NO melody, NO Quran recitation.
+    4. **Sound: ONE element only - a varied, irregular morning-birdsong field
+       (author 12-08, four rounds: wind "noise", shimmer "noise", hum "like a
+       motor sound", footsteps "a hip-hop beat", fixed chirp events "too
+       repetitive").** Final method (`session_tmp\synth_natural4.py`, fixed
+       seed, D041-safe): 8 chirp archetypes (slide-up/down, double-tick, trill,
+       whistle, two-note, rattle, low distant call), irregular exponential gaps
+       1.0-6.0 s (no period = no beat), near + delayed-far layers, random
+       octaves, occasional call-response pairs. Nothing else - no footsteps, no
+       rustle, no hum, no swells. 40 s, faded in/out, muxed after the silent
+       render with ffmpeg (`-c:v copy -c:a aac`). D041 still governs: NO music,
+       NO instruments, NO melody, NO Quran recitation. Author-optional
+       alternative: real dawn-chorus field recordings exist on Wikimedia
+       Commons (CC BY-SA = attribution + share-alike; his call, not mine).
 5. **Locked constants:** 1080×1920 @ 30 fps, ~40 s, silent render + ambient mux,
    B_indigo dawn palette, Cormorant Garamond (verse/lines) + Cinzel (kicker/cite),
    watermark bottom edge, script words LOCKED (locked wording, staged pacing),
@@ -167,9 +171,9 @@ Tree = 12 stroke-draw grow paths (depth 1 trunk / 2 limbs / 3 twigs, 1.2-5.4 s) 
 Walker: walk cycle from 1.0 s (legs ±24°, arms ±18° counter-swing, 0.275 s step
 bob), travel x 120→420, sits on the stone ~9.5 s and stays seated to the end.
 Birds drift across the whole 36 s. Grass tufts + pebbles on the ground line.
-Audio: natural bed v4 (`assets\ambient_natural_film.wav`) — bird chirps +
-walk-synced footsteps + grass rustles only; muxed AFTER the silent render
-(`ffmpeg -c:v copy -c:a aac -b:a 128k -shortest`).
+Audio: natural bed v5 (`assets\ambient_natural_film.wav`) — varied, irregular
+morning birdsong only (8 chirp archetypes, no periodicity); muxed AFTER the
+silent render (`ffmpeg -c:v copy -c:a aac -b:a 128k -shortest`).
 
 **Doodle ink lane** (`session_tmp\hf_6_42_doodle\compositions\doodle.html`):
 paper `#f2e9d8`, ink `#17132e`; two hills + ground line; grass tufts + pebbles.
@@ -178,8 +182,9 @@ Tree = 10 ink grow paths (1.5-5.5 s) + the scalloped cloud canopy (rule 12)
 drawing on last. Walker: same walk-cycle rig (hips `0 1676`, shoulders
 `0 1600`), travel 120→420, sits on the stone 9.5 s. Chicken: resident at the
 tree's right side for all 40 s (rule 13). Sun rises behind the hill ~24 s with
-ray strokes. Audio: natural bed v4 (`assets\ambient_natural_doodle.wav`) —
-bird chirps + walk-synced footsteps + grass rustles only (the chicken stays
+ray strokes. Audio: natural bed v5 (`assets\ambient_natural_doodle.wav`) —
+varied, irregular morning birdsong only (chicken stays silent), muxed after
+the silent render.
 silent per the author's final palette), muxed after the silent render.
 muxed after the silent render.
 
