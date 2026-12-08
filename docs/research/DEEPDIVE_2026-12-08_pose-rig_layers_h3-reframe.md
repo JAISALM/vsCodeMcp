@@ -1,0 +1,91 @@
+# DEEPDIVE 2026-12-08 — facial pose rig · image layer split · H3 reframe
+
+Author finds (X + Reddit), 12-08 18:05 IST. Fetched via CDP :9222 (author's Brave) + fxtwitter JSON tier; full READMEs via raw GitHub/HF.
+**Status: research complete — NO installs yet (D367: author's call).**
+
+## 0. Summary table
+
+| # | Tool | Lane use | Already local | Missing (author's call) |
+|---|------|----------|---------------|-------------------------|
+| 1 | **ComfyUI-SYSTMS-Pose** (systms-ai, MIT) + Sapiens2 | expression / keypose / 3D-head rig → drives **MiniMax H3**, Wan 2.2 VACE, LTX 2.5 | H3 `minimax_h3_ref2va_pruned_int8` ✓ · WanVideoWrapper ✓ · LTXVideo ✓ | Sapiens2 pack (kijai) · `sapiens2-pose` checkpoint (0.4b/0.8b/**1b rec**/5b) · Fun ControlNet-Union (H3 route) |
+| 2 | **LayerGen** (cocktailpeanut, MIT) + Ming-Image-0.2-Design-Layer (MIT) | image → 1–32 editable RGBA layers; peel + generate hidden parts; 2D rigging; pop-art; ads | 5090 32 GB + 64 GB RAM ✓ (20 GB card measured working) | 19.24 GB model set (pinned SHA-256) · own ComfyUI v0.47.0 engine → run on port 8189 (avoid our :8188) |
+| 3 | **ReFrameVideo H3 LoRA** (VoidEclipseAI, H3 community license) | reposition / reframe / fill inside H3 video; position adjusting; 9:16 channel reframe | `minimax_h3_ref2va_pruned_int8` ✓ (card says int8_convrot — verify load) · **`pika_h3_flex_ref2va` ✓ — card's own speed-up LoRA** | `ReFrameVideo-H3-LoRA-v1.safetensors` (small) · ComfyUI-Reframe node pack (`ReframeH3InpaintMask`) |
+
+---
+
+## 1. ComfyUI-SYSTMS-Pose (systms-ai)
+
+- **Source:** x.com/thesystms/status/2129994680498790745 (12-07, 37.6K views, 458 likes) · reply: repo + 6 example workflows · [github.com/systms-ai/ComfyUI-SYSTMS-Pose](https://github.com/systms-ai/ComfyUI-SYSTMS-Pose) (MIT)
+- **WHAT:** builds/animates a **Sapiens2 `raw_308` facial pose rig** from stills + expression images, then feeds the pose pass to pose-conditioned video models — **MiniMax H3** (Ref2V + Fun ControlNet-Union), Wan 2.2 Fun VACE, LTX 2.5 — or exports standalone dot sequences.
+- **Nodes** (`SYSTMS-POSE/*`, V3/Nodes 2.0, tooltips, Advanced sections):
+  - **Face**
+    - `Face Expression Bank` — raw_308 landmarks from ANY number of expression images (auto-growing inputs, mixed resolutions); optional target image; ComfyUI-cached.
+    - `Face Keypose Morph` — interpolates poses across `total_frames`; **anatomical retargeting works across identities AND 2D/stylized characters**; 9 easing presets; custom spline; per-pose holds; eye/brow lead stagger; frame-0 prepend so I2V doesn't pop.
+    - `Face Expression Mixer` — curve-driven blendshapes (`weight_0..N`) + per-pose region routing (`0:brows,eyes; 1:mouth`).
+    - `Face Feature Rig` — **16 grouped controls**: L/R brows, furrow, brow wave, L/R eye open/blink, squint, gaze X/Y, mouth open, smile/frown, pucker, mouth shift, lip sneer, nose scrunch, ear wiggle; `symmetry_lock`; every slider accepts a FLOAT **curve**; layers over an existing pose sequence.
+    - `Face Motion FX` — **12 choreography templates**: `eyebrow_wave_wink` (Mexican-wave ripple + synced winks), `mouth_wave`, `rodent_chew_circle`, `strong_wink`, `soundwave_ripple`, `bass_shockwave`, `audio_eq_face`, `vocal_vibrato_trill`, `crossed_eyes_goofy`, `wall_eyed_derp`, `rubber_vortex`, `inhale_squash_pop`; direction/loop/BPM-lock; outputs a **`prompt_hint`** to append to the video prompt.
+  - **Motion** — `Attach Head Motion`: 3D skull-pivot **yaw/pitch/roll** + translation + foreshortening-compensated scale, driven by a pose video (Sapiens2/OpenPose/DWPose), a music groove driver, or explicit degree curves; optional `depth_map`; mirrors occluded ears in 3D.
+  - **Drivers** — `Music Band Drivers`: AUDIO → 6 beat-locked FLOAT curves (`kick_sub, bass, vocals_mid, snare_crack, hihat_air, beat_pulse`), `peak_on_beat` + visual-lead frames; `Curve Shaper`: per-feature ±60 scaling, invert, drop_pulse, bipolar modes.
+  - **Render** — `Draw Sapiens2 Pose`: colored dots on black + preview overlay for alignment checks.
+- **6 ready-to-drop example workflows** (`examples/workflows/`), incl. **`06_minimax_h3_fun_controlnet_pose.json`** — native H3 Ref2V + Fun ControlNet-Union (INT8 + 4-step Turbo, 576×768, 73f @ 24fps) → **directly in our lane**.
+- **Requirements:** ComfyUI V3 (our tree ✓) + **kijai/ComfyUI-Sapiens2** (loader) + **sapiens2-pose checkpoint** in `models/sapiens2/` (facebook: 0.4b lightest / 0.8b / **1b recommended** / 5b).
+- **Install plan (if author picks):** `git clone` both packs into `E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI\custom_nodes` + `pip install -r requirements.txt` (SYSTMS) + checkpoint download → **author restarts** (D192).
+- **WHERE WE USE IT:**
+  - **S1 (Jaisal):** real expression control on H3 renders (today: prompt-hope only) — determined sprint face, exhaustion beat; keypose morph between two acting beats; 3D head turns without re-render.
+  - **Channel ① (2.5D lane, D398):** calm gaze direction / subtle expression on the still-man lane; "ghost mode" storytelling = expression drift via Motion FX templates.
+  - **Pop-art / ads (author's call):** the Motion FX templates ARE pop-art choreography; music-driven face rig = an S1 option.
+- **Known rough edges (from the same thread, community):** "eyes don't move properly" (@theccfl); nose/ear micro-motion gap (@Hjjjhhgtyu99) — v1, expect tuning passes.
+- **Local fit:** H3 ref2va int8 ✓ · Wan 2.2 VACE weights **unverified** · LTX 2.5 weights **unverified** → H3 route (workflow 06) is the priority; missing = Sapiens2 pack + checkpoint + Fun ControlNet-Union.
+
+## 2. LayerGen (cocktailpeanut) + Ming-Image-0.2-Design-Layer
+
+- **Source:** x.com/cocktailpeanut/status/2129986771802869863 (12-07, 112.6K views, 1.2K likes) + **author's 5 explanation replies (captured):** (1) Pinokio 1-click, Mac/Linux/Windows, "NVIDIA GPU, around 12 GB+ VRAM, test on lower and tell me"; (2) "not a background remover — splits into MULTIPLE layers in one go, prompt each object, **actually generates the objects** — the pen layer becomes a full pen, not just the visible part"; (3) Windows/Linux: ComfyUI studio + job queue, quantized weights, **workflow adapted from Kijai's example** (Comfy-Org/Ming-Image); (4) Mac: MLX port (kikutadev/ming-layer-mlx); (5) specs/speed article on pinokio.co.
+- **Reddit:** r/StableDiffusion `1yf91xs` (u/cocktail_peanut, 12-08, "Resource - Update") — same announcement.
+- **Repo:** [github.com/cocktailpeanut/LayerGen](https://github.com/cocktailpeanut/LayerGen) (MIT) · **model: inclusionAI Ming-Image-0.2-Design-Layer — open-sourced under MIT 12-02** (@AntLingAGI) · [Pinokio 1-click](https://pinokio.co/apps/github-com-cocktailpeanut-layergen).
+- **WHAT:** browser studio that splits any image into **1–32 transparent PNG layers**; type "make three layers: the lamp, the table, the background"; drag objects off (Alt-drag = copy); model **completes hidden/occluded content**; bounding-box target `[l,t,r,b]` 0–999; resolution 512/1024; **Exact vs Fast** (EasyCache step-skip; Fast ≈ half time, min PSNR 34.6 dB at edges); **local HTTP API** (`POST /studio/jobs` multipart → job poll → `layers.zip`); canvases auto-save.
+- **MEASURED (author's README, real numbers):**
+  - Windows + **20 GB RTX A4500** + 28 GB RAM: 6-layer 512 split = **75 s first / 47 s later / 30 s Fast**; 1024 = 290 s / 161 s Fast; ~19 GB RAM held with models loaded.
+  - M1 Max 64 GB: 13 m 42 s (MLX) / 31 m 21 s (ComfyUI engine).
+  - Model set = INT8 diffusion + W4A8 text encoder + BF16 VAE = **19.24 GB**, pinned revision + SHA-256.
+- **Local fit:** 5090 32 GB > the 20 GB card measured working ✓ · 64 GB RAM ✓. Runs its OWN ComfyUI v0.47.0 + env (isolated) — **start on port 8189**, not 8188.
+- **WHERE WE USE IT:**
+  - **2.5D lane (D398) / 2D rigging:** peel man / Quran / tree out of a Krea2 render into layers → animate each element independently in HyperFrames without re-render.
+  - **Pop-art storytelling (author):** peel, flat re-composition, layer swaps.
+  - **Ghost mode (author):** alpha layers → transparency/dissolve storytelling.
+  - **Ads (author):** asset peel-off with generated occluded parts (product-shot feel).
+  - **Profile pic ② (ML account):** peel the man from the approved Kiarostami render → recompose in a different palette/angle.
+  - **6:42 verse series:** element extraction for the next verse's 2D/2.5D frames.
+- **Author's call:** install route (Pinokio 1-click vs manual clone) + 19.24 GB download.
+
+## 3. ReFrameVideo H3 LoRA (VoidEclipseAI)
+
+- **Source:** [HF model card](https://huggingface.co/VoidEclipseAI/MiniMax-H3-ReFrame-VideoInpainting-LoRA) (full card captured) · [github.com/VoidEclipseAI/ReFrameVideo](https://github.com/VoidEclipseAI/ReFrameVideo) (editor + node pack) · ModelScope mirror.
+- **WHAT:** LoRA for **MiniMax H3 (Ref2VA)** that turns a roughly-edited video into a finished clip. In the ReFrameVideo editor, video elements become **layers — move / scale / delete like Photoshop**, or change aspect ratio with reference images; H3 then regenerates the whole clip and fills the gaps the edit left.
+- **HOW (protocol):** rough cut (subjects in new positions, empty areas painted flat **grey RGB 128**) + **per-pixel redraw mask** (empty areas + thin blending band) + optional clean **first-frame reference** + H3 6-section prompt. The LoRA teaches H3 that **grey 128 = "empty, fill me"** — fills with scene-fitting background, keeps moved subjects, blends edges.
+- **Recommended setup (card):** `minimax_h3_ref2va_int8_convrot.safetensors` — **we have `minimax_h3_ref2va_pruned_int8_convrot` (19,999 MB)** ✓ (verify the pruned variant loads) · `ReFrameVideo-H3-LoRA-v1.safetensors` @ **1.0** · **`pika_h3_flex_ref2va_v1_bf16.safetensors` @ 1.0 — WE HAVE IT** ✓ (the card's own 6-step speed-up) · **6 steps** · 768p (e.g. 1344×768) · ~4–5 min per 5 s clip on a 4090 (5090 faster).
+- **Node pack:** `ComfyUI-Reframe` (`ReframeH3InpaintMask`) — NOT installed. ReFrameVideo's **Export** emits the exact `workflow_api.json` + rough cut + mask + references + prompt as a zip.
+- **Limitations (card):** no true 3D understanding (occlusion errors under strong camera motion — static/gentle shots best) · trained on live action (stylized may generalize worse) · large holes can fill with a new person · hands degrade · background drifts without first-frame reference · output is full-model (unmasked regions may change slightly) · **v1, experimental**.
+- **License:** MiniMax H3 Community License (region OK for India; commercial allowed).
+- **WHERE WE USE IT:**
+  - **S1 (author's words): position adjusting inside generated H3 sequences** — fix a bad beat without regenerating the whole clip; reposition Jaisal mid-stride; remove a stray object.
+  - **9:16 channel reframe:** 16:9 H3 render → 1080×1920 with subject repositioned and edges filled — vertical format without re-generating.
+  - **6:42 / future verses:** fix a composition miss in `d_visual` (element too close to frame edge) post-hoc instead of re-rolling.
+- **Author's call:** download the small LoRA + install `ComfyUI-Reframe` → agent builds + validates the reframe workflow (D192), author queues.
+
+## 4. Decision queue (D367 — author picks; nothing installed yet)
+
+| Priority option | Action | Cost | Serves |
+|---|---|---|---|
+| **3. ReFrameVideo** | download LoRA (small) + install ComfyUI-Reframe pack | tiny; both recommended models ALREADY local | S1 position fixes · 9:16 channel verticals |
+| **1. SYSTMS-Pose** | install kijai Sapiens2 pack + SYSTMS-Pose + `sapiens2-pose-1b` + (H3 route) Fun ControlNet-Union | medium (checkpoint GBs) | expressions across S1 + channels + ads |
+| **2. LayerGen** | Pinokio 1-click (or manual clone) + 19.24 GB models | high (disk + one-time download) | 2.5D lane · pop-art · ghost mode · ads · profile pic ② |
+
+(Options listed in author's order of mention; no ranking intended beyond cost column — the call is his.)
+
+## 5. Evidence trail
+
+- X post 1 (thesystms) + 6 replies — CDP :9222 (author's Brave) + fxtwitter JSON ✓
+- X post 2 (cocktailpeanut) + 5 replies + quoted @AntLingAGI — CDP + fxtwitter ✓
+- Reddit `1yf91xs` — CDP (title/author; body = cross-post of the X thread; X replies captured in full) ✓
+- READMEs: SYSTMS-Pose `main` raw ✓ · LayerGen `main` raw ✓ (full: studio usage, measured perf, API, licenses) · ReFrameVideo HF raw README ✓ (full: protocol, setup, limits, license)
+- Local fit verified against `custom_nodes` + `models/{unet,diffusion_models,loras}` listings, 12-08 18:0x IST ✓
