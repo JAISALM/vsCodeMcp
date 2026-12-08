@@ -58,11 +58,54 @@ skipped, the video is still complete (text cards + procedural motion carry it).
 
 | Channel | Procedural (code) | Narration | AI hero shots |
 |---|---|---|---|
-| 1 — Islamic daily | Template B text cards + line-art | OmniVoice (EN+ML) | none planned |
-| 2 — pradhana | punchline cards + visual metaphor | OmniVoice (ML) | optional, rare |
+| 1 — Islamic daily | Template B text cards + line-art; **6:42 film lane = HyperFrames v2 dawn-light film (rules below)** | OmniVoice (EN+ML) | none planned |
+| 2 — pradhana | punchline cards + visual metaphor; **Thames/doodle pipeline candidate (below)** | OmniVoice (ML) | optional, rare |
 | 3 — football | **data-drawn tactics board** + stat callouts | author's voice / OmniVoice | optional player-story moment |
 | 4 — Jaisal Cut | (artist lane) | — | Krea2/ComfyUI is the main tool here |
 | Film (episode 1) | — | — | Krea2 refs → MiniMax H3 R2V is the main tool (bespoke cinematic film) |
+
+## Channel 1 — learnhadithAndQuranDaily: film rules (author, 2026-12-08, after the 6:42 bakeoff)
+
+These are the standing rules for the next hadith video in this lane. They came out of
+the author judging four 6:42 versions on 2026-12-08.
+
+1. **One lane only.** The 3D (three.js) and the procedural-tree "rich" versions are
+   OUT OF SCOPE — author: "2nd and 3rd video are out of scope and we dont want it".
+   Build on the single HyperFrames film lane and iterate inside it.
+2. **No leaf illustration, no tree-as-hero.** Author: "lets not create leaf, we need
+   to have a better visual medium". The visual medium is the DAWN LIGHT LANGUAGE:
+   dawn gradient sky, three slow light-shafts (screen-blend, blur), drifting motes,
+   warm horizon glow, one seated silhouette on a stone. Light and type carry the
+   story; illustrated botanicals do not.
+3. **Text FLOWS — never a wall of text in one frame.** Author: "the text should be
+   flowing, do not keep the entire text at single second, the readers should read
+   it". Every caption line is split into word spans at load and revealed one word
+   at a time at reading pace (~0.30-0.34 s per word, ~3 words/s). A long line stays
+   on screen only as long as it takes to read it. The verse (beat 3) is staged as
+   TWO half-verse frames, each flowing word by word, then the cite.
+4. **Sound: a soothing ambient bed, never music.** Author: "lets have an ambient
+   islamic sound or some soothing sound". Standing method (same as the procedural
+   channel): SYNTHESIZED bed — filtered-noise wind (1/f + lowpass roll-off, slow
+   LFO swells) plus a faint high air-shimmer; 40 s, faded in/out, muxed after the
+   silent render with ffmpeg (`-c:v copy -c:a aac`). D041 still governs: NO music,
+   NO instruments, NO melody, NO Quran recitation — ambient/natural only. If the
+   author wants a recorded source (courtyard wind, etc.) the pipeline swaps the wav;
+   the mix step does not change.
+5. **Locked constants:** 1080×1920 @ 30 fps, ~40 s, silent render + ambient mux,
+   B_indigo dawn palette, Cormorant Garamond (verse/lines) + Cinzel (kicker/cite),
+   watermark bottom edge, script words LOCKED (locked wording, staged pacing),
+   one HyperFrames ledger row per episode (`q_<episode>`), ffprobe gate on every
+   delivery (codec/size/fps/duration/frames).
+6. **Stills gate before every full render (D316).** Snapshot at 5/15/25/35 s, the
+   author looks, then render. No full render before his eyes.
+7. **Thames/doodle pipeline = the next medium to try (author 12-08: "why are you
+   not creating the thames kind of animation which we decided for pradhaaana
+   prashnam? we will try that approach too").** That lane is the Remotion pipeline
+   at `D:\models\shorts\remotion` (D306/D311: flat 2D hand-drawn doodle explainer,
+   thick ink outlines, screen-space word captions one word at a time, numpy-synthesized
+   SFX). For hadith videos it is the candidate medium when a video needs a narrated
+   explainer shape rather than the dawn-light film; prototype lives in
+   `session_tmp\hf_6_42_doodle\`.
 
 **Bottom line for the non-AI explainer:** "It's mostly a program that draws
 2400 pictures with math and ffmpeg joins them — like stop-motion where a
