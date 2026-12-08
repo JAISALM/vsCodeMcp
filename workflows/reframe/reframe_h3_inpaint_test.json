@@ -534,7 +534,7 @@
         "Node name for S&R": "ReframeH3InpaintMask"
       },
       "widgets_values": [
-        "redraw_wins",
+        "redraw",
         0.0
       ],
       "title": "H3 cell-level repaint mask"
