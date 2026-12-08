@@ -22,7 +22,7 @@
         "Node name for S&R": "MarkdownNote"
       },
       "widgets_values": [
-        "## 06 \u00b7 SYSTMS-POSE -> MiniMax H3 Fun ControlNet-Union (Native ComfyUI \u00b7 Consumer GPU)\n\nUses ComfyUI's native MiniMax H3 Ref2V + `MiniMaxH3FunControlNetApply` with the **INT8 pruned weights + 4-step Turbo LoRA** at `576x768`, `73` frames (~3s @ 24 fps) to stay responsive on consumer GPUs.\n\n### Models ([Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3) & [alibaba-pai/MiniMax-H3-Fun-Controlnet-Union](https://huggingface.co/alibaba-pai/MiniMax-H3-Fun-Controlnet-Union))\n- **Diffusion Model (`models/diffusion_models/`):** `minimax_h3_ref2va_pruned_int8_convrot.safetensors`\n- **ControlNet Patch (`models/model_patches/`):** `minimax_h3_fun_controlnet_union_pruned_int8_convrot.safetensors`\n- **Turbo LoRA (`models/loras/`):** `minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors` (bypass LoRA and set `BasicScheduler` steps to `20` for full non-turbo quality)\n- **Text Encoder (`models/text_encoders/`):** `qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors`\n- **VAEs (`models/vae/`):** `minimax_h3_video_vae_int8_convrot.safetensors` and `minimax_h3_audio_vae_fp32.safetensors`\n- **Frame grid:** MiniMax H3 snaps to `17n + 5` frames at 24 fps (39, 56, 73, 90, 107, 124) and resolution divisible by 32."
+        "## 06 · SYSTMS-POSE -> MiniMax H3 Fun ControlNet-Union (Native ComfyUI · Consumer GPU)\n\nUses ComfyUI's native MiniMax H3 Ref2V + `MiniMaxH3FunControlNetApply` with the **INT8 pruned weights + 4-step Turbo LoRA** at `576x768`, `73` frames (~3s @ 24 fps) to stay responsive on consumer GPUs.\n\n### Models ([Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3) & [alibaba-pai/MiniMax-H3-Fun-Controlnet-Union](https://huggingface.co/alibaba-pai/MiniMax-H3-Fun-Controlnet-Union))\n- **Diffusion Model (`models/diffusion_models/`):** `minimax_h3_ref2va_pruned_int8_convrot.safetensors`\n- **ControlNet Patch (`models/model_patches/`):** `minimax_h3_fun_controlnet_union_pruned_int8_convrot.safetensors`\n- **Turbo LoRA (`models/loras/`):** `minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors` (bypass LoRA and set `BasicScheduler` steps to `20` for full non-turbo quality)\n- **Text Encoder (`models/text_encoders/`):** `qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors`\n- **VAEs (`models/vae/`):** `minimax_h3_video_vae_int8_convrot.safetensors` and `minimax_h3_audio_vae_fp32.safetensors`\n- **Frame grid:** MiniMax H3 snaps to `17n + 5` frames at 24 fps (39, 56, 73, 90, 107, 124) and resolution divisible by 32."
       ],
       "title": "MiniMax H3 Fun ControlNet Setup & VRAM Guide",
       "color": "#2b303b",
@@ -646,7 +646,7 @@
         "Node name for S&R": "MiniMaxH3ReferenceToVideo"
       },
       "widgets_values": [
-        "Close-up studio portrait of the subject performing an emphatic exaggerated wink with raised bunched cheekbone, crow's-feet wrinkles, pulled-up mouth corner, locked camera, crisp skin texture.",
+        "Close-up studio portrait of the subject performing an emphatic exaggerated wink with raised bunched cheekbone, crow's-feet wrinkles, pulled-up mouth corner, locked camera, crisp skin texture. NO music, NO voice, NO speech, NO soundtrack — natural room ambience only.",
         576,
         768,
         73,
@@ -982,7 +982,7 @@
       ],
       "flags": {},
       "order": 22,
-      "mode": 0,
+      "mode": 4,
       "inputs": [
         {
           "name": "samples",
@@ -1033,7 +1033,7 @@
         {
           "name": "audio",
           "type": "AUDIO",
-          "link": 31
+          "link": null
         }
       ],
       "outputs": [
@@ -1325,14 +1325,6 @@
       24,
       0,
       "IMAGE"
-    ],
-    [
-      31,
-      23,
-      0,
-      24,
-      1,
-      "AUDIO"
     ]
   ],
   "groups": [
