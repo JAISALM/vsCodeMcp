@@ -167,9 +167,9 @@ Tree = 12 stroke-draw grow paths (depth 1 trunk / 2 limbs / 3 twigs, 1.2-5.4 s) 
 Walker: walk cycle from 1.0 s (legs ±24°, arms ±18° counter-swing, 0.275 s step
 bob), travel x 120→420, sits on the stone ~9.5 s and stays seated to the end.
 Birds drift across the whole 36 s. Grass tufts + pebbles on the ground line.
-Audio: natural bed v3 (`assets\ambient_natural_film.wav`) — wordless voice hum at
-the lowest level + 4 intermittent air swells + sparse dawn bird chirps; muxed
-AFTER the silent render (`ffmpeg -c:v copy -c:a aac -b:a 128k -shortest`).
+Audio: natural bed v4 (`assets\ambient_natural_film.wav`) — bird chirps +
+walk-synced footsteps + grass rustles only; muxed AFTER the silent render
+(`ffmpeg -c:v copy -c:a aac -b:a 128k -shortest`).
 
 **Doodle ink lane** (`session_tmp\hf_6_42_doodle\compositions\doodle.html`):
 paper `#f2e9d8`, ink `#17132e`; two hills + ground line; grass tufts + pebbles.
@@ -178,8 +178,9 @@ Tree = 10 ink grow paths (1.5-5.5 s) + the scalloped cloud canopy (rule 12)
 drawing on last. Walker: same walk-cycle rig (hips `0 1676`, shoulders
 `0 1600`), travel 120→420, sits on the stone 9.5 s. Chicken: resident at the
 tree's right side for all 40 s (rule 13). Sun rises behind the hill ~24 s with
-ray strokes. Audio: natural bed v3 (`assets\ambient_natural_doodle.wav`) —
-chicken clucks + light bird chirps + wordless voice hum + intermittent swells,
+ray strokes. Audio: natural bed v4 (`assets\ambient_natural_doodle.wav`) —
+bird chirps + walk-synced footsteps + grass rustles only (the chicken stays
+silent per the author's final palette), muxed after the silent render.
 muxed after the silent render.
 
 **Bottom line for the non-AI explainer:** "It's mostly a program that draws
