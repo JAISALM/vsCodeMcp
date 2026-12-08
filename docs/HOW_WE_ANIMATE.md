@@ -163,6 +163,8 @@ the author judging four 6:42 versions on 2026-12-08.
 So the next video reuses instead of rediscovering. Both lanes share the locked
 script beats and the word-flow caption engine (`flow`/`sink`, per-word spans,
 0.30-0.34 s per word); only palette and life differ.
+Full per-video details (specs, elements, timings, audio recipe, history):
+`data\lesson\bakeoff\2026-12-08_6-42\VIDEO_RECORD.md`.
 
 **v2Fix dawn film** (`session_tmp\hf_6_42_v2film\compositions\film.html`):
 B_indigo dawn sky + light shafts; falling drops and glow orbs KEPT per author.
