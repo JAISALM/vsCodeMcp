@@ -85,18 +85,20 @@ the author judging four 6:42 versions on 2026-12-08.
    at a time at reading pace (~0.30-0.34 s per word, ~3 words/s). A long line stays
    on screen only as long as it takes to read it. The verse (beat 3) is staged as
    TWO half-verse frames, each flowing word by word, then the cite.
-  4. **Sound: small, pleasing NATURAL sounds, never music (author 12-08 correction:
-     "audio can have natural sound ... not a noise or wind sound ... slowly bloom
-     sound can have but through out the time. the current audio feels like an
-     issue").** The old filtered-noise WIND bed is RETIRED - it read as a problem.
-     Current method (`session_tmp\synth_natural.py`, fixed seed, D041-safe):
-     (a) a continuous SLOWLY-BLOOMING high shimmer bed present the WHOLE 40 s -
-     high-passed air under two slow LFOs, never silent, no gusts, no low rumble;
-     (b) lane animals on top: sparse soft dawn bird chirps (dawn film) / chicken
-     clucks + light chirps (ink lane). 40 s, faded in/out, muxed after the silent
-     render with ffmpeg (`-c:v copy -c:a aac`). D041 still governs: NO music, NO
-     instruments, NO melody, NO Quran recitation - natural animal/air sounds only.
-     Recorded sources swap the wav; the mix step does not change.
+   4. **Sound: small, pleasing NATURAL sounds, never music (author 12-08, two
+      correction rounds).** Round 1 retired the wind bed; round 2: the continuous
+      high-passed-noise shimmer ALSO "felt like a noise", and the author chose a
+      WORDLESS VOICE-LIKE HUM as the background voice. Current method
+      (`session_tmp\synth_natural2.py`, fixed seed, D041-safe): (a) a wordless
+      voice-like hum under everything at the lowest level - a harmonic stack
+      colored by vowel formants at ONE held pitch, amplitude breathing slowly
+      like breath (no pitch contour = no melody; halal by construction); (b) the
+      airy texture only as INTERMITTENT soft swells (4 events, 3 s envelopes,
+      softened grain); (c) intermittent lane animals: sparse dawn bird chirps
+      (dawn film) / chicken clucks + light chirps (ink lane). 40 s, faded in/out,
+      muxed after the silent render with ffmpeg (`-c:v copy -c:a aac`). D041
+      still governs: NO music, NO instruments, NO melody, NO Quran recitation.
+      Recorded sources swap the wav; the mix step does not change.
 5. **Locked constants:** 1080×1920 @ 30 fps, ~40 s, silent render + ambient mux,
    B_indigo dawn palette, Cormorant Garamond (verse/lines) + Cinzel (kicker/cite),
    watermark bottom edge, script words LOCKED (locked wording, staged pacing),
@@ -170,10 +172,9 @@ Tree = 12 stroke-draw grow paths (depth 1 trunk / 2 limbs / 3 twigs, 1.2-5.4 s) 
 Walker: walk cycle from 1.0 s (legs ±24°, arms ±18° counter-swing, 0.275 s step
 bob), travel x 120→420, sits on the stone ~9.5 s and stays seated to the end.
 Birds drift across the whole 36 s. Grass tufts + pebbles on the ground line.
-Audio: natural bed (`assets\ambient_natural_film.wav`) — soft dawn bird chirps +
-the continuous bloom shimmer; muxed AFTER the silent render
-(`ffmpeg -c:v copy -c:a aac -b:a 128k -shortest`). The retired wind bed lives on
-as `assets\ambient.wav` for reference only.
+Audio: natural bed v3 (`assets\ambient_natural_film.wav`) — wordless voice hum at
+the lowest level + 4 intermittent air swells + sparse dawn bird chirps; muxed
+AFTER the silent render (`ffmpeg -c:v copy -c:a aac -b:a 128k -shortest`).
 
 **Doodle ink lane** (`session_tmp\hf_6_42_doodle\compositions\doodle.html`):
 paper `#f2e9d8`, ink `#17132e`; two hills + ground line; grass tufts + pebbles.
@@ -182,8 +183,9 @@ Tree = 10 ink grow paths (1.5-5.5 s) + the scalloped cloud canopy (rule 12)
 drawing on last. Walker: same walk-cycle rig (hips `0 1676`, shoulders
 `0 1600`), travel 120→420, sits on the stone 9.5 s. Chicken: resident at the
 tree's right side for all 40 s (rule 13). Sun rises behind the hill ~24 s with
-ray strokes. Audio: natural bed (`assets\ambient_natural_doodle.wav`) — chicken
-clucks + light bird chirps + the bloom shimmer, muxed after the silent render.
+ray strokes. Audio: natural bed v3 (`assets\ambient_natural_doodle.wav`) —
+chicken clucks + light bird chirps + wordless voice hum + intermittent swells,
+muxed after the silent render.
 
 **Bottom line for the non-AI explainer:** "It's mostly a program that draws
 2400 pictures with math and ffmpeg joins them — like stop-motion where a
