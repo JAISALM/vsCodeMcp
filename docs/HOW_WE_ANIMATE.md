@@ -76,7 +76,9 @@ the author judging four 6:42 versions on 2026-12-08.
    to have a better visual medium". The visual medium is the DAWN LIGHT LANGUAGE:
    dawn gradient sky, three slow light-shafts (screen-blend, blur), drifting motes,
    warm horizon glow, one seated silhouette on a stone. Light and type carry the
-   story; illustrated botanicals do not.
+   story; illustrated botanicals do not. *(Refined by rule 8: a growing OUTLINE
+   tree with a per-lane canopy signal is now part of the scene — what rule 2
+   forbids is leaf-fills, photoreal botanicals and tree-as-hero framing.)*
 3. **Text FLOWS — never a wall of text in one frame.** Author: "the text should be
    flowing, do not keep the entire text at single second, the readers should read
    it". Every caption line is split into word spans at load and revealed one word
@@ -106,6 +108,27 @@ the author judging four 6:42 versions on 2026-12-08.
    SFX). For hadith videos it is the candidate medium when a video needs a narrated
    explainer shape rather than the dawn-light film; prototype lives in
    `session_tmp\hf_6_42_doodle\`.
+8. **A tree must read as a tree — canopy signal per lane (author 12-08: "again u
+   missed this little details regarding leaves … i need some leaves or something
+   that has saying that its a tree").** The outline-only skeleton (stroke-draw
+   growth, trunk → limbs → twigs) is the GROWTH animation, but it must end in a
+   canopy signal in the lane's own language: dawn lane = glowing ORB CLUSTERS
+   blooming at the drawn branch tips (soft gold radial spheres + halo + bright
+   dots; the glow and the drops falling from the sky fit the mood, so KEEP them —
+   author: "the glow and drops from the sky on v2 fits perfectly since thats the
+   mood it has"); ink lane = a HAND-DRAWN WAVY CANOPY OUTLINE drawn on last
+   (author's own sketch: one closed wobbly blob + two inner scribbles, no fill).
+   Not a leaf field, not a photoreal tree — enough signal to say "tree".
+9. **Motion must be alive, not sliding (author 12-08).** The walking figure gets a
+   real walk cycle: legs pivot at the hip, arms counter-swing at the shoulder,
+   step-synced body bob (0.55 s half-cycle). Small animals get the same treatment
+   (chicken legs scissor at 0.18 s + body bob). Background life moves: birds
+   drift, clouds drift.
+10. **Ink/doodle lane: no decorative glyph marks (author 12-08: "dont keep the
+    + symbol").** Authenticity comes from living things, not symbols: drifting
+    birds, drifting clouds, and a chicken walking/running across the ground to
+    "make it more natural and feel authentic". The dawn lane keeps its glow orbs
+    and falling drops unchanged.
 
 **Bottom line for the non-AI explainer:** "It's mostly a program that draws
 2400 pictures with math and ffmpeg joins them — like stop-motion where a
