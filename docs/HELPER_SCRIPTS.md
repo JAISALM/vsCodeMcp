@@ -180,6 +180,10 @@ integrity check.** Exit 0 = all good, 1 = any broken.
 
 ---
 
+## Link → download recipe (2026-12-08, T949)
+
+| `link2recipe.py` | **THE one-link-in → one-recipe-out tool** (industrializes the T927 deep-dive contract STEP 3-iv): paste ONE link — HuggingFace repo / X post / GitHub repo / Civitai model — and it prints the full download recipe per artifact: file name + size + target `models\<folder>\` (live tree default) + resume-safe `curl.exe -L -C -` + a size-verify line + the after-step (restart / validate / queue — author, D192). HF: repo tree (files+sizes) + README `base_model` + folder hints; X: fxtwitter JSON (post text + replies) with ONE-hop recursion into linked HF/GitHub/Civitai; GitHub: node-pack detection (`__init__.py` + comfy markers) → clone + pip recipe; Civitai: API files + base model. Zero deps (urllib only). Live-tested 12-08: ReFrame LoRA (HF ✓), SYSTMS X post (parse ✓), SYSTMS pack (GH ✓). Run: `& "E:\comfyUi_latest\ComfyUI_windows_portable\python_embeded\python.exe" "D:\models\vsCodeMcp\utilities\link2recipe.py" <url> [--models <path>] [--save]`. |
+
 ## Repo maintenance (2026-10-14, D131)
 
 | Script / task | What it does |

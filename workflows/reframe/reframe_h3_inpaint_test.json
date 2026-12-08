@@ -1,0 +1,1407 @@
+{
+  "id": "0c16115c-dd20-47a2-8db3-000a872fffee",
+  "revision": 0,
+  "last_node_id": 29,
+  "last_link_id": 31,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "MarkdownNote",
+      "pos": [
+        40,
+        -620
+      ],
+      "size": [
+        1240,
+        560
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "widgets_values": [
+        "## ReFrameVideo H3 (grey-128 reframe) — TEST\nLoRA card: rough cut (empties painted flat **grey RGB 128**) + per-pixel redraw mask (white = repaint: empties + thin blend band) + optional first-frame reference + H3 6-section prompt. `ReframeH3InpaintMask` converts the pixel mask to H3's exact 32px-cell noise mask.\n\n### Models (all local)\n- **UNET (`diffusion_models`):** `minimax_h3_ref2va_pruned_int8_convrot.safetensors` (card's `..._int8_convrot` — pruned variant is our proven H3 base)\n- **ReFrame LoRA (`loras`):** `ReFrameVideo-H3-LoRA-v1.safetensors` @ **1.0**\n- **Speed-up LoRA (`loras`):** `pika_h3_flex_ref2va_v1_bf16.safetensors` @ **1.0** (enables **6 steps**)\n- **Text encoder:** `qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors` (type `minimax`) · **VAEs:** `minimax_h3_video_vae_int8_convrot` + `minimax_h3_audio_vae_fp32`\n\n### Inputs (author uploads before Queue — D192)\n- **Rough cut** (LoadVideo `rough_cut`): your edit with subjects at NEW positions, emptied areas painted flat grey 128. **1344x768 (32-multiple), 124 frames @24fps** (H3 grid = 17n+5: 39/56/73/90/107/124; 124 = ~5.2 s).\n- **Redraw mask** (LoadVideo `mask`): same frames + size, **white = repaint** (empties + thin blend band), black = keep. PNG-encoded frame video is fine (editor does exactly this).\n- **First-frame reference** (LoadImage, optional but stabilises the background): a clean frame of the final composition.\n- **Prompt** (MiniMaxH3ReferenceToVideo): H3 6-section R2V format. `<Picture 1>` = the first-frame reference. Describe the finished shot + what fills the grey areas. NO music (D041).\n\n### Sampler\n`res_multistep` + `simple` + **6 steps** (pika flex) + denoise 1.0 (repaint is driven by the noise mask). `RandomNoise` seed = 42 fixed (change to randomize for A/B).\n\n### Diagnostic\n`ReframeH3InpaintMask` also emits a **preview** (red = repainted cell, green = protected) + a JSON **report** (cells, conflicts) — PreviewImage is wired.\n\n### Pack\n`ComfyUI-Reframe` (this repo's `comfyui/ComfyUI-Reframe`, AGPL-3.0, zero deps) — installed in `custom_nodes`, needs the SAME one server restart as SYSTMS/Sapiens2."
+      ],
+      "title": "ReFrame H3 — setup & inputs"
+    },
+    {
+      "id": 2,
+      "type": "UNETLoader",
+      "pos": [
+        40,
+        0
+      ],
+      "size": [
+        420,
+        82
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            2
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
+      "widgets_values": [
+        "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+        "default"
+      ],
+      "title": "H3 Ref2VA (INT8 pruned)"
+    },
+    {
+      "id": 3,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        500,
+        0
+      ],
+      "size": [
+        400,
+        82
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            [
+              2,
+              3,
+              0,
+              4,
+              0,
+              "ANY"
+            ]
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "ReFrameVideo-H3-LoRA-v1.safetensors",
+        1.0
+      ],
+      "title": "ReFrame LoRA @1.0"
+    },
+    {
+      "id": 4,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        940,
+        0
+      ],
+      "size": [
+        400,
+        82
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            4,
+            4
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "widgets_values": [
+        "pika_h3_flex_ref2va_v1_bf16.safetensors",
+        1.0
+      ],
+      "title": "Pika H3 Flex @1.0 (6-step)"
+    },
+    {
+      "id": 5,
+      "type": "CLIPLoader",
+      "pos": [
+        40,
+        130
+      ],
+      "size": [
+        420,
+        106
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            5
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "widgets_values": [
+        "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "minimax",
+        "default"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "VAELoader",
+      "pos": [
+        40,
+        270
+      ],
+      "size": [
+        420,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "minimax_h3_video_vae_int8_convrot.safetensors"
+      ],
+      "title": "H3 Video VAE"
+    },
+    {
+      "id": 7,
+      "type": "VAELoader",
+      "pos": [
+        40,
+        360
+      ],
+      "size": [
+        420,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            10
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "widgets_values": [
+        "minimax_h3_audio_vae_fp32.safetensors"
+      ],
+      "title": "H3 Audio VAE"
+    },
+    {
+      "id": 8,
+      "type": "LoadVideo",
+      "pos": [
+        40,
+        460
+      ],
+      "size": [
+        300,
+        240
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            11
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadVideo"
+      },
+      "widgets_values": [
+        "rough_cut_1344x768_124f.mp4",
+        "video"
+      ],
+      "title": "Rough cut (grey 128 empties)"
+    },
+    {
+      "id": 9,
+      "type": "GetVideoComponents",
+      "pos": [
+        390,
+        460
+      ],
+      "size": [
+        280,
+        100
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 11
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": [
+            12
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "GetVideoComponents"
+      }
+    },
+    {
+      "id": 10,
+      "type": "LoadVideo",
+      "pos": [
+        40,
+        740
+      ],
+      "size": [
+        300,
+        240
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            13
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadVideo"
+      },
+      "widgets_values": [
+        "mask_1344x768_124f.png",
+        "video"
+      ],
+      "title": "Redraw mask (white = repaint)"
+    },
+    {
+      "id": 11,
+      "type": "GetVideoComponents",
+      "pos": [
+        390,
+        740
+      ],
+      "size": [
+        280,
+        100
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 13
+        }
+      ],
+      "outputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "links": [
+            14
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "GetVideoComponents"
+      }
+    },
+    {
+      "id": 12,
+      "type": "ImageToMask",
+      "pos": [
+        720,
+        740
+      ],
+      "size": [
+        240,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "image",
+          "type": "IMAGE",
+          "link": 14
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "ImageToMask"
+      },
+      "widgets_values": [
+        "red"
+      ]
+    },
+    {
+      "id": 14,
+      "type": "VAEEncode",
+      "pos": [
+        1010,
+        460
+      ],
+      "size": [
+        260,
+        100
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "pixels",
+          "type": "IMAGE",
+          "link": 12
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            16
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEEncode"
+      }
+    },
+    {
+      "id": 15,
+      "type": "ReframeH3InpaintMask",
+      "pos": [
+        1010,
+        600
+      ],
+      "size": [
+        360,
+        220
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 16
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 8
+        },
+        {
+          "name": "redraw_mask",
+          "type": "MASK",
+          "link": 15
+        },
+        {
+          "name": "protect_mask",
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "name": "hole_mask",
+          "type": "MASK",
+          "link": null
+        },
+        {
+          "name": "partial_mask",
+          "type": "MASK",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "latent",
+          "type": "LATENT",
+          "links": [
+            18
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "preview",
+          "type": "IMAGE",
+          "links": [
+            17
+          ],
+          "slot_index": 1
+        },
+        {
+          "name": "report",
+          "type": "STRING",
+          "links": [],
+          "slot_index": 2
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ReframeH3InpaintMask"
+      },
+      "widgets_values": [
+        "redraw_wins",
+        0.0
+      ],
+      "title": "H3 cell-level repaint mask"
+    },
+    {
+      "id": 16,
+      "type": "LoadImage",
+      "pos": [
+        1010,
+        860
+      ],
+      "size": [
+        280,
+        320
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            19
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "widgets_values": [
+        "first_frame_ref.png",
+        "image"
+      ],
+      "title": "First-frame ref (optional)"
+    },
+    {
+      "id": 17,
+      "type": "MiniMaxH3ReferenceToVideo",
+      "pos": [
+        1430,
+        300
+      ],
+      "size": [
+        400,
+        330
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 5
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 6
+        },
+        {
+          "name": "audio_vae",
+          "type": "VAE",
+          "link": 10
+        },
+        {
+          "name": "ref_images.ref_image_0",
+          "type": "IMAGE",
+          "link": 19
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            20
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            21
+          ],
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "MiniMaxH3ReferenceToVideo"
+      },
+      "widgets_values": [
+        "[reference generation] Keep the rough cut's composition exactly. Fill every flat grey (RGB 128) area with scene-fitting background and props that match the surrounding shot's light, depth and style. Keep all non-grey subjects unchanged in their new positions; blend their edges naturally. Locked camera. (H3 6-section format — author writes the final prompt; <Picture 1> = first-frame reference.)",
+        1344,
+        768,
+        124,
+        "match"
+      ],
+      "title": "H3 Ref2V (prompt + 1344x768 + 124f)"
+    },
+    {
+      "id": 18,
+      "type": "LTXVSeparateAVLatent",
+      "pos": [
+        1890,
+        300
+      ],
+      "size": [
+        260,
+        70
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "av_latent",
+          "type": "LATENT",
+          "link": 21
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video_latent",
+          "type": "LATENT",
+          "links": [],
+          "slot_index": 0
+        },
+        {
+          "name": "audio_latent",
+          "type": "LATENT",
+          "links": [
+            22
+          ],
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LTXVSeparateAVLatent"
+      }
+    },
+    {
+      "id": 19,
+      "type": "LTXVConcatAVLatent",
+      "pos": [
+        1890,
+        430
+      ],
+      "size": [
+        260,
+        110
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video_latent",
+          "type": "LATENT",
+          "link": 18
+        },
+        {
+          "name": "audio_latent",
+          "type": "LATENT",
+          "link": 22
+        }
+      ],
+      "outputs": [
+        {
+          "name": "av_latent",
+          "type": "LATENT",
+          "links": [
+            23
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LTXVConcatAVLatent"
+      }
+    },
+    {
+      "id": 20,
+      "type": "RandomNoise",
+      "pos": [
+        2210,
+        150
+      ],
+      "size": [
+        240,
+        82
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "NOISE",
+          "type": "NOISE",
+          "links": [
+            24
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "RandomNoise"
+      },
+      "widgets_values": [
+        42,
+        "fixed"
+      ]
+    },
+    {
+      "id": 21,
+      "type": "BasicGuider",
+      "pos": [
+        2210,
+        270
+      ],
+      "size": [
+        240,
+        70
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 3
+        },
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 20
+        }
+      ],
+      "outputs": [
+        {
+          "name": "GUIDER",
+          "type": "GUIDER",
+          "links": [
+            25
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "BasicGuider"
+      }
+    },
+    {
+      "id": 22,
+      "type": "KSamplerSelect",
+      "pos": [
+        2210,
+        380
+      ],
+      "size": [
+        240,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "links": [
+            26
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "KSamplerSelect"
+      },
+      "widgets_values": [
+        "res_multistep"
+      ]
+    },
+    {
+      "id": 23,
+      "type": "BasicScheduler",
+      "pos": [
+        2210,
+        480
+      ],
+      "size": [
+        240,
+        106
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "links": [
+            27
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "BasicScheduler"
+      },
+      "widgets_values": [
+        "simple",
+        6,
+        1.0
+      ]
+    },
+    {
+      "id": 24,
+      "type": "SamplerCustomAdvanced",
+      "pos": [
+        2510,
+        270
+      ],
+      "size": [
+        280,
+        160
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "noise",
+          "type": "NOISE",
+          "link": 24
+        },
+        {
+          "name": "guider",
+          "type": "GUIDER",
+          "link": 25
+        },
+        {
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": 26
+        },
+        {
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": 27
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 23
+        }
+      ],
+      "outputs": [
+        {
+          "name": "output",
+          "type": "LATENT",
+          "links": [
+            28
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "denoised_output",
+          "type": "LATENT",
+          "links": [],
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SamplerCustomAdvanced"
+      }
+    },
+    {
+      "id": 25,
+      "type": "LTXVSeparateAVLatent",
+      "pos": [
+        2850,
+        270
+      ],
+      "size": [
+        260,
+        70
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "av_latent",
+          "type": "LATENT",
+          "link": 28
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video_latent",
+          "type": "LATENT",
+          "links": [
+            29
+          ],
+          "slot_index": 0
+        },
+        {
+          "name": "audio_latent",
+          "type": "LATENT",
+          "links": [],
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LTXVSeparateAVLatent"
+      }
+    },
+    {
+      "id": 26,
+      "type": "VAEDecode",
+      "pos": [
+        3170,
+        270
+      ],
+      "size": [
+        240,
+        58
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 29
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 9
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            30
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      }
+    },
+    {
+      "id": 27,
+      "type": "CreateVideo",
+      "pos": [
+        3470,
+        270
+      ],
+      "size": [
+        260,
+        100
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 30
+        },
+        {
+          "name": "audio",
+          "type": "AUDIO",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            31
+          ],
+          "slot_index": 0
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "CreateVideo"
+      },
+      "widgets_values": [
+        24.0
+      ]
+    },
+    {
+      "id": 28,
+      "type": "SaveVideo",
+      "pos": [
+        3790,
+        270
+      ],
+      "size": [
+        280,
+        140
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "link": 31
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "ReFrame/TEST_H3_reframe",
+        "auto",
+        "auto"
+      ]
+    },
+    {
+      "id": 29,
+      "type": "PreviewImage",
+      "pos": [
+        1430,
+        700
+      ],
+      "size": [
+        300,
+        240
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 17
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "PreviewImage"
+      },
+      "widgets_values": [],
+      "title": "Cell-map preview (red = repaint)"
+    }
+  ],
+  "links": [
+    [
+      1,
+      2,
+      0,
+      3,
+      0,
+      "ANY"
+    ],
+    [
+      2,
+      3,
+      0,
+      4,
+      0,
+      "ANY"
+    ],
+    [
+      3,
+      4,
+      0,
+      21,
+      0,
+      "ANY"
+    ],
+    [
+      4,
+      4,
+      0,
+      23,
+      0,
+      "ANY"
+    ],
+    [
+      5,
+      5,
+      0,
+      17,
+      0,
+      "ANY"
+    ],
+    [
+      6,
+      6,
+      0,
+      17,
+      1,
+      "ANY"
+    ],
+    [
+      7,
+      6,
+      0,
+      14,
+      1,
+      "ANY"
+    ],
+    [
+      8,
+      6,
+      0,
+      15,
+      1,
+      "ANY"
+    ],
+    [
+      9,
+      6,
+      0,
+      26,
+      1,
+      "ANY"
+    ],
+    [
+      10,
+      7,
+      0,
+      17,
+      2,
+      "ANY"
+    ],
+    [
+      11,
+      8,
+      0,
+      9,
+      0,
+      "ANY"
+    ],
+    [
+      12,
+      9,
+      0,
+      14,
+      0,
+      "ANY"
+    ],
+    [
+      13,
+      10,
+      0,
+      11,
+      0,
+      "ANY"
+    ],
+    [
+      14,
+      11,
+      0,
+      12,
+      0,
+      "ANY"
+    ],
+    [
+      15,
+      12,
+      0,
+      15,
+      2,
+      "ANY"
+    ],
+    [
+      16,
+      14,
+      0,
+      15,
+      0,
+      "ANY"
+    ],
+    [
+      17,
+      15,
+      1,
+      29,
+      0,
+      "ANY"
+    ],
+    [
+      18,
+      15,
+      0,
+      19,
+      0,
+      "ANY"
+    ],
+    [
+      19,
+      16,
+      0,
+      17,
+      3,
+      "ANY"
+    ],
+    [
+      20,
+      17,
+      0,
+      21,
+      1,
+      "ANY"
+    ],
+    [
+      21,
+      17,
+      1,
+      18,
+      0,
+      "ANY"
+    ],
+    [
+      22,
+      18,
+      1,
+      19,
+      1,
+      "ANY"
+    ],
+    [
+      23,
+      19,
+      0,
+      24,
+      4,
+      "ANY"
+    ],
+    [
+      24,
+      20,
+      0,
+      24,
+      0,
+      "ANY"
+    ],
+    [
+      25,
+      21,
+      0,
+      24,
+      1,
+      "ANY"
+    ],
+    [
+      26,
+      22,
+      0,
+      24,
+      2,
+      "ANY"
+    ],
+    [
+      27,
+      23,
+      0,
+      24,
+      3,
+      "ANY"
+    ],
+    [
+      28,
+      24,
+      0,
+      25,
+      0,
+      "ANY"
+    ],
+    [
+      29,
+      25,
+      0,
+      26,
+      0,
+      "ANY"
+    ],
+    [
+      30,
+      26,
+      0,
+      27,
+      0,
+      "ANY"
+    ],
+    [
+      31,
+      27,
+      0,
+      28,
+      0,
+      "ANY"
+    ]
+  ],
+  "groups": [
+    {
+      "id": 1,
+      "title": "1. Inputs (rough cut + mask + first-frame ref)",
+      "bounding": [
+        20,
+        -20,
+        950,
+        1050
+      ],
+      "color": "#4a6b53",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 2,
+      "title": "2. Encode + ReframeH3InpaintMask + H3 R2V",
+      "bounding": [
+        990,
+        280,
+        850,
+        950
+      ],
+      "color": "#3f789e",
+      "font_size": 24,
+      "flags": {}
+    },
+    {
+      "id": 3,
+      "title": "3. Sample (6 steps) + Decode + Save",
+      "bounding": [
+        1870,
+        130,
+        1230,
+        330
+      ],
+      "color": "#6b534a",
+      "font_size": 24,
+      "flags": {}
+    }
+  ],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}
