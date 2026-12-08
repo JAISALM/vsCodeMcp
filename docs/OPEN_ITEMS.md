@@ -28,7 +28,7 @@ Handle = **@learnhadithAndQuranDaily** (FINAL, D253). Launch Wed 2026-11-25.
 
 | # | Item | Owner | Status |
 |---|---|---|---|
-| 1.1 | Create the fresh Gmail → then 8 accounts (EN+ML × IG/YT/FB/X) | author | open (you) |
+| 1.1 | Create the fresh Gmail → then 8 accounts (EN+ML × IG/YT/FB/X) | author | **12-08 (author): YT/IG/FB (EN+ML) READY · X account + both profile pictures PENDING (one by one — X first)** |
 | 1.2 | Arabic calligraphy font into `fonts\` (or after 11-24 — D228) | author/agent | open |
 | 1.3 | ~~Day-2 topic~~ **BUILT 11-26** (`data\daily\2026-11-26\`) — day-3+ NOT built (channel idle since) | agent | done 11-26 — resume on 12-01+ confirmation |
 | 1.4 | Bio/profile copy for all 8 accounts (EN + ML) — once Gmail exists | agent | blocked on 1.1 |
