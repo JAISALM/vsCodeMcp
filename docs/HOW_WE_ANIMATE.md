@@ -129,6 +129,55 @@ the author judging four 6:42 versions on 2026-12-08.
     birds, drifting clouds, and a chicken walking/running across the ground to
     "make it more natural and feel authentic". The dawn lane keeps its glow orbs
     and falling drops unchanged.
+  11. **SVG limb pivots: `svgOrigin`, never `transformOrigin` px (author 12-08:
+      "the hand on the first 2 images are not aligned").** gsap `transformOrigin`
+      pixel values on an SVG `<g>` resolve against that group's BOUNDING BOX, so
+      every limb whose bbox min isn't the joint silently pivots around the wrong
+      point (arms swung as detached arcs off the body). Use `svgOrigin: "x y"` in
+      true user-space joint coords (film: hip `0 0`, shoulder `0 -84`; doodle:
+      hip `0 1676`, shoulder `0 1600`; chicken legs `-4 6` / `6 6`).
+  12. **The ink canopy must swallow the branches (author 12-08: "make it bigger so
+      the branches comes inside the outer layer").** The doodle canopy is one big
+      scalloped cloud-bump closed path (8 outward q-bumps, span ~x650-990 /
+      y1160-1440) drawn ON LAST (~6.6 s) with the drawn limb-forks and twigs
+      landing INSIDE the outline plus three inner scribbles in the cloud; trunk
+      stays bare below the canopy line. A canopy smaller than the skeleton reads
+      as a hat perched on it.
+  13. **Ambient life = resident actors with full continuity (author 12-08: "i see
+      it only in one frame, it should be there throughout the entire video … on
+      the side of the tree").** Background creatures are never one-shot
+      passers-by: the chicken patrols the tree's right-side zone (x 900-1040) for
+      ALL 40 s — facing flips via `tl.set` scaleX ±1 at turn points, continuous
+      leg scissor + body bob + periodic head-pecks. Its route zone must never
+      intersect the protagonist's path (the walker owns x 120-540). Stacked
+      x-moves on one property use `tl.to`, never stacked `fromTo` (every
+      `fromTo` immediateRenders its from-value at creation and fights over t=0).
+
+### Channel-1 scene inventory — 6:42 bakeoff reference (12-08)
+
+So the next video reuses instead of rediscovering. Both lanes share the locked
+script beats and the word-flow caption engine (`flow`/`sink`, per-word spans,
+0.30-0.34 s per word); only palette and life differ.
+
+**v2Fix dawn film** (`session_tmp\hf_6_42_v2film\compositions\film.html`):
+B_indigo dawn sky + light shafts; falling drops and glow orbs KEPT per author.
+Tree = 12 stroke-draw grow paths (depth 1 trunk / 2 limbs / 3 twigs, 1.2-5.4 s) +
+7 glowing orb clusters blooming at branch tips from 5.0 s (`back.out(1.6)`).
+Walker: walk cycle from 1.0 s (legs ±24°, arms ±18° counter-swing, 0.275 s step
+bob), travel x 120→420, sits on the stone ~9.5 s and stays seated to the end.
+Birds drift across the whole 36 s. Grass tufts + pebbles on the ground line.
+Audio: 40 s synthesized wind+shimmer bed (`assets\ambient.wav`) muxed AFTER the
+silent render (`ffmpeg -c:v copy -c:a aac -b:a 128k -shortest`).
+
+**Doodle ink lane** (`session_tmp\hf_6_42_doodle\compositions\doodle.html`):
+paper `#f2e9d8`, ink `#17132e`; two hills + ground line; grass tufts + pebbles.
+Two drifting clouds (40 s linear, two sky heights) + three drifting birds.
+Tree = 10 ink grow paths (1.5-5.5 s) + the scalloped cloud canopy (rule 12)
+drawing on last. Walker: same walk-cycle rig (hips `0 1676`, shoulders
+`0 1600`), travel 120→420, sits on the stone 9.5 s. Chicken: resident at the
+tree's right side for all 40 s (rule 13). Sun rises behind the hill ~24 s with
+ray strokes. Renders SILENT — the ambient bed is the film lane's approved mood;
+mux it onto the doodle only if the author asks.
 
 **Bottom line for the non-AI explainer:** "It's mostly a program that draws
 2400 pictures with math and ffmpeg joins them — like stop-motion where a
