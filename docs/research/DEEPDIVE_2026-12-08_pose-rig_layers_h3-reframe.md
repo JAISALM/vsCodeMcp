@@ -56,6 +56,11 @@ Author finds (X + Reddit), 12-08 18:05 IST. Fetched via CDP :9222 (author's Brav
   - **Profile pic ② (ML account):** peel the man from the approved Kiarostami render → recompose in a different palette/angle.
   - **6:42 verse series:** element extraction for the next verse's 2D/2.5D frames.
 - **Author's call:** install route (Pinokio 1-click vs manual clone) + 19.24 GB download.
+- **WORKFLOWS DOWNLOADED (author, 12-08 18:20: "download the workflows, keep a folder for layerdesign") → `workflows\layergen\`** (all UI 0.4, validated against the live :8188 server):
+  1. `kijai_ming_image_design_layer.json` — 18 nodes, 18/18 converted. **Kijai's design-layer graph** (the anchor from discussion #1 #6ab52d..., via pastebin UcuZbgs6): input image + layer-plan prompt ("Decompose this image into N layers…") in `TextEncodeMingImageEdit` → `EmptyQwenImageLayeredLatentImage` (1024², N layers, batch) → `SamplerCustomAdvanced` (euler, 12 steps, CFGGuider 2, zero-out negative) → VAEDecode → `LatentCutToBatch` → N RGBA PNGs.
+  2. `comfy_org_ming_image_t2i.json` — subgraph template, 23/23 converted (0.2 Design t2i; `TextGenerateV2`).
+  3. `comfy_org_ming_image_image_edit.json` — subgraph template, **89/89 converted** (0.2 Design edit; bounding boxes + `CreateBoundingBoxes` + `BuildJsonPromptIdeogram`; 6 benign unreachable-helper warnings).
+  **VERDICT: NO missing node classes in any file — Ming-Image nodes (incl. `TextEncodeMingImageEdit`, `EmptyQwenImageLayeredLatentImage`, `TextGenerateV2`) are CORE on our live tree (v0.4x) — NO custom packs needed. ONLY GAP = model files:** `ming_image_0.1_design_layer_int8_convrot` / `ming_image_0.2_design_int8_convrot` (diffusion) · `ming_image_0.1_ling_mini_2.0_layer_int8_convrot` / `ming_image_0.2_ling_mini_2.0_int8_convrot` (text encoder) · `ming_image_vae_bf16` — i.e. the 19.24 GB set (Comfy-Org/Ming-Image files or LayerGen-pinned). **Author's call: download the set?** (then test peel on the approved Kiarostami render — D192, his Queue)
 
 ## 3. ReFrameVideo H3 LoRA (VoidEclipseAI)
 
