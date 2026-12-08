@@ -85,20 +85,15 @@ the author judging four 6:42 versions on 2026-12-08.
    at a time at reading pace (~0.30-0.34 s per word, ~3 words/s). A long line stays
    on screen only as long as it takes to read it. The verse (beat 3) is staged as
    TWO half-verse frames, each flowing word by word, then the cite.
-   4. **Sound: small, pleasing NATURAL sounds, never music (author 12-08, two
-      correction rounds).** Round 1 retired the wind bed; round 2: the continuous
-      high-passed-noise shimmer ALSO "felt like a noise", and the author chose a
-      WORDLESS VOICE-LIKE HUM as the background voice. Current method
-      (`session_tmp\synth_natural2.py`, fixed seed, D041-safe): (a) a wordless
-      voice-like hum under everything at the lowest level - a harmonic stack
-      colored by vowel formants at ONE held pitch, amplitude breathing slowly
-      like breath (no pitch contour = no melody; halal by construction); (b) the
-      airy texture only as INTERMITTENT soft swells (4 events, 3 s envelopes,
-      softened grain); (c) intermittent lane animals: sparse dawn bird chirps
-      (dawn film) / chicken clucks + light chirps (ink lane). 40 s, faded in/out,
-      muxed after the silent render with ffmpeg (`-c:v copy -c:a aac`). D041
-      still governs: NO music, NO instruments, NO melody, NO Quran recitation.
-      Recorded sources swap the wav; the mix step does not change.
+    4. **Sound: birds + footsteps + grass rustle, NOTHING else (author 12-08,
+       three rounds: wind "noise", shimmer "noise", hum "like a motor sound" -
+       all rejected).** Final method (`session_tmp\synth_natural3.py`, fixed
+       seed, D041-safe): (a) sparse soft bird chirps; (b) footsteps synced to
+       the walk-cycle foot contacts (every 0.55 s, 1.0-9.0 s); (c) grass rustles
+       under every second step + a few ambient rustles. No beds, no hum, no
+       swells, no clucks. 40 s, faded in/out, muxed after the silent render with
+       ffmpeg (`-c:v copy -c:a aac`). D041 still governs: NO music, NO
+       instruments, NO melody, NO Quran recitation.
 5. **Locked constants:** 1080×1920 @ 30 fps, ~40 s, silent render + ambient mux,
    B_indigo dawn palette, Cormorant Garamond (verse/lines) + Cinzel (kicker/cite),
    watermark bottom edge, script words LOCKED (locked wording, staged pacing),
