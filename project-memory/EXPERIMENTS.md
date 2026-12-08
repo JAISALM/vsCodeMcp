@@ -2917,3 +2917,7 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 ## 2026-12-08 — SVG limb pivots: svgOrigin, not transformOrigin
 - **Bug:** author saw the walking stick's arms as detached floating arcs ("the hand on the first 2 images are not aligned"). Root cause: gsap `transformOrigin: "0px -84px"` on an SVG <g> is interpreted relative to the group's bounding box, so arm-b (bbox minX -14) pivoted 14 units off the shoulder and leg-b (bbox minX -20) 20 off the hip - limbs detached mid-swing.
 - **Fix:** `svgOrigin: "0 -84"` (user-space px, exact joint coords). Verified at 3/5/7/8s: arms connect at the shoulder in every stride phase, legs scissor at the hip. RULE: for any SVG-group rotation in HyperFrames comps, use svgOrigin with real user-space joint coords; transformOrigin px is bbox-relative and silently wrong whenever the bbox min != the joint.
+
+## 2026-12-08 — doodle canopy v2: branches inside the outer layer
+- **Author correction on the ink canopy:** first canopy blob read as a hat perched ON the branches; his sketch 2 shows the cloud canopy SWALLOWING them (branch strokes visible inside the outline). Fix = enlarge the closed scalloped path (8 outward q-bumps around an ellipse, rx~170/ry~140) so every drawn tip lands inside; inner scribbles re-placed inside the cloud. Same stroke-draw grow mechanism, same depth-4 timing.
+- **Read of the sketch:** canopy = scalloped cloud; branches inside; trunk bare below the canopy line - our skeleton already matched that, only the canopy size/placement was wrong.
