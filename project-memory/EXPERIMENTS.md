@@ -2921,3 +2921,8 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 ## 2026-12-08 — doodle canopy v2: branches inside the outer layer
 - **Author correction on the ink canopy:** first canopy blob read as a hat perched ON the branches; his sketch 2 shows the cloud canopy SWALLOWING them (branch strokes visible inside the outline). Fix = enlarge the closed scalloped path (8 outward q-bumps around an ellipse, rx~170/ry~140) so every drawn tip lands inside; inner scribbles re-placed inside the cloud. Same stroke-draw grow mechanism, same depth-4 timing.
 - **Read of the sketch:** canopy = scalloped cloud; branches inside; trunk bare below the canopy line - our skeleton already matched that, only the canopy size/placement was wrong.
+
+## 2026-12-08 — resident-actor pattern: continuous life in a side zone
+- **Author correction:** a background creature that appears in ONE window reads as a glitch ("i see it only in one frame, it should be there throughout the entire video"). Rule: ambient life gets FULL-FILM continuity; its ROUTE is placed in a zone that never crosses the protagonist's path (chicken patrols x900-1040 beside the tree; walker owns 120-540).
+- **Facing flips without re-rigging:** tl.set(scaleX:-1) at turn points mirrors the ink chicken around its local origin; x moves use tl.to (not fromTo) because stacked fromTo tweens on one property all immediateRender their from-value at creation and fight over the t=0 state.
+- **Peck cycle:** head wrapped in its own <g>, rotation dips yoyo repeat:1 staggered every 3.4s - cheap, reads as chicken behaviour during the walk.
