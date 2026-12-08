@@ -36,6 +36,13 @@ Author finds (X + Reddit), 12-08 18:05 IST. Fetched via CDP :9222 (author's Brav
   - **Pop-art / ads (author's call):** the Motion FX templates ARE pop-art choreography; music-driven face rig = an S1 option.
 - **Known rough edges (from the same thread, community):** "eyes don't move properly" (@theccfl); nose/ear micro-motion gap (@Hjjjhhgtyu99) — v1, expect tuning passes.
 - **Local fit:** H3 ref2va int8 ✓ · Wan 2.2 VACE weights **unverified** · LTX 2.5 weights **unverified** → H3 route (workflow 06) is the priority; missing = Sapiens2 pack + checkpoint + Fun ControlNet-Union.
+- **SETUP STATUS (author's call, 12-08 evening: "lets set it up — install and prepare a workflow for testing"):**
+  - **PACKS INSTALLED** (live tree `custom_nodes`): `kijai/ComfyUI-Sapiens2` + `systms-ai/ComfyUI-SYSTMS-Pose` (clone rc=0; SYSTMS requirements numpy/pillow/opencv-python already satisfied by the tree's python_embeded; Sapiens2 has no requirements.txt — uses existing torch).
+  - **CHECKPOINT (downloading, job pwsh-303):** `sapiens2_1b_pose.safetensors` (6.08 GB, facebook/sapiens2-pose-1b — exact name from workflow 06's `Sapiens2Loader` widget) → `models\sapiens2\`.
+  - **CONTROLNET-UNION (downloading, job pwsh-303):** `minimax_h3_fun_controlnet_union_pruned_int8_convrot.safetensors` (**2.30 GB** — exact name match; Comfy-Org/MiniMax-H3/model_patches) → `models\model_patches\`. (bf16 = 4.2 GB, 2.0-variant = 4.5 GB — not needed.)
+  - **TEST WORKFLOW SAVED:** `workflows\systms_pose\06_minimax_h3_fun_controlnet_pose.json` (25 nodes / 31 links, UI 0.4 numeric) — H3 Ref2V + Fun ControlNet-Union, `strong_wink` Face Motion FX, 576×768, 73f @24fps; LoadImage placeholder `target_portrait.png` = author drops in any target portrait (e.g. Jaisal's approved face reference).
+  - **REST OF THE H3 CHAIN ALREADY LOCAL:** `minimax_h3_ref2va_pruned_int8_convrot` ✓ · `minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16` ✓ · `qwen3vl_32b_minimax_h3_nvfp4_awq` ✓ · `minimax_h3_video_vae_int8_convrot` ✓ + `minimax_h3_audio_vae_fp32` ✓.
+  - **VALIDATION 12-08 (pre-restart): exactly 5 errors = the 2 pending items** — 4× unknown SYSTMS/Sapiens2 classes (packs installed but the author's server not yet restarted) + 1× ControlNet-Union not yet in `model_patches` (downloading). Everything else resolved (incl. `MiniMaxH3FunControlNetApply` = core ✓). **→ after author restarts ComfyUI + download completes: expect 0/0.**
 
 ## 2. LayerGen (cocktailpeanut) + Ming-Image-0.2-Design-Layer
 
@@ -61,6 +68,8 @@ Author finds (X + Reddit), 12-08 18:05 IST. Fetched via CDP :9222 (author's Brav
   2. `comfy_org_ming_image_t2i.json` — subgraph template, 23/23 converted (0.2 Design t2i; `TextGenerateV2`).
   3. `comfy_org_ming_image_image_edit.json` — subgraph template, **89/89 converted** (0.2 Design edit; bounding boxes + `CreateBoundingBoxes` + `BuildJsonPromptIdeogram`; 6 benign unreachable-helper warnings).
   **VERDICT: NO missing node classes in any file — Ming-Image nodes (incl. `TextEncodeMingImageEdit`, `EmptyQwenImageLayeredLatentImage`, `TextGenerateV2`) are CORE on our live tree (v0.4x) — NO custom packs needed. ONLY GAP = model files:** `ming_image_0.1_design_layer_int8_convrot` / `ming_image_0.2_design_int8_convrot` (diffusion) · `ming_image_0.1_ling_mini_2.0_layer_int8_convrot` / `ming_image_0.2_ling_mini_2.0_int8_convrot` (text encoder) · `ming_image_vae_bf16` — i.e. the 19.24 GB set (Comfy-Org/Ming-Image files or LayerGen-pinned). **Author's call: download the set?** (then test peel on the approved Kiarostami render — D192, his Queue)
+- **DOWNLOAD FINALIZED + STARTED (author: "kick in the downloading session", 12-08 evening):** the LayerGen-pinned **0.2 layer set — 19.24 GB exactly** (job pwsh-303, size-verified, resume-safe): `ming_image_0.2_design_layer_int8_convrot.safetensors` (6.175 GB → `diffusion_models\`) + `ming_image_0.2_ling_mini_2.0_layer_w4a8.safetensors` (12.814 GB → `text_encoders\`) + `ming_image_vae_bf16.safetensors` (254 MB → `vae\`). **Kijai's layer workflow ADAPTED to the 0.2 names** (`kijai_ming_image_design_layer.json`: 0.1 names + `Ming-image\` subfolder prefix → top-level 0.2 filenames; re-fetched fresh from pastebin, literal replacements — JSON parse OK: 18 nodes / 24 links / version 0.4 numeric; 0.2-design ×2 + 0.2-ling-w4a8 ×2; zero 0.1 remnants; no BOM). Optional extras NOT downloaded (add later if wanted): `ming_image_0.2_design_int8_convrot` (6.2 GB, official t2i/edit templates) + `ming_image_0.2_ling_mini_2.0_int8_convrot` (19.5 GB).
+- **E-DRIVE CLEANUP (author's call, 12-08):** `qwen_image_edit_2511_bf16.safetensors` (38.05 GB) → **moved to `F:\comfyui_parked\`** (only consumer = `QWEN_click_multiple_character_angles-v1.0.json` — author will retry that workflow with local `qwen_image_2.1_bf16`; if it fails, bring 2511 back) · `Krea2Realism_V1.safetensors` (12.5 GB) → **deleted** (superseded by `Krea2-realism-V2` LoRA + base model; only old S1 sheet workflows referenced it) · **text-encoder audit: NO Krea2Realism-specific text encoder exists in either tree's `text_encoders\`** — nothing to delete there; the Krea2 chain's `qwen3vl_4b_fp8_scaled` (5 GB) is shared with Qwen workflows → kept per author's constraint · E free: 20.5 GB → **70.8 GB**.
 
 ## 3. ReFrameVideo H3 LoRA (VoidEclipseAI)
 
@@ -77,7 +86,7 @@ Author finds (X + Reddit), 12-08 18:05 IST. Fetched via CDP :9222 (author's Brav
   - **6:42 / future verses:** fix a composition miss in `d_visual` (element too close to frame edge) post-hoc instead of re-rolling.
 - **Author's call:** download the small LoRA + install `ComfyUI-Reframe` → agent builds + validates the reframe workflow (D192), author queues.
 
-## 4. Decision queue (D367 — author picks; nothing installed yet)
+## 4. Decision queue (D367 — 12-08 evening: ① SYSTMS-Pose setup + ② LayerGen 19.24 GB set APPROVED & in progress (packs installed, downloads running job pwsh-303); ③ ReFrameVideo LoRA + pack and ④ LayerGen standalone app still open)
 
 | Priority option | Action | Cost | Serves |
 |---|---|---|---|

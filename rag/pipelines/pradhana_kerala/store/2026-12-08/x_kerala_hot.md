@@ -2,105 +2,75 @@
 
 ## query: Kerala
 
-1. [2026-12-07T05:16:34.000Z] https://x.com/i/status/2129807255919091783
-   According to Manorama News survey, 71.9% in Kerala want Rahul Gandhi as PM while Modi gets just 21.7% !
+1. [2026-12-06T01:54:11.000Z] https://x.com/i/status/2129393937345552533
+   Pooyamkutty is a scenic forest-fringed village in the Kothamangalam taluk of Ernakulam district, Kerala , situated along the Pooyamkutty River. Located about 27 km from Kothamangalam town via Thattekkad and Kuttampuzha, it is famous for its dense greenery, river crossings, and as
 
-2. [2026-12-02T03:59:23.000Z] https://x.com/i/status/2127975892215624156
-   Those who experienced it in a packed theatres will know the feeling #Scene
+2. [2026-12-08T10:24:11.000Z] https://x.com/i/status/2130247058128781390
+   A Christian family in Kerala wants to return to its ancestral Hindu faith. With their applications for a temple ceremony pending, the Kerala High Court is examining questions about the conversion process. #Kerala
 
-3. [2026-12-06T16:15:29.000Z] https://x.com/i/status/2129610690503860368
-   WATCH: SANAN'S FIRST GOAL FOR KERALA BLASTERS.
+3. [2026-12-08T08:08:46.000Z] https://x.com/i/status/2130212979367121082
+   Keralam VD Satheesan government has failed Sabarimala pilgrims, says BJP MLA B Gopakumar.
 
-4. [2026-12-07T11:01:51.000Z] https://x.com/i/status/2129894148560085193
-   Kerala Blasters first team hotel bills remain unpaid. The team could face eviction from the hotel and potential legal action at any time. @zillizsng
+4. [2026-12-08T06:56:16.000Z] https://x.com/i/status/2130194733184254088
+   CM Vijay is playing 6D CHESS The restrictions he made on transporting construction materials across TN state borders have pushed Kerala to explore alternative sources, including river-sand mining after 10 years of suspension. Good job executing it by Minister.
 
-5. [2026-12-05T05:43:04.000Z] https://x.com/i/status/2129089151240970312
-   A mother’s heart beats beneath the khaki. An ocean of affection, a shelter of love, offering comfort and reassurance to a little pilgrim amidst the sea of devotees. Sabarimala, Keralam @chennithala
+5. [2026-12-01T07:15:19.000Z] https://x.com/i/status/2127662814794076328
+   Idukki, Keralam
 
-6. [2026-12-01T18:46:18.000Z] https://x.com/i/status/2127836706057691395
-   India is beyond saving, the broader national situation is irreversible. Our only option left is to protect our state. Just like Tamil Nadu stays independent with regional parties working solely for TN, we must keep Kerala safe and away from North Indian politics.
+6. [2026-12-07T11:35:28.000Z] https://x.com/i/status/2129902609289105800
+   An action scene from an Indian movie.
 
-7. [2026-12-06T11:09:41.000Z] https://x.com/i/status/2129533735171170772
-   Keralam: Joint team begins safety audit at Guruvayur flat after explosion; Adani gas rules out likely PNG leak.
+7. [2026-12-08T03:39:33.000Z] https://x.com/i/status/2130145229114347639
+   Keralam: Sabarimala prasadam parcel service gains popularity, crosses ₹45 lakh in orders. Devotees can book parcels by scanning a QR code at the counter and providing the delivery address, the quantity of Aravana required and other details. A verification number is generated,
 
-8. [2026-12-06T06:17:11.000Z] https://x.com/i/status/2129460122443301014
-   We Hindus bow to Bhagavan Ayyappa’s sacred Aravana prasadam, touch it to our eyes, and consume it with utmost reverence. But in Kerala , a Hindu girl and a Muslim girl casually mixed this divine prasadam with ice cream and ate it like ordinary dessert with zero respect for its
-
-9. [2026-12-04T08:48:04.000Z] https://x.com/i/status/2128773319566807418
-   Kerala leads India with 3.4M watch hours of ISL on YouTube. Kerala Blasters lead all clubs on watch hours (3.11M) and played in 5 of the top 10 most-watched matches, including the top 3. #IndianFootball #KBFC @KhelNow
-
-10. [2026-12-07T10:31:41.000Z] https://x.com/i/status/2129886556555194763
-   #WATCH | Kochi, Keralam | On Nipah Virus Disease alert in Telangana, Dr Rajeev Jayadevan, Convenor of the IMA Research Cell, says, “Nipah is a dangerous viral infection that carries an extremely high risk of death if a person gets infected. The mortality risk can range from 40%
+8. [2026-12-06T09:28:32.000Z] https://x.com/i/status/2129508278296281179
+   Kerala High court just reminded Tamilans that Munnar still belongs to Kerala . @vdsatheesan
 
 ## query: കേരളം
 
-1. [2026-12-04T16:39:47.000Z] https://x.com/i/status/2128892032047579153
-   എൻ്റെ സ്വന്തം കേരളം
+1. [2026-11-29T19:11:54.000Z] https://x.com/i/status/2127118370919289021
+   മലപ്പുറത്തെ കുറിച്ച് പറയുമ്പോൾ ഹാഷമിക്ക് ഇത്ര പൊള്ളുന്നത് എന്തിനാണ് അതെ ഹാഷമി മലപ്പുറം കേരളത്തിലാണ് അത് പോല്ലേ കേരളം ഇന്ത്യയിൽ ആണ് അത് മറക്കരുത്..
 
-2. [2026-12-05T05:11:47.000Z] https://x.com/i/status/2129081277173366989
-   കേരളം കണികണ്ടുണരുന്ന വഞ്ചന.
+2. [2026-12-08T04:35:51.000Z] https://x.com/i/status/2130159396772815325
+   apparently UDF spent more than a thousand crores extra for a period riddled with power cuts. Lol @vdsatheesan
 
-3. [2026-12-06T06:57:33.000Z] https://x.com/i/status/2129470281781743887
-   ഭരണം മാറി സ്വിച്ച് ഇട്ടപോലെ ആണ് കേരളത്തിലെ സ്ഥിതി മോശം ആയത്. ചില സാംസ്കാരിക നായകന്മാർ എന്നിട്ട് പ്രസംഗിക്കും കേരളം കൈവരിച്ച് നേട്ടങ്ങൾ മാറി മാറി ഭാരിച്ച സർക്കാരുകൾ സംഭാവന ആണ്. ഇടതുപക്ഷ തുടർ ഭരണം കേരളത്തിനു ആപത്താണ് എന്നൊക്കെ, ശുദ്ധ നുണ!
+3. [2026-12-08T07:03:59.000Z] https://x.com/i/status/2130196675625115716
+   ന്യായീകരിക്ക് fact of the matter is Pinarayi brought powercuts under control at affordable cost and VDS idiot put us back in the dark ages despite paying huge money to buy power now the next question is who ate up that money?
 
-4. [2026-11-05T17:30:44.000Z] https://x.com/i/status/2118395605349548539
-   രാഹുൽജിയുടെ 10 ലക്ഷം ഒന്നുമില്ല. എണ്ണാൻ കഴിയും എങ്കിൽ എണ്ണിക്കോ… കേരളം തൃശ്ശൂർ
+4. [2026-12-08T07:23:00.000Z] https://x.com/i/status/2130201460633936066
+   അല്ലാതെ സത്യം ആയത് കൊണ്ടല്ല അല്ലെ. കേരളത്തിലെ പൊതുമേഖല ഇടത് പക്ഷം പൊളിച്ചടുക്കി കയ്യിൽ തന്നിട്ടുണ്ട് സ്ഥാപനങ്ങൾ വമ്പൻ സഞ്ചിതനഷ്ടത്തിൽ ആണ് കഴിഞ്ഞ 3 വർഷം കേരളം ഭരിച്ചത് കോൺഗ്രസ് അല്ല എന്നാണ് എന്റെ അറിവ് ഇനി ഋഷി യുടെ തോന്നൽ ആണോ എന്ന് അറിയില്ല
 
-5. [2026-12-04T11:09:28.000Z] https://x.com/i/status/2128808901126889713
-   സുവർണ കേരളം ഭാഗ്യക്കുറി നറുക്കെടുപ്പ് ഫലം
+5. [2026-12-03T06:54:59.000Z] https://x.com/i/status/2128382473843179686
+   വലിയ മാറ്റം!! കേരളം ആഗ്രഹിച്ച മാറ്റം!! റോഡ് പൊളിക്കാൻ വരട്ടെ. പഴയ ശീലങ്ങളൊക്കെ മാറുകയാണ്. പൊതുമരാമത്ത് വകുപ്പിന്റെ അനുമതിയില്ലാതെ ഇനി വാട്ടർ അതോറിറ്റിക്ക് റോഡ് പൊളിക്കാനാവില്ല. പൈപ്പ് ലൈനുകൾക്കായി എടുത്ത കുഴികൾ നൂറിലേറെ റോഡുകളെയാണ് ബാധിച്ചിരിക്കുന്നത്. 1/
 
-6. [2026-12-06T05:43:57.000Z] https://x.com/i/status/2129451760238375336
-   ചൈനയിൽ ജനാതിപത്യം ഇല്ല എന്ന് വിലപിക്കുന്ന ആളുകളോട്, ജനങ്ങളുടെ ജീവിത നിലവാരം ഉയർത്തുന്ന ഒരു സിസ്റ്റം, ജനങ്ങൾ ആഗ്രഹിക്കുന്ന ഭരണം അതാണ് ജനാതിപത്യം കൊണ്ടു ഉദ്ദേശിക്കുന്നത്. കാര്യം നടന്നാൽ പോരെ നിങ്ങൾ ഉദ്ദേശിക്കുന്ന രീതിയിൽ തന്നെ നടക്കണം എന്നുണ്ടോ.
+6. [2026-12-08T11:29:26.000Z] https://x.com/i/status/2130263478086848575
+   കേരളം നേരിട്ടുകൊണ്ടിരുന്ന വലിയൊരു പ്രശ്നം ആയിരുന്ന കൂലിപ്പണിക്കാരുടെ ക്ഷാമം എന്ന വലിയ പ്രശ്നത്തിന് പരിഹാരം കണ്ട കാലടിയിലെ എത്തപൈക്കു കേരള ജനതയുടെ നന്ദി അറിയിച്ചുകൊള്ളുന്നു...
 
-7. [2026-12-06T05:52:04.000Z] https://x.com/i/status/2129453804307492920
-   ജാതി വ്യവസ്ഥ നില നിർത്തി കൊണ്ട് കേരളം ഒരു 30,000 pci ൽ എത്തിച്ചാൽ ഇയാൾ ഓംബ്ര പറഞ്ഞു മാറി നിൽക്കുമോ കുറെ അടി. സ്വാതന്ത്ര്യം in its ideals associated with representation, equality before law, Parliament and Fundamental rights is a western innovation.Theres beauty in it.
+7. [2026-12-08T07:05:52.000Z] https://x.com/i/status/2130197150579720543
+   കോഴിക്കോട്ടെ പിഞ്ചു കുഞ്ഞുങ്ങളുടെ എസ്എംഎ ചികിത്സയ്ക്കായി കേരളം പിരിച്ചു നൽകിയ തുക 50 കോടി കവിഞ്ഞു #smatreatment #SMAAwareness #smachildren #MedicalSupport
 
-8. [2026-12-06T07:11:40.000Z] https://x.com/i/status/2129473832868061451
-   കേരളം വിട്ട് കഴിഞ്ഞ്, ഡിസംബർ കാണാന്‍ ഈ പ്രാവശ്യം ആണ്‌ കഴിഞ്ഞത്...എന്റെ ഓര്‍മയില്‍ ക്രിസ്മസ് സ്റ്റാറുകളുടെ എണ്ണം ഇതിലും കൂടുതല്‍ ഉണ്ടായിരുന്നു..കടകളില്‍, വീടുകളില്‍.. സമയം ആയിട്ടില്ല? അതോ ആര്‍ക്കും ഇപ്പോള്‍ സമയം ഇല്ലേ?
+8. [2026-12-08T05:43:07.000Z] https://x.com/i/status/2130176324837020002
+   മാധ്യമങ്ങൾക്കിതെന്തുപറ്റി, മുഖ്യമന്ത്രിയുടെ ബാധ കൂടിയതാകുമോ? കേരളം ബാറ്ററി സ്റ്റോറേജ് പദ്ധതികൾ ഒന്നും ഏറ്റെടുത്തില്ല, കർണ്ണാടകയും ആന്ധ്രയുമൊക്കെ പതിനായിരക്കണിക്കിന് മെഗാവാട്ട് പദ്ധതികൾ നടപ്പാക്കിക്കഴിഞ്ഞു എന്നായിരുന്നു ഏതാനും ദിവസം മുമ്പ് ബഹു. മുഖ്യമന്ത്രി മാധ്യമങ്ങളോട്
 
-9. [2026-11-25T05:34:19.000Z] https://x.com/i/status/2125463068255936539
-   മലയാള സിനിമക്ക് കേരളം കഴിഞ്ഞാൽ മാർക്കറ്റ് ഉള്ള സ്ഥലം ആണ് Overseas. Doomsday,Dune പോലെ ഉള്ള വമ്പൻ ഹോളിവുഡ് പടം, കൂടെ srk ടെ പടവും. നല്ല മെയിൻ ഏത് സ്ക്രീൻ കിട്ടാൻ ആണ് Gcc, uk, NA, Aus -Nz, ജർമ്മനി ഒക്കെ . @AVDdxb
-
-10. [2026-12-07T05:08:06.000Z] https://x.com/i/status/2129805125145534475
-   കേരളം വീണ്ടും ഇരുട്ടിലേക്കോ? ഇടുക്കിയിൽ ജലനിരപ്പ് താഴ്ന്നു; മൂലമറ്റത്ത് ഉത്പാദനം കുത്തനെ കുറച്ചു, സംസ്ഥാനം പ്രതിസന്ധിയിലേക്ക് #KeralaPowerCrisis #idukkidam #moolamattom #KSEB #PowerGeneration #ElectricityShortage #HydroelectricPower #EnergyCrisis #KeralaNews #janayugomonline
-
-11. [2026-12-05T16:02:52.000Z] https://x.com/i/status/2129245127633936564
-   കൈക്കൂലിയിൽ മുങ്ങിയ കേരളം ! @INCKerala
-
-12. [2026-12-02T14:54:46.000Z] https://x.com/i/status/2128140824059994281
-   സതീഷേട്ടന്റെ അടുത്ത നുണ നിയമസഭയിൽ: "കഴിഞ്ഞ സർക്കാർ കാലത്ത് വിലക്കയറ്റം 9.04%, ഇപ്പോൾ 6.22%. ഞങ്ങൾ കുറച്ചു" അണികളിൽ നിന്ന് കൈ അടി കിട്ടി....പക്ഷേ പറഞ്ഞത് പച്ചയായ നുണ തെളിവ് സഹിതം ആ നുണ പൊളിക്കുന്നു ത്രെഡ്
+9. [2026-12-01T04:08:54.000Z] https://x.com/i/status/2127615900996215031
+   ഇയാളെ, പിണറായിയുമായി താരതമ്യം ചെയ്യുന്ന മൂരികൾ ഉള്ള നാടൻ കേരളം
 
 ## query: Kochi OR Thrissur OR Kozhikode
 
-1. [2026-12-04T03:50:00.000Z] https://x.com/i/status/2128698306532446309
-   #Kochi eyes a ₹10,000 crore #AICity near Nedumbassery! CIAL’s proposed mega hub aims to attract AI companies, #GCCs , data centres and R&D centres, with potential for 75,000 direct jobs and 1.52 lakh indirect jobs. #Kerala #AI #DataCentres #Investment
+1. [2026-12-03T16:41:41.000Z] https://x.com/i/status/2128530120138961167
+   Oh Kochi was lovely
 
-2. [2026-12-05T16:12:04.000Z] https://x.com/i/status/2129247441270591712
-   A six lane highway cutting a city in two is not something any city should be proud of. Kochi needed an inner and outer ring road. Diverting traffic at Kodungalloor, Cheranalloor and Aroor around the city core, leaving the old NH66 to be a transit-centric multimodal corridor.
+2. [2026-12-05T04:25:43.000Z] https://x.com/i/status/2129069682510692537
+   Hello! Today is a relaxed day. I will be speaking to Mr. Raju Mathew, Malayala Manorama (Kottayam) Bureau Chief about my book, The Liver Doctor for this much awaited session at Manorama Hortus, the literature festival at Kochi . If you are around, come say Hi!
 
-3. [2026-12-06T12:00:04.000Z] https://x.com/i/status/2129546414493757802
-   'This is awful': Shashi Tharoor on Rs 40,000 Delhi- Kochi airfares, says train travel could take up four days of limited holiday time
+3. [2026-12-08T05:32:21.000Z] https://x.com/i/status/2130173614498680961
+   A migrant woman from Assam was allegedly gang-raped and robbed near a railway track in Kalamassery, Kochi on Sunday night while she was returning home. The incident took place around 10.30 pm. Speaking to South First, Kalamassery police said eight people have been taken into
 
-4. [2026-12-05T04:48:15.000Z] https://x.com/i/status/2129075354690285647
-   Vytilla is such a conundrum! On one side it is an example of how poor urban planning has resulted in unbelievable traffic congestion. On the other side it's one of India's BEST examples of urban transit (Water Metro, bus station & metro in one place) @KeralaTourism
+4. [2026-12-07T01:52:10.000Z] https://x.com/i/status/2129755819143299106
+   Govt is planning to increase the rates in Kochi Water Metro to increase the revenue of the system and to make it economically sustainable
 
-5. [2026-12-06T17:54:26.000Z] https://x.com/i/status/2129635591146930588
-   Can Mumbai beat its traffic by taking the water route? Kochi Water Metro se inspired Mumbai Water Metro ke Phase 1 mein 16 routes aur 26 terminals planned hain. @theindianorigin91
+5. [2026-12-01T10:04:29.000Z] https://x.com/i/status/2127705384148418668
+   it's kochi
 
 6. [2026-12-05T04:10:03.000Z] https://x.com/i/status/2129065740125065474
    See you in Kochi tomorrow! #KyaBoltiKeralam
-
-7. [2026-12-06T06:58:09.000Z] https://x.com/i/status/2129470433087168643
-   These fancy, yet empty dryfruit shops are now popping up at highway pitstops too. Saw a new one on the Bangalore-Mangalore highway. Somebody needs to study their business model.
-
-8. [2026-12-06T08:12:58.000Z] https://x.com/i/status/2129489262748029291
-   Usually, shops change renters within an year or 2. Not these dry fruit shops, where I rarely see customers. This shop is still there, 4 years after we moved to Kochi .
-
-9. [2026-12-04T15:20:11.000Z] https://x.com/i/status/2128871999011504474
-   So @Manojexpress
-
-10. [2026-12-05T14:39:48.000Z] https://x.com/i/status/2129224222027485550
-   Declare Kochi as a hub, instead of limiting it to just metros and choking Kerala airline travel.
-
-11. [2026-12-02T07:12:19.000Z] https://x.com/i/status/2128024447919821201
-   വൺവേ തെറ്റിച്ച് ബസും കാറും; ദൃശ്യങ്ങൾ പകർത്തി ജഡ്ജി; ഡ്രൈവർമാരുടെ ലൈസൻസ് സസ്പെൻഡ് ചെയ്തു #Kochi #TrafficViolation #KeralaMVD

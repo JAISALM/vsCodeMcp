@@ -2,31 +2,23 @@
 
 1. പലതരം ചായകൾ, വിവിധ രുചികൾ , ഒരേ വികാരം! നിങ്ങളും ഇങ്ങനെയാണോ ചായ ഉണ്ടാക്കുന്നത്?
    https://www.manoramaonline.com/cooking/food-news/2025/05/20/how-to-make-perfect-tea.html
-2. റോഡരികിലെ കെട്ടിടനിർമാണം: നടപടി ഇനി കർശനം, വീടുകൾക്ക് ഉൾപ്പെടെ ബാധകം
-   https://www.manoramaonline.com/news/latest-news/2026/12/08/new-construction-rules-near-highways-in-kerala.html
-3. ശബരിമലയിൽ വൻ ഭക്തജന തിരക്ക്; പമ്പയിൽ നിയന്ത്രണം, ചെയിൻ സർവീസ് ഉൾപ്പെടെ നിർത്തിവച്ചു
-   https://www.manoramaonline.com/news/latest-news/2026/12/07/sabarimala-witness-massive-pilgrim-rush-and-heavy-crowd.html
-4. കോഴിക്കോട് ബീച്ചിന്റെ ചില ഭാഗങ്ങളിൽ നിയന്ത്രണം; സംഘംചേരരുത്, സഞ്ചരിക്കരുത്: ഉത്തരവിറങ്ങി
-   https://www.manoramaonline.com/news/latest-news/2026/12/07/kozhikode-beach-night-restrictions-district-administration-cracks-down-on-late-night-crowds.html
-5. വിവാഹിതയായ യുവതിയെ കൂട്ട ബലാത്സംഗം ചെയ്തു; കളമശേരിയിൽ എട്ട് പേർ കസ്റ്റഡിയിൽ
-   https://www.manoramaonline.com/news/latest-news/2026/12/07/kalamassery-police-detain-six-migrant-workers-over-alleged-assault-of-assam-woman.html
-6. വിവാഹത്തിനെത്താത്ത സൂപ്പർ താരങ്ങളോട് പിണങ്ങി റിങ്കു സിങ്! ധോണി, കോലി, രോഹിത് എന്നിവരെ ‘അൺഫോളോ’ ചെയ്തോ? സത്യം ഇതാണ്...
-   https://www.manoramaonline.com/sports/cricket/2026/12/07/rinku-singh-and-priya-saroj-marriage-instagram-unfollow-super-stars.html
-7. ഓസ്ട്രേലിയൻ സ്പിന്നർ അജ്ഞാത യുവതിയെ ചുംബിച്ചു, ഭാര്യയ്ക്കു വഞ്ചിക്കപ്പെട്ടെന്ന തോന്നൽ; വീണ്ടും വിവാദം കത്തിച്ച് ഖവാജ
-   https://www.manoramaonline.com/sports/cricket/2026/12/07/usman-khawaja-autobiography-controversy-nathan-lyon-kissing-scandal.html
-8. ബാറ്റിങ്ങിലും ബോളിങ്ങിലും സര്‍വാധിപത്യം, ബറോഡയ്ക്ക് സയ്യിദ് മുഷ്താഖ് അലി ട്രോഫിയിൽ മൂന്നാം കിരീടം
-   https://www.manoramaonline.com/sports/cricket/2026/12/07/baroda-wins-syed-mushtaq-ali-trophy.html
-9. Manorama Hortus ‘ദക്ഷിണാഫ്രിക്കൻ പേസറെ അന്ന് ബാറ്റു കൊണ്ട് അടിക്കാനാണു പോയത്, ആ രീതിയിലായിരുന്നു സംസാരം’
-   https://www.manoramaonline.com/sports/cricket/2026/12/07/sreesanth-andre-nel-sledge-johannesburg-test-2006-memory-manorama-hortus.html
-10. Manorama Hortus ‘സഞ്ജുവിന്റെ കാര്യത്തിൽ ഒരു മെസ്സഞ്ചറുടെ റോൾ, കഴിവുള്ളതു കൊണ്ട് ഉയരത്തിലെത്തി, സഹായിച്ചത് ഒരാളുടെ നിർദേശപ്രകാരം’
-   https://www.manoramaonline.com/sports/cricket/2026/12/07/sreesanth-on-sanju-samson-career-manorama-hortus.html
-11. ‘പുസ്തകത്തിൽ നിന്ന് ഒന്നും കോപ്പി അടിച്ചിട്ടില്ല’; ടി.ഡി രാമകൃഷ്ണന് മറുപടിയുമായി ‘മായൻ’ സംവിധായകൻ ജിതിൻ കെ. ജോസ്
-   https://www.manoramaonline.com/movies/movie-news/2026/12/07/jithin-k-jose-replies-to-td-rama-krishnan-mayan-movie-controversy.html
-12. ‘ആ പണം മൊബൈൽ വാങ്ങാന്‍ കൊടുത്തതല്ല, സന്തോഷം കൊണ്ട്’: വൈറല്‍ വിഡിയോയിൽ മോക്ഷ
-   https://www.manoramaonline.com/movies/movie-news/2026/12/07/actress-mokksha-viral-video-truth.html
-13. ഈ വർഷം രണ്ടാമത്തെ ഹിറ്റുമായി ജയസൂര്യ; ഇതുവരെ ‘മായൻ’ വാരിയത് 35 കോടി
-   https://www.manoramaonline.com/movies/movie-news/2026/12/07/jayasurya-mayan-movie-box-office-collection.html
-14. 33 വർഷങ്ങൾക്ക് ശേഷം ‘ജെന്റിൽമാൻ’; ഡിസംബർ 11ന് വീണ്ടും വെള്ളിത്തിരയിലേക്ക്
-   https://www.manoramaonline.com/movies/movie-news/2026/12/07/gentleman-movie-re-release-4k.html
-15. മമ്മൂക്ക വീട്ടിലെത്തി ആശംസയേകി, കല്യാണം കഴിഞ്ഞ് കീർത്തന പൂണൈയിലേക്ക്: ആശ ശരത്തിന്റെ മകളുടെ വിവാഹ വിഡിയോ
-   https://www.manoramaonline.com/movies/movie-news/2026/12/07/asha-sharath-daughter-keerthana-wedding-video.html
+2. എച്ച്പിവി വാക്സിനേഷൻ: കോഴിക്കോട് ജില്ലയിൽ ഡിസംബർ 31നകം 75 ശതമാനം പൂർത്തിയാക്കാന്‍ ലക്ഷ്യം
+   https://www.manoramaonline.com/district-news/kozhikode/2026/12/08/kozhikode-hpv-vaccination-drive-december-target.html
+3. ‘കഴിച്ചിട്ട് പോയാൽ മതി’യെന്ന വന്ദേഭാരത് രീതിക്കെതിരെ ബെംഗളൂരു മലയാളികൾ; പ്രതിഷേധം കനക്കുന്നു
+   https://www.manoramaonline.com/district-news/bengaluru/2026/12/08/vande-bharat-mandatory-food-charges-protest.html
+4. യുവതി ദുരൂഹ സാഹചര്യത്തിൽ മരിച്ച നിലയിൽ; കഴുത്തിൽ പാടുകൾ, കെട്ടിട ഉടമയെ ചോദ്യം ചെയ്യുന്നു
+   https://www.manoramaonline.com/news/latest-news/2026/12/08/assam-woman-found-dead-in-suspicious-circumstances-in-muvattupuzha.html
+5. മുഖ്യമന്ത്രിയുമായി കൂടിക്കാഴ്ച നടത്തി; സർക്കാരിന് നന്ദി അറിയിച്ച് വളർമതി
+   https://www.manoramaonline.com/news/latest-news/2026/12/08/lpst-protest-leader-valarmathi-meets-kerala-chief-minister.html
+6. പൈതൃക തനിമയോടെ പഴയകാല പ്രൗഢി വീണ്ടെടുത്ത് വൈക്കത്തെ അമ്മച്ചി കൊട്ടാരം
+   https://www.manoramaonline.com/district-news/kottayam/2026/12/08/vaikom-ammachi-kottaram-renovation.html
+7. ജയ് ഷായെ ആദരിക്കാൻ ബിസിസിഐ; ചടങ്ങ് ഐപിഎൽ താരലേലത്തിന് തൊട്ടുമുൻപ് ഗോവയിൽ
+   https://www.manoramaonline.com/sports/cricket/2026/12/08/bcci-to-honour-jay-shah-at-goa-meeting-head-of-ipl-auction.html
+8. പ്യൂമയുടെ കരാറിൽനിന്ന് 28 കോടി, ഐപിഎൽ കളിക്കുന്നതിന് വർഷം 1.10 കോടി; വൈഭവിന് ‘പോക്കറ്റ് മണി’ എത്ര? വെളിപ്പെടുത്തി പിതാവ്
+   https://www.manoramaonline.com/sports/cricket/2026/12/08/vaibhav-suryavanshi-pocket-money-sanjeev-suryavanshi-reaction.html
+9. അമിത് ഷായുമായി കൂടിക്കാഴ്ച നടത്തി വൈഭവ് സൂര്യവംശിയും കുടുംബവും, എളിമയും അച്ചടക്കവും തുടരാൻ ഉപദേശം
+   https://www.manoramaonline.com/sports/cricket/2026/12/08/vaibhav-suryavanshi-meets-amit-shah-family-delhi-visit.html
+10. സഞ്ജു ലോകകപ്പ് വിജയിപ്പിച്ചിട്ടുണ്ട്, അതെല്ലാം കഴിഞ്ഞ കാര്യങ്ങള്‍: പുറത്താക്കിയതു ശരിയായ തീരുമാനമെന്ന് മുൻ ഇന്ത്യൻ താരം
+   https://www.manoramaonline.com/sports/cricket/2026/12/08/sanju-samson-dropped-from-india-t20-squad-vaibhav-suryavanshi-t20-series-opportunity.html
+11. കേരള ക്യാപ്റ്റൻ വിശാൽ ജോർജിന് ഡബിൾ സെഞ്ചറി, 376 പന്തിൽ 216
+   https://www.manoramaonline.com/sports/cricket/2026/12/08/vishal-george-double-century-vijay-merchant-trophy.html
