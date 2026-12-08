@@ -1,4 +1,11 @@
 
+## 🌅 TOMORROW AGENDA (author, 2026-12-08 night — "one by one, insha allah")
+1. **LayerGen peel test on the studio** (http://127.0.0.1:8189 — if down: `E:\layergen\app\env\Scripts\python serve.py --port 8189` from `E:\layergen\app`) — peel the approved Kiarostami first (manual layer-spec, D403), judge splits + drag-drop recon · then ComfyUI ② t2i → ③ edit tests · SYSTMS combinations from `docs\research\SYSTMS_POSE.md` (48 prompts).
+2. **Agents for Channel 2 + Channel 3** (setup/build — scope to be confirmed in the morning).
+3. **Audio pipelines** (continue; D041 no-music rule always).
+4. **Jaisal cut movie project** (continue).
++ carried: Ideogram 4.6 evaluation (D402 — "tomorrow") · morning RAG check per standing rule (06:00 tasks + audit surfaces, D291/D292).
+
 ## 🧩 T951/T952 — SYSTMS-Pose SHEET + LAYERGEN WORKFLOW AUDIT (2026-12-08 21:1x–21:4x)
 **T951 DONE:** SYSTMS-Pose FaceFX combination sheet (12 motions × 4 directions = 48 paste-ready prompts, playback semantics `loop`/`ping_pong`/`once`/`driver_phase` from source, per-motion recommended settings) + AUDIO REMOVED from `systms_pose\06_minimax_h3_fun_controlnet_pose.json` (CreateVideo audio unlinked, decode pruned, validated 0/0 → silent output; D041 line in prompt; both copies synced). Sheet = `docs\research\SYSTMS_POSE.md`.
 **T952 DONE:** (a) author naming call (D401): SYSTMS sheet now in dedicated **`SYSTMS_POSE.md`** (deep-dive keeps a MOVED pointer — "keep systm pose as name, reframe is different"). (b) 3 LayerGen workflows audited against live :8188 — ① `kijai_ming_image_design_layer` = THE LAYER PEEL, **READY 0/0** (all 3 models on disk) · ② `comfy_org_ming_image_t2i` = official t2i, red field = `PE_model` `qwen3.8_27b_w4a8` (16.1 GB, PE = prompt expansion LLM, only when `enable_PE` ON) · ③ `comfy_org_ming_image_image_edit` = official edit (+bounding boxes), needs non-layer 0.2 variants (6.2 + 19.5 GB, not downloaded). Details in deep-dive §2 (T952 block).
