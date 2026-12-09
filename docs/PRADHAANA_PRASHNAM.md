@@ -1,6 +1,6 @@
 # PRADHAANA PRASHNAM — Channel 2 Architecture (2026-12-09, T956)
 
-**STATUS: architecture + agent spec READY — author's 3 calls pending (§7), then first script.**
+**STATUS: architecture + agent spec + FULL reference analysis READY (both channel deep-dives MEASURED 2026-12-09, §6) — author's 3 calls pending (§7), then first script.**
 Author spec (2026-12-09 04:2x, verbatim core): "the idea of this channel is to create 3d or 2.5d
 animation stories, backed by my script, it must be satire, political and sometimes cinematic, but
 the main intention is to tell / identify / notify the issues or something that's happening around
@@ -46,6 +46,16 @@ One idea → one issue → one keyword punchline. Every episode:
 - **Pacing:** shots 1–2 s, a new beat every 2–4 s, payoff before the swipe (vertical contract).
 - **Compilation rule:** after upload #5 → 1 compilation short (best 5, re-cut); then the counter
   resets. No exceptions, no long-form (author).
+
+**Data-backed refinements (from §6.3 — AUTHOR CALLS per line, D367; adopt or reject):**
+first 2 s = the hook LINE (voice over scene — top-4 of BOTH references open on dialogue, not a scene)
+· one rhetorical viewer-address at the ~50 % mark (shared trait of both top-2 videos — retention reset)
+· optional mid-sentence cut on the punchline (6/10 of theirs) — if used, the "pradhaana prashnam"
+line still lands on screen and the loop continues in the description
+· title = the story's first line (prohibition "…കാണരുത്.." or question "…എന്തിന്?") + trailing ".." — never a topic name
+· thumbnail = face-on character + ONE story prop + 2–6 word Malayalam hook (white/yellow, thick outline) — dense, not pretty
+· bilingual packaging (ML + EN) + `#pradhaanaprashnam` brand tag + `#malayalamshorts #satireanimation` on 100 % of uploads
+· publish window **10:00–13:30 IST** (the genre's proven window — overnight accumulation).
 
 ## 3. Voice lane (author's #1 doubt — resolved by existing decisions)
 
@@ -137,37 +147,44 @@ S7  COMPILE (agent, trigger = 5th upload since last compilation): re-cut best 5 
 git; feed = the existing RAG pipeline; agent = this contract executed in-session). One channel
 at a time (author, D246-era rule): Channel 1 stays the daily anchor until 2 uploads are live.
 
-## 6. Reference channel analysis (measured 2026-12-09, direct SSR fetch — `docs\channel2_references\yt_data.json`)
+## 6. Reference channel analysis — FULL DEEP-DIVES (both channels, MEASURED 2026-12-09)
 
-| | **thesouthtoons ("South Toons")** | **BoXManMalayalam** |
-|---|---|---|
-| Subscribers | **8.11K** | 37 |
-| Videos | 15 | 10 |
-| Joined | **Nov 16, 2026** (≈ 3.5 weeks old) | **Nov 16, 2026** (≈ 3.5 weeks old) |
-| Description | "Sometimes funny, sometimes educational and sometimes creepy.." | (empty) |
-| Flagship video (author's link `aMvjZlBX53M`) | **"രാത്രി 2:10-ന് ഒരിക്കലും ഈ ഗേറ്റ് തുറക്കരുത്.."** — 643,016 views · 8:32 · published Dec 3, 2026 · Malayalam creepy story (railway gate, 20 years no trains, a guest arrives every night at 2:10, the new gatekeeper breaks the rule) | — |
+Complete reports (all transcripts + thumbnails + comments + raw data on disk):
+- **South Toons:** `docs\channel2_references\southtoons\deepdive.md` (43.7 KB) + 15/15 transcripts + 15/15 thumbs + comments (6 real) + raw Gemini-ASR VTTs
+- **BoXMan:** `docs\channel2_references\boxman\deepdive.md` (37.5 KB) + 10/10 transcripts + 10/10 thumbs + VTTs
 
-**What the data says:**
-1. **Both reference channels are 3.5 weeks old and joined the SAME day (Nov 16, 2026)** — this
-   is a live, fast-moving format wave, not a mature niche. South Toons: 0 → 8.1K subs and a
-   643K-view video inside ~3 weeks. The author's "getting popular nowadays and it's so fast"
-   is confirmed by the numbers.
-2. **Story-driven Malayalam content is what carries** (creepy story with a rule + a
-   consequence = structurally the SAME shape as our IDEA → CONSEQUENCE → PRADHAANA PRASHNAM
-   contract — the wave validates the format, not just the topic).
-3. South Toons mixes **long-form flagships + shorts** — we are deliberately shorts-only
-   (author's call); the compilation-after-5 is our standing "long" content.
-4. **Audio is the differentiator we already have a decision on** (D386: stock ML voices,
-   liked floor = Sobhana/Midhun) — the reference channels' natural-sounding Malayalam
-   dialogue is the bar; our tier ladder (§3) covers it without any download decision.
+### 6.1 South Toons (@thesouthtoons) — the 8.1K reference
+**Channel (MEASURED):** 8.1K subs · 15 videos (13 shorts + 2 longs 8:18/8:32) · **6.19M total views** · joined **Nov 16, 2026** (~3.5 weeks live) · ~4.3 uploads/wk · 15 finished videos in 23 days (~2.5/day capacity) · flagship long 643K views / 2.7K likes / 84 comments.
+**Perf split (MEASURED):** top-5 ALL stories — 1.90M (gate short) · 1.10M (cassette) · 698K (room) · 643K (gate long) · 418K (hotel); trivia shorts plateau at 193–314K → **stories outperform trivia 3–9×**.
+**Growth engine (MEASURED):** short→long funnel — short ends MID-SENTENCE (open loop), long ships 24–72 h later (gate pair 23.7 h, cassette pair 62.8 h), pinned "Full Story in My Video!" → comment sections fill with "full story veeenam". The confusion IS the CTR.
+**Voice (MEASURED + INFERRED):** one warm male Malayalam voice in all 15 · third-person, dialogue quoted WITH attribution ("…അയാൾ പറഞ്ഞു") · NO voice-acting · near-perfect clean ASR (TTS-class clarity) · captions = **Gemini ASR auto** (`variant=gemini`, no manual subs) → Google-class stack MEASURED · origin = high-quality Malayalam TTS (ElevenLabs/Google-class) OR one pro VA — INFERRED, channel never discloses; audience asks in comments ("Ith AI aano / eath AI tool aanu? / claude ano???") and PRAISES the voice ("your voice is more attractive").
+**Visuals (MEASURED, all 15 thumbs):** LOCKED flat-2D cast (bold black outlines, minimal faces, warm brown skin, sepia/night-blue palette) + low-poly 3D props + DOF "realistic" backgrounds · the SAME characters recur across videos (gatekeeper/tailor/old-woman — instantly recognizable) · thumbnail = first frame + 2–4 word Malayalam hook text (white/yellow, thick black outline).
+**Titles (MEASURED):** = the story's first line — prohibition ("…കാണരുത്..") or curiosity question ("…എന്തിന്?") + trailing ".." — never a topic name.
+**Cadence (MEASURED):** dominant publish window **10:00–13:30 IST** (9/15) — morning upload, overnight accumulation.
+**Competitor set (MEASURED subs):** 90s_radio 600K > Naaalum naaataarum 404K > Wonder Files 276K > synapse.malayalam 203K > The Backstory 109K > kadhakettu 72K > South Toons 8.1K — smallest in the set, highest velocity.
 
-**Failed tier (named, D202):** per-video list extraction (view counts / cadence / shorts
-titles) — SSR HTML no longer carries the video-renderer lists (0 rows, both layout parsers);
-next tier = the real-browser CDP tier (`utilities\real_browser_fetch.py`, :9222) when the
-author's Brave is up — LOW PRIORITY (channel-level stats + flagship video already captured).
-**Websearch gateway:** engine DOWN since ~12-08 23:0x (calls return 0 results, "Search
-engine: None"; gateway process alive, log confirms the last successful call 12-08 23:06) —
-use the direct-fetch tier (web_fetch / Python SSR) for known URLs until it recovers.
+### 6.2 BoXManMalayalam — the 37-sub control
+**Channel (MEASURED):** 37 subs · 10 videos (8 shorts + 2 longs) · **21,175 total views** · joined Nov 16, 2026 · active Nov 17 → Dec 6 (20 days) · 277 likes · **2 comments total** (8 videos = zero).
+**Micro-scale signal (MEASURED):** shorts 1,063–6,844 = **29× to 185× the sub base** (pure algorithm, non-subscriber) · longs 214/250 ≈ 6× subs (**effectively invisible at this scale**) · top-2 shorts = 58 % of the channel's entire views · like-rate 1.29 % overall, highest on the most story-like shorts (1.62–1.91 %).
+**Winning lane (MEASURED):** documented case + emotional hook + NAMED verifiable details — past-life girl 6,844 · Hexham Heads 5,630 · Pollock twins 1,828 · 2yo ex-pilot 1,618 — vs pure Kerala folklore cluster 1,231–1,361 → **"real" beats folklore ~2.6× at micro scale**.
+**Format traits (MEASURED, all 10 transcripts):** single male narrator with TTS-tells (zero fillers, uniform cadence) · BGM 8/10 · **6/10 end MID-SENTENCE** (open loop) · quote-as-hook in the top-4 · one mid-video viewer-address at the ~50 % mark (shared trait of the top-2) · **paper-bag-head mascot** brand character (10/10 consistent, re-skinned per topic — identity without a face) · self-branded "AI Faceless Animation" in 10/10 titles/tags · bilingual ML+EN packaging + niche hashtag clusters in 10/10 · publish 16:00–19:13 IST (8/10) · pair order INVERTED (long → short) = zero observable funnel.
+
+### 6.3 Synthesis — what it means for pradhaana_prashnam
+1. **Shorts-first is validated by BOTH channels.** BoXMan's longs are invisible at 37 subs; South Toons' long only works at 8.1K subs. Our shorts-only + compile-after-5 = correct; no long-form bets before ~1K subs. (Author's spec already said it — the data confirms.)
+2. **Anchor every episode in ONE real verifiable fact** (D257's "NOT easy in practice" is exactly this — the `pradhana_kerala` feed supplies the facts; BoXMan proves "real" is the micro-scale retention asset, South Toons proves the story frame is the viral asset).
+3. **Single-voice discipline is the micro-channel standard** (both channels, both praised) → the D386 stock-voice lane (Sobhana/Midhun liked floor) is the right call; one warm neutral voice, attribution carries the drama (TTS-friendly, no voice-acting).
+4. **Format refinements (data-backed → AUTHOR CALLS per line, D367):** (a) first 2 s = the hook LINE (voice over scene) · (b) one rhetorical viewer-address at the ~50 % mark · (c) optional mid-sentence cut on the punchline (loop continues in description) · (d) title = story's first line + trailing ".." · (e) thumbnail = face-on character + ONE story prop + 2–6 word Malayalam hook · (f) bilingual + `#pradhaanaprashnam` tag on 100 % of uploads · (g) publish 10:00–13:30 IST.
+5. **Visual brand:** BOTH references run locked simple character templates (South Toons' cast / BoXMan's mascot — 10/10 measurable consistency) → data point for cast-look option (a) rigged SVG (agent-buildable today). Author's call, not a decision (D367).
+6. **Voice-lane context:** both references are INFERRED TTS or one VA; the audience perceives AI and asks about tools; our stack (edge-tts → parler Apache-2.0 → Higgs v3 + attribution, all free) is the same class — the differentiator is Malayalam line quality (D386 QC checklist).
+7. **Wave confirmed:** both reference channels joined the SAME day (Nov 16, 2026) and one went 0 → 8.1K subs / 6.19M views in 3.5 weeks — a live, fast-moving format wave, not a mature niche (author: "so fast" — confirmed by the numbers).
+
+### 6.4 Execution record (D406 lesson, MEASURED)
+- **BoXMan v1:** LOOped at ~113K tokens re-deriving the fetch pipeline (llama.cpp: `n_tokens = 113137`, 3.85 GB prompt-cache eviction) → author stopped it.
+- **BoXMan v2 (anti-loop brief: exact script paths + reuse-don't-reinvent + 15-min checkpoint + 25–40 min timebox + write-to-disk-early):** complete in ~30 min, zero detours, 10/10 stages first-or-second try.
+- **South Toons (slot 1):** complete in ~50–60 min, 15/15 all stages (one ASR-track language-mislabel recovered).
+- Root cause + prevention = **D407 (subagent brief standard)**.
+
+**D202 closed:** per-video lists for BOTH channels now MEASURED (innertube browse API — the SSR 0-row failure of the first attempt is resolved). **Websearch gateway:** engine still down (0 results) — the direct-fetch tier (web_fetch + Python310 + the SA pipeline scripts in `session_tmp\southtoons_*.py`) did 100 % of the work.
 
 ## 7. Open author calls (D367 — none decided without him)
 
