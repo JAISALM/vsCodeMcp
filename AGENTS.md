@@ -1081,8 +1081,9 @@ touch nothing else.
 
 ### Writer-model boundary (2026-10-14)
 
-The **writer model (Gemma4-31B QAT)** is used for creative output only and is
-deliberately weak at agentic work. Hard rules:
+The **writer model (gemma-4-31B-it-Q5_K_M @ :8105 — D412 winner, 2026-12-09)**
+is used for creative output only and is deliberately weak at agentic work.
+Hard rules:
 
 - The writer model **must NOT edit any existing project file** — memory, decisions,
   docs, scripts, workflows. It may **create new files only** (e.g. a new

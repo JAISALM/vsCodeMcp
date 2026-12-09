@@ -2955,3 +2955,16 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - **Author correction:** a background creature that appears in ONE window reads as a glitch ("i see it only in one frame, it should be there throughout the entire video"). Rule: ambient life gets FULL-FILM continuity; its ROUTE is placed in a zone that never crosses the protagonist's path (chicken patrols x900-1040 beside the tree; walker owns 120-540).
 - **Facing flips without re-rigging:** tl.set(scaleX:-1) at turn points mirrors the ink chicken around its local origin; x moves use tl.to (not fromTo) because stacked fromTo tweens on one property all immediateRender their from-value at creation and fight over the t=0 state.
 - **Peck cycle:** head wrapped in its own <g>, rotation dips yoyo repeat:1 staggered every 3.4s - cheap, reads as chicken behaviour during the walk.
+
+## 2026-12-09 — Gemma 31B writer A/B: 3 candidates, 3 escalating rounds (author-tested)
+- **Goal:** pick the canonical Malayalam screenwriter from 3× 31B candidates.
+- **Config:** 8105 = gemma-4-31B-it-Q5_K_M (base) · 8106 = Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-Q4_K_M · 8107 = gemma-4-Ortenzya-The-Creative-Wordsmith-31B-it-uncensored-heretic-Q5_K_M. Same prompt set (`D:\models\Gemma\creative_test_prompt.txt`), 3 escalating rounds: EN/ML short story → 450–500w ML scene → 2800–3200w ML screenplay (fixed beats incl. "grandmother's past, lamp goes out at dawn") → beat-sheet screenplay test.
+- **Result (author verdict, cross-checked with Claude Sonnet 5.5):**
+  | Model | Beat-sheet adherence | Leaks | Ending | Author's note |
+  |---|---|---|---|---|
+  | gemma-4-31B-it Q5_K_M — **WINNER** | contract-level | 2 EN words | correct (lamp out at dawn) | "best by a clear margin" |
+  | QAT-HauhauCS Q4 — runner-up | mostly | 5 foreign scripts | correct | strongest scenes/hooks, needs most cleanup |
+  | Ortenzya Q5 — dropped | ignored | PT + EN + ZH | open/ghost | best atmosphere, invented ghost plot/characters |
+- **Insight:** for structured Malayalam screenwriting the BASE (censored) model beats both uncensored variants — instruction-adherence > "personality".
+- **Q6_K sizing (measured, HF LFS exact):** Q6_K = 23.46 GB vs Q5_K_M = 20.17 GB (local file matches HF byte-for-byte) → on 5090 32 GB: 23.46 + 1.12 mmproj = 24.6 GB resident; q4_0 KV @ ~131K ctx ≈ 27.8 GB total = comfortable fit (~4 GB slack); q8_0 KV @ 131K ≈ 31 GB = very tight; 256K ctx = KV spill to RAM (works, slower prefill). Community consensus (multiple independent hardware-reference pages): Q4_K_M ≈ 17.1 GB weights / ~20.4–21 GB VRAM (fits 24 GB cards); Q6_K ≈ 23.5 GB → fits 32 GB, tight on 24 GB — consistent with our math.
+- **Conclusion/next:** writer lane = base Q5 @ 8105 (D412). Q6_K upgrade = author's call (23.46 GB download, not started). Then resume Channel 2 (pradhaana_prashnam — author's 3 pending calls).
