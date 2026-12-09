@@ -1,42 +1,42 @@
 # kaumudi_ml — https://www.keralakaumudi.com/ — 2026-12-09 (tier: requests)
 
-1. വരവായി വിദേശ വാഴ്‌സിറ്റികൾ:ബിൽ നിയമസഭ പാസാക്കി
-   https://www.keralakaumudi.com/kerala/politics/private-university-1834678
-2. തിരുവനന്തപുരം: സംസ്ഥാനത്ത് സ്വകാര്യ,​ വിദേശ സർവകലാശാലകൾക്ക് വഴിതുറന്ന് സർക്കാർ. ഇവയ്ക്കുള്ള അനുമതിയും ഒന്നിലേറെ ഗവേഷണ-വിദ്യാഭ്യാസ-വ്യവസായ കേന്ദ്രങ്ങളെ കൂട്ടിച്ചേർത്ത് നോളഡ്ജ് വാലികൾ സ്ഥാപിക്കുന്നതിനുമുള്ള 'സ്വകാര്യ സർവകലാശാല ബിൽ 2026
-   https://www.keralakaumudi.com/kerala/politics/private-university-1834678
-3. അന്ന് കൈപിടിക്കാനാകാഞ്ഞത് എന്റെ പിഴ ! ആ, ആടുജീവിതം തേടുന്നൂ, പ്രവാസിയും നാടും
-   https://www.keralakaumudi.com/kerala/special/goat-life-1834680
-4. ആവശ്യം നേടിയെടുത്താൽ കൊച്ചിയെ പോലെ കണ്ണൂരും കുതിക്കും? എട്ട് വർഷത്തെ കാത്തിരിപ്പ്, ലഭിക്കുമോ പോയിന്റ് ഓഫ് കോൾ
-   https://www.keralakaumudi.com/kerala/special/kannur-airport-point-of-call-status-1834778
-5. ശബരിമലയിൽ ഹൈക്കോടതിക്ക് ആശങ്ക: 90,000 പരിധി മറികടക്കരുത്
-   https://www.keralakaumudi.com/kerala/general/sabarimala-1834677
-6. കേരള കൗമുദി വാർത്ത തുണച്ചു: സർക്കാർ ആശുപത്രികളിൽ ഡിജിറ്റൽ പേമെന്റായി
-   https://www.keralakaumudi.com/kerala/general/upi-1834689
-7. നടുവേദന: ചീഫ് ജസ്റ്റിസ്‌ വാദംകേട്ടത് നിന്നുകൊണ്ട്
+1. ഫ്ലാറ്റിലെ പൊട്ടിത്തെറി; ആറുപേർ കസ്റ്റഡിയിൽ, ഗുരുവായൂരിൽ ദർശനത്തിനെത്തുന്നവരുടെ വിവരങ്ങൾ ശേഖരിക്കും
+   https://www.keralakaumudi.com/kerala/general/guruvayur-flat-explosion-case-six-arrested-1834939
+2. തിരുവനന്തപുരം: മൂന്നുപേർ മരിക്കാനിടയായ ഗുരുവായൂരിലെ ഫ്ലാറ്റ് പൊട്ടിത്തെറിയിൽ ആറുപേർക്കെതിരെ കേസെടുത്തു.
+   https://www.keralakaumudi.com/kerala/general/guruvayur-flat-explosion-case-six-arrested-1834939
+3. വെള്ളത്തിനടിയിൽ ഒളിഞ്ഞിരിക്കും; 80 കുഞ്ഞുങ്ങളെ വരെ പ്രസവിക്കും; മഞ്ഞ അനക്കോണ്ടകൾ നിസാരക്കാരല്ല
+   https://www.keralakaumudi.com/news-360/explainer/yellow-anaconda-facts-features-and-habitat-1834909
+4. ഒറ്റദിവസംകൊണ്ട് പ്രവാസി മലയാളിയുടെ ജീവിതം മാറിമറിഞ്ഞു; സമ്മാനമായി ലഭിച്ചത് ഒരു ലക്ഷം ദിർഹം
+   https://www.keralakaumudi.com/news-360/gulf/big-ticket-big-spin-malayali-winner-1834904
+5. '2031വരെ കേരളത്തിന് എയിംസ് ഇല്ല'; ഹൈക്കോടതിയിൽ നിലപാട് ആവർത്തിച്ച് കേന്ദ്രസർക്കാർ, രൂക്ഷ വിമർശനവുമായി കോടതി
+   https://www.keralakaumudi.com/kerala/general/kerala-aiims-delay-until-2031-1834910
+6. യുവനടിയുടെ ബന്ധുവിനെ പീഡിപ്പിച്ച കേസ്; ഒളിവിലായിരുന്ന ഡോ. ജോൺസൺ കെ വർ‌ഗീസ് പിടിയിൽ
+   https://www.keralakaumudi.com/kerala/general/doctor-johnson-k-varghese-arrested-following--sexual-assault-case-1834920
+7. ജീവനൊടുക്കിയത് 14 യുഎസ് നാവികർ, 124 ആത്മഹത്യാ ശ്രമങ്ങൾ; അമേരിക്കൻ യുദ്ധക്കപ്പലിൽ സംഭവിക്കുന്നത് എന്ത്?
+   https://www.keralakaumudi.com/news-360/explainer/us-navy-sailors-suicide-attempts-trump-iran-war-reasons-1834912
+8. തിരുപ്പരൻകുൺഡ്രം ദർഗാ തർക്കം; നവീകരണപ്രവർത്തനങ്ങൾ തടഞ്ഞ് സുപ്രീം കോടതി, പതാക ഉയർത്തലിൽ വിധി നാളെ
+   https://www.keralakaumudi.com/news-360/national/madurai-dargah-urs-supreme-court-order-1834908
+9. 'ആറ് മാസത്തിനകം ഇത്രയും പരിഹാസ്യനായ മറ്റൊരു മുഖ്യമന്ത്രി ഉണ്ടാകുമെന്ന് തോന്നുന്നില്ല, അധഃപതനത്തിന്റെ നെല്ലിപ്പലകയിലാണ്'
+   https://www.keralakaumudi.com/kerala/general/vd-satheesan-ashokan-cheruvil-criticism-1834921
+10. സംവരണ ആനുകൂല്യങ്ങൾ ലഭിക്കുന്ന വിഭാഗങ്ങൾക്ക് ഇഡബ്ല്യുഎസ് സംവരണംകൂടി അനുവദിക്കാനാവില്ല; സുപ്രധാന നിരീക്ഷണവുമായി സുപ്രീംകോടതി
+   https://www.keralakaumudi.com/news-360/national/supreme-court-ews-reservation-ruling-1834896
+11. 'സുപ്രിയ സുലെയെ മഹാരാഷ്‌ട്രയിലെ ആദ്യ വനിതാ മുഖ്യമന്ത്രിയാക്കണം'; ആവശ്യം പരസ്യമാക്കി ശരദ് പവാർ പക്ഷം
+   https://www.keralakaumudi.com/news-360/national/supriya-sule-maharashtra-chief-minister-1834892
+12. നാളെ ഈ നക്ഷത്രക്കാരുടെ കുടുംബത്തിൽ ശുഭകാര്യം നടക്കും; പൂർവിക സ്വത്ത് ലഭിക്കും, സാമ്പത്തിക നേട്ടത്തിനും സാദ്ധ്യത
+   https://www.keralakaumudi.com/astro/yours-tomorrow/astrology-yours-tomorrow-1834946
+13. വെള്ള മുണ്ടും ടീ ഷർട്ടും, കാലിൽ നായികയുടെ ഹീൽസ്; ഷൈൻ ടോം ചാക്കോയുടെ പുതിയ ലുക്ക് വൈറൽ
+   https://www.keralakaumudi.com/cinema/news/shine-tom-chacko-wears-heroine-heels-1834871
+14. നിങ്ങളുടെ കുട്ടിക്ക് പേടിയുണ്ടോ? എങ്കിൽ എളുപ്പത്തിൽ മാറ്റാൻ വഴിയുണ്ട്
+   https://www.keralakaumudi.com/lifestyle/health/how-to-overcome-fear-in-children-1834923
+15. 'ഭർത്താവിനെ ഡീ അ‌ഡിക്ഷൻ സെന്ററിൽ ആക്കാൻ പോകുന്നു'; വീ‌ഡിയോയുമായി ശ്രീവിദ്യ മുല്ലച്ചേരി
+   https://www.keralakaumudi.com/kerala/social-media/sreevidya-mullachery-husband-de-addiction-centre-video-1834893
+16. പിതാവിനെ തോൽപ്പിച്ച് തുടക്കം; ലോക ചെസ് വേദിയിൽ ചരിത്രനേട്ടം, വിസ്‌മയമായി 11കാരൻ
+   https://www.keralakaumudi.com/lifestyle/kids-corner/aarit-kapil-youngest-indian-international-master-chess-2400-rating-1834895
+17. കേരള ബ്ലാസ്റ്റേഴ്‌സിൽ ഉടമസ്ഥാവകാശ കൈമാറ്റം പ്രതിസന്ധിയിൽ; കരാറിൽനിന്ന് പിന്മാറാൻ മാഗ്നം സ്‌പോർട്‌സ്
+   https://www.keralakaumudi.com/kerala/general/kerala-blasters-ownership-transfer-crisis-al-fursan-magnom-sports-1834856
+18. നടുവേദന: ചീഫ് ജസ്റ്റിസ്‌ വാദംകേട്ടത് നിന്നുകൊണ്ട്
    https://www.keralakaumudi.com/news-360/national/national-1834687
-8. പീഡനത്തിൽ ജനിച്ച കുഞ്ഞും ഇര,​ നഷ്‌ടപരിഹാരത്തിന് അർഹത
-   https://www.keralakaumudi.com/news-360/national/national-1834749
-9. ശബരിമലയിൽ വൻ തിരക്ക്‌ തളർന്ന് തീർത്ഥാടകർ
-   https://www.keralakaumudi.com/kerala/general/sabarimala-1834664
-10. ഡോ. ഫെബി വർഗീസ് കെ.എം.എം.എൽ മാനേജിംഗ് ഡയറക്‌ടർ
-   https://www.keralakaumudi.com/kerala/general/febi-1834760
-11. കൊച്ചിയിൽ സ്വന്തം ആവശ്യത്തിന് കഞ്ചാവ് ചെടി വളർത്തുന്നത് വ്യാപകം, പിടികൂടിയത് കോടികളുടെ ലഹരി
-   https://www.keralakaumudi.com/case-diary/kerala/drugs-worth-crores-seized-1834823
-12. ഉഴപ്പി സംസ്ഥാനം: ഒരാശുപത്രിയിൽ ഒതുങ്ങി, അപകട ചികിത്സാ പദ്ധതി
-   https://www.keralakaumudi.com/kerala/general/hospital-1834805
-13. ഒരു കിലോ കോഴിക്ക് വില 105 രൂപ: നഷ്ടം 50 രൂപ വരെ, തമിഴ്നാട്ടിലെ വരവ് നിർത്തണമെന്ന് കർഷകർ
-   https://www.keralakaumudi.com/kerala/special/kerala-chicken-price-farmers-demand-stop-imports-1834782
-14. ടയർ മോഡിഫൈ ചെയ്തെങ്കിൽ‌ ഇൻഷ്വറൻസ് ക്ലെയിം നൽകേണ്ട
-   https://www.keralakaumudi.com/kerala/general/accident-1834747
-15. നാരായണ ഗുരുകുലം കൺവെൻഷൻ 23മുതൽ
-   https://www.keralakaumudi.com/kerala/general/sivagiri-1834762
-16. കാശ്‌മീരിലെ കുളിരുവിരിച്ച് സ്പാനിഷ് മോസ്: ചൂടറിയാതെ ഡോ. വേണുകുമാറിന്റെ വീട്ടുമുറ്റം
-   https://www.keralakaumudi.com/kerala/special/special-1834647
-17. 'ഷാഫി പറമ്പിൽ ഉമ്മൻ ചാണ്ടിയുടെ മാനസപുത്രൻ; രാഹുൽ മാങ്കൂട്ടത്തിലിനെ യൂത്ത് കോൺഗ്രസ് പ്രസിഡന്റാക്കിയത് അദ്ദേഹത്തിന്റെ അറിവോടെ'
-   https://www.keralakaumudi.com/kerala/general/k-c-joseph-about-shafi-parambil-and-oommen-chandy-1834500
-18. ചെന്നൈയിൽ സോണിയയോട് മര്യാദകേട് കാട്ടി
-   https://www.keralakaumudi.com/news-360/national/national-1834797
-19. കൂലിത്തർക്കം: കൊല്ലത്ത് കരാറുകാരനെ തലയ്ക്കടിച്ച് കൊന്ന് തൊഴിലാളി
-   https://www.keralakaumudi.com/case-diary/kerala/kollam-contractor-murder-wage-dispute-1834472
-20. ഇറാൻ യുദ്ധം തുടങ്ങിയ ശേഷം ജീവനൊടുക്കിയത് 14 യു.എസ് നാവികർ
-   https://www.keralakaumudi.com/news-360/world/world-1834847
+19. മിൽമ മേഖലാ യൂണിയന് 1719.53 കോടിയുടെ ബഡ്ജറ്റ്
+   https://www.keralakaumudi.com/kerala/general/milma-1834739
+20. സംസ്കൃത യൂണി. സമരം: സമ്മതപത്രം ഒപ്പിട്ടില്ല, കേസ് സുപ്രീംകോടതിയിലേക്ക്
+   https://www.keralakaumudi.com/news-360/national/national-1834834
