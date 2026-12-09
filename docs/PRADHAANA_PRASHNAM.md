@@ -25,7 +25,7 @@ decisions without author) · D041 (no music, ever).
 | Language | **Malayalam, final** (D254) |
 | Format | **2.5D / 3D animated STORY SHORTS** with dialogue — author-scripted (today's spec; upgrades D247's "explainer" into story form) |
 | Cadence | shorts only · **compilation video after every 5 uploads** · NO long-form (author) |
-| Handle spelling | OPEN — author call (OPEN_ITEMS 2.3): `pradhaana_prashnam`? |
+| Handle spelling | **FINAL: `pradhaana_prashnam`** (author 12-09: "exact meaning of malayalam" — OPEN_ITEMS 2.3 closed, D413) |
 
 ## 2. Episode anatomy (the format contract)
 
@@ -80,6 +80,8 @@ Sobhana/Midhun — "the liked samples").** Cloning is the Jaisal Cut lane, not t
   if a line fails tier 1–2, tier 3 or author records it himself (2-min cost, D387 protocol).
 
 ## 4. Animation lane (2.5D, in-house proven)
+
+> **HARD RULE (author 12-09, D413 — generalizes D397):** all animation/rendering for this channel = **Qwen 4 family** session. **Qwen 3.8 does no animation.** Visible on both channels (CH1 + CH2).
 
 **Engine = HyperFrames** (HTML → deterministic video; the 6:42 three-lane build 12-08 is the
 reference). Contract highlights that apply to EVERY episode:
@@ -190,9 +192,9 @@ Complete reports (all transcripts + thumbnails + comments + raw data on disk):
 
 | # | Call | Options (data in §3–§4) |
 |---|---|---|
-| 1 | **Cast look** (the recurring characters) | (a) rigged SVG (agent-buildable today) · (b) Krea2 stills rigged (author GPU time) · (c) LayerGen-peeled (b) |
-| 2 | **First script** | his own (spec: "i will come up with the script") — or pick 1 from the agent's TOP-5 (S1, from the 10-day accumulated feed + evergreen pool) — OPEN_ITEMS 2.2 has 3 agent candidates from 11-19 still unstructured |
-| 3 | **Handle spelling** (OPEN_ITEMS 2.3) | `pradhaana_prashnam` vs `pradhana_prashnam` vs other |
+| 1 | **Cast look** (the recurring characters) | (a) rigged SVG (agent-buildable today) · (b) Krea2 stills rigged (author GPU time) · (c) LayerGen-peeled (b) — **DIRECTION (a) 12-09** (author alignment-confirmed vs the stickman repo + layer rig; final sign-off at build, D413) |
+| 2 | **First script** | his own (spec: "i will come up with the script") — or pick 1 from the agent's TOP-5 (S1, from the 10-day accumulated feed + evergreen pool) — **AUTHOR'S OWN 12-09: "i will write and deliver it to you"** (D413; OPEN_ITEMS 2.2 re-anchored) |
+| 3 | **Handle spelling** (OPEN_ITEMS 2.3) | **RESOLVED 12-09: `pradhaana_prashnam`** (author: "exact meaning of malayalam", D413) |
 
 ## 8. Paths & standing items
 

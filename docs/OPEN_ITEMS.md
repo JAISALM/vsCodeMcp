@@ -40,11 +40,11 @@ Tone: interesting Kerala news + social issues + simple-yet-effective humor.
 | # | Item | Owner | Status |
 |---|---|---|---|
 | 2.1 | ~~Kerala/Malayalam daily news source~~ **BUILT + LIVE (2026-11-19, D255)**: `rag/fetch_kerala.py` (manorama/news18/keralakaumudi, 51 headlines verified) → `rag/pipelines/pradhana_kerala/` — wired into the daily job | agent | **done 11-19** |
-| 2.2 | First script — **FORMULA NOW KNOWN (D257): simple solution to a problem people think about, that's NOT easy in practice** (domains: corruption/study/culture; evergreen, news = optional seasoning). Agent proposed 3 candidates (11-19) — **pick one + structure it**, we pick it up (compose/narrate/cut) | author → agent | open (you — pick from the 11-19 candidates) |
-| 2.3 | Platform name spelling: `pradhaana_prashnam` exactly? | author | open (you) |
+| 2.2 | First script — **FORMULA NOW KNOWN (D257): simple solution to a problem people think about, that's NOT easy in practice** (domains: corruption/study/culture; evergreen, news = optional seasoning) | author → agent | **AUTHOR'S SCRIPT (12-09, D413: "i will write and deliver it to you") — agent picks it up at S3** |
+| 2.3 | ~~Platform name spelling~~ **RESOLVED 12-09 (D413): `pradhaana_prashnam`** (author: "exact meaning of malayalam") | author | **done 12-09** |
 | 2.4 | FB/IG session cookies for a FB/IG hot-tier (same 2-min DevTools copy as X: their `session`/auth cookies) — X hot-tier already live (D256, cookies **re-copied by author 2026-11-26** — verified live 11-27, X sessions last ~30 days → next refresh ~late Dec) | author | open (you, optional — X carries the "talk" layer until then) |
 
-## Channel 3 — Football Talkies (EN — final, D254)
+## Channel 3 — Malabar Baller (EN — final, D254) — **SHELVED 12-09 (author: "channel 3 is not football talkies… we abandoned that channel for now, and the channel name is malabar baller — focus on production items and deliverables")** — resume point: `session_tmp\channel3_reconstruct_brief_2026-12-09.md`
 
 Animation = Layer-1 PIL tactics board from understat/fbref data (D253).
 
