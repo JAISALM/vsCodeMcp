@@ -1065,3 +1065,11 @@ render + meter done ~23:0x.
 - **AUTHOR:** Krea2 lane first (style flexibility) · output MUST be 1:1 · title centered with equal space on 4 sides · recognizable in a ROUND profile pic.
 - **DONE:** `pradhaana_pp_square_master.png` (1024², title 70% width centered, margins 154/307 — inside inscribed circle) → lane A LoadImage (repo + UI) → 1:1 output · lane B prompt + paste file += round-crop line · lane A re-validated 0/0.
 - **AUTHOR NEXT:** pick style (203 dropdown) → queue lane A → judge.
+
+### 2h. D428v2 — 12-10 14:5x: Krea2 word-drift FIXED · Qwen4 brain MISSING (Gemma4 interim) · Claude lane C wired · downloads running
+- **AUTHOR:** Krea2 post-crop runs lost Malayalam ("none of the wording look like a malayalam word anymore") · wants Qwen4-A35 as lane B brain (not Qwen3.8-27B / not Qwen2.1-PE) · lane B prompt "no detail, random design" · "can qwen 4 try the way claude tried? prepare prompt" · "why not claude's workflow? atleast words correct".
+- **DIAGNOSED + FIXED:** small title (70%) + denoise 0.5 = drift → square master **80%** (round-crop safe: corner 471 < 512) + **denoise 0.3** · lane A re-validated 0/0.
+- **QWEN4 MAIN GGUF MISSING** (mmproj+mtp only in D:\models\qwen\qwen4\) — author to locate / approve ~21 GB re-download · interim brain = **Gemma4-26B-A4B** (15.64 GB local, wired).
+- **FAT PROMPT (1,927 chars)** = Claude's design as a text spec (per-glyph, real hexes) → lane B + paste file · lane B 0/0.
+- **LANE C = Claude's SDXL+canny recipe wired** (pp_claude\pradhaana_pp_sdxl_canny, both masters = square) · SDXL 6.94 GB downloading (e69ce352baf6) · canny 401 → Comfy-Org mirror retry · re-validate after land.
+- **AUTHOR CALLS:** re-run A · run B (fat prompt) · C after downloads · Qwen4 file location.
