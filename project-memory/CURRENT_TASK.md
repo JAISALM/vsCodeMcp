@@ -1081,3 +1081,8 @@ render + meter done ~23:0x.
 ### 2j. D428v4 — 12-10 15:2x: BASALT = Qwen4-35B-A3B LLM (not ComfyUI) + the basalt prompt delivered + canny = author browser
 - **CORRECTED:** basalt = his :8110 Qwen4 LLM = the design brain (Claude's role). The prompt = self-contained brief: read F:\pp_title_design\ → keep design 100% → NEW cartoon/vector vector build (not crop) → `cartoon_vector\` outputs (1024² 1:1 centered + 16:9 + SVG + sticker/dot-art + notes).
 - **CANNY (author, browser):** URL lllyasviel/controlnet-sdxl-1.0 → `E:\comfyUi_latest\...\ComfyUI\models\controlnet\controlnet-canny-sdxl-1.0.safetensors` (exact name; HF login may be needed; alt = Civitai). SDXL = auto. Lane C = `pradhaana_pp_sdxl_canny` (reminders 15:35/15:55).
+
+### 2k. D428v5 — 12-10 15:3x: fake canny link FIXED (xinsir verified) + models-tree corrected (old tree) + SDXL landed
+- **CANONICAL CANNY:** `xinsir/controlnet-canny-sdxl-1.0` → file `diffusion_pytorch_model.safetensors` (2.5 GB) → save-as `controlnet-canny-sdxl-1.0.safetensors` into `E:\ComfyUI_windows_portable\ComfyUI\models\controlnet\` (OLD tree = where the running server reads models — measured).
+- **AUTO-DOWNLOAD RUNNING:** e54848bb7cfc (~15 min) → move to old tree on completion → lane C 0/0 → hand over (reminders updated). SDXL = done, in the right tree, lane C checkpoint error gone.
+- **RULE:** fetch-verify every link before handing it to the author.
