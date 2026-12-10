@@ -11,19 +11,42 @@
     {
       "id": 101,
       "type": "UNETLoader",
-      "pos": [40, 120],
-      "size": [320, 82],
+      "pos": [
+        40,
+        120
+      ],
+      "size": [
+        320,
+        82
+      ],
       "flags": {},
       "order": 0,
       "mode": 0,
       "inputs": [
-        {"name": "unet_name", "type": "COMBO", "link": null},
-        {"name": "weight_dtype", "type": "COMBO", "link": null}
+        {
+          "name": "unet_name",
+          "type": "COMBO",
+          "link": null
+        },
+        {
+          "name": "weight_dtype",
+          "type": "COMBO",
+          "link": null
+        }
       ],
       "outputs": [
-        {"localized_name": "MODEL", "name": "MODEL", "type": "MODEL", "links": [1]}
+        {
+          "localized_name": "MODEL",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            1
+          ]
+        }
       ],
-      "properties": {"Node name for S&R": "UNETLoader"},
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
       "widgets_values": [
         "minimax_h3_image_pruned_int8_convrot.safetensors",
         "default"
@@ -32,20 +55,53 @@
     {
       "id": 102,
       "type": "LoraLoaderModelOnly",
-      "pos": [40, 260],
-      "size": [320, 82],
+      "pos": [
+        40,
+        260
+      ],
+      "size": [
+        320,
+        82
+      ],
       "flags": {},
       "order": 1,
       "mode": 0,
       "inputs": [
-        {"name": "model", "type": "MODEL", "link": 1},
-        {"name": "lora_name", "type": "COMBO", "widget": {"name": "lora_name"}, "link": null},
-        {"name": "strength_model", "type": "FLOAT", "widget": {"name": "strength_model"}, "link": null}
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 1
+        },
+        {
+          "name": "lora_name",
+          "type": "COMBO",
+          "widget": {
+            "name": "lora_name"
+          },
+          "link": null
+        },
+        {
+          "name": "strength_model",
+          "type": "FLOAT",
+          "widget": {
+            "name": "strength_model"
+          },
+          "link": null
+        }
       ],
       "outputs": [
-        {"localized_name": "MODEL", "name": "MODEL", "type": "MODEL", "links": [2]}
+        {
+          "localized_name": "MODEL",
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            2
+          ]
+        }
       ],
-      "properties": {"Node name for S&R": "LoraLoaderModelOnly"},
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
       "widgets_values": [
         "Style_transfer_v1.1_AIToolkit_step1600.safetensors",
         1.0
@@ -54,20 +110,47 @@
     {
       "id": 103,
       "type": "CLIPLoader",
-      "pos": [40, 400],
-      "size": [320, 106],
+      "pos": [
+        40,
+        400
+      ],
+      "size": [
+        320,
+        106
+      ],
       "flags": {},
       "order": 2,
       "mode": 0,
       "inputs": [
-        {"name": "clip_name", "type": "COMBO", "link": null},
-        {"name": "type", "type": "COMBO", "link": null},
-        {"name": "device", "type": "COMBO", "link": null}
+        {
+          "name": "clip_name",
+          "type": "COMBO",
+          "link": null
+        },
+        {
+          "name": "type",
+          "type": "COMBO",
+          "link": null
+        },
+        {
+          "name": "device",
+          "type": "COMBO",
+          "link": null
+        }
       ],
       "outputs": [
-        {"localized_name": "CLIP", "name": "CLIP", "type": "CLIP", "links": [3]}
+        {
+          "localized_name": "CLIP",
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            3
+          ]
+        }
       ],
-      "properties": {"Node name for S&R": "CLIPLoader"},
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
       "widgets_values": [
         "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
         "minimax",
@@ -77,18 +160,38 @@
     {
       "id": 104,
       "type": "VAELoader",
-      "pos": [40, 560],
-      "size": [320, 58],
+      "pos": [
+        40,
+        560
+      ],
+      "size": [
+        320,
+        58
+      ],
       "flags": {},
       "order": 3,
       "mode": 0,
       "inputs": [
-        {"name": "vae_name", "type": "COMBO", "link": null}
+        {
+          "name": "vae_name",
+          "type": "COMBO",
+          "link": null
+        }
       ],
       "outputs": [
-        {"localized_name": "VAE", "name": "VAE", "type": "VAE", "links": [4, 10]}
+        {
+          "localized_name": "VAE",
+          "name": "VAE",
+          "type": "VAE",
+          "links": [
+            4,
+            10
+          ]
+        }
       ],
-      "properties": {"Node name for S&R": "VAELoader"},
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
       "widgets_values": [
         "minimax_h3_image_vae_fp16.safetensors"
       ]
@@ -96,20 +199,56 @@
     {
       "id": 105,
       "type": "LoadImage",
-      "pos": [40, 700],
-      "size": [320, 322],
+      "pos": [
+        40,
+        700
+      ],
+      "size": [
+        320,
+        322
+      ],
       "flags": {},
       "order": 4,
       "mode": 0,
       "inputs": [
-        {"localized_name": "image", "name": "image", "type": "COMBO", "widget": {"name": "image"}, "link": null},
-        {"localized_name": "choose file to upload", "name": "upload", "type": "IMAGEUPLOAD", "widget": {"name": "upload"}, "link": null}
+        {
+          "localized_name": "image",
+          "name": "image",
+          "type": "COMBO",
+          "widget": {
+            "name": "image"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "choose file to upload",
+          "name": "upload",
+          "type": "IMAGEUPLOAD",
+          "widget": {
+            "name": "upload"
+          },
+          "link": null
+        }
       ],
       "outputs": [
-        {"localized_name": "IMAGE", "name": "IMAGE", "type": "IMAGE", "links": [5]},
-        {"localized_name": "MASK", "name": "MASK", "type": "MASK", "links": null}
+        {
+          "localized_name": "IMAGE",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            5
+          ]
+        },
+        {
+          "localized_name": "MASK",
+          "name": "MASK",
+          "type": "MASK",
+          "links": null
+        }
       ],
-      "properties": {"Node name for S&R": "LoadImage"},
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
       "widgets_values": [
         "1.png",
         "image"
@@ -118,55 +257,159 @@
     {
       "id": 106,
       "type": "MiniMaxH3ImageConditioning",
-      "pos": [440, 120],
-      "size": [420, 400],
+      "pos": [
+        440,
+        120
+      ],
+      "size": [
+        420,
+        400
+      ],
       "flags": {},
       "order": 5,
       "mode": 0,
       "inputs": [
-        {"name": "clip", "type": "CLIP", "link": 3},
-        {"name": "vae", "type": "VAE", "link": 4},
-        {"name": "images.image_1", "type": "IMAGE", "link": 5},
-        {"name": "prompt", "type": "STRING", "link": null},
-        {"name": "width", "type": "INT", "link": null},
-        {"name": "height", "type": "INT", "link": null}
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 3
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 4
+        },
+        {
+          "name": "images.image_1",
+          "type": "IMAGE",
+          "link": 5
+        },
+        {
+          "name": "prompt",
+          "type": "STRING",
+          "link": null
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "link": null
+        }
       ],
       "outputs": [
-        {"name": "positive", "type": "CONDITIONING", "links": [6, 7]},
-        {"name": "LATENT", "type": "LATENT", "links": [8]}
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "links": [
+            6,
+            7
+          ]
+        },
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            8
+          ]
+        }
       ],
-      "properties": {"Node name for S&R": "MiniMaxH3ImageConditioning"},
+      "properties": {
+        "Node name for S&R": "MiniMaxH3ImageConditioning"
+      },
       "widgets_values": [
-        "Styl3_transf3r <Picture 1> is the hand-drawn design to render exactly as the final graphic: keep its exact layout, lettering placement, shapes, line work and composition. Clean crisp minimalist graphic design poster, flat colors, confident clean lines. The Malayalam title \"പ്രധാന പ്രശ്നം\" written clearly on top, exactly as drawn. Professional minimalist design, square 1:1, no extra text, no watermark, no other words.",
-        1024,
-        1024
+        "Styl3_transf3r <Picture 1> defines the STYLE to copy exactly: flat duotone red-and-black vector portrait - thick confident black ink outlines, flat solid color blocks, minimal shading, bold solid red background, bold graphic poster style, no photorealism, no gradients, no 3D. Content: a portrait of the young man in <Picture 2> - short wavy black hair, short beard, standing facing the camera with hands in jacket pockets, wearing a black quilted puffer jacket over a dark green t-shirt - rendered in that exact style over a bold solid red background. Keep the face, pose and expression of the man in <Picture 2> exactly as in his photo. Clean flat shapes, professional graphic design, square 1:1.",
+        2048,
+        2048
       ]
     },
     {
       "id": 107,
       "type": "KSampler",
-      "pos": [440, 580],
-      "size": [320, 190],
+      "pos": [
+        440,
+        580
+      ],
+      "size": [
+        320,
+        190
+      ],
       "flags": {},
       "order": 6,
       "mode": 0,
       "inputs": [
-        {"name": "model", "type": "MODEL", "link": 2},
-        {"name": "positive", "type": "CONDITIONING", "link": 6},
-        {"name": "negative", "type": "CONDITIONING", "link": 7},
-        {"name": "latent_image", "type": "LATENT", "link": 8},
-        {"name": "seed", "type": "INT", "link": null},
-        {"name": "steps", "type": "INT", "link": null},
-        {"name": "cfg", "type": "FLOAT", "link": null},
-        {"name": "sampler_name", "type": "COMBO", "link": null},
-        {"name": "scheduler", "type": "COMBO", "link": null},
-        {"name": "denoise", "type": "FLOAT", "link": null},
-        {"name": "control_after_generate", "type": "COMBO", "link": null}
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 2
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 6
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 7
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 8
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "link": null
+        },
+        {
+          "name": "cfg",
+          "type": "FLOAT",
+          "link": null
+        },
+        {
+          "name": "sampler_name",
+          "type": "COMBO",
+          "link": null
+        },
+        {
+          "name": "scheduler",
+          "type": "COMBO",
+          "link": null
+        },
+        {
+          "name": "denoise",
+          "type": "FLOAT",
+          "link": null
+        },
+        {
+          "name": "control_after_generate",
+          "type": "COMBO",
+          "link": null
+        }
       ],
       "outputs": [
-        {"localized_name": "LATENT", "name": "LATENT", "type": "LATENT", "links": [9]}
+        {
+          "localized_name": "LATENT",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            9
+          ]
+        }
       ],
-      "properties": {"Node name for S&R": "KSampler"},
+      "properties": {
+        "Node name for S&R": "KSampler"
+      },
       "widgets_values": [
         42,
         "randomize",
@@ -180,50 +423,162 @@
     {
       "id": 108,
       "type": "VAEDecode",
-      "pos": [840, 120],
-      "size": [220, 46],
+      "pos": [
+        840,
+        120
+      ],
+      "size": [
+        220,
+        46
+      ],
       "flags": {},
       "order": 7,
       "mode": 0,
       "inputs": [
-        {"name": "samples", "type": "LATENT", "link": 9},
-        {"name": "vae", "type": "VAE", "link": 10}
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 9
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 10
+        }
       ],
       "outputs": [
-        {"localized_name": "IMAGE", "name": "IMAGE", "type": "IMAGE", "links": [11]}
+        {
+          "localized_name": "IMAGE",
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            11
+          ]
+        }
       ],
-      "properties": {"Node name for S&R": "VAEDecode"},
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
       "widgets_values": []
     },
     {
       "id": 109,
       "type": "SaveImage",
-      "pos": [1120, 120],
-      "size": [320, 106],
+      "pos": [
+        1120,
+        120
+      ],
+      "size": [
+        320,
+        106
+      ],
       "flags": {},
       "order": 8,
       "mode": 0,
       "inputs": [
-        {"name": "images", "type": "IMAGE", "link": 11}
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 11
+        }
       ],
       "outputs": [],
-      "properties": {"Node name for S&R": "SaveImage"},
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
       "widgets_values": [
         "pradhaana_pp_h3style"
       ]
     }
   ],
   "links": [
-    [1, 101, 0, 102, 0, "MODEL"],
-    [2, 102, 0, 107, 0, "MODEL"],
-    [3, 103, 0, 106, 0, "CLIP"],
-    [4, 104, 0, 106, 1, "VAE"],
-    [5, 105, 0, 106, 2, "IMAGE"],
-    [6, 106, 0, 107, 1, "CONDITIONING"],
-    [7, 106, 0, 107, 2, "CONDITIONING"],
-    [8, 106, 1, 107, 3, "LATENT"],
-    [9, 107, 0, 108, 0, "LATENT"],
-    [10, 104, 0, 108, 1, "VAE"],
-    [11, 108, 0, 109, 0, "IMAGE"]
+    [
+      1,
+      101,
+      0,
+      102,
+      0,
+      "MODEL"
+    ],
+    [
+      2,
+      102,
+      0,
+      107,
+      0,
+      "MODEL"
+    ],
+    [
+      3,
+      103,
+      0,
+      106,
+      0,
+      "CLIP"
+    ],
+    [
+      4,
+      104,
+      0,
+      106,
+      1,
+      "VAE"
+    ],
+    [
+      5,
+      105,
+      0,
+      106,
+      2,
+      "IMAGE"
+    ],
+    [
+      6,
+      106,
+      0,
+      107,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      7,
+      106,
+      0,
+      107,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      8,
+      106,
+      1,
+      107,
+      3,
+      "LATENT"
+    ],
+    [
+      9,
+      107,
+      0,
+      108,
+      0,
+      "LATENT"
+    ],
+    [
+      10,
+      104,
+      0,
+      108,
+      1,
+      "VAE"
+    ],
+    [
+      11,
+      108,
+      0,
+      109,
+      0,
+      "IMAGE"
+    ]
   ]
 }
