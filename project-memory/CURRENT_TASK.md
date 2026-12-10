@@ -1073,3 +1073,7 @@ render + meter done ~23:0x.
 - **FAT PROMPT (1,927 chars)** = Claude's design as a text spec (per-glyph, real hexes) → lane B + paste file · lane B 0/0.
 - **LANE C = Claude's SDXL+canny recipe wired** (pp_claude\pradhaana_pp_sdxl_canny, both masters = square) · SDXL 6.94 GB downloading (e69ce352baf6) · canny 401 → Comfy-Org mirror retry · re-validate after land.
 - **AUTHOR CALLS:** re-run A · run B (fat prompt) · C after downloads · Qwen4 file location.
+
+### 2i. D428v3 — 12-10 15:0x: LANE B = I2I polish on Claude's master (basalt brain, author runs)
+- **AUTHOR:** "qwen 4 will be basalt, we will run that" · "pick up the same items from the folder which claude generated and do his polishing work, unlike your crop" · "give me the prompt alone with the details" · reminders for download + keep lane C ready.
+- **DONE:** lane B t2i→I2I (LoadImage square master + VAEEncode + denoise 0.4 + pe_mode I2I + official_i2i template) — 0/0 11/11 · POLISH PROMPT (1,758 chars) = the deliverable (lane B + paste file) · basalt = Qwen4-35B-A3B-Heretic-Q5_K_M.gguf → author drops it in `ComfyUI\LLM\GGUF\` → brain dropdown (Gemma4 = runnable interim) · **names:** `pradhaana_pp_qwen21_title` (basalt lane) / `pradhaana_pp_sdxl_canny` (Claude lane, in folder) / `pradhaana_pp_style203` (Krea2 fixed) · reminders 15:35 + 15:55 (SDXL e69ce352baf6 → lane C handover; canny 401 = author's token/browser).
