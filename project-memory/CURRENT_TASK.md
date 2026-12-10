@@ -1054,3 +1054,9 @@ render + meter done ~23:0x.
 - **MACHINE AUDIT:** no SDXL checkpoint / no ControlNet / no canny-sdxl on disk → Claude's workflow (SDXL + canny 0.85, denoise 0.6) needs **~9.4 GB downloads** = his GO. On-machine zero-download lane = **Krea2 stylize repointed** to `title_color_paper.png`, denoise 0.5 (his range), his prompts verbatim — validate 0/0 ✓ (repo + UI).
 - **BUILT:** `pradhaana_pp_final_poster_crop.png` (2160², square crop of his poster = THE PP, his aesthetic, done) + `pradhaana_pp_final_title_cream.png` (2160², minimalist option) — output + input ✓.
 - **AUTHOR CALLS:** (1) pick PP final (poster-crop vs title-cream) · (2) AI pass: Krea2 (ready) vs SDXL+canny (needs his GO, ~9.4 GB) · (3) H3 re-run (D423) · (4) IDEO watch test (D424).
+
+### 2f. D428 — 12-10 14:2x: PP AESTHETICS — cartoon/vector lanes BUILT (author: "crop only and u called it a day")
+- **HIS 30+ STYLE NODE FOUND:** `CLIPTextEncodeStyles` (Animation pack) = **203 styles** (Simple Vector Art, Flat 2D Art, Sticker Designs, comic1/2, pixar, toy, Marker Drawing, Line Art, Bauhaus-Style Poster, ...) — source-verified (needs a CLIP input; encodes style+prompt).
+- **HIS "QWEN 4" = Qwen Image 2.1** — ON DISK (`qwen_image_2.1_bf16`) + his own PP lane `profile_D_qi21_pe.json` = template.
+- **BUILT (both 0/0, T949 done):** LANE A `krea2_pp\pradhaana_pp_style203.json` (Krea2 + 203-style node + Claude's master img2img denoise 0.5 — shapes locked, style surface; preset `Simple Vector Art`, dropdown = his) · LANE B `pradhaana_pp_qi21\pradhaana_pp_qwen21_title.json` (Qwen Image 2.1 t2i, full PP prompt 1,242 chars) · paste prompt `utilities\pradhaana_pp_qwen21_title_prompts_paste.txt`.
+- **AUTHOR CALLS:** style pick × lane A/B → queue → compare → judge. H3 re-run (D423) + IDEO watch test (D424) still outstanding.
