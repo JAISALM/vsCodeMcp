@@ -3763,3 +3763,412 @@ NONE CAPTURED in window — Reddit sources walled (see digest logs). Daily run r
 
 - (comfyworkflows) 2905208 (downloads 959) https://civitai.com/models/2905208
 
+## 2026-12-10 (auto - VsCodeMcp-BatchDaily)
+- community watch: reddit 50+: 119; hf trending: 8; hf downloads: 0; datasets: 4; civitai: 0; x: 254
+# Weekly watch — 2026-12-10
+Window: last 2 day(s) (2026-12-09 .. 2026-12-10)
+
+## Reddit — 119 posts with 50+ upvotes
+
+- **1247** t3_1yg37j3 (2026-12-09) https://www.anthropic.com/news/100k-context-windows?trk=public_post_comment-text
+- **1013** t3_1yguy2b (2026-12-10) https://v.redd.it/qpbd7fmrdk6i1
+- **776** t3_1ygmx0q (2026-12-10) https://v.redd.it/ndul5pqogi6i1
+- **679** t3_1yg3fu4 (2026-12-09) https://v.redd.it/4d9ytojwhd6i1
+- **564** t3_1yfyfsd (2026-12-09) https://v.redd.it/t4roush8hc6i1
+- **544** t3_1ygm0ac (2026-12-10) https://v.redd.it/ktonrh2j5i6i1
+- **534** t3_1ydbzor (2026-12-09) https://i.redd.it/7vw1ldda2p5i1.png
+- **468** t3_1yg6iiq (2026-12-10) https://www.yahoo.com/news/politics/articles/19-23-senators-questioned-nvidia-184301002.html
+- **461** t3_1yg1q2u (2026-12-09) https://v.redd.it/iu1uo95t5d6i1
+- **440** t3_1yf04xk (2026-12-09) https://www.reddit.com/r/LocalLLaMA/comments/1yf04xk/use_summaries_please_its_exhausting_to_read_ai/
+- **378** t3_1yeebol (2026-12-09) https://www.reddit.com/r/LocalLLaMA/comments/1yeebol/i_asked_my_director_of_ai_if_he_wanted_me_to/
+- **366** t3_1yf9q51 (2026-12-09) https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/
+- **353** t3_1ygtymg (2026-12-10) https://github.com/QwenLM/open-computer-use/pull/9/changes
+- **325** t3_1ycylh7 (2026-12-09) https://i.redd.it/p52ggvyyrl5i1.jpeg
+- **310** t3_1yfceun (2026-12-09) https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF/discussions/14
+- **306** t3_1ygv5tj (2026-12-10) https://www.reddit.com/gallery/1ygv5tj
+- **285** t3_1yfmvfj (2026-12-10) https://www.reddit.com/r/LocalLLaMA/comments/1yfmvfj/qwen435b_q4_k_xl_first_impressions_with_heavy/
+- **280** t3_1yfmvfj (2026-12-09) https://www.reddit.com/r/LocalLLaMA/comments/1yfmvfj/qwen435b_q4_k_xl_first_impressions_with_heavy/
+- **252** t3_1yf7f1y (2026-12-09) https://www.reddit.com/r/LocalLLaMA/comments/1yf7f1y/youve_been_on_this_sub_too_long/
+- **252** t3_1yf7f1y (2026-12-10) https://www.reddit.com/r/LocalLLaMA/comments/1yf7f1y/youve_been_on_this_sub_too_long/
+- **241** award_free_heartwarming (2026-12-09) https://v.redd.it/c442e437vg6i1
+- **237** t3_1ygype8 (2026-12-10) https://www.reddit.com/gallery/1ygype8
+- **231** t3_1ygn8me (2026-12-10) https://www.reddit.com/r/LocalLLaMA/comments/1ygn8me/what_harness_are_you_folks_using_with_qwen_4/
+- **224** t3_1yfyt51 (2026-12-10) https://weightspacelabs.ai/theta/
+- **217** t3_1yf38ub (2026-12-10) https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+- **215** t3_1yf38ub (2026-12-09) https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+- **215** t3_1ygl75v (2026-12-09) https://www.reddit.com/r/LocalLLaMA/comments/1ygl75v/should_we_ban_posts_with_ts_in_the_headline/
+- **212** t3_1yfueao (2026-12-09) https://v.redd.it/98jpirdjeb6i1
+- **210** t3_1yg3b1v (2026-12-09) https://www.reddit.com/r/LocalLLaMA/comments/1yg3b1v/ai_told_the_bbc_how_to_build_and_detonate_a_bomb/
+- **209** t3_1yd8y76 (2026-12-10) https://www.reddit.com/gallery/1yd8y76
+- **207** award_free_regret_2 (2026-12-10) https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html
+- **205** t3_1ycnndz (2026-12-09) https://www.reddit.com/gallery/1ycnndz
+- **205** t3_1ycnndz (2026-12-10) https://www.reddit.com/gallery/1ycnndz
+- **204** t3_1yfyt51 (2026-12-09) https://weightspacelabs.ai/theta/
+- **200** t3_1yd8y76 (2026-12-09) https://www.reddit.com/gallery/1yd8y76
+- **196** t3_1ye7p50 (2026-12-09) https://www.reddit.com/r/LocalLLaMA/comments/1ye7p50/whats_a_sidecar/
+- **196** t3_1ye7p50 (2026-12-10) https://www.reddit.com/r/LocalLLaMA/comments/1ye7p50/whats_a_sidecar/
+- **196** t3_1yf1dzw (2026-12-10) https://www.reddit.com/r/LocalLLaMA/comments/1yf1dzw/ngrams_are_very_compressible/
+- **195** award_this_3 (2026-12-10) https://huggingface.co/Nanbeige/Nanbeige4.3-3B
+- **194** t3_1yf1dzw (2026-12-09) https://www.reddit.com/r/LocalLLaMA/comments/1yf1dzw/ngrams_are_very_compressible/
+- **193** t3_1ygfp6u (2026-12-10) https://www.reddit.com/r/LocalLLaMA/comments/1ygfp6u/the_propaganda_coming_out_is_on_another_level/
+- **192** award_obsessed_2 (2026-12-10) https://www.reddit.com/r/LocalLLaMA/comments/1ydxtgx/basalt_070_qwen435ba3b_up_to_1099_toks_struct/
+- **191** award_obsessed_2 (2026-12-09) https://www.reddit.com/r/LocalLLaMA/comments/1ydxtgx/basalt_070_qwen435ba3b_up_to_1099_toks_struct/
+- **191** t3_1yfxpi9 (2026-12-09) https://v.redd.it/tnkj21gn4c6i1
+- **190** award_free_regret_2 (2026-12-09) https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html
+- **176** t3_1ye01cb (2026-12-10) https://v.redd.it/uqawp4auzu5i1
+- **174** t3_1ye01cb (2026-12-09) https://v.redd.it/uqawp4auzu5i1
+- **168** t3_1yg8ryg (2026-12-10) https://i.redd.it/bwon2z94le6i1.gif
+- **166** t3_1yeplac (2026-12-10) https://v.redd.it/4hvggqkja16i1
+- **164** t3_1yeplac (2026-12-09) https://v.redd.it/4hvggqkja16i1
+- **164** t3_1ygw4bt (2026-12-10) https://www.reddit.com/gallery/1ygw4bt
+- **158** t3_1yg38fp (2026-12-09) https://www.reddit.com/gallery/1yg38fp
+- **153** t3_1yg5f7l (2026-12-09) https://www.reddit.com/r/LocalLLaMA/comments/1yg5f7l/huggingface_trending_models_are_infested_with/
+- **144** t3_1yfnzdz (2026-12-10) https://v.redd.it/vu7wcjyeb96i1
+- **141** t3_1ygxdha (2026-12-10) https://www.reddit.com/gallery/1ygxdha
+- **134** t3_1ygctvo (2026-12-09) https://v.redd.it/ki58l8h4hf6i1
+- **134** t3_1yguu47 (2026-12-10) https://v.redd.it/isreawlu6k6i1
+- **119** t3_1yek6wo (2026-12-10) https://v.redd.it/y6x2w4tn306i1
+- **118** t3_1yek6wo (2026-12-09) https://v.redd.it/y6x2w4tn306i1
+- **116** t3_1ygpnpg (2026-12-10) https://kohsukeide.github.io/blog/posts/weight-edit-files/
+- **116** t3_1yfef3z (2026-12-10) https://v.redd.it/nw9dprl4b76i1
+- **114** t3_1yfef3z (2026-12-09) https://v.redd.it/nw9dprl4b76i1
+- **114** t3_1yfu7tv (2026-12-09) https://v.redd.it/0c3pj6pfcb6i1
+- **112** t3_1ygm0ac (2026-12-09) https://v.redd.it/ktonrh2j5i6i1
+- **110** t3_1yfsp42 (2026-12-10) https://v.redd.it/f6jvdav3va6i1
+- **106** t3_1ycq1qh (2026-12-10) https://huggingface.co/Qwen/Qwen4-35B-A3B
+- **104** t3_1ycq1qh (2026-12-09) https://huggingface.co/Qwen/Qwen4-35B-A3B
+- **104** t3_1ygjkau (2026-12-09) https://www.reddit.com/gallery/1ygjkau
+- **100** t3_1ygsmv6 (2026-12-10) https://v.redd.it/58zad64sxj6i1
+- **96** t3_1yfsp42 (2026-12-09) https://v.redd.it/f6jvdav3va6i1
+- **94** t3_1ygvr9w (2026-12-10) https://www.reddit.com/gallery/1ygvr9w
+- **93** t3_1ydoqjp (2026-12-09) https://www.reddit.com/r/StableDiffusion/comments/1ydoqjp/introducing_xeiron_a_new_quantization_method_that/
+- **93** t3_1ydoqjp (2026-12-10) https://www.reddit.com/r/StableDiffusion/comments/1ydoqjp/introducing_xeiron_a_new_quantization_method_that/
+- **88** t3_1ygv90w (2026-12-10) https://i.redd.it/ssdb7oh88j6i1.png
+- **88** t3_1ydhjr6 (2026-12-10) https://v.redd.it/nqbg7ht4qq5i1
+- **87** t3_1ygrmg7 (2026-12-10) https://www.bielik.ai/en/blog/bielik-11b-v32-reliable-tool-use-adjustable-reasoning-and-a-built-in-decision-model
+- **85** t3_1yg6j2k (2026-12-09) https://v.redd.it/vmcswis34e6i1
+- **85** t3_1yf6q0q (2026-12-10) https://www.reddit.com/gallery/1yf6q0q
+- **84** t3_1ybzbaf (2026-12-09) https://v.redd.it/qo3msvf8md5i1
+- **84** t3_1yewawi (2026-12-09) https://v.redd.it/t6cv2ze1236i1
+- **84** t3_1yf6q0q (2026-12-09) https://www.reddit.com/gallery/1yf6q0q
+- **84** t3_1ybzbaf (2026-12-10) https://v.redd.it/qo3msvf8md5i1
+- **84** t3_1yewawi (2026-12-10) https://v.redd.it/t6cv2ze1236i1
+- **79** t3_1yb01j6 (2026-12-09) https://www.reddit.com/gallery/1yb01j6
+- **79** t3_1ycvrw2 (2026-12-09) https://i.redd.it/2a6zv4iy6l5i1.png
+- **79** t3_1ydhjr6 (2026-12-09) https://v.redd.it/nqbg7ht4qq5i1
+- **79** t3_1ycvrw2 (2026-12-10) https://i.redd.it/2a6zv4iy6l5i1.png
+- **78** t3_1ygrvpw (2026-12-10) https://v.redd.it/zb07mg2zrj6i1
+- **77** t3_1yfw2li (2026-12-10) https://v.redd.it/p9mq4rayvb6i1
+- **76** t3_1yfw2li (2026-12-09) https://v.redd.it/p9mq4rayvb6i1
+- **76** t3_1yd24a5 (2026-12-10) https://v.redd.it/pphdn4r2jm5i1
+- **76** t3_1ydinfs (2026-12-10) https://v.redd.it/0jmbk3up0r5i1
+- **75** t3_1yd24a5 (2026-12-09) https://v.redd.it/pphdn4r2jm5i1
+- **75** t3_1yggu0k (2026-12-10) https://www.reddit.com/r/StableDiffusion/comments/1yggu0k/minimax_h3_how_are_you_guys_upscaling_videos/
+- **73** t3_1ybdhs0 (2026-12-09) https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.47.0
+- **73** t3_1yes2nj (2026-12-10) https://www.reddit.com/r/StableDiffusion/comments/1yes2nj/minimax_guide_is_the_hugest_unexplored_potential/
+- **73** t3_1ygvn2q (2026-12-10) https://www.reddit.com/gallery/1ygvn2q
+- **73** t3_1yfdn24 (2026-12-10) https://v.redd.it/wlsfdzgt376i1
+- **72** t3_1yfzc9h (2026-12-09) https://www.reddit.com/gallery/1yfzc9h
+- **72** t3_1ydinfs (2026-12-09) https://v.redd.it/0jmbk3up0r5i1
+- **72** t3_1yguc6l (2026-12-10) https://www.reddit.com/r/LocalLLaMA/comments/1yguc6l/i_ported_strata_to_the_gtx_1080_ti_sm_61/
+- **72** t3_1ydpidi (2026-12-10) https://v.redd.it/f1a03snrrr5i1
+- **71** t3_1yes2nj (2026-12-09) https://www.reddit.com/r/StableDiffusion/comments/1yes2nj/minimax_guide_is_the_hugest_unexplored_potential/
+- **71** t3_1ydpidi (2026-12-09) https://v.redd.it/f1a03snrrr5i1
+- **71** t3_1yfdn24 (2026-12-09) https://v.redd.it/wlsfdzgt376i1
+- **71** t3_1yg4y63 (2026-12-09) https://v.redd.it/rrdtm4bjsd6i1
+- **71** t3_1ye3sjx (2026-12-10) https://v.redd.it/9jenjpwb1w5i1
+- **69** t3_1ycr7i9 (2026-12-09) https://v.redd.it/454d2htdbk5i1
+- **67** t3_1yft9dw (2026-12-09) https://v.redd.it/fgxnuzn6za6i1
+- **66** t3_1yd6ctz (2026-12-09) https://www.reddit.com/r/comfyui/comments/1yd6ctz/i_benchmarked_every_8step_minimax_h3_merge_the/
+- **65** t3_1ygc9fx (2026-12-10) https://v.redd.it/q3up40f2df6i1
+- **61** t3_1ygddmn (2026-12-10) https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html?unlocked_article_code=1.WlE.jp7Y.KX_K_D0OIuIE&smid=re-share
+- **60** t3_1yfyx5u (2026-12-09) https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/
+- **58** t3_1ygn31j (2026-12-10) https://i.redd.it/y6he7uojii6i1.png
+- **55** t3_1yfxawl (2026-12-09) https://www.cnn.com/2026/12/08/tech/microsoft-ai-law?utm_medium=social&utm_campaign=missions&utm_source=reddit
+- **54** t3_1yg9799 (2026-12-09) https://i.redd.it/guu71olhoe6i1.png
+- **52** t3_1yed9jd (2026-12-09) https://v.redd.it/ljixzi57oy5i1
+- **51** t3_1yggu0k (2026-12-09) https://www.reddit.com/r/StableDiffusion/comments/1yggu0k/minimax_h3_how_are_you_guys_upscaling_videos/
+- **51** t3_1ygn0fe (2026-12-10) https://www.reddit.com/r/LocalLLaMA/comments/1ygn0fe/are_ai_safety_regulations_making_frontier_ai/
+
+## HuggingFace trending models — 8
+
+- PaddlePaddle/PaddleOCR-VL-1.8 (likes 696, downloads 41537) https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.8
+- SC117/Qwen4-35B-A3B-abliterated-UD-GGUF (likes 642, downloads 2935089) https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF
+- jesdga/Qwen4-35B-A3B-Basalt (likes 511, downloads 2638902) https://huggingface.co/jesdga/Qwen4-35B-A3B-Basalt
+- GensPI/Vidu-S3 (likes 472, downloads 0) https://huggingface.co/GensPI/Vidu-S3
+- SC117/Qwen4-35B-A3B-abliterated-UD-GGUF (likes 453, downloads 2251329) https://huggingface.co/SC117/Qwen4-35B-A3B-abliterated-UD-GGUF
+- Nanbeige/Nanbeige4.3-3B (likes 451, downloads 8) https://huggingface.co/Nanbeige/Nanbeige4.3-3B
+- GensPI/Vidu-S3 (likes 304, downloads 0) https://huggingface.co/GensPI/Vidu-S3
+- CohereLabs/cohere-transcribe-2.0-nano (likes 235, downloads 2871) https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano
+
+## HuggingFace top-download models — 0
+
+
+## HuggingFace trending datasets — 4
+
+- r3nzsec/air-ds-2026-001-artex-mizan-chain https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain
+- ACERobotics/Kairos-Data https://huggingface.co/datasets/ACERobotics/Kairos-Data
+- r3nzsec/air-ds-2026-001-artex-mizan-chain https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain
+- weightspacelabs/theta-embeddings https://huggingface.co/datasets/weightspacelabs/theta-embeddings
+
+## X accounts — 254
+
+- Wed Sep 15 Nekodificador https://x.com/Nekodificador/status/1438140991014326273 — source: x/Nekodificador
+- Wed Sep 11 MaxLiu09 https://x.com/MaxLiu09/status/1833919618169426285 — source: x/MaxLiu09
+- Wed Oct 16 MaxLiu09 https://x.com/MaxLiu09/status/1846587660233834654 — source: x/MaxLiu09
+- Wed Oct 02 akatz_ai https://x.com/akatz_ai/status/1841620459038679070 — source: x/akatz_ai
+- Wed Oct 02 akatz_ai https://x.com/akatz_ai/status/1841335548385841339 — source: x/akatz_ai
+- Wed Mar 05 MaxLiu09 https://x.com/MaxLiu09/status/1897237345625366738 — source: x/MaxLiu09
+- Wed Jul 27 Nekodificador https://x.com/Nekodificador/status/1552325633933541383 — source: x/Nekodificador
+- Wed Jan 15 MaxLiu09 https://x.com/MaxLiu09/status/1879509693728768432 — source: x/MaxLiu09
+- Wed Jan 08 MaxLiu09 https://x.com/MaxLiu09/status/1877068560310079685 — source: x/MaxLiu09
+- Wed Feb 28 Nekodificador https://x.com/Nekodificador/status/1762793259510677987 — source: x/Nekodificador
+- Wed Apr 18 Nekodificador https://x.com/Nekodificador/status/986624052126208002 — source: x/Nekodificador
+- Tue Nov 26 akatz_ai https://x.com/akatz_ai/status/1861336691891707953 — source: x/akatz_ai
+- Tue Nov 05 Nekodificador https://x.com/Nekodificador/status/1191520710604275712 — source: x/Nekodificador
+- Tue Jul 02 Nekodificador https://x.com/Nekodificador/status/1146152367810850817 — source: x/Nekodificador
+- Tue Jan 21 MaxLiu09 https://x.com/MaxLiu09/status/1881565812550672576 — source: x/MaxLiu09
+- Tue Feb 04 MaxLiu09 https://x.com/MaxLiu09/status/1886803757729767754 — source: x/MaxLiu09
+- Tue Aug 27 akatz_ai https://x.com/akatz_ai/status/1828253870285623415 — source: x/akatz_ai
+- Tue Aug 13 MaxLiu09 https://x.com/MaxLiu09/status/1823405213610639438 — source: x/MaxLiu09
+- Tue Aug 13 MaxLiu09 https://x.com/MaxLiu09/status/1823363838831722729 — source: x/MaxLiu09
+- Tue Aug 13 MaxLiu09 https://x.com/MaxLiu09/status/1823340308958007713 — source: x/MaxLiu09
+- Thu Sep 26 akatz_ai https://x.com/akatz_ai/status/1839229009235783701 — source: x/akatz_ai
+- Thu Nov 14 Nekodificador https://x.com/Nekodificador/status/1857157470776619422 — source: x/Nekodificador
+- Thu Jan 16 MaxLiu09 https://x.com/MaxLiu09/status/1879935628978319680 — source: x/MaxLiu09
+- Thu Jan 16 MaxLiu09 https://x.com/MaxLiu09/status/1879896119800664480 — source: x/MaxLiu09
+- Thu Jan 09 MaxLiu09 https://x.com/MaxLiu09/status/1877378513835073619 — source: x/MaxLiu09
+- Thu Jan 09 MaxLiu09 https://x.com/MaxLiu09/status/1877153914769781018 — source: x/MaxLiu09
+- Sun Sep 01 MaxLiu09 https://x.com/MaxLiu09/status/1830065390983999763 — source: x/MaxLiu09
+- Sun Oct 20 akatz_ai https://x.com/akatz_ai/status/1848126717082083438 — source: x/akatz_ai
+- Sun Oct 20 akatz_ai https://x.com/akatz_ai/status/1848126701844177120 — source: x/akatz_ai
+- Sun Oct 20 akatz_ai https://x.com/akatz_ai/status/1847847985150873738 — source: x/akatz_ai
+- Sun Oct 20 akatz_ai https://x.com/akatz_ai/status/1847845208282583378 — source: x/akatz_ai
+- Sun Oct 20 akatz_ai https://x.com/akatz_ai/status/1847843216466301412 — source: x/akatz_ai
+- Sun Nov 10 MaxLiu09 https://x.com/MaxLiu09/status/1855586336914157610 — source: x/MaxLiu09
+- Sun May 12 Nekodificador https://x.com/Nekodificador/status/1127538810919763968 — source: x/Nekodificador
+- Sun Feb 23 MaxLiu09 https://x.com/MaxLiu09/status/1893548672454910068 — source: x/MaxLiu09
+- Sun Feb 09 MaxLiu09 https://x.com/MaxLiu09/status/1888604248285364308 — source: x/MaxLiu09
+- Sun Aug 23 Nekodificador https://x.com/Nekodificador/status/1297604561780211712 — source: x/Nekodificador
+- Sun Aug 04 MaxLiu09 https://x.com/MaxLiu09/status/1819914031911874805 — source: x/MaxLiu09
+- Sat Sep 08 Nekodificador https://x.com/Nekodificador/status/1038413958208802816 — source: x/Nekodificador
+- Sat Oct 19 akatz_ai https://x.com/akatz_ai/status/1847513457253613768 — source: x/akatz_ai
+- Sat Oct 19 akatz_ai https://x.com/akatz_ai/status/1847484806436667822 — source: x/akatz_ai
+- Sat Oct 19 akatz_ai https://x.com/akatz_ai/status/1847443630027325529 — source: x/akatz_ai
+- Sat Oct 12 akatz_ai https://x.com/akatz_ai/status/1845249823588426041 — source: x/akatz_ai
+- Sat Mar 08 MaxLiu09 https://x.com/MaxLiu09/status/1898292979694997976 — source: x/MaxLiu09
+- Sat Jul 21 Nekodificador https://x.com/Nekodificador/status/1020676141529657345 — source: x/Nekodificador
+- Sat Aug 17 akatz_ai https://x.com/akatz_ai/status/1824899125525323893 — source: x/akatz_ai
+- Sat Apr 05 MaxLiu09 https://x.com/MaxLiu09/status/1908371537540890950 — source: x/MaxLiu09
+- Mon Sep 30 MaxLiu09 https://x.com/MaxLiu09/status/1840709441412632917 — source: x/MaxLiu09
+- Mon Sep 09 Nekodificador https://x.com/Nekodificador/status/1171092200618414080 — source: x/Nekodificador
+- Mon Oct 17 Nekodificador https://x.com/Nekodificador/status/788049671772143621 — source: x/Nekodificador
+- Mon May 20 Nekodificador https://x.com/Nekodificador/status/1130433185848995840 — source: x/Nekodificador
+- Mon May 02 Nekodificador https://x.com/Nekodificador/status/1521118421471084545 — source: x/Nekodificador
+- Mon May 02 Nekodificador https://x.com/Nekodificador/status/1521109383685550080 — source: x/Nekodificador
+- Mon May 02 Nekodificador https://x.com/Nekodificador/status/1521091715377029120 — source: x/Nekodificador
+- Mon Mar 03 MaxLiu09 https://x.com/MaxLiu09/status/1896549105725522262 — source: x/MaxLiu09
+- Mon Jun 19 Nekodificador https://x.com/Nekodificador/status/1670895914318278663 — source: x/Nekodificador
+- Mon Jul 04 Nekodificador https://x.com/Nekodificador/status/749983501949165569 — source: x/Nekodificador
+- Mon Jan 11 Nekodificador https://x.com/Nekodificador/status/1348726329982775297 — source: x/Nekodificador
+- Mon Aug 15 Nekodificador https://x.com/Nekodificador/status/765197654250905600 — source: x/Nekodificador
+- Mon Aug 12 MaxLiu09 https://x.com/MaxLiu09/status/1823039544624922992 — source: x/MaxLiu09
+- Fri Oct 18 akatz_ai https://x.com/akatz_ai/status/1847423650649031120 — source: x/akatz_ai
+- Fri Oct 18 akatz_ai https://x.com/akatz_ai/status/1847374689339142509 — source: x/akatz_ai
+- Fri Oct 18 akatz_ai https://x.com/akatz_ai/status/1847374687384527209 — source: x/akatz_ai
+- Fri May 01 Nekodificador https://x.com/Nekodificador/status/1256213241191153667 — source: x/Nekodificador
+- Fri Jul 29 Nekodificador https://x.com/Nekodificador/status/1552973438322622464 — source: x/Nekodificador
+- Fri Jan 10 MaxLiu09 https://x.com/MaxLiu09/status/1877576877017030998 — source: x/MaxLiu09
+- 2026-11-27 PixelAigc https://x.com/PixelAigc/status/2126169825525526963 — source: x/PixelAigc
+- 2026-11-27 PixelAigc https://x.com/PixelAigc/status/2126169171730002046 — source: x/PixelAigc
+- 2026-11-27 PixelAigc https://x.com/PixelAigc/status/2126159674592592098 — source: x/PixelAigc
+- 2026-11-27 PixelAigc https://x.com/PixelAigc/status/2126111473214833082 — source: x/PixelAigc
+- 2026-11-26 PixelAigc https://x.com/PixelAigc/status/2125975935719715303 — source: x/PixelAigc
+- 2026-11-26 PixelAigc https://x.com/PixelAigc/status/2125940742518681943 — source: x/PixelAigc
+- 2026-11-26 PixelAigc https://x.com/PixelAigc/status/2125940739293216834 — source: x/PixelAigc
+- 2026-11-26 PixelAigc https://x.com/PixelAigc/status/2125933959242731952 — source: x/PixelAigc
+- 2026-11-26 PixelAigc https://x.com/PixelAigc/status/2125881953362833544 — source: x/PixelAigc
+- 2026-11-25 PixelAigc https://x.com/PixelAigc/status/2125738201088495946 — source: x/PixelAigc
+- 2026-11-25 PixelAigc https://x.com/PixelAigc/status/2125738204263514516 — source: x/PixelAigc
+- 2026-11-25 PixelAigc https://x.com/PixelAigc/status/2125617188895895693 — source: x/PixelAigc
+- 2026-11-25 PixelAigc https://x.com/PixelAigc/status/2125536160969797839 — source: x/PixelAigc
+- 2026-11-19 Machinedelusion https://x.com/Machinedelusion/status/2123540067629089236 — source: x/Machinedelusion
+- 2026-11-19 Machinedelusion https://x.com/Machinedelusion/status/2123502318796566588 — source: x/Machinedelusion
+- 2026-11-19 Machinedelusion https://x.com/Machinedelusion/status/2123463060103090213 — source: x/Machinedelusion
+- 2026-11-11 MaxLiu09 https://x.com/MaxLiu09/status/2120393150120575107 — source: x/MaxLiu09
+- 2026-11-11 MaxLiu09 https://x.com/MaxLiu09/status/2120373545213833301 — source: x/MaxLiu09
+- 2026-11-09 MaxLiu09 https://x.com/MaxLiu09/status/2119630343745740951 — source: x/MaxLiu09
+- 2026-11-09 MaxLiu09 https://x.com/MaxLiu09/status/2119626608873287770 — source: x/MaxLiu09
+- 2026-11-09 MaxLiu09 https://x.com/MaxLiu09/status/2119612245504364772 — source: x/MaxLiu09
+- 2026-11-09 MaxLiu09 https://x.com/MaxLiu09/status/2119608318343954937 — source: x/MaxLiu09
+- 2026-11-07 BennyDaBall_OG https://x.com/BennyDaBall_OG/status/2119203791249498209 — source: x/BennyDaBall_OG
+- 2026-11-07 BennyDaBall_OG https://x.com/BennyDaBall_OG/status/2119145738848579975 — source: x/BennyDaBall_OG
+- 2026-11-07 MaxLiu09 https://x.com/MaxLiu09/status/2119110531529527604 — source: x/MaxLiu09
+- 2026-11-06 BennyDaBall_OG https://x.com/BennyDaBall_OG/status/2118754456892215322 — source: x/BennyDaBall_OG
+- 2026-11-06 BennyDaBall_OG https://x.com/BennyDaBall_OG/status/2118753451446354276 — source: x/BennyDaBall_OG
+- 2026-11-05 BennyDaBall_OG https://x.com/BennyDaBall_OG/status/2118476702800281869 — source: x/BennyDaBall_OG
+- 2026-11-05 BennyDaBall_OG https://x.com/BennyDaBall_OG/status/2118472181747220682 — source: x/BennyDaBall_OG
+- 2026-10-27 SD_Tutorial https://x.com/SD_Tutorial/status/2114993194882806151 — source: x/SD_Tutorial
+- 2026-09-03 GoogleDeepMind https://x.com/GoogleDeepMind/status/2095528015778164838 — source: x/GoogleDeepMind
+- 2026-08-11 MiniMax_AI https://x.com/MiniMax_AI/status/2087326474114384381 — source: x/MiniMax_AI
+- 2026-08-11 MiniMax_AI https://x.com/MiniMax_AI/status/2087084610547319058 — source: x/MiniMax_AI
+- 2026-08-11 MiniMax_AI https://x.com/MiniMax_AI/status/2087012624831860798 — source: x/MiniMax_AI
+- 2026-08-10 MiniMax_AI https://x.com/MiniMax_AI/status/2086940119324565748 — source: x/MiniMax_AI
+- 2026-08-10 MiniMax_AI https://x.com/MiniMax_AI/status/2086724681219068006 — source: x/MiniMax_AI
+- 2026-08-10 MiniMax_AI https://x.com/MiniMax_AI/status/2086685611835245038 — source: x/MiniMax_AI
+- 2026-08-10 MiniMax_AI https://x.com/MiniMax_AI/status/2086685565722984842 — source: x/MiniMax_AI
+- 2026-08-10 MiniMax_AI https://x.com/MiniMax_AI/status/2086678799329136969 — source: x/MiniMax_AI
+- 2026-08-09 MiniMax_AI https://x.com/MiniMax_AI/status/2086253149308997637 — source: x/MiniMax_AI
+- 2026-08-09 MiniMax_AI https://x.com/MiniMax_AI/status/2086253065657790895 — source: x/MiniMax_AI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2115860474533466477 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2117361804351328520 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2118104527228583982 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2118104539022909691 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2118403948117643322 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2118752259442184394 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2118752271286907152 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2118774852119405001 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2118774863871816003 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2119528573539320147 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2119846927424713070 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2119847172401475966 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2119853717021511934 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2119862775971566041 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2120202226010583298 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2120220407496397211 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2120223082132754673 — source: x/ComfyUI
+- 2026-12-10 ComfyUI https://x.com/ComfyUI/status/2120236417536368841 — source: x/ComfyUI
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2095528012791902536 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2095528015778164838 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2097325048109384166 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2097325050919596469 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2097756121582743931 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2097756126829764886 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2098417966647808219 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2099575049929802053 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2099575262807478493 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2099907440422830269 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2099907447313899684 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2100586760036143330 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2100586763341222176 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2102781530867126505 — source: x/GoogleDeepMind
+- 2026-12-10 GoogleDeepMind https://x.com/GoogleDeepMind/status/2102781533274734801 — source: x/GoogleDeepMind
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2097006566696444363 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2097397295348346895 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2097397434548937055 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2098064142947033474 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2098214090099556548 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2099381310733328784 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2099536367508402480 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2099642910853788051 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2100026646665568596 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2100348155955183861 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2100792780494889194 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2100800958729220505 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2100928718541853038 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2100930515058753830 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2102797754724757552 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2102993504041599271 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2104079819881517400 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2104256406786547800 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2105345755590644058 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2105352603542720675 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2105361931750306044 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2105372414557516212 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2105832011319648681 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2106117690041712697 — source: x/MiniMax_AI
+- 2026-12-10 MiniMax_AI https://x.com/MiniMax_AI/status/2106118482765213889 — source: x/MiniMax_AI
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2125940739293216834 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2125940742518681943 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2125975935719715303 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126111473214833082 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126159674592592098 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126169171730002046 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126169825525526963 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126230230994243659 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126310924399378826 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126337183523213467 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126444767408201820 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126475701213958548 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126482424498712733 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126521650976047266 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126620764170531304 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126650001451532394 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126650004421144813 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126690918132850895 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126822000673063378 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126839268672995424 — source: x/PixelAigc
+- 2026-12-10 PixelAigc https://x.com/PixelAigc/status/2126861641174466895 — source: x/PixelAigc
+- 2026-12-10 huggingface https://x.com/huggingface/status/1915081924302839984 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1915095241964626066 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1917583396085055665 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1917592519526998304 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1917593993891684416 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1930326752158425556 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1930343480573997189 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1938061024411951375 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1952808813213696216 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1956024223773663291 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1956062776134095262 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1958163027238223985 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1958163029331181683 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1965828375681142903 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1965829197903048794 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1973834043210018828 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1973834456902611195 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1986528919017955837 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1986530486756515948 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1988312855767294330 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1988313044443947260 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1989315723336749412 — source: x/huggingface
+- 2026-12-10 huggingface https://x.com/huggingface/status/1989386669636948321 — source: x/huggingface
+- 2026-12-10 keyframe_art https://x.com/keyframe_art/status/2101360380350226835 — source: x/keyframe_art
+- 2026-12-10 keyframe_art https://x.com/keyframe_art/status/2120758754878914774 — source: x/keyframe_art
+- 2026-12-10 keyframe_art https://x.com/keyframe_art/status/2120758965118308411 — source: x/keyframe_art
+- 2026-12-10 keyframe_art https://x.com/keyframe_art/status/2121248433713430569 — source: x/keyframe_art
+- 2026-12-10 keyframe_art https://x.com/keyframe_art/status/2121436930500169801 — source: x/keyframe_art
+- 2026-12-10 keyframe_art https://x.com/keyframe_art/status/2122194264579018837 — source: x/keyframe_art
+- 2026-12-10 runwayml https://x.com/runwayml/status/2104988068289843602 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2104988070122815929 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2105009229702799497 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2105350241444929979 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2105358708599619790 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2105365494085951662 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2105393365290512866 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2105401636277637479 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2105419393928929671 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2105432353334325716 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2105685396734853582 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2105685398118879429 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2105702239511982110 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2105719931061113149 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2106022404707209297 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2106039692877762635 — source: x/runwayml
+- 2026-12-10 runwayml https://x.com/runwayml/status/2106057035884478609 — source: x/runwayml
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1928092716811895014 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1930093953853817119 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1931856980890509777 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1933271286228136346 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1933894189550547354 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1943556238089797772 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1948480817379864749 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1951131171955572790 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1957953981730439642 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1957987963956301922 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1962183996886167774 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1963255671660441911 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1963394202722865228 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1964352468944638466 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1964353136442696090 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1972498112657891541 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1972504285490663431 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1972865626399285693 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1972867543108084077 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1972909105754034181 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1973282500035436667 — source: x/xieenze_jr
+- 2026-12-10 xieenze_jr https://x.com/xieenze_jr/status/1973287806605861241 — source: x/xieenze_jr
+
+## Civitai — 0 items (hot/newest/ComfyWorkflows/new LoRAs)
+
+NONE CAPTURED this window.
+
