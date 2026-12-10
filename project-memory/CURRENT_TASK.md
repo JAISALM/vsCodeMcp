@@ -1060,3 +1060,8 @@ render + meter done ~23:0x.
 - **HIS "QWEN 4" = Qwen Image 2.1** — ON DISK (`qwen_image_2.1_bf16`) + his own PP lane `profile_D_qi21_pe.json` = template.
 - **BUILT (both 0/0, T949 done):** LANE A `krea2_pp\pradhaana_pp_style203.json` (Krea2 + 203-style node + Claude's master img2img denoise 0.5 — shapes locked, style surface; preset `Simple Vector Art`, dropdown = his) · LANE B `pradhaana_pp_qi21\pradhaana_pp_qwen21_title.json` (Qwen Image 2.1 t2i, full PP prompt 1,242 chars) · paste prompt `utilities\pradhaana_pp_qwen21_title_prompts_paste.txt`.
 - **AUTHOR CALLS:** style pick × lane A/B → queue → compare → judge. H3 re-run (D423) + IDEO watch test (D424) still outstanding.
+
+### 2g. D428 update — 12-10 14:4x: PP 1:1 + centered + round-crop safe
+- **AUTHOR:** Krea2 lane first (style flexibility) · output MUST be 1:1 · title centered with equal space on 4 sides · recognizable in a ROUND profile pic.
+- **DONE:** `pradhaana_pp_square_master.png` (1024², title 70% width centered, margins 154/307 — inside inscribed circle) → lane A LoadImage (repo + UI) → 1:1 output · lane B prompt + paste file += round-crop line · lane A re-validated 0/0.
+- **AUTHOR NEXT:** pick style (203 dropdown) → queue lane A → judge.
