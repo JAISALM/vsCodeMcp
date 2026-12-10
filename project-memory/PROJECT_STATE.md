@@ -88,3 +88,6 @@ The author's whole future plan (single source of truth) = `project-memory\CAREER
 - **GOAL (re-confirmed 11-23):** ① content deadline FIRST — **50+ total video uploads + 5 completed Jaisal-Cut videos** → ② THEN Angular learning + interview-prep → ③ job by Eid al-Fitr/Ramadan 2027.
 - **Daily floors (the "ambitious and lazy syndrome" trait → FLOOR + SPRINTS):** 1 NeetCode problem/day + check-in · Quran/Arabic 30–45 min/day · pushup ladder 20→100. "The most beloved deeds are the constant ones, even if small."
 - **Current window (12-01):** TWO-WEEK channel-stabilization (→ ~12-15) before job-market prep resumes. Author verbatim: "taking things slowly putting trust in allah."
+
+## PP / Channel-2 profile picture — CLOSED 2026-12-10 (D430–D432)
+Final upload asset: `F:\Channel2_PP\pp_dp_final_up2048_00002_.png` (4096², author-accepted ESRGAN upscale of his final 1024 art `pp_dp_final.png`; author copied it into the folder himself). Malayalam title typography ruleset: `docs\MALAYALAM_TITLE_TYPOGRAPHY.md` (author: "simple and elegant"; agent builds read "dark and verbiage"). Upscale workflow: `workflows\pp_upscale\pp_dp_upscale.json` (UI-dir copy verified byte-equal). PP lane done — do not reopen unless the author asks.

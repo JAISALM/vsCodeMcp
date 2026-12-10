@@ -3141,3 +3141,26 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 - **Doctor (17:50):** X cookies 40/160 GREEN (valid) · Reddit JWT to 2027-04-04 GREEN · CDP :9222 GREEN (Brave 158) · brain :8108 GREEN · stealth :9223 auto-spawn (expected) · only RED = the DNS flap (recovered).
 - **Today's digest (06:39 run):** 445 items incl. x_PixelAigc/x_runwayml/x_keyframe_art/x_huggingface timelines + r/LocalLLaMA + r/ComfyUI + pradhana_kerala tiers; NO numbered DEEP-DIVE candidates section today (reminder step 2 = N/A).
 - **REMINDER:** evening RAG completion check set ~20:00 IST.
+
+## D429 — 2026-12-10 evening: cartoon/vector PP title = deterministic code build (resvg), not an AI style pass
+- **Decision:** rebuild Claude's glyph-surgery design as a flat cartoon/vector logo with a NEW script (`F:\pp_title_design\cartoon_vector\title_build_cartoon.py`): same shaping/surgery mechanics and layout constants, new aesthetic (thick clean ink outlines, one solid fill + one flat cel-shade per element, no gradients, bolder strokes, 5-rung wooden ladder, diamond-scale snake + deep-blue na, gold coin anusvara, ₹ money bag, quiet 10×10 board watermark), rastered with **resvg v0.51.0** bundled at `cartoon_vector\tools\resvg.exe`.
+- **Reason:** author rejected crops/upscales and AI style drift ("what u did is crop only and u called it a day"); a deterministic build keeps the Malayalam conjuncts exact (runtime asserts), the palette exact (brief hexes), and the 1024² round-crop-safe (verified: max radius 394 < 476, width 75.9%). resvg chosen because cairosvg/Inkscape are absent on this machine and the task sanctioned resvg; feature-tested first (clipPath, dasharray, round caps, transformed groups).
+- **Alternatives:** D428 AI lanes (Krea2+style203 img2img, QI21 t2i, SDXL+canny lane C) — still available, author's call; Ideogram edit lane dropped for Malayalam reliability (D426).
+- **Status:** built + verified + documented (`cartoon_vector\BUILD_NOTES.md`); author review pending. Claude's originals untouched.
+
+## D430 — 2026-12-10 21:2x: author's own edit IS the final PP; Malayalam typography style rules locked from it
+- **Decision:** the author took the agent-built title, added his own aesthetic layer (ornate thin-line corner frame, faint colonial street sketches, cream halo around the glyph mass, sparse floral-asterisk doodles, simplified props, high-key paper) and declared **`PP_dp.png` FINAL** for the profile picture. Agent builds (flat + vintage sets) are archived alternatives, not the deliverable.
+- **Style rules extracted (author: "simple and elegant"; agent builds read "dark and verbiage"):** one surface treatment per element; high-key cream value with thin sepia contours and muted offset shades; cream halo ring for separation; line-art ornament only in margins; background board ≤15% contrast; simplified iconography readable at 128 px; glyph readability paramount. Full ruleset: `docs\MALAYALAM_TITLE_TYPOGRAPHY.md`.
+- **Verification of his final:** content bbox (158,344)-(899,684), width frac 0.72, max radius 392.4 < 512 → round-crop safe; copies + round preview + 128 px thumb stored in `cartoon_vector\author_final_*`.
+- **Reason:** author's taste is the authority on the PP's look; his edit fixed exactly what the agent builds lacked (value key, restraint, separation).
+- **Status:** LOCKED. Future Malayalam title work must follow the ruleset doc; no further PP renders unless the author asks.
+
+## D431 — 2026-12-10 21:5x: PP lane CLOSED — final asset = `F:\Channel2_PP\pp_dp_final.png`
+- **Decision:** the author's `pp_dp_final.png` (1024×1024, his tweak of `PP_dp.png`, 0.3% pixel delta) is THE final profile picture for Channel 2; final asset folder = `F:\Channel2_PP\` (final + round preview + 128 px thumb added as aux files).
+- **Final verification (title-only chroma mask, frame/background excluded):** title bbox (124,354)-(820,684), width frac 0.68, **max radius 403.6 < 512** → round-profile safe with ~108 px headroom; ornate frame corners crop away by design in a round profile.
+- **Status:** PP lane COMPLETE. Agent builds (`F:\pp_title_design\cartoon_vector\` flat/vintage/SVG/sticker/dot-art) archived as alternatives only; style ruleset remains `docs\MALAYALAM_TITLE_TYPOGRAPHY.md` for any future title work.
+
+## D432 — 2026-12-10 22:1x: PP upload asset = 4096² ESRGAN upscale; day closed
+- **Decision:** `F:\Channel2_PP\pp_dp_final_up2048_00002_.png` (4096×4096 — author's second run of `pp_dp_upscale` with ImageScale raised) is THE upload asset for Channel 2; `pp_dp_final.png` (1024) stays the source of truth for the art. Author ran the workflow himself post-restart (D192) and accepted the result; day closed at his word ("lets call it a day").
+- **Reason:** deterministic ESRGAN upscale (4x-UltraSharp) is pixel-faithful — his locked art, crisper edges; diffusion/H3-based upscale would repaint it.
+- **Status:** PP lane fully CLOSED (D430 style rules → D431 lane close → D432 upload asset).
