@@ -1086,3 +1086,8 @@ render + meter done ~23:0x.
 - **CANONICAL CANNY:** `xinsir/controlnet-canny-sdxl-1.0` → file `diffusion_pytorch_model.safetensors` (2.5 GB) → save-as `controlnet-canny-sdxl-1.0.safetensors` into `E:\ComfyUI_windows_portable\ComfyUI\models\controlnet\` (OLD tree = where the running server reads models — measured).
 - **AUTO-DOWNLOAD RUNNING:** e54848bb7cfc (~15 min) → move to old tree on completion → lane C 0/0 → hand over (reminders updated). SDXL = done, in the right tree, lane C checkpoint error gone.
 - **RULE:** fetch-verify every link before handing it to the author.
+
+### 2l. D428v6 — 12-10 19:1x: LANE C READY + basalt resolved + RAG evening running
+- **LANE C:** `pp_claude → pradhaana_pp_sdxl_canny` = 0/0, 12/12 — BOTH models in the old tree. AUTHOR RUNS IT WHEN READY.
+- **BASALT:** his brain is COMPLETE — `C:\models\qwen\qwen4\Qwen4-35B-A3B-NVFP4.basalt` (46 GB) + `D:\basalt\basalt-main` engine + `start_basalt_8112.bat` (:8112). Earlier "missing main" = .gguf vs .basalt format mismatch. Optional swap to the newer 34.4 GB HF revision = his call.
+- **RAG:** 17:30 slot missed (asleep, by-design no catch-up) → manual `daily.py --news-only` running since 19:07 (pid 42712). Completion check ~20:00.
