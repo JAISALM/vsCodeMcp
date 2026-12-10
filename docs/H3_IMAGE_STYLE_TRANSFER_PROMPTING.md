@@ -55,6 +55,17 @@ From `ComfyUI-Continuity\creator\families\h3image\still.py` + core's
   work well". (1024×1024 = 1 MP = out of range.)
 - **Inpainting = a noise mask** attached as the guide, drawn over
   `<Picture 1>`. The mask is the whole control — no strength knob.
+- **It is a REGENERATOR, not a transfer operator.** The node always samples
+  from an EMPTY canvas latent (source: "the latent itself stays the
+  conditioning node's empty one"). So references + the style LoRA are soft
+  biases on top of text-to-image — ideal for a NEW image in a style; for
+  AUTHENTIC restyling of your own image (pixel preservation), use the
+  edit-native lanes: **Ideogram 4.6 image edit** (your image = the edit
+  source + style reference slot 2 + Snapback pixel restore, D424) or
+  **Krea2 img2img** (your image = the starting latent, denoise 0.5–0.7 +
+  style LoRA). The Ashmotv LoRA's true home is the **H3 video Ref2VA**
+  pipeline (it is video-trained; its H3-image effect is an unverified bias —
+  D425).
 
 ## 3. The prompt template (the actual fix)
 
@@ -144,6 +155,7 @@ the reference's man re-drawn, slightly different face each seed.
 | Soft / mushy result | canvas ≥ 2048² (4 MP) · steps back to 6 |
 | Style too weak / too smeared | LoRA strength 1.2 / 0.8 · try the other LoRA file · A/B LoRA OFF (native recipe may be enough — it was, on 12-4) |
 | Still not there | **Ideogram 4.6 image-edit lane** (the stated fallback; models 100% verified) |
+| "I want MY image restyled, pixels must survive" | H3 image is a regenerator (empty canvas latent by design) — move to **Ideogram 4.6 image edit** (image 1 = your photo, image 2 = style ref, instruction + Snapback) or **Krea2 img2img** (denoise 0.5–0.7, style LoRA) — D424/D425 |
 
 ## 6. Video lane (future use — "personal images and videos and others")
 
