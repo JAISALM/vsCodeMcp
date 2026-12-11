@@ -1138,3 +1138,13 @@ render + meter done ~23:0x.
 ### 2p. D428v10 — 12-11 11:0x: select-area/region-edit research done — Ideogram 4.6 bbox (native JSON caption) + 4 options presented (A: Ideogram 4.6 local ~20GB int8 [HF-gated, author to accept] · B: existing mask-inpaint · C: InpaintCanvas editor pack · D: SAM2+GroundingDINO)
 - Post saved to store (manual_reddit_ideogram_46_bbox_text_editing.md) — indexes next bookend.
 - Awaiting author's option pick (D367).
+
+### 2q. D428v11 — 12-11 11:0x–11:3x: AUTHOR: "i need all of them" — A proven running (bf16 already on disk + 12 outputs) · C installed (layerforge 1.6.0) · D installed (ComfyUI-SAM2 1.0.3) · server manual-restart (PID 19468, same flags) · bbox builder workflow BUILT + validated 0E · B pending his failure symptom
+- **A = ALREADY WORKING** (no setup): bf16 DiT 17.29 GB + int8 TE 9.37 GB + flux2 VAE + magic LoRA on OLD tree; his graph `ideogram46_pp\image_ideogram_4_6_image_edit.json` + 12 outputs 12-10 + PP_finalized + 4096 upload asset.
+- **C:** `layerforge` ✓ (InpaintCanvas absent from registry — layerforge = Photoshop-slot substitute) → node `LayerForgeNode` live.
+- **D:** `ComfyUI-SAM2` ✓ (registry id `sam2` fails cm-cli lookup; repo name `ComfyUI-SAM2` works) → `SAM2ModelLoader` / `GroundingDinoModelLoader` / `GroundingDinoSAM2Segment` + `InvertMask` / `IsMaskEmpty` live. Models auto-download on first use: `models/sam2/sam2_1_hiera_small.pt` + `models/grounding-dino/groundingdino_swint_ogc.pth` (694 MB) + bert (HF cache).
+- **Server:** author-started (no comfy-cli record) → manual restart: kill 34156 → relaunch exact cmdline `python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build --reserve-vram 4 --disable-cuda-malloc --enable-manager --enable-agent` → PID 19468, 6,355 node classes verified.
+- **KJNodes discovery (already installed):** `Ideogram46EditPromptBuilderKJ` = visual bbox editor for 4.6 edits (draw boxes on canvas; `positions=bbox` → 0–1000 [ymin,xmin,ymax,xmax]; outputs caption STRING + preview IMAGE + BOUNDING_BOX).
+- **DELIVERABLE:** `workflows\ideogram46_pp\image_ideogram_4_6_image_edit_bbox.json` (repo + UI copy, byte-equal) = his graph + builder node 200 wired LoadImage→image, builder.prompt→switch.on_true (MagicPrompt path preserved; switch=false = raw text node 5); validate valid=true 0 errors 24/24; 2 expected prune warnings (nodes 4+7 bypassed).
+- **B:** `krea2_duo2pass_inpaint.json` validates 0/0 (13/13) → his failure = runtime/semantic — **ASK: which inpaint workflow + what did the failure look like (blank region? seams? whole image regenerated? queue error?)** before rebuilding (D291).
+- **PENDING NEXT TURN:** (1) B symptom → fix · (2) author runs bbox workflow (D192) · (3) memory commit (D131, same turn).
