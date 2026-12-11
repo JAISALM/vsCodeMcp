@@ -1134,3 +1134,7 @@ render + meter done ~23:0x.
 ### 2o. D428v9 — 12-11 10:5x: deep-dive ask-me architecture was DEAD (no code) → IMPLEMENTED + tested (8 candidates today) + basalt/RAG independence clarified
 - fetch_news.py: DEEP_DIVE_KEYWORDS + _deep_dive_candidates() + digest section + print hardening. Tested on 140 items → 8 unique, section backfilled in digest_2026-12-11.md.
 - Awaiting author's number(s) to deep-dive.
+
+### 2p. D428v10 — 12-11 11:0x: select-area/region-edit research done — Ideogram 4.6 bbox (native JSON caption) + 4 options presented (A: Ideogram 4.6 local ~20GB int8 [HF-gated, author to accept] · B: existing mask-inpaint · C: InpaintCanvas editor pack · D: SAM2+GroundingDINO)
+- Post saved to store (manual_reddit_ideogram_46_bbox_text_editing.md) — indexes next bookend.
+- Awaiting author's option pick (D367).
