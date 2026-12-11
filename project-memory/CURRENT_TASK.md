@@ -1148,3 +1148,9 @@ render + meter done ~23:0x.
 - **DELIVERABLE:** `workflows\ideogram46_pp\image_ideogram_4_6_image_edit_bbox.json` (repo + UI copy, byte-equal) = his graph + builder node 200 wired LoadImage→image, builder.prompt→switch.on_true (MagicPrompt path preserved; switch=false = raw text node 5); validate valid=true 0 errors 24/24; 2 expected prune warnings (nodes 4+7 bypassed).
 - **B:** `krea2_duo2pass_inpaint.json` validates 0/0 (13/13) → his failure = runtime/semantic — **ASK: which inpaint workflow + what did the failure look like (blank region? seams? whole image regenerated? queue error?)** before rebuilding (D291).
 - **PENDING NEXT TURN:** (1) B symptom → fix · (2) author runs bbox workflow (D192) · (3) memory commit (D131, same turn).
+
+### 2r. D428v12 — 12-11 11:4x: bbox workflow UX fixed (author: "node not aligned / 4th wire messy / editor nowhere wired / tell me names / give example")
+- UI re-save measured: 0.45 frontend re-serialized node 200 on open (inputs[] reordered, socketless widgets dropped from inputs[] but kept positional in widgets_values) + node dragged to y≈-639 — links 96/97 survived, functionally intact.
+- Rebuilt from his untouched original: builder at [1450,1210] = same row as LoadImage (short straight wire) + PRE-FILLED example (elements_data = 2 boxes: change over title + keep full image) + `README_bbox_region_edit.md` tutorial (chain diagram, 4-step use, caption JSON format, recipes, node-names table) in repo + UI folder (byte-equal). Validate valid=true 0 errors 24/24.
+- Node names given (for future asks): `Ideogram46EditPromptBuilderKJ` · `Ideogram4PromptBuilderKJ` · `LayerForgeNode` · `SAM2ModelLoader (segment anything2)` · `GroundingDinoModelLoader (segment anything2)` · `GroundingDinoSAM2Segment (segment anything2)` · `InvertMask (segment anything)` · `IsMaskEmpty`.
+- B (krea2 inpaint failure symptom) STILL pending from author.
