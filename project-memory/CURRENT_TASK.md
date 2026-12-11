@@ -1125,3 +1125,8 @@ render + meter done ~23:0x.
 - Morning task 06:00:02 running (END ~06:44) — 06:30 reminder covers doctor+report.
 - Session brain now = qwen4-basalt (:8112, NVFP4 46 GB) — operational.
 - Lane C (`pp_claude → pradhaana_pp_sdxl_canny`) = ready, 0/0 — author's run pending.
+
+### 2n. D428v8 — 12-11 10:3x: RAG proven working (190 new, store 11281, both tasks 0x0, doctor green) + basalt parked / heretic :8108 live
+- "0 new items" was yesterday's evening run during the DNS flap (scope corrected); today's morning task run = full pipeline proof.
+- Basalt down, no disk logs (console = evidence); heretic RVN-Q4_K_M-mtp :8108 live since 10:24 (ctx 260K, spec-mtp); VRAM 29.7/32.6 GB.
+- Author's brain choice: heretic for now (his call, D367).
