@@ -1119,3 +1119,9 @@ render + meter done ~23:0x.
 - **LANE CLOSED 21:5x (D431):** final asset = `F:\Channel2_PP\pp_dp_final.png` (+ round preview + 128 thumb in same folder). Title-only round-crop check: max radius 403.6 < 512. PP work is DONE — do not reopen unless the author asks.
 - **22:0x UPSCALE WORKFLOW (author will run it, D192):** `workflows\pp_upscale\pp_dp_upscale.json` (UI format, validate 0/0, converted 5/5) copied to UI dir `user\default\workflows\pp_upscale\` (byte-equal verified). Chain: LoadImage(`pp_dp_final.png`, staged in live input dir) → UpscaleModelLoader(`4x-UltraSharp.pth`) → ImageUpscaleWithModel (4096²) → ImageScale lanczos 2048² → SaveImage(`pp_dp_final_up2048`). NOT H3/diffusion: H3 is a generation/video model and diffusion upscale would repaint his exact art; ESRGAN-class model upscale is pixel-faithful. **GOTCHA:** the live server scans `models/upscale_models` (live tree) + old tree's same folder via `extra_model_paths.yaml` — NOT `models/upscale`; downloaded `RealESRGAN_x4plus_anime_6B.pth` moved there (appears in the dropdown only after a ComfyUI restart; UltraSharp is on disk now so validation passes pre-restart).
 - **22:1x DAY CLOSED (D432):** author ran `pp_dp_upscale` himself (00001_ = 2048², 00002_ = 4096²), copied `pp_dp_final_up2048_00002_.png` into `F:\Channel2_PP\` and declared it THE final — "lets call it a day". PP lane fully closed; nothing pending.
+
+### 2m. D428v7 — 12-11 06:1x: evening RAG success (0 new, digest updated); morning run live; basalt brain operational
+- Evening manual run 19:07→19:38 = SUCCESS (0 new items past the 06:39 baseline; digest rewritten; cosmetic print-OSError only, after indexing).
+- Morning task 06:00:02 running (END ~06:44) — 06:30 reminder covers doctor+report.
+- Session brain now = qwen4-basalt (:8112, NVFP4 46 GB) — operational.
+- Lane C (`pp_claude → pradhaana_pp_sdxl_canny`) = ready, 0/0 — author's run pending.
