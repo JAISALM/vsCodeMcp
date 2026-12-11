@@ -1168,3 +1168,8 @@ render + meter done ~23:0x.
 - Research state: RAG-store items read (V2V masterclass 11-17; 62-LoRA guide 12-01; PTD Ref2VA 4/8-step LoRAs 12-02; Ashmotv v2v LoRA 11-30). CodecOPSD URL resolution still open (subagents failed — do it solo, bounded). FUSION LoRA downloaded + verified.
 - Next (solo, no subagents): (1) CodecOPSD repo/LoRA resolve + PTD Ref2VA detail (bounded web); (2) build FUSION ideogram-4.6 edit workflow (validate 0/0 + T949 copy); (3) build blender+minimax H3 workflow (author's October spec; default pair character-ref.png + camera_reference_5s_square.mp4); (4) author runs (D192).
 - Pending (unchanged): Olympic S1 (author's bat, fresh tab), environment pick, krea2 symptom, bbox first run, audio post-Juma.
+
+## 12-11 18:1x — D436 addendum: bat REVERTED to known-good (parallel 1, ctx 260000)
+- per-slot-80k cap broke 129k-token sessions -> reverted; rules + findings now live in the bat's comment block (L49-65).
+- Author switched THIS chat to basalt Qwen4 (VRAM ~25 GB); heretic stopped — restart via bat when needed (park basalt first or free VRAM).
+- Research/2-item build continues SOLO (no subagents): CodecOPSD resolve + PTD Ref2VA detail -> blender+minimax H3 workflow -> FUSION ideogram edit workflow.
