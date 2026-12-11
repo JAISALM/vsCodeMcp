@@ -1130,3 +1130,7 @@ render + meter done ~23:0x.
 - "0 new items" was yesterday's evening run during the DNS flap (scope corrected); today's morning task run = full pipeline proof.
 - Basalt down, no disk logs (console = evidence); heretic RVN-Q4_K_M-mtp :8108 live since 10:24 (ctx 260K, spec-mtp); VRAM 29.7/32.6 GB.
 - Author's brain choice: heretic for now (his call, D367).
+
+### 2o. D428v9 — 12-11 10:5x: deep-dive ask-me architecture was DEAD (no code) → IMPLEMENTED + tested (8 candidates today) + basalt/RAG independence clarified
+- fetch_news.py: DEEP_DIVE_KEYWORDS + _deep_dive_candidates() + digest section + print hardening. Tested on 140 items → 8 unique, section backfilled in digest_2026-12-11.md.
+- Awaiting author's number(s) to deep-dive.

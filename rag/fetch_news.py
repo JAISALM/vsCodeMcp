@@ -1066,6 +1066,62 @@ def fetch_hf_search(date, log):
     return out
 
 
+# Mechanical deep-dive candidate selection (deterministic, no creative calls).
+# Bucket 0 = new HF model repos (highest lane value: models/ports) · bucket 1 = reddit/X items.
+# Keywords = the author's standing watch list (config-adjacent; keep in sync with
+# config.json x_search_terms / hf_search_terms when those change).
+DEEP_DIVE_KEYWORDS = (
+    "krea", "minimax", "h3", "qwen4", "qwen-4", "basalt", "ideogram",
+    "lora", "sana", "video", "comfyui", "comfy", "wan2", "hunyuan",
+    "seedance", "flux", "nvfp4", "gguf", "controlnet", "style",
+    "kling", "veo", "gen-4", "runway", "luma",
+)
+
+
+def _deep_dive_candidates(new, cap=8, recommended=3):
+    """Signal-rank this run's new items into a numbered DEEP-DIVE section.
+
+    Returns a list of markdown lines like:
+      1. * title — url — news/<date>/<file>.md
+    Top `recommended` entries carry the '*' marker. Empty list = nothing
+    matched (section is then omitted from the digest).
+    """
+    cands = []
+    seen_urls = set()
+    for idx, fn in enumerate(sorted(new)):
+        try:
+            with open(fn, encoding="utf-8", errors="replace") as f:
+                head = f.read(2000)
+        except OSError:
+            continue
+        src, url, title = "", "", os.path.basename(fn)
+        for line in head.splitlines():
+            s = line.strip()
+            if s.startswith("source:"):
+                src = s.split(":", 1)[1].strip()
+            elif s.startswith("url:"):
+                url = s.split(":", 1)[1].strip()
+            elif s.startswith("# "):
+                title = s[2:].strip()
+        haystack = f"{src} {title} {url}".lower()
+        if not any(k in haystack for k in DEEP_DIVE_KEYWORDS):
+            continue
+        if url:
+            key = url.lower().rstrip("/")
+            if key in seen_urls:
+                continue
+            seen_urls.add(key)
+        bucket = 0 if src.startswith(("hf_models", "hf_search")) else 1
+        cands.append((bucket, idx, title, url, fn))
+    cands.sort(key=lambda t: (t[0], t[1]))
+    lines = []
+    for i, (_, _, title, url, fn) in enumerate(cands[:cap], 1):
+        star = "*" if i <= recommended else " "
+        rel = os.path.relpath(fn, NEWS_DIR).replace("\\", "/")
+        lines.append(f"{i}. {star} {title} — {url} — news/{rel}")
+    return lines
+
+
 def run(date=None):
     date = date or datetime.now().strftime("%Y-%m-%d")
     os.makedirs(LOGS, exist_ok=True)
@@ -1083,6 +1139,7 @@ def run(date=None):
 
     # digest
     digest = os.path.join(NEWS_DIR, f"digest_{date}.md")
+    cands = _deep_dive_candidates(new)
     with open(digest, "a", encoding="utf-8") as f:
         f.write(f"\n## {datetime.now():%Y-%m-%d %H:%M} run\n")
         if new:
@@ -1091,11 +1148,19 @@ def run(date=None):
                 f.write(f"- [{src}] {os.path.basename(fn)}\n")
         else:
             f.write("- no new items\n")
+        if cands:
+            f.write(f"\n### DEEP-DIVE candidates ({len(cands)}; '*' = recommended)\n"
+                    f"- agent: present the numbered list and ASK the author which to deep-dive\n")
+            for c in cands:
+                f.write(f"- {c}\n")
         for l in log:
             f.write(f"- LOG: {l}\n")
-    print(f"new items: {len(new)}; log lines: {len(log)}")
-    for l in log:
-        print("  LOG:", l)
+    try:
+        print(f"new items: {len(new)}; log lines: {len(log)}")
+        for l in log:
+            print("  LOG:", l)
+    except OSError:
+        pass  # stdout may be closed (manual launch w/o redirect) — never crash the run
     return new
 
 
