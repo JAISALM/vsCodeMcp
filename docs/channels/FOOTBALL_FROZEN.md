@@ -1,0 +1,48 @@
+# FOOTBALL — Football Talkies (FROZEN lane)
+
+> SEPARATED BOARD — 2026-12-13 (D448). Lane ③ in T928 order — **FROZEN until ~Jan 2027** (author: manual effort > expected; proper plan next month).
+> Items separated and preserved so Jan 2027 starts clean — NOTHING dropped.
+
+## Identity
+- Purpose (author): revenue — tactical-lite explainers ("why Arda Güler is the modern No.10", "why Mbappé is not a traditional 9")
+- Reference channel: "Football Made Simple" (animated, shallow)
+- Language: **ENGLISH (final, D254 — "football must be in english, not in malayalam")**
+- Cadence: per major match (Madrid/Barça/CL) · 40–60 s shorts first
+- Data: XG + shot maps from understat/fbref (public) · paid tracking = skip (author)
+- Standing rules: EN narration final (D254) · D041 no music · D316 verbatim captions · no watermarks · one review round per video
+
+## Delivered & CLOSED (all ffprobe-verified, `F:\football_made_simple\`)
+- Barça-Atlético FULL 2K (7:38.8) + SHORT v3.2 (90.0 s)
+- Arsenal-ManCity FULL v3 + 90-s final
+- **F2 Chelsea 3-0 Liverpool two-part essay re-cut 12-06** — `chelif_p1_2k_final.mp4` 78.0 s + `chelif_p2_2k_final.mp4` 77.87 s (1440×2560@30, voice-only; I −14.2 LUFS / TP −0.9) — author 12-06: **"f2 is fine" → CLOSED**
+- House football grammar (pieceboard-not-highlights): `src/arsenal90` + `src/arsenalfull` family (D342–D347)
+- Profile picture: hybrid-lanes spec (D355/D358/D366) — first-upload gate
+
+## ITEMS (each separate — re-activate Jan 2027, in author's order)
+| # | Item | Where | State |
+|---|------|-------|-------|
+| 1 | **ComfyUI RESTART** (prerequisite — loads CodecOPSD pack `comfy_entrypoint` nodes + `--enable-agent` + manager panel fixes) | author's bat | ⚠️ author's timing (D192) |
+| 2 | **CodecOPSD flex6 ⭐ first target** | `codecopsd\CodecOPSD_anime_karate_flex6.json` | ✅ media + refs wired |
+| 3 | CodecOPSD extra_acceleration | `codecopsd\CodecOPSD_anime_karate_extra_acceleration.json` | ✅ same media |
+| 4 | CodecOPSD turbo4 | `codecopsd\CodecOPSD_anime_karate_turbo4.json` | ✅ same media |
+| 5 | CodecOPSD extreme | `codecopsd\CodecOPSD_anime_karate_extreme.json` | ✅ same media |
+| 6 | desk_setup edit ×2 (standard + extra_acceleration) | `codecopsd\CodecOPSD_desk_setup_edit_image_*.json` | ⚠️ 2 models to trace + author's 6 images |
+| 7 | **Mbappé 2 reference images — final author pick** (defaults wired from clip: ref1 sprint t=5 s + ref2 box t=7 s) | `input\` | author's call |
+| 8 | Test media: official Mbappé clip (10 s 1080 p, Konsa moment) | `input\mbappe_2nd_goal_arsenal_konsa_official.mp4` | ✅ |
+| 9 | First match pick + data fetch + PIL board renderer (OPEN_ITEMS 3.1–3.3) | — | frozen with the lane |
+
+## Asset gaps (verified 12-13 00:3x)
+- `sol_vae int8_convrot` **MISSING** (dwd archive only; fp16 present) — desk_setup lane needs it.
+- desk_setup jpgs + dwd community media missing (archive only).
+- pika-flex + turbo LoRA **PRESENT** (subfolder paths).
+- CodecOPSD node set (`CodecOPSDLoRA/Ref2VAEncode/FastSaveVideo/ImageLoRA/ImageConditioning`, `DWD Decode`, `Load LakonLab Adapter`, `pi-Flow Scheduler`) = pack **ON DISK**, loads on restart.
+
+## SESSION PROTOCOL (when unfrozen, Jan 2027)
+1. Restart check (item 1) → CodecOPSD nodes live? → **run flex6 first**.
+2. One workflow per session · D447 audit gate before anything is called "ready".
+3. Match cycle: pick → data → script → PIL board → 40–60 s short (EN, D254) → author gates.
+
+## Pointers
+- Master spec + CURRENT STATE 12-06: `docs/CHANNELS_PLAN.md` §Channel 3
+- Open items: `docs/OPEN_ITEMS.md` §3
+- Shared rules/tools: `docs/channels/SESSION_PROTOCOL.md`
