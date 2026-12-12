@@ -3326,3 +3326,15 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 - Reason: 4-5 manual iterations = fixes reaching the author as fixes; the gate makes each measured lesson a pre-handoff check instead.
 - Alternatives considered: per-channel ad-hoc checklists (scattered, drift) / generic "be careful" (not verifiable). Rejected: not enforceable.
 - Status: DRAFT pending author approval/calibration; composes with D291/D316/D367/D131/D258.
+
+
+### D444 ideogram 4.6 bbox/edit workflow - named root cause + FIX (2026-12-12 21:1x)
+- Author: "ideogram bbox workflow i still dont know why its not working, even after selecting it properly and passing the comments" - fixed before channel-3 setup (his order).
+- EVIDENCE: author's 20:39 run output (`output\ideogram_4_6_image_edit_00054_.png`, input `pp_dp_final.png` logo) still contains BOTH target marks (small black asterisk below the yellow coin + faint squiggle strokes right of the green lettering) - crops pixel-identical (`session_tmp\bbox_cmp_input.png` / `bbox_cmp_output.png`). Edit = NOT applied.
+- ROOT CAUSE 1 (format, proven from source): KJ builder `positions="bbox"` appends a `bbox:[ymin,xmin,ymax,xmax]` 0-1000 coordinate array to each caption entry. The local Ideogram 4.6 pipeline honors ONLY `type`+`desc` per entry - `comfy_extras\nodes_ideogram4.py` L138-139: the Magic Prompt node strips every other key from each entry; its MAGIC_PROMPT_EDIT system prompt: "Never emit a bounding box or any coordinate field; state position in words." Coordinates died silently at the model boundary; unanchored descs ("remove the asterisk and lines") were unlocalizable -> model changed nothing.
+- ROOT CAUSE 2 (wiring, UI copy): the image-aware `Ideogram46MagicPrompt` node (official caption path - Qwen3-VL LLM SEES the reference image and writes the canonical caption) was ORPHANED: caption output unconnected; switch OFF path fed raw instruction text straight to CLIPTextEncode.
+- FIX (both copies patched, validate 0/0, 24 converted nodes): (1) switch on_false = Magic Prompt caption (official image-aware path); (2) builder positions = "words" (trained channel: "in the bottom right of the image" appended to the desc); (3) instruction + box descs landmark-anchored ("the small black asterisk mark directly below the yellow coin" + cream-fill) so the model locates targets from WORDS.
+- USE: switch OFF = LLM path (RECOMMENDED - it sees the image) / ON = manual boxes (now words mode). Author re-runs (D192).
+- Files: `workflows\ideogram46_pp\image_ideogram_4_6_image_edit_bbox.json` (master) + UI copy same subfolder (T949).
+- Status: FIXED pending author re-run; composes with D291/D367/D131.
+- NOTE: D437/D438-D443 were consumed by the earlier span (quality contract + EXO2EGO + others) - next free number after D443 = D444.
