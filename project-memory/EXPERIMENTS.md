@@ -3050,3 +3050,8 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - Root cause: bbox coordinate arrays are NOT part of the trained caption format (official Magic Prompt strips entries to type+desc; system prompt: "state position in words") + descs had no positional anchor; secondary = Magic Prompt node orphaned in the UI copy.
 - Fix applied: switch OFF = LLM image-aware caption path (recommended) / ON = builder words mode; landmark-anchored descs.
 - Next: author re-run OFF (recommended) then ON; keep the winner as the default mode.
+
+
+## 2026-12-12 - ideogram bbox: pixel-diff verdict on the 3 post-fix runs (lighthouse answered)
+- 00055/00056/00057 vs input: ~310-322 px changed, all in box-1 (asterisk) region; 0 px in box-2; squiggle crops pixel-identical (sha256 match). Asterisk ~80% erased w/ remnant; squiggles preserved (model reads them as linework).
+- Verdict: mechanism works (model receives caption); embedded sketch strokes are the limit, not faintness or the caption format.

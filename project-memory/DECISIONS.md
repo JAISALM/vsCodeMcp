@@ -3338,3 +3338,11 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 - Files: `workflows\ideogram46_pp\image_ideogram_4_6_image_edit_bbox.json` (master) + UI copy same subfolder (T949).
 - Status: FIXED pending author re-run; composes with D291/D367/D131.
 - NOTE: D437/D438-D443 were consumed by the earlier span (quality contract + EXO2EGO + others) - next free number after D443 = D444.
+
+
+### D445 ideogram bbox workflow - PIXEL EVIDENCE: mechanism WORKS, embedded strokes are the limit (2026-12-12 21:4x)
+- Author's lighthouse idea ("select some other area and ask to add something extra to see whether ideogram actually received the image") - ANSWERED BY HIS OWN 3 POST-FIX RUNS, no new run needed: pixel diff vs input = ~310-322 px changed, ALL inside box-1 (asterisk) region, 0 px in box-2 region, in every run (00055/00056/00057). Crops: asterisk ~80% erased (small remnant left); squiggle strokes PIXEL-IDENTICAL (same sha256 in vs out).
+- Conclusion: the model DOES receive the image+caption and acts (box 1). Box 2's squiggles are BOLD black strokes (not faint) woven into the sketch line-art - the model reads them as part of the drawing and preserves them; even the explicit full instruction did not remove them. Dense sketch linework = this edit model's stubborn zone; author's Photoshop instinct is half-right.
+- CORRECTION to D444 root cause: the "bbox coords stripped" story applies to the LLM-rewrite path only; on the builder path (switch ON, what the author used) the JSON caption incl. bbox arrays reaches CLIPTextEncode intact. The words-mode fix still mattered: pre-fix run (20:39, bbox mode) removed NOTHING; post-fix runs remove the asterisk.
+- PROCESS (author, valid): the 1-minute answer was the pixel diff of his own runs; source archaeology (20 min) was the detour. Next time: diff outputs vs input FIRST.
+- Canary built (author's lighthouse): `workflows\ideogram46_pp\ideogram_canary_add_test.json` (one big top-left box, "add a large red five-pointed star", words mode, validate 0/0) - confirms ADD capability if he still wants it.
