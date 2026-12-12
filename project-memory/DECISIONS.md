@@ -3353,3 +3353,8 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 - Method (session_tmp\clean4.py): cv2 connected-components on FULL image -> keep small isolated dark blobs (<900px) -> intersect generous boxes -> cv2.INPAINT_NS r=5 -> paper-grain restore. Preserves linework (roof/cloud/coin) because real strokes are large components; removes asterisk fully + squiggles ~90%.
 - Output: input\pp_dp_final_clean.png. Upscaler workflows\pp_upscale\pp_dp_upscale.json repointed LoadImage->pp_dp_final_clean.png, SaveImage->pp_dp_final_clean_up2048, validated 0/0, UI copy present (author queues, D192).
 - Lesson: for stray-mark cleanup on textured paper, cv2 component-filtered inpaint beats both the edit model and flat median fill.
+
+### D-2026-12-12b PP title line thickness: uniform at the CURRENT common width
+- Decision: every dark doodle line-work stroke thinner than the current common outline width (~8.5px) is grown to exactly that width; strokes at/above it untouched (no line gets thicker); fill textures (scales/hatching/reeding), brown ladder, background/border excluded.
+- Reason: author 2026-12-12: "i dont want the lines to get thicker , but i want all of them to stay the same , unfirm look everywhere , but keep the same thickness as the same we have now"
+- Status: applied to ideogram_4_6_image_edit_00059 -> output\ideogram_4_6_image_edit_00059_uniform_lines.png (original untouched).

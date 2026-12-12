@@ -3077,3 +3077,10 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - BUG: base loaded as RGB then saved with out[:,:,::-1] (BGR flip) -> red letter turned blue. Fix: save RGB as-is (no flip). Verified colors correct after fix.
 
 - 2026-12-12: author PS final = 00059 has his redrawn line thickness (rejected per author); original thickness = 00058 (pre-edit comp). Profile clean rebuilt from 00058.
+
+### 2026-12-12 doodle line-thickness uniformisation (ideogram_4_6_image_edit_00059)
+- Goal: common line thickness across the PP doodle line-work; author circles = thin junction lines (valley cusp, snake-neck connector, notch below coin) vs 8-9px main outlines.
+- Analysis: ridge-width histogram = bimodal (2-4px thin line-work vs 8-9px main outlines); ridge seeds on a raw mask are polluted by halftone jaggedness (false 1-2px local maxima along every edge).
+- Failures: v1 zone-ellipse growth smeared coin reeding/curls; v2 fragment-ridge field growth = blobs; v3 MORPH_OPEN 5x5 erases 2-3px lines entirely; v4 dilate-of-thin-mask caught thin rim fragments. Fix line: median-3 smoothing (kills jaggedness, keeps thin lines).
+- WINNER v5: median-3 mask -> DT field growth, seeds = dark px with dt<4.25 AND dt_max9<3.9 (no thick core nearby), texture guards (coloured-fill dominance>0.8 | gold-adjacency>0.25), speck filter (comp>=30px), TARGET=4.25 half-width, 0.8px feather. 8183 px changed; 0 px outside the dark line-work; thick strokes/reeding/scales/background bit-identical.
+- Script: D:\models\vsCodeMcp\session_tmp\fix_uniform_lines5.py
