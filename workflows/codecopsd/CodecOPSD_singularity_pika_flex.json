@@ -1,0 +1,1462 @@
+{
+  "id": "675514e6-cb5a-4156-9e2b-96e8b209dd7f",
+  "revision": 0,
+  "last_node_id": 34,
+  "last_link_id": 55,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "UNETLoader",
+      "pos": [
+        40.000000000000135,
+        30.000000000000004
+      ],
+      "size": [
+        400,
+        110
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "UNETLoader"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            37
+          ]
+        }
+      ],
+      "widgets_values": [
+        "Minimax-h3_Singularity_ref2va_Pruned_v1.3_int8.safetensors",
+        "default"
+      ],
+      "widgets_values_named": {
+        "unet_name": "Minimax-h3_Singularity_ref2va_Pruned_v1.3_int8.safetensors",
+        "weight_dtype": "default"
+      }
+    },
+    {
+      "id": 2,
+      "type": "CLIPLoader",
+      "pos": [
+        40.000000000000135,
+        199.99999999999997
+      ],
+      "size": [
+        400,
+        150
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CLIPLoader"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "slot_index": 0,
+          "links": [
+            1
+          ]
+        }
+      ],
+      "widgets_values": [
+        "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "minimax",
+        "default"
+      ],
+      "widgets_values_named": {
+        "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+        "type": "minimax",
+        "device": "default"
+      }
+    },
+    {
+      "id": 3,
+      "type": "VAELoader",
+      "pos": [
+        40.00000000000007,
+        400
+      ],
+      "size": [
+        400,
+        90
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 0,
+          "links": [
+            2,
+            43,
+            51
+          ]
+        }
+      ],
+      "title": "Load VAE (reference encode: TAEH3)",
+      "widgets_values": [
+        "vae/minimax_h3_sol_vae_int8_convrot.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "vae/minimax_h3_sol_vae_int8_convrot.safetensors"
+      }
+    },
+    {
+      "id": 4,
+      "type": "VAELoader",
+      "pos": [
+        40.0000000000001,
+        540
+      ],
+      "size": [
+        400,
+        80
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAELoader"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 0,
+          "links": [
+            3,
+            15
+          ]
+        }
+      ],
+      "widgets_values": [
+        "minimax_h3_audio_vae_fp32.safetensors"
+      ],
+      "widgets_values_named": {
+        "vae_name": "minimax_h3_audio_vae_fp32.safetensors"
+      }
+    },
+    {
+      "id": 5,
+      "type": "CodecOPSDRef2VAEncode",
+      "pos": [
+        498.1886573954971,
+        199.99999999999997
+      ],
+      "size": [
+        472.89460001099576,
+        728
+      ],
+      "flags": {},
+      "order": 13,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CodecOPSDRef2VAEncode"
+      },
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 1
+        },
+        {
+          "name": "width",
+          "type": "INT",
+          "widget": {
+            "name": "width"
+          },
+          "link": 30
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "widget": {
+            "name": "height"
+          },
+          "link": 31
+        },
+        {
+          "name": "length",
+          "type": "INT",
+          "widget": {
+            "name": "length"
+          },
+          "link": 33
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 2
+        },
+        {
+          "name": "audio_vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": 3
+        },
+        {
+          "name": "ref_images",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "name": "ref_images.ref_image_0",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": 29
+        },
+        {
+          "name": "ref_images.ref_image_1",
+          "shape": 7,
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "ref_videos",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "name": "ref_videos.ref_video_0",
+          "shape": 7,
+          "type": "VIDEO,IMAGE",
+          "link": 34
+        },
+        {
+          "name": "ref_videos.ref_video_1",
+          "shape": 7,
+          "type": "VIDEO,IMAGE",
+          "link": null
+        },
+        {
+          "name": "ref_video_audios",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "name": "ref_video_audios.ref_video_audio_0",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        },
+        {
+          "name": "ref_audios",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "name": "ref_audios.ref_audio_0",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "slot_index": 0,
+          "links": [
+            40,
+            41
+          ]
+        },
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "slot_index": 1,
+          "links": [
+            44
+          ]
+        }
+      ],
+      "widgets_values": [
+        "subject_definitions:\n<Subject 1> is the adult swordswoman in <Picture 1>. Preserve her facial likeness, hairstyle, gold hair ornament, long earrings, and ivory-and-dusty-rose embroidered costume. Complete the lower costume with a matching opaque skirt that moves freely during the routine. Use one straight silver practice sword with a bronze guard and a dark grip.\n\nsummary:\n[reference generation] Create a 10-second, 16:9 cinematic wuxia sword-practice sequence in one continuous shot. <Subject 1> spins and releases her sword, leaps into the distinctive sideways extension from <Video 1>, then lands in a deep, wide stance. A low wave of backlit spray and loose plum petals rolls behind her as she holds the final form.\n\nretention_analysis:\n<Subject 1>: Preserve the face, hairstyle, accessories, and visible costume details from <Picture 1>.\n<Video 1>: Use the solo performer's movement sequence and silhouettes: spinning sword release, quick turn, sideways airborne extension with one leg straight and the other folded, then a grounded wide lunge with the sword and free arm opening to either side. Use the video as motion reference. Stage the airborne phase at real-time speed.\n\ndetailed_description:\nA lakeside timber pavilion just after rain. Dark columns frame a broad gray stone terrace. Shallow puddles reflect the pavilion and the pale sky. White plum blossoms overhang one side, still heavy with droplets. Blue-green lake mist drifts beyond the railing, with distant mountains barely visible. Low golden morning light enters from the side, catching the gold embroidery and separating the swordswoman from the cool background.\n\nUse one continuous tracking shot from a three-quarter front angle. Start wide enough to see her whole body and the sword's path. Glide laterally with the turn and ease back slightly during the leap to leave open space ahead of the spinning blade. As she lands, settle into a stable wide composition.\n\n00:00–00:02.0 — <Subject 1> opens her arms into the first sword sweep. She turns sharply and releases the sword into a visible rotating arc beside her. The polished blade catches brief flashes of morning light. Her hair ornaments and embroidered sleeves follow the turn with a slight delay.\n\n00:02.0–00:03.6 — She rises into a brief sideways leap, extending one leg horizontally while the other folds beneath her. The rotating sword passes in front of the extended foot, with a short puff of backlit moisture separating the silhouettes. Show the full shape for an instant as part of the motion, then follow her immediately into the descent.\n\n00:03.6–00:05.2 — The same sword comes back into her hand as she descends. She settles into a deep, wide lunge, one knee bent and the other leg extended. The sword points out to one side and her free arm opens to the other. A broad, low burst of spray and loose white petals rolls outward behind her, catching the sunlight while her face and stance remain clear.\n\n00:05.2–00:10.0 — Hold the low finishing form. The camera continues a gentle lateral glide, revealing more of the lake between the columns. Droplets fall back onto the wet stone, a few petals skate across the puddles, and the skirt and earrings gradually settle. End on the wide silhouette of her lunge and outstretched sword against the lit mist.\n\nAll movement plays in real time. Keep the take continuous through the release, leap, and landing. No slow motion, speed ramps, freeze frames, or glowing energy trails.\n\noverall_soundscape:\nQuiet lake wind, drops from the eaves, a brief swish of sword and fabric, a firm footfall on wet stone, and the soft scatter of water after the landing. No dialogue.\n\nnon_diegetic_music:\nN/A",
+        832,
+        480,
+        124,
+        "default",
+        66,
+        true,
+        "Adjusted (CodecOPSD)",
+        "Adjusted (CodecOPSD)",
+        "bf16"
+      ],
+      "widgets_values_named": {
+        "prompt": "subject_definitions:\n<Subject 1> is the adult swordswoman in <Picture 1>. Preserve her facial likeness, hairstyle, gold hair ornament, long earrings, and ivory-and-dusty-rose embroidered costume. Complete the lower costume with a matching opaque skirt that moves freely during the routine. Use one straight silver practice sword with a bronze guard and a dark grip.\n\nsummary:\n[reference generation] Create a 10-second, 16:9 cinematic wuxia sword-practice sequence in one continuous shot. <Subject 1> spins and releases her sword, leaps into the distinctive sideways extension from <Video 1>, then lands in a deep, wide stance. A low wave of backlit spray and loose plum petals rolls behind her as she holds the final form.\n\nretention_analysis:\n<Subject 1>: Preserve the face, hairstyle, accessories, and visible costume details from <Picture 1>.\n<Video 1>: Use the solo performer's movement sequence and silhouettes: spinning sword release, quick turn, sideways airborne extension with one leg straight and the other folded, then a grounded wide lunge with the sword and free arm opening to either side. Use the video as motion reference. Stage the airborne phase at real-time speed.\n\ndetailed_description:\nA lakeside timber pavilion just after rain. Dark columns frame a broad gray stone terrace. Shallow puddles reflect the pavilion and the pale sky. White plum blossoms overhang one side, still heavy with droplets. Blue-green lake mist drifts beyond the railing, with distant mountains barely visible. Low golden morning light enters from the side, catching the gold embroidery and separating the swordswoman from the cool background.\n\nUse one continuous tracking shot from a three-quarter front angle. Start wide enough to see her whole body and the sword's path. Glide laterally with the turn and ease back slightly during the leap to leave open space ahead of the spinning blade. As she lands, settle into a stable wide composition.\n\n00:00–00:02.0 — <Subject 1> opens her arms into the first sword sweep. She turns sharply and releases the sword into a visible rotating arc beside her. The polished blade catches brief flashes of morning light. Her hair ornaments and embroidered sleeves follow the turn with a slight delay.\n\n00:02.0–00:03.6 — She rises into a brief sideways leap, extending one leg horizontally while the other folds beneath her. The rotating sword passes in front of the extended foot, with a short puff of backlit moisture separating the silhouettes. Show the full shape for an instant as part of the motion, then follow her immediately into the descent.\n\n00:03.6–00:05.2 — The same sword comes back into her hand as she descends. She settles into a deep, wide lunge, one knee bent and the other leg extended. The sword points out to one side and her free arm opens to the other. A broad, low burst of spray and loose white petals rolls outward behind her, catching the sunlight while her face and stance remain clear.\n\n00:05.2–00:10.0 — Hold the low finishing form. The camera continues a gentle lateral glide, revealing more of the lake between the columns. Droplets fall back onto the wet stone, a few petals skate across the puddles, and the skirt and earrings gradually settle. End on the wide silhouette of her lunge and outstretched sword against the lit mist.\n\nAll movement plays in real time. Keep the take continuous through the release, leap, and landing. No slow motion, speed ramps, freeze frames, or glowing energy trails.\n\noverall_soundscape:\nQuiet lake wind, drops from the eaves, a brief swish of sword and fabric, a firm footfall on wet stone, and the soft scatter of water after the landing. No dialogue.\n\nnon_diegetic_music:\nN/A",
+        "width": 832,
+        "height": 480,
+        "length": 124,
+        "codec_pruning": "default",
+        "drop_rate": 66,
+        "vlm_drop": true,
+        "picture_size": "Adjusted (CodecOPSD)",
+        "video_size": "Adjusted (CodecOPSD)",
+        "vlm_precision": "bf16"
+      },
+      "color": "#b91c1c",
+      "bgcolor": "#3b1a1a"
+    },
+    {
+      "id": 7,
+      "type": "RandomNoise",
+      "pos": [
+        1494.6174133637076,
+        119.70913769521819
+      ],
+      "size": [
+        380,
+        160
+      ],
+      "flags": {},
+      "order": 4,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "RandomNoise"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "NOISE",
+          "type": "NOISE",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        824125868927512,
+        "randomize"
+      ],
+      "widgets_values_named": {
+        "noise_seed": 824125868927512,
+        "control_after_generate": "randomize"
+      }
+    },
+    {
+      "id": 10,
+      "type": "VAEDecodeAudio",
+      "pos": [
+        1961.387363411897,
+        715.4945424958509
+      ],
+      "size": [
+        381.2884866381837,
+        56.98183543600135
+      ],
+      "flags": {},
+      "order": 20,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAEDecodeAudio"
+      },
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 55
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 15
+        }
+      ],
+      "outputs": [
+        {
+          "name": "AUDIO",
+          "type": "AUDIO",
+          "slot_index": 0,
+          "links": [
+            36
+          ]
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "LoadVideo",
+      "pos": [
+        -517.2435989781202,
+        20
+      ],
+      "size": [
+        504,
+        430.3749698403999
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadVideo"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "slot_index": 0,
+          "links": [
+            34
+          ]
+        }
+      ],
+      "widgets_values": [
+        "rVfk4tcU4aUkx3Bb.mp4",
+        "image"
+      ],
+      "widgets_values_named": {
+        "file": "rVfk4tcU4aUkx3Bb.mp4",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 16,
+      "type": "KSamplerSelect",
+      "pos": [
+        1494.6174133637076,
+        326.89662261541815
+      ],
+      "size": [
+        380,
+        120
+      ],
+      "flags": {},
+      "order": 6,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "KSamplerSelect"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "SAMPLER",
+          "type": "SAMPLER",
+          "slot_index": 0,
+          "links": [
+            48
+          ]
+        }
+      ],
+      "widgets_values": [
+        "euler"
+      ],
+      "widgets_values_named": {
+        "sampler_name": "euler"
+      }
+    },
+    {
+      "id": 18,
+      "type": "CodecOPSDLoRA",
+      "pos": [
+        1009.1208649902346,
+        410
+      ],
+      "size": [
+        400,
+        150
+      ],
+      "flags": {},
+      "order": 14,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "CodecOPSDLoRA"
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 25
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": [
+            5,
+            39,
+            54
+          ]
+        }
+      ],
+      "widgets_values": [
+        "codecopsd_minimax_h3_ref2va.safetensors",
+        1,
+        true
+      ],
+      "widgets_values_named": {
+        "lora_name": "codecopsd_minimax_h3_ref2va.safetensors",
+        "strength": 1,
+        "sage_attention": true
+      },
+      "color": "#b91c1c",
+      "bgcolor": "#3b1a1a"
+    },
+    {
+      "id": 20,
+      "type": "LoadImage",
+      "pos": [
+        -515.6846490861709,
+        522.1435577838984
+      ],
+      "size": [
+        495.46085668090836,
+        430.3749698403999
+      ],
+      "flags": {},
+      "order": 7,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoadImage"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "slot_index": 0,
+          "links": [
+            29
+          ]
+        },
+        {
+          "name": "MASK",
+          "type": "MASK",
+          "slot_index": 1,
+          "links": null
+        }
+      ],
+      "widgets_values": [
+        "GtfQgenbcAAZa7Q.jpg",
+        "image"
+      ],
+      "widgets_values_named": {
+        "image": "GtfQgenbcAAZa7Q.jpg",
+        "upload": "image"
+      }
+    },
+    {
+      "id": 23,
+      "type": "BlockSparseAttention",
+      "pos": [
+        1007.0335910901766,
+        40.00000000000003
+      ],
+      "size": [
+        400,
+        300
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BlockSparseAttention"
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 38
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "links": [
+            25
+          ]
+        }
+      ],
+      "widgets_values": [
+        "sol-attn",
+        1,
+        0.2,
+        1,
+        "0, 1",
+        12288,
+        0,
+        "exact_kv_and_rows",
+        false
+      ],
+      "widgets_values_named": {
+        "selection": "sol-attn",
+        "selection.tau": 1,
+        "start_percent": 0.2,
+        "end_percent": 1,
+        "dense_blocks": "0, 1",
+        "min_tokens": 12288,
+        "extra_tokens": 0,
+        "sink_conditioning": "exact_kv_and_rows",
+        "verbose": false
+      }
+    },
+    {
+      "id": 24,
+      "type": "MiniMaxH3SigmaShift",
+      "pos": [
+        1494.6174133637076,
+        662.4763779318522
+      ],
+      "size": [
+        380,
+        110
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "MiniMaxH3SigmaShift"
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "slot_index": 0,
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        12,
+        3
+      ],
+      "widgets_values_named": {
+        "shift_video": 12,
+        "shift_audio": 3
+      }
+    },
+    {
+      "id": 25,
+      "type": "ResolutionSelector",
+      "pos": [
+        37.96486499023446,
+        670
+      ],
+      "size": [
+        402.03513500976567,
+        150
+      ],
+      "flags": {},
+      "order": 8,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ResolutionSelector"
+      },
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "width",
+          "type": "INT",
+          "links": [
+            30
+          ]
+        },
+        {
+          "name": "height",
+          "type": "INT",
+          "links": [
+            31
+          ]
+        }
+      ],
+      "widgets_values": [
+        "16:9 (Widescreen)",
+        1,
+        32
+      ],
+      "widgets_values_named": {
+        "aspect_ratio": "16:9 (Widescreen)",
+        "megapixels": 1,
+        "multiple": 32
+      }
+    },
+    {
+      "id": 26,
+      "type": "PrimitiveFloat",
+      "pos": [
+        42.62120318603519,
+        870
+      ],
+      "size": [
+        394.7575936279296,
+        58
+      ],
+      "flags": {},
+      "order": 9,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "PrimitiveFloat",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.2",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "value",
+          "name": "value",
+          "type": "FLOAT",
+          "widget": {
+            "name": "value"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "FLOAT",
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": [
+            32
+          ]
+        }
+      ],
+      "title": "Float (Duration)",
+      "widgets_values": [
+        10
+      ],
+      "widgets_values_named": {
+        "value": 10
+      },
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 27,
+      "type": "ComfyMathExpression",
+      "pos": [
+        267.7202604980469,
+        977.9999999999995
+      ],
+      "size": [
+        225,
+        116
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 11,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ComfyMathExpression",
+        "cnr_id": "comfy-core",
+        "ver": "0.33.2",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        },
+        "widget_ue_connectable": {}
+      },
+      "inputs": [
+        {
+          "label": "expression",
+          "name": "expression",
+          "type": "STRING",
+          "widget": {
+            "name": "expression"
+          },
+          "link": null
+        },
+        {
+          "name": "values",
+          "type": "COMFY_AUTOGROW_V3",
+          "link": null
+        },
+        {
+          "label": "values.a",
+          "name": "values.a",
+          "shape": 7,
+          "type": "FLOAT,INT,BOOLEAN",
+          "link": 32
+        },
+        {
+          "name": "values.b",
+          "shape": 7,
+          "type": "FLOAT,INT,BOOLEAN",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "label": "FLOAT",
+          "name": "FLOAT",
+          "type": "FLOAT",
+          "links": []
+        },
+        {
+          "label": "INT",
+          "name": "INT",
+          "type": "INT",
+          "links": [
+            33
+          ]
+        },
+        {
+          "label": "BOOL",
+          "name": "BOOL",
+          "type": "BOOLEAN",
+          "links": []
+        }
+      ],
+      "widgets_values": [
+        "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
+      ],
+      "widgets_values_named": {
+        "expression": "max(5, round(a * 24)) + (5 - (max(5, round(a * 24)) % 17)) % 17"
+      }
+    },
+    {
+      "id": 28,
+      "type": "VHS_VideoCombine",
+      "pos": [
+        2424.0632134619773,
+        19.999999999999993
+      ],
+      "size": [
+        716.9257884895023,
+        736.9818354360013
+      ],
+      "flags": {},
+      "order": 21,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VHS_VideoCombine"
+      },
+      "inputs": [
+        {
+          "name": "images",
+          "type": "IMAGE",
+          "link": 52
+        },
+        {
+          "name": "audio",
+          "shape": 7,
+          "type": "AUDIO",
+          "link": 36
+        },
+        {
+          "name": "meta_batch",
+          "shape": 7,
+          "type": "VHS_BatchManager",
+          "link": null
+        },
+        {
+          "name": "vae",
+          "shape": 7,
+          "type": "VAE",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "Filenames",
+          "type": "VHS_FILENAMES",
+          "links": null
+        }
+      ],
+      "widgets_values": {
+        "frame_rate": 24,
+        "loop_count": 0,
+        "filename_prefix": "AnimateDiff",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 19,
+        "save_metadata": true,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "AnimateDiff_00445-audio.mp4",
+            "subfolder": "",
+            "type": "output",
+            "format": "video/h264-mp4",
+            "frame_rate": 24,
+            "workflow": "AnimateDiff_00445.png",
+            "fullpath": "/root/ComfyUI/output/AnimateDiff_00445-audio.mp4",
+            "metadata": {
+              "kind": "video",
+              "width": 1376,
+              "height": 768,
+              "duration": 10.125,
+              "fps": 24,
+              "frame_count": 243
+            }
+          }
+        }
+      },
+      "widgets_values_named": {
+        "frame_rate": 24,
+        "loop_count": 0,
+        "filename_prefix": "AnimateDiff",
+        "format": "video/h264-mp4",
+        "pix_fmt": "yuv420p",
+        "crf": 19,
+        "save_metadata": true,
+        "trim_to_audio": false,
+        "pingpong": false,
+        "save_output": true,
+        "videopreview": {
+          "hidden": false,
+          "paused": false,
+          "params": {
+            "filename": "AnimateDiff_00445-audio.mp4",
+            "subfolder": "",
+            "type": "output",
+            "format": "video/h264-mp4",
+            "frame_rate": 24,
+            "workflow": "AnimateDiff_00445.png",
+            "fullpath": "/root/ComfyUI/output/AnimateDiff_00445-audio.mp4",
+            "metadata": {
+              "kind": "video",
+              "width": 1376,
+              "height": 768,
+              "duration": 10.125,
+              "fps": 24,
+              "frame_count": 243
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": 29,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        511.7167772345415,
+        30
+      ],
+      "size": [
+        423.60003662109375,
+        90
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "LoraLoaderModelOnly"
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 37
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            38
+          ]
+        }
+      ],
+      "widgets_values": [
+        "pika_h3_flex_turbo_8step_hd_ref2va.safetensors",
+        1
+      ],
+      "widgets_values_named": {
+        "lora_name": "pika_h3_flex_turbo_8step_hd_ref2va.safetensors",
+        "strength_model": 1
+      }
+    },
+    {
+      "id": 30,
+      "type": "SelfLiftH3Sampler",
+      "pos": [
+        1959.5099423190925,
+        81.99999999999997
+      ],
+      "size": [
+        379.6607421875,
+        438
+      ],
+      "flags": {},
+      "order": 18,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "SelfLiftH3Sampler"
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 39
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 40
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 42
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 43
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 44
+        },
+        {
+          "name": "sampler",
+          "type": "SAMPLER",
+          "link": 48
+        },
+        {
+          "name": "sigmas",
+          "type": "SIGMAS",
+          "link": 49
+        },
+        {
+          "name": "model_hires",
+          "shape": 7,
+          "type": "MODEL",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            53,
+            55
+          ]
+        }
+      ],
+      "widgets_values": [
+        722177939296565,
+        "randomize",
+        1,
+        4,
+        0.5,
+        0,
+        0.5,
+        1,
+        "minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors",
+        false,
+        true
+      ],
+      "widgets_values_named": {
+        "seed": 722177939296565,
+        "control_after_generate": "randomize",
+        "cfg": 1,
+        "transition_step": 4,
+        "lowres_scale": 0.5,
+        "rho": 0,
+        "w_min": 0.5,
+        "w_max": 1,
+        "upscaler_model": "minimax_h3_latent_upscaler_3d_conv_v1_bf16.safetensors",
+        "highres_tiling": false,
+        "upscaler_unload": true
+      }
+    },
+    {
+      "id": 31,
+      "type": "ConditioningZeroOut",
+      "pos": [
+        1497.9850802338249,
+        46.52165277501825
+      ],
+      "size": [
+        376.6323331298827,
+        26
+      ],
+      "flags": {},
+      "order": 15,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "ConditioningZeroOut"
+      },
+      "inputs": [
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 41
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            42
+          ]
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "type": "BasicScheduler",
+      "pos": [
+        1496.6042600298797,
+        499.6865002736352
+      ],
+      "size": [
+        380.1004272338864,
+        110
+      ],
+      "flags": {},
+      "order": 17,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "BasicScheduler"
+      },
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 54
+        }
+      ],
+      "outputs": [
+        {
+          "name": "SIGMAS",
+          "type": "SIGMAS",
+          "links": [
+            49
+          ]
+        }
+      ],
+      "widgets_values": [
+        "simple",
+        8,
+        1
+      ],
+      "widgets_values_named": {
+        "scheduler": "simple",
+        "steps": 8,
+        "denoise": 1
+      }
+    },
+    {
+      "id": 34,
+      "type": "VAEDecode",
+      "pos": [
+        1959.7035299768388,
+        590.3296949972339
+      ],
+      "size": [
+        376.6323331298822,
+        54.83515250138305
+      ],
+      "flags": {},
+      "order": 19,
+      "mode": 0,
+      "properties": {
+        "Node name for S&R": "VAEDecode"
+      },
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 53
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 51
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            52
+          ]
+        }
+      ]
+    }
+  ],
+  "links": [
+    [
+      5,
+      18,
+      0,
+      24,
+      0,
+      "MODEL"
+    ],
+    [
+      15,
+      4,
+      0,
+      10,
+      1,
+      "VAE"
+    ],
+    [
+      25,
+      23,
+      0,
+      18,
+      0,
+      "MODEL"
+    ],
+    [
+      36,
+      10,
+      0,
+      28,
+      1,
+      "AUDIO"
+    ],
+    [
+      37,
+      1,
+      0,
+      29,
+      0,
+      "MODEL"
+    ],
+    [
+      39,
+      18,
+      0,
+      30,
+      0,
+      "MODEL"
+    ],
+    [
+      40,
+      5,
+      0,
+      30,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      41,
+      5,
+      0,
+      31,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      42,
+      31,
+      0,
+      30,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      43,
+      3,
+      0,
+      30,
+      3,
+      "VAE"
+    ],
+    [
+      44,
+      5,
+      1,
+      30,
+      4,
+      "LATENT"
+    ],
+    [
+      48,
+      16,
+      0,
+      30,
+      5,
+      "SAMPLER"
+    ],
+    [
+      49,
+      33,
+      0,
+      30,
+      6,
+      "SIGMAS"
+    ],
+    [
+      51,
+      3,
+      0,
+      34,
+      1,
+      "VAE"
+    ],
+    [
+      52,
+      34,
+      0,
+      28,
+      0,
+      "IMAGE"
+    ],
+    [
+      53,
+      30,
+      0,
+      34,
+      0,
+      "LATENT"
+    ],
+    [
+      54,
+      18,
+      0,
+      33,
+      0,
+      "MODEL"
+    ],
+    [
+      55,
+      30,
+      0,
+      10,
+      0,
+      "LATENT"
+    ],
+    [
+      1,
+      2,
+      0,
+      5,
+      0,
+      "CLIP"
+    ],
+    [
+      30,
+      25,
+      0,
+      5,
+      1,
+      "INT"
+    ],
+    [
+      31,
+      25,
+      1,
+      5,
+      2,
+      "INT"
+    ],
+    [
+      33,
+      27,
+      1,
+      5,
+      3,
+      "INT"
+    ],
+    [
+      2,
+      3,
+      0,
+      5,
+      4,
+      "VAE"
+    ],
+    [
+      3,
+      4,
+      0,
+      5,
+      5,
+      "VAE"
+    ],
+    [
+      29,
+      20,
+      0,
+      5,
+      7,
+      "IMAGE"
+    ],
+    [
+      34,
+      13,
+      0,
+      5,
+      10,
+      "VIDEO"
+    ],
+    [
+      38,
+      29,
+      0,
+      23,
+      0,
+      "MODEL"
+    ],
+    [
+      32,
+      26,
+      0,
+      27,
+      2,
+      "FLOAT"
+    ]
+  ],
+  "groups": [],
+  "config": {},
+  "extra": {
+    "ds": {
+      "scale": 0.26333125430608034,
+      "offset": [
+        1163.7683358233353,
+        757.188054515277
+      ]
+    },
+    "title": "CodecOPSD_anime_karate_extreme",
+    "frontendVersion": "1.61.13",
+    "VHS_latentpreview": false,
+    "VHS_latentpreviewrate": 0,
+    "VHS_MetadataImage": true,
+    "VHS_KeepIntermediate": true
+  },
+  "version": 0.4,
+  "seed_widgets": {
+    "7": 0,
+    "30": 0
+  }
+}
