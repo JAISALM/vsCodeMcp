@@ -2394,3 +2394,11 @@ in `krea2_1click_dataset.json` (node 72) for the 20-image dataset.
 - Location: workflows\ideogram46_pp\image_ideogram_4_6_image_edit_fusion.json (+ UI copy).
 - Base: image_ideogram_4_6_image_edit.json (author's working rig); +node100 LoraLoader FUSION model-side (magic-prompt CLIP chain untouched); SaveImage prefix ideogram_4_6_fusion_edit.
 - Next: author picks input + edit instruction in UI; run.
+
+## EXO2EGO — third-person clip ? first-person POV (2026-12-12)
+- **Purpose:** POV shots from third-person footage — movie climax (football shots) per author ($nextD).
+- **Status:** SETUP IN PROGRESS (repo cloned + open weights queued + WSL venv) — TEST AT CLIMAX (author's trigger).
+- **Location:** `D:\models\exo2ego\casual_exo2ego` (repo `ShihMengLi/casual_exo2ego`, MIT; paper arXiv 2612.16424).
+- **Models:** MiniMax H3 ref2va bf16-pruned + ego_adapter (895 MB, `MLShih/casual_exo2ego`) + DMD 8-step turbo (drbaph) + body stack (SAM 3, SAM 3D Body DINOv3, SMPL-X, MoGe-2 ViT-L, Pi3X) — all per `assets.json` (bytes + sha256).
+- **Run (WSL Ubuntu-22.04):** `./run.sh run --video clip.mp4 --person-id 1 --frames 56` ? `outputs/<clip>/generated.mp4` · or `bash demo/launch.sh --port 7860` · `--cpu-offload` for tighter VRAM.
+- **Pending:** author's HF Meta access (sam3 + sam-3d-body) + SMPL-X registration ? gated ~6.4 GB via their `download_huggingface.py` / `download_smplx.py`.
