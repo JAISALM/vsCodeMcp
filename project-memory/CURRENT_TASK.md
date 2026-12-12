@@ -1373,3 +1373,5 @@ Fixes (both copies, re-validated 0/0):
 - weights\pi3x\model.safetensors (5.44 GB) + pi3x\config.json OK
 - weights\body\moge-2-vitl-normal\model.pt (1.32 GB) OK
 - REMAINING = GATED only: facebook/sam3 + sam-3d-body-dinov3 (author's Meta access) + SMPL-X registration
+
+## 12-12 ~09:3x — D442 basalt thinking ladder in cordis + both bats (off/low/medium/high/xhigh; Swift+old; next DSH boot)

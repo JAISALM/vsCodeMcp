@@ -3294,3 +3294,17 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 - Reason: author wants to compare which fusion is better before committing an edit pipeline.
 - Status: both workflows built + validated 0/0 (12-12); LoRAs downloaded + sha-verified;
   awaiting author's one-by-one tests (D192 — he runs the jobs).
+
+## 2026-12-12 ~09:3x IST — D442: basalt Qwen4 thinking ladder (author: keep ALL options; test high vs low on Swift AND old)
+- qwen4exp (BOTH old 43GiB + Swift 32GiB) accepted levels — basalt docs (docs/models/index.md row,
+  serve/config.py --reasoning-effort choices none/low/medium/high/xhigh/max, serve/models/qwen4_encoding.py
+  SUPPORTED_REASONING_EFFORTS, docs/models/qwen4-35b-a3b.md L35 "xhigh, high, low, off"):
+  off(none)/low/medium/high/xhigh. Numbers refused. Template default = high (jinja default('high', true)).
+- Cordis (profiles\web\cordis.patch.yml; backup .bak-2026-12-12): qwen4-basalt model entry now
+  id = Swift-Qwen4-35B-A3B-NVFP4.basalt (A/B: bat picks Swift|old), name notes the A/B,
+  reasoningEfforts = { off:null, low:'low', medium:'medium', high:'high', xhigh:'xhigh' }
+  (was { off:null, high:'xhigh' }). DSH level = per-request field, ALWAYS wins (sampling.md L33-36).
+  YAML validated (embedded python pyyaml).
+- Bats (BOTH A/B sides): + --reasoning-effort high (explicit server default; template default already high).
+- Swift card baseline run uses "reasoning_effort": "xhigh" -> xhigh accepted on this family (proven).
+- Takes effect from the NEXT DSH profile boot (new session) — dropdown then shows off/low/medium/high/xhigh.
