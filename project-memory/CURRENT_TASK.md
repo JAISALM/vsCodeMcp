@@ -1345,3 +1345,24 @@ Fixes (both copies, re-validated 0/0):
   ref2va/fl2va files (used by olympic/blender). W2 is on the image model.
 - W1 = IG46_FUSION_v0.1 (only version on the siraxe IG46 card) @ 1.0 (owner 0.7-1.4).
 - Author is now testing one by one (W2 first, tattoo test: face + hibiscus).
+
+## 2026-12-12 ~08:5x IST — Swift Qwen4 basalt: DOWNLOADED + VERIFIED + :8112 SWAPPED (awaiting author A/B)
+
+- NEW: `C:\models\qwen\qwen4\Swift-Qwen4-35B-A3B-NVFP4.basalt` — ukisai/Swift-Qwen4-35B-A3B-Basalt
+  (reasoning-efficient Swift derivative of Qwen4-35B-A3B: ~54% fewer thinking tokens, +7pp
+  Terminal-Bench, Apache 2.0; NVFP4 calibrated GPTQ, int8 dense, IQ4_NL PLE, MTP + DFlash2 drafters,
+  fits 32 GB Blackwell — RTX 5090 ok).
+  VERIFIED 12-12 08:42: byte-exact 34,384,266,875 B (server size) + SHA-256
+  e8b3afdd3494e4b6230fe15e627bda6fdac972787de7110701f55f3fce307052 (card's published hash) MATCH.
+  (One DNS blip at 23% 06:55 — auto-resumed, no re-fetch.)
+- BASALT FORMAT: magic "BASALTMF" (42 41 53 41 4C 54 4D 46), NOT GGUF — runs ONLY under the
+  basalt engine (basalt.jgulfo.com): `basalt serve <file> --kv int8 --ple-io ram`.
+- ENGINE: `D:\basalt\basalt-main\bin\basalt.exe` (main build; `--version` prints v0.6.2 —
+  stale version string; the 12-05 43 GB NVFP4 pack needed 0.7.0+ and RAN on it, so format is fine).
+  Python 3.12 `C:\Users\user\AppData\Local\Programs\Python\Python312\python.exe` (engine dep).
+- SWAP DONE: `D:\basalt\start_basalt_8112.bat` MODEL → Swift 32 GiB (was Qwen4 43 GiB).
+  A/B side: `D:\basalt\start_basalt_8112_qwen4_old.bat` (old 43 GiB, same :8112 — one bat at a time).
+- "jesdga" = author's HF account (card cites `jesdga/basalt-quality-v2` quality suite).
+  After author A/B verdict → delete old `Qwen4-35B-A3B-NVFP4.basalt` (43.01 GiB).
+- STATUS: author runs the A/B on :8112 (D192). Fusion test queue still first (W2 v0.3 → W1 →
+  olympic → 1-min chain → blender camref).
