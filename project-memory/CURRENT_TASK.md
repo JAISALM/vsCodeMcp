@@ -1,7 +1,7 @@
 ﻿## 2026-12-12 ~10:2x IST — EXO2EGO → E: + CODECOPSD PREP (D443)
 - Author: exo2ego = "converts 3rd person into rear/first-person view" ✅ (Casual Exo2Ego: third-person → first-person video, H3-based). "keep all the things under single folder … E drive … so we know what its doing" + "prepare this also" (CodecOPSD, his links) + "so we can test our normal blender workflow, this one, along with edit, fusion and other items, we have lots of half baked items, lets not do that."
 - **DONE (this span):** exo2ego 56.4 GB → E:\exo2ego\casual_exo2ego (robocopy 0 failures) · CodecOPSD LoRA 2.62 GB ✅ loras (592 tensors) · node pack ComfyUI-CodecOPSD in live tree + Windows wheel pip'd · 8 workflows in UI codecopsd\ (T949 ✓) · official model set 11.8 GB downloading (job pwsh-127: pika flex6 12% at 10:09) · gated EXO2EGO weights streaming via Brave CDP (pwsh-129: model_config.yaml ✅ verified+moved; mhr_model.pt in progress; model.ckpt 2.11 GB + sam3.pt 3.45 GB queued) · WSL venv rebuild at E: running (pwsh-130) · Pi_h3_dwd UNet combo fixed (both copies).
-- **PENDING:** (1) ComfyUI RESTART to load the CodecOPSD pack — author's timing (D192); (2) SMPL-X 109 MB — author's TUM login (script now at E:\exo2ego\casual_exo2ego\scripts\download_smplx.py); (3) delete D: exo2ego duplicate after E: venv smoke passes; (4) author's call: official codecopsd path (ready today) vs his archive variant (needs ComfyUI-piFlow pack + sol_vae_int8_convrot / Singularity_pruned_v1.3_int8 / pika_turbo_8step_hd / pi_h3_4step_dwd — will trace if he picks it).
+- **PENDING:** (1) ComfyUI RESTART to load the CodecOPSD pack — author's timing (D192); (2) SMPL-X 109 MB — author's TUM login (script now at E:\exo2ego\casual_exo2ego\scripts\download_smplx.py); (3) D: exo2ego duplicate DELETED (E: weights verified file-by-file vs D: before removal; 56.4 GB freed on D:); (4) author's call: official codecopsd path (ready today) vs his archive variant (needs ComfyUI-piFlow pack + sol_vae_int8_convrot / Singularity_pruned_v1.3_int8 / pika_turbo_8step_hd / pi_h3_4step_dwd — will trace if he picks it).
 - **Author's test queue (D192, his runs):** W2 fusion (h3i v0.3 @0.8, jaisal+hibiscus tattoo) → W1 fusion (IG46) → Olympic v3_floral → keystone 1-min → Blender camref → + CodecOPSD (flex6 / extra_acceleration once models+restart land) → EXO2EGO once gated weights + SMPL-X land.
 - **Basalt A/B (author):** Swift 32G vs old 43G on :8112, one bat at a time, at each thinking level (off/low/medium/high/xhigh live from next DSH boot); verdict → delete loser.
 - **Carried:** RAG evening 17:30 · audio (blocked on friend's material) → background/environment scoping · D442 thinking ladder wired (takes effect next DSH boot).
@@ -1392,4 +1392,5 @@ Fixes (both copies, re-validated 0/0):
   H3 conditions â†’ ego video".
 - EXO2EGO stack state: weights-open DONE Â· venv DONE Â· gated PENDING (dinov3+sam3 = author's HF token;
   SMPL-X = author's TUM one-liner; sam3 approval ~20 min per author).
+
 
