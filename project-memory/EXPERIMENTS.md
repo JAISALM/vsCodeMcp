@@ -3075,3 +3075,5 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - Author's PS comp (output/ideogram_4_6_image_edit_photoshop.png) = correct base (full border+pattern comp, red letter).
 - Polish (session_tmp/polish_ps.py): median-smooth non-linework (paper smudge) + mild unsharp -> input/pp_dp_profile_clean.png.
 - BUG: base loaded as RGB then saved with out[:,:,::-1] (BGR flip) -> red letter turned blue. Fix: save RGB as-is (no flip). Verified colors correct after fix.
+
+- 2026-12-12: author PS final = 00059 has his redrawn line thickness (rejected per author); original thickness = 00058 (pre-edit comp). Profile clean rebuilt from 00058.
