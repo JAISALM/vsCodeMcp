@@ -2,114 +2,96 @@
 
 ## query: Kerala
 
-1. [] https://x.com/i/status/2130648000854937691
+1. [] https://x.com/i/status/2130647910891344317
    
 
-2. [] https://x.com/i/status/2130943661429199052
+2. [] https://x.com/i/status/2129073139107901492
    
 
-3. [] https://x.com/i/status/2130619347794313562
+3. [] https://x.com/i/status/2129917754258120870
    
 
-4. [] https://x.com/i/status/2129910020922118318
+4. [] https://x.com/i/status/2129458364644209148
    
 
-5. [] https://x.com/i/status/2130712173710324163
+5. [] https://x.com/i/status/2131276923972329587
    
 
-6. [] https://x.com/i/status/2130903406999224367
+6. [] https://x.com/i/status/2131232179686707505
    
 
-7. [] https://x.com/i/status/2130673892566204420
+7. [] https://x.com/i/status/2130361101728780603
    
 
-8. [] https://x.com/i/status/2130609615654330773
+8. [] https://x.com/i/status/2128852490544140309
    
 
-9. [] https://x.com/i/status/2130675541154070775
-   
-
-10. [] https://x.com/i/status/2130305398326608305
-   
-
-11. [] https://x.com/i/status/2130969136683684332
-   
-
-12. [] https://x.com/i/status/2128852490544140309
+9. [] https://x.com/i/status/2131293543264075976
    
 
 ## query: കേരളം
 
-1. [] https://x.com/i/status/2130276136047554596
+1. [] https://x.com/i/status/2131023529965764979
    
 
-2. [] https://x.com/i/status/2131006670977540291
+2. [] https://x.com/i/status/2131212054442992075
    
 
-3. [] https://x.com/i/status/2127050282941206862
+3. [] https://x.com/i/status/2131074153201672571
    
 
-4. [] https://x.com/i/status/2130860251616526496
+4. [] https://x.com/i/status/2130212252947218728
    
 
-5. [] https://x.com/i/status/2130633754775621919
+5. [] https://x.com/i/status/2129980695414206837
    
 
-6. [] https://x.com/i/status/2129050036059463735
+6. [] https://x.com/i/status/2131025549837435327
    
 
-7. [] https://x.com/i/status/2128935187396583718
+7. [] https://x.com/i/status/2130619794927792637
    
 
-8. [] https://x.com/i/status/2130511346936799487
+8. [] https://x.com/i/status/2131349449687564339
    
 
-9. [] https://x.com/i/status/2129904065803157962
-   
-
-10. [] https://x.com/i/status/2129871631292207328
-   
-
-11. [] https://x.com/i/status/2130863305501933829
-   
-
-12. [] https://x.com/i/status/2129417127497236660
+9. [] https://x.com/i/status/2131086758649667656
    
 
 ## query: Kochi OR Thrissur OR Kozhikode
 
-1. [] https://x.com/i/status/2130533256630317378
+1. [] https://x.com/i/status/2130409343245853040
    
 
-2. [] https://x.com/i/status/2130664240176587195
+2. [] https://x.com/i/status/2130382291432251792
    
 
-3. [] https://x.com/i/status/2130660519467974861
+3. [] https://x.com/i/status/2129558907320487964
    
 
-4. [] https://x.com/i/status/2129449815427940697
+4. [] https://x.com/i/status/2131347868803801556
    
 
-5. [] https://x.com/i/status/2129480019160584253
+5. [] https://x.com/i/status/2131347871265878483
    
 
-6. [] https://x.com/i/status/2128876936617508894
+6. [] https://x.com/i/status/2131347872184410591
    
 
-7. [] https://x.com/i/status/2130558268107845704
+7. [] https://x.com/i/status/2131252801611428294
    
 
-8. [] https://x.com/i/status/2129779065129468039
+8. [] https://x.com/i/status/2131345787204571590
    
 
-9. [] https://x.com/i/status/2129507136585797817
+9. [] https://x.com/i/status/2131034797862736168
    
 
-10. [] https://x.com/i/status/2129810592949313917
+10. [] https://x.com/i/status/2131034802988220839
    
 
-11. [] https://x.com/i/status/2129162853924126931
+11. [] https://x.com/i/status/2131034805274128710
    
 
-12. [] https://x.com/i/status/2129878335786455270
+12. [] https://x.com/i/status/2130591695343641019
    

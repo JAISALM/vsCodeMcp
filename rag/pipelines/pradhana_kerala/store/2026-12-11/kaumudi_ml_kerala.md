@@ -1,21 +1,21 @@
 # kaumudi_ml_kerala — https://www.keralakaumudi.com/kerala/ — 2026-12-11 (tier: requests)
 
-1. ബ്രഹ്മഗിരി നിക്ഷേപ തട്ടിപ്പ്: രണ്ടാമത്തെ പരാതിയിലും കേസെടുത്തു
-   https://www.keralakaumudi.com/kerala/general/bhramagiri-1835600
-2. സുൽത്താൻ ബത്തേരി: ബ്രഹ്മഗിരി ഡെവലപ്പ്മെന്റ് സൊസൈറ്റി നിക്ഷേപ തട്ടിപ്പിൽ രണ്ടാമത്തെ പരാതിയിൽ ഒമ്പത് പേർക്കെതിരെ സുൽത്താൻ ബത്തേരി പൊലീസ് കേസെടുത്തു.
-   https://www.keralakaumudi.com/kerala/general/bhramagiri-1835600
-3. തദ്ദേശസ്ഥാപനങ്ങൾക്ക് 28.5% തുക കൈമാറും #ധനകാര്യകമ്മിഷൻ ശുപാർശയിൽ നടപടി പ്രഖ്യാപിച്ച് സർക്കാർ December 11, 2026 02:21 AM
-   https://www.keralakaumudi.com/kerala/general/money-1835597
-4. മുട്ടിൽ മരംമുറി: അഗസ്റ്റിൻസഹോദരങ്ങളുടെ 12 ഹർജികളും തള്ളി December 11, 2026 02:19 AM
-   https://www.keralakaumudi.com/kerala/general/muttil-case-1835596
-5. കെ.കെ. സുരേന്ദ്രന് 12.5 ലക്ഷം അനുവദിച്ചു December 11, 2026 02:17 AM
-   https://www.keralakaumudi.com/kerala/general/kk-suresndran-1835586
-6. പി.എസ്.സി തട്ടിപ്പ്: എസ്.ഐ.ടിയിലെ രണ്ടുപേരെ സ്ഥലംമാറ്റി തിരുവനന്തപുരം: പി.എസ്.സി പരീക്ഷാ ക്രമക്കേട് അന്വേഷിക്കുന്ന പ്രത്യേക അന്വേഷണ സംഘത്തിലെ രണ്ട് പ്രധാനപ്പെട്ട ഉദ്യോഗസ്ഥരെ സ്ഥലംമാറ്റി. December 11, 2026
-   https://www.keralakaumudi.com/kerala/general/psc-1835584
-7. ഗുരുദേവൻ ലോകത്തെ ഏകതയിലേക്ക് നയിച്ചു: സ്വാമി സച്ചിദാനന്ദ സെക്കന്തരാബാദ്: ​ ലോകത്തെ ഏകതയിലേക്ക് നയിച്ച വിശ്വമഹാഗുരുവാണ് ശ്രീനാരായണ ഗുരുദേവനെന്ന് ശിവഗിരി മഠം മുൻ പ്രസിഡന്റ് സ്വാമി സച്ചിദാനന്ദ. December 11, 2026
-   https://www.keralakaumudi.com/kerala/general/swami-sachidhanandhan-1835578
-8. പ്രവാസി ഇൻഷ്വറൻസ്: പുനഃപരിശോധനയ്ക്ക് വിദഗ്ദ്ധസമിതി തിരുവനന്തപുരം: പ്രവാസി ഇൻഷ്വറൻസ് പദ്ധതി പുനഃപരിശോധനയ്ക്കായി ഇൻഷ്വറൻസ് മേഖലയിലെ വിദഗ്ദ്ധരെ ഉൾപ്പെടുത്തി December 11, 2026
-   https://www.keralakaumudi.com/kerala/general/ss-1835621
+1. വെഡ്ഡിംഗ് ഫോട്ടോഷൂട്ട് അപകടം; റിസോർട്ട് ഉടമയ്ക്കും ജീവനക്കാർക്കുമെതിരെ കേസെടുക്കും
+   https://www.keralakaumudi.com/kerala/general/thiruvallam-wedding-photoshoot-boat-accident-case-against-resort-owner-staff-1835707
+2. തിരുവനന്തപുരം: തിരുവല്ലത്ത് വിവാഹ ഫോട്ടോഷൂട്ടിനിടെ വള്ളം മറിഞ്ഞുണ്ടായ അപകടത്തിൽ റിസോർട്ട് ഉടമയ്ക്കെതിരെയും ജീവനക്കാർക്കെതിരെയും പൊലീസ് കേസെടുക്കും.
+   https://www.keralakaumudi.com/kerala/general/thiruvallam-wedding-photoshoot-boat-accident-case-against-resort-owner-staff-1835707
+3. 'സസ്‌പെൻഷൻ പിൻവലിക്കണം'; സുപ്രീംകോടതിയെ സമീപിച്ച് കാലടി സർവകലാശാലയിലെ വിദ്യാ‌ർത്ഥികൾ December 11, 2026 17:30 PM
+   https://www.keralakaumudi.com/kerala/general/kalady-university-students--suspension-1835704
+4. പിടികൂടുന്നതിനിടയിൽ പാമ്പ് ആഞ്ഞുകൊത്തി; ചോര വാർന്നൊഴുകിയിട്ടും വാവ പിന്മാറിയില്ല December 11, 2026 16:05 PM
+   https://www.keralakaumudi.com/kerala/snake-master/vava-suresh-bitten-by-python-while-rescuing-snake-in-thiruvananthapuram-1835686
+5. പുരപ്പുറ സോളാർ വച്ചവർക്ക് സന്തോഷവാർത്ത; പുത്തൻ പദ്ധതിയുമായി കെഎസ്ഇബി, അതിവേഗം നടപ്പാക്കും December 11, 2026 16:00 PM
+   https://www.keralakaumudi.com/kerala/general/kerala-electricity-crisis--kseb-bess-project-771-crore-1835683
+6. പട്രോളിംഗിനിടെ ടയർ പൊട്ടി: പൊലീസ് ജീപ്പ് നിയന്ത്രണം വിട്ട് മറിഞ്ഞ് എസ്ഐ ഉൾപ്പെടെ നാലുപേർക്ക് പരിക്ക് കോഴിക്കോട്: ദേശീയപാത ബൈപ്പാസിൽ പൊലീസ് ജീപ്പിന്റെ ടയർ പൊട്ടി നിയന്ത്രണംവിട്ട് അപകടം. December 11, 2026
+   https://www.keralakaumudi.com/kerala/general/police-jeep-accident-tyre-burst-kozhikode-1835671
+7. നിമിഷപ്രിയ ജയിലിൽ തള‌ർന്നുവീണു; പരാലിസിസിന്റെ തുടക്കം, മോചനം അനിവാര്യമെന്ന് ചാണ്ടി ഉമ്മൻ കോട്ടയം: യമനിലെ ജയിലില്‍ തടവില്‍ കഴിയുന്ന നിമിഷപ്രിയയുടെ ആരോഗ്യസ്ഥിതി മോശമെന്ന് ചാണ്ടി ഉമ്മന്‍ എംഎല്‍എ. December 11, 2026
+   https://www.keralakaumudi.com/kerala/general/nimisha-priya-yemen-jail-health-condition-1835669
+8. ഫോട്ടോഷൂട്ട് നടന്നത് രണ്ട് ആറുകൾ കടലിൽ ചേരുന്നിടത്ത്; വിവാഹം മാറ്റിവച്ചു,​ ഫോട്ടോഗ്രാഫർക്കായി തെരച്ചിൽ തിരുവനന്തപുരം: തിരുവല്ലത്ത് വെഡ്ഡിംഗ് ഫോട്ടോ ഷൂട്ടിനിടെ വള്ളം മറിഞ്ഞ് വധൂവരന്മാർ അപകടത്തിൽപ്പെട്ടതിനെത്തുട‌ർന്ന് ഇന്ന് നിശ്ചയിച്ചിരുന്ന വിവാഹം മാറ്റിവച്ചു. December 11, 2026
+   https://www.keralakaumudi.com/kerala/general/thiruvallam-wedding-photoshoot-boat-accident-photographer-search-1835664
 9. നിരാകരിച്ചത് ജനാധിപത്യ വിരുദ്ധമെന്ന് ബി.ജെ.പി തിരുവനന്തപുരം: മണ്ഡല പുനർനിർണയവുമായി ബന്ധപ്പെട്ട് ഭരണഘടനയുടെ 368-ാം വകുപ്പ് പ്രകാരമുള്ള സ്റ്റാറ്റ്യൂട്ടറി പ്രമേയം നിയമസഭയിൽ നിരാകരിച്ചത് ജനാധിപത്യവിരുദ്ധമായ നടപടികളിലൂടെയാണെന്ന് ബി.ജെ.പി ദേശീയ നിർവാഹക സമിതി അംഗവും എം.എൽ.എയുമായ വി. മുരളീധരൻ വാർത്താസമ്മേളനത്തിൽ പറഞ്ഞു. December 11, 2026
    https://www.keralakaumudi.com/kerala/politics/bjp-1835566
 10. മണ്ഡല പുനഃർനിർണയംഭരണം പിടിച്ചെടുക്കാനുള്ള ശ്രമം:മുഖ്യമന്ത്രി തിരുവനന്തപുരം: ബി.ജെ.പിക്ക് ഭൂരിപക്ഷമുള്ള പ്രദേശങ്ങളെക്കൊണ്ടുമാത്രം ഭരണം പിടിച്ചെടുക്കാനുള്ള ശ്രമമാണ് മണ്ഡല പുനഃർനിർണയ ഭരണഘടനാഭേദഗതിയിലൂടെ നടക്കുന്നതെന്ന് മുഖ്യമന്ത്രി വി.ഡി.സതീശൻ നിയമസഭയിൽ പറഞ്ഞു. December 11, 2026
