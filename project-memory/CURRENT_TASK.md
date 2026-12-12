@@ -1,3 +1,4 @@
+## POINTER: run board = docs/PENDING_TASKS.md ; EXO2EGO kit = docs/EXO2EGO_KIT.md (author: do not forget in long context)
 ## 2026-12-13 00:3x IST — PROMPT FIXES + NODE STATUS (pre-run gate)
 - Olympic v3_floral: leftover spacecraft text was in node 138 widgets_values_named[value] (UI fed that, not positional) -> synced named=positional (jaisal 100m). Keystone: R2V node 110 prompt rewritten clown-girl->jaisal+ep1 env. Camref node 138 rewritten identity-agnostic. All 3 validate 0/0 (25/29/22 nodes).
 - Node status: ALL live except CodecOPSD classes; ComfyUI-CodecOPSD pack ON DISK (registers via comfy_entrypoint, invisible to static scan/Manager) -> loads on ComfyUI RESTART (D192 author timing). sol_vae int8_convrot MISSING (dwd archive only; have fp16); desk_setup jpgs + dwd community media missing (archive only). pika flex + turbo LoRA PRESENT (subfolder).
