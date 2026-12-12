@@ -1375,3 +1375,13 @@ Fixes (both copies, re-validated 0/0):
 - REMAINING = GATED only: facebook/sam3 + sam-3d-body-dinov3 (author's Meta access) + SMPL-X registration
 
 ## 12-12 ~09:3x — D442 basalt thinking ladder in cordis + both bats (off/low/medium/high/xhigh; Swift+old; next DSH boot)
+
+## 2026-12-12 ~09:5x IST — EXO2EGO WSL venv COMPLETE (pwsh-30 exit 0, WSL_SETUP_DONE marker)
+- WSL Ubuntu-22.04 venv @ D:\models\exo2ego\casual_exo2ego\.venv: Python 3.12.16, torch 2.10.0
+  + torchvision 0.25.0 (cu128), 159 reqs incl smplx 0.1.28, pytorch3d, MoGe/pipeline/utils3d (git),
+  diffusers, transformers 4.57.3.
+- SMOKE: CUDA available True | torch-cuda 12.8 | GPU NVIDIA GeForce RTX 5090 (WSL2 passthrough).
+- CLI verified: casual-exo2ego {prepare,run,demo,infer,validate,doctor} — "DAVIS MP4 → geometry →
+  H3 conditions → ego video".
+- EXO2EGO stack state: weights-open DONE · venv DONE · gated PENDING (dinov3+sam3 = author's HF token;
+  SMPL-X = author's TUM one-liner; sam3 approval ~20 min per author).
