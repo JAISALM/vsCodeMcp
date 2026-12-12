@@ -2406,3 +2406,31 @@ in `krea2_1click_dataset.json` (node 72) for the 20-image dataset.
 ## 12-12 07:5x � bbox region-edit fix
 - `image_ideogram_4_6_image_edit_bbox.json` (repo + UI): boxes enlarged + fill-specified descriptions (D439). Validate: valid=true, 0 errors, 2 expected OFF-path warnings (MagicPrompt/LoRA on the switch-FALSE path), 24/24 converted.
 - Test queue handed to author: bbox(fixed) ? FUSION ? Olympic v3_floral ? long_chain keystone pair ? blender camref. Audio + environment after.
+
+## 2026-12-12 — Fusion 2-image edit workflows (W1 Ideogram 4.6 / W2 H3 image)
+
+### W1: image_ideogram_4_6_image_edit_fusion (ideogram46_pp/)
+- Purpose: 2-image FUSION on Ideogram 4.6 (add 2nd image on top of 1st, blend perfectly).
+- LoRA: IG46_FUSION_v0.1.safetensors (81.3 MB, siraxe/FUSION_ideogram_4.6, owner: use 0.7-1.4)
+  @ node 100 LoraLoader [model 1.0, clip 1.0] -> BasicGuider.
+- 2-image wiring: LoadImage x2 -> BOTH Ideogram46MagicPrompt.images (slot1=edited) AND
+  ReferenceMultiLatent.images; Snapback reference = image 1 only (template node 88 rule).
+- Prompt: plain-English edit request (MagicPrompt LLM writes the caption, sees both images)
+  OR switch OFF = direct text. Switch node 8 = true.
+- 12-step turbo [12,1024,1024,1.25,2.25,0.25], euler, Snapback [15,8,60,true].
+- validate 0/0 (25 nodes). 2026-12-12.
+
+### W2: h3i_fusion_2image_test (minimax_h3_fusion/)
+- Purpose: same fusion on MiniMax H3 IMAGE (owner's "better" route, "no pixel/color shift").
+- LoRAs: h3i_fusion_v0.1 @1.0-1.4 (default) | v0.2/v0.3 @0.4-0.8 (stronger) |
+  h3i_fusion_lineart_v0.1 | h3i_test_selfie_1112_ep7_0.3383 — all downloaded 12-12, sha-verified.
+- LoRA @ node 2 LoraLoaderModelOnly [h3i_fusion_v0.1, 1.0] (dropdown swaps versions).
+- Prompt weight: KJ MiniMaxH3PromptWeight (mode=edit, 2 images autogrow, (word:1.5) syntax,
+  [a|b] option blend, strength multiplier 1.0, start 0.0/end 1.0).
+- UNET minimax_h3_image_pruned_int8_convrot · CLIP qwen3vl_32b_minimax_h3_nvfp4_awq (minimax)
+  · VAE minimax_h3_image_vae_fp16 · SamplerLCM [1.1,0.9,0] · BasicScheduler [simple,6,1].
+- validate 0/0 (14 nodes). 2026-12-12.
+- KJ nested-socket gotcha: option inputs serialize as "mode.<name>" in UI files.
+
+## 2026-12-11 — bbox edit fix (D439): enlarged boxes + fill-specified descs, run 00053 pixel-identical
+## proof -> zero-changes diagnosis; commit 7ba6146.

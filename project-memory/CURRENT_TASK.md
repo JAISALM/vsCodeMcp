@@ -1290,3 +1290,35 @@ render + meter done ~23:0x.
 - **A/B FALLBACK (if still no change):** the author's PROVEN MagicPrompt path — base `image_ideogram_4_6_image_edit.json` with a plain-English removal instruction (position in words).
 - **AUTHOR'S TEST LIST (12-12, pending his runs):** (1) bbox fixed — asterisk+squiggle gone, LUDO title intact; (2) ideogram46_pp FUSION edit; (3) movies\motion\test_h3_race_15s_olympic_v3_floral.json (Olympic, 12-07 latest); (4) motion_continuity long_chain keystone pair (late_lock vs attention+context_noise — author picks); (5) minimax_h3_r2v_blender camref test. Then: audio (friend's file pending) + background/environment.
 - ComfyUI :8188 is UP (verified via server_info 07:5x). H3 video tests still need the brain parked (32.6 GB VRAM shared).
+
+## 2026-12-12 ~08:0x IST â€” FUSION edit test: BOTH workflows built + validated (author: "2 workflows should be present ... testing one by one")
+
+- W1 (Ideogram 4.6 + IG46_FUSION_v0.1, siraxe/FUSION_ideogram_4.6 â€” owner: "Not as good as current h3 ... works with no pixel/color shift, use at 0.7-1.4"):
+  FIXED `workflows/ideogram46_pp/image_ideogram_4_6_image_edit_fusion.json` (repo + UI).
+  Root cause of "wont work / dont see the lora": the rig had only ONE LoadImage â€” the
+  2nd image input was missing (template node 88 note: wire every picture into BOTH
+  MagicPrompt.images AND ReferenceMultiLatent.images; Snapback reference = image 1 only).
+  Fix: node 101 LoadImage (2nd) + links 98/99 (-> MagicPrompt.images.image2,
+  ReferenceMultiLatent.images.image1) + fusion default prompt in the plain-text node.
+  FUSION LoRA = node 100 LoraLoader [IG46_FUSION_v0.1, model 1.0, clip 1.0] (was already
+  wired into BasicGuider in both copies). validate = valid 0/0, 25/25 converted.
+- W2 (MiniMax H3 image + siraxe h3i_fusion, siraxe/H3_Image_experiments â€” owner: "v0.1 use
+  at 1.0-1.4, v0.2-v0.3 stronger, use at 0.4-0.8 for better blending; To use Prompt Weight
+  get kijai/ComfyUI-KJNodes and use MiniMax H3 Prompt Weight node"):
+  NEW `workflows/minimax_h3_fusion/h3i_fusion_2image_test.json` (repo + UI).
+  Rig: UNETLoader minimax_h3_image_pruned_int8_convrot (19.54 GB) -> LoraLoaderModelOnly
+  h3i_fusion_v0.1 @ 1.0 -> KJ MiniMaxH3PromptWeight (mode=edit: base->mode.images.image_0,
+  overlay->mode.images.image_1, vae, strength 1.0, start 0.0 end 1.0, prompt w/ (word:w)
+  syntax) -> BasicGuider -> SamplerCustomAdvanced (SamplerLCM [1.1,0.9,0] +
+  BasicScheduler [simple,6,1] + RandomNoise) -> VAEDecode -> SaveImageAdvanced.
+  CLIP qwen3vl_32b_minimax_h3_nvfp4_awq (type minimax), VAE minimax_h3_image_vae_fp16.
+  Rig copied from working h3image_pose_ref_simple.json. validate = valid 0/0, 14/14 converted.
+  GOTCHA (proven): KJ DynamicCombo-nested option sockets are named "mode.<input>" in the
+  UI file (mode.vae / mode.images.image_N / mode.start_percent) â€” plain names validate
+  clean but the links are SILENTLY dropped (LoadImage pruned warning). KJ jsnodes.js
+  restoreNestedAutogrowLinks prefix list confirms "mode.images." naming.
+- siraxe LoRAs DOWNLOADED + sha256-distinct (v0.1 EA1198.., v0.2 F71C9B.., v0.3 51FDCA..,
+  lineart 441FD6.., selfie EC1DCB..) @ E:\ComfyUI_windows_portable\ComfyUI\models\loras\
+  (each 155,109,896 B except selfie 310,168,376 B).
+- NEXT: author tests one by one (D192): W1 first (his existing flow) then W2; LoRA
+  strength dials in-UI (W1 node 100; W2 node 2 dropdown + strength).

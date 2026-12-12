@@ -3285,3 +3285,12 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 - **Symptom:** author's box+prompt to remove items were "not acknowledged" — output pixel-identical to input (00053, diff 0.0).
 - **Root cause (evidence):** wiring/caption all verified correct; failure = model produced zero changes because (a) boxes too tight (29x31 px) and (b) bare "remove X" descriptions with no replacement spec — under "keep everything else the same" the model's minimal edit was no edit.
 - **Fix:** enlarged boxes (56x56 / 107x77 px around the verified targets) + fill-specified descriptions; both file copies patched; validate 0 errors. Fallback = MagicPrompt plain-English path (base edit workflow, author-proven).
+
+## D440 â€” Fusion edit test routes (2026-12-12, author: "2 workflows ... testing one by one")
+- Decision: 2-image fusion tested on BOTH routes, one by one:
+  (a) Ideogram 4.6 + IG46_FUSION_v0.1 (siraxe: "not as good as current h3, 0.7-1.4")
+  (b) H3 image + siraxe h3i_fusion (v0.1 @1.0-1.4 first; v0.2/v0.3 @0.4-0.8 stronger) +
+      KJ MiniMaxH3PromptWeight (owner's named path for prompt weights).
+- Reason: author wants to compare which fusion is better before committing an edit pipeline.
+- Status: both workflows built + validated 0/0 (12-12); LoRAs downloaded + sha-verified;
+  awaiting author's one-by-one tests (D192 â€” he runs the jobs).
