@@ -33,3 +33,33 @@ Also ready: `reframe/reframe_h3_inpaint_test.json` (synthetic rough-cut+mask mad
 - Olympic: leftover spacecraft text was in node 138 `widgets_values_named[value]` (the UI-fed one) — synced to positional (jaisal).
 - Keystone: R2V node 110 rewritten clown-girl → jaisal + ep1 env.
 - Camref: node 138 rewritten identity-agnostic.
+
+---
+
+## 3-CHANNEL ARCHITECTURE BOARD (session-close state, 2026-12-13 00:4x IST)
+
+Lane order (author T928): ① learnhadith FIRST → ② pradhana → ③ football FROZEN (Jan 2027) → ④ jaisalcot = film lane.
+
+### Ch1 — learnhadithAndQuranDaily (daily automation anchor)
+- BUILT: Template B engine (v8, 7 palettes, 1080x1920@60) re-run GREEN · lesson_ledger.py interval program (SELFTEST 8/8, D395) · Java API (D394, mvn 6/6, Tailscale-ready) · corpus.json 37 items (ALL author-review queue, D367) · 40s 4-beat spec (CHANNELS_PLAN.md) · Ubu launch piece shipped 11-25.
+- BLOCKED ON AUTHOR: (a) pick 1 from the agent's best-5 (stage B — his words) · (b) ARABIC FONT GATE (D228 open: fetch Amiri vs stay romanized) · (c) audio mode (B ambient vs Voice Studio) · (d) upload + 8-account Gmail (his action).
+- Channel idle since 11-26 — nothing agent-side missing.
+
+### Ch2 — pradhaana_prashnam (revenue, ML, D254)
+- BUILT: 3-layer news feed ran daily 11-22→12-01 (10 digests accumulated) · punchline-first formula D257 · ML locked.
+- STATE 12-12 19:3x: CONFIRMED GOOD / LOCKED. Remaining = AUTHOR GATES ONLY: his script (D413) · listen verdict · cast sign-off at build.
+
+### Ch3 — thejaisalcut (film lane, D258)
+- BUILT: quality contract DRAFT v1 = docs/JAISAL_CUT_QUALITY_RULES.md (D437) — pre-handoff gate + script/video rules + ONE-ROUND contract + his-fix→rule loop.
+- AWAITING AUTHOR: approval of contract v1 · first remake pick (AYKO vs Ponman) · language call · his top-2 fixes.
+
+### Shared pending (from PENDING_ITEMS / OPEN_ITEMS)
+- Workflow test board (items 1-11 above) = author's runs after ComfyUI restart.
+- EXO2EGO 5-button kit = E:\exo2ego (see EXO2EGO_KIT.md).
+- Voice lane: blocked on donor audio (D417). Basalt A/B = author's run.
+
+## SESSION STRUCTURE from 12-13 (author: "sessions per day, per channel — fastest and easiest")
+- DAILY (Ch1): check RAG digest → agent presents best-5 → author picks 1 → script approve → produce → package → upload. One channel, one day, closed.
+- Ch2 session: author brings script → agent structures (D257) → audio → build → author gates.
+- Ch3 session: ONE remake per session (D437 contract): pick → script → shot list → R2V prompts → package → one-round fixes → rule loop.
+- THIS session closes after this board is accepted — no new items, no RAG/batch work from here.
