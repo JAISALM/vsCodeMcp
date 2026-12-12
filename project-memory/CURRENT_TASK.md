@@ -1322,3 +1322,26 @@ render + meter done ~23:0x.
   (each 155,109,896 B except selfie 310,168,376 B).
 - NEXT: author tests one by one (D192): W1 first (his existing flow) then W2; LoRA
   strength dials in-UI (W1 node 100; W2 node 2 dropdown + strength).
+
+## 2026-12-12 ~08:3x IST — FUSION v2 (author corrections applied)
+
+Author: "no prompts is there ... check the reference images and prompt from
+https://huggingface.co/siraxe/FUSION_ideogram_4.6 ... for h3 i see u did some work but
+instead of taking h3 image model u picked the video model ... why u downloaded a v1 when we
+have v3 ?? fix them, trying one by one now."
+
+Fixes (both copies, re-validated 0/0):
+- CARDS (full README fetched this turn): both siraxe cards' example prompts start with
+  "Blend the object into the image seamlessly" (+details; H3 card uses KJ (word:weight)
+  syntax: '(green cyan rimlight:2.7) top lighting, in water', '(cyan sky:1.4)').
+  W1: that phrase now in BOTH the plain-text node (switch OFF path) AND the MagicPrompt
+  request widget (switch ON path) — repo + UI.
+- W2: LoRA h3i_fusion_v0.1 @1.0 -> h3i_fusion_v0.3 @ 0.8 (owner: v0.2-v0.3 stronger,
+  0.4-0.8 for better blending) — node 2, both copies. Author's in-UI edits preserved
+  (jaisal_face_frontal.png + hibiscus_1.jpg, tattoo-blend prompt — verified in dump).
+- "video model" claim CHECKED: W2 node 1 = minimax_h3_image_pruned_int8_convrot (the H3
+  IMAGE UNET — same file as his working h3image_pose_ref_simple), CLIP qwen3vl_32b
+  (minimax type), VAE minimax_h3_image_vae_fp16. Video UNETs on disk are the
+  ref2va/fl2va files (used by olympic/blender). W2 is on the image model.
+- W1 = IG46_FUSION_v0.1 (only version on the siraxe IG46 card) @ 1.0 (owner 0.7-1.4).
+- Author is now testing one by one (W2 first, tattoo test: face + hibiscus).
