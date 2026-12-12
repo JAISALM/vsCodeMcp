@@ -3275,3 +3275,8 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 - **H3 side = our existing MiniMax H3** (bf16 pruned DiT/CLIP per the tested config; VAE local copy) + **ego_adapter 895 MB LoRA (the only new authors' asset)** + drbaph DMD 8-step turbo. Generation half = "our H3 + LoRA" (author's model, verified correct).
 - **Status:** SETUP IN PROGRESS ? TEST WHEN THE FOOTBALL-CLIMAX SCENE IS WORKED (author's trigger). Run: `./run.sh run --video clip --frames 56` or demo :7860.
 - **Alternatives considered:** shelve entirely (rejected — author wants it ready for the climax); ComfyUI-native port (none exists — it's a Linux Python pipeline; WSL2 is the route).
+
+## D438 — EXO2EGO: use OUR existing H3 (quantized) — no re-downloads of H3 components (2026-12-12)
+- **Decision (author):** "we will go with lora and only the SAM 3 items, rest of them should be used as is, with our minimax setup ... i dont want to download things we already have in our system, but a different version."
+- **Why it is safe (evidence):** the pipeline vendors musubi_tuner, whose H3 loader explicitly supports our ComfyUI quantized formats — int8_convrot DiT (filename table + int8_convrot flag + convrot kernels) and nvfp4_awq text encoder (text_encoder_quantization enum). 3-line patches applied (common.py names, inference.py int8_convrot=True, stages.py quantization='nvfp4_awq').
+- **Resulting bill:** ~16.3 GB total (9.9 GB open: ego 0.89 + DMD 2.29 + Pi3X 5.44 + MoGe2 1.32 · 6.4 GB gated: SAM3 3.45 + SAM3D 2.81 + SMPLX 0.11). H3 DiT/CLIP/VAE = our files (copied into weights/h3/, 39 GB).
