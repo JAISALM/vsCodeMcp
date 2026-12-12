@@ -26,7 +26,7 @@
 ## ITEMS (each separate — one per session, author may reorder)
 | # | Item | Owner | State |
 |---|------|-------|-------|
-| 1 | **First video upload** (6:42 ready pair) + weekly style-rotation plan (D396) | author (upload) / agent (plan) | ⏳ awaiting author |
+| 1 | **First video upload** (6:42 ready pair) + weekly style-rotation plan (D396) — **author target: Dec 15 (D450)** | author (upload) / agent (plan) | ⏳ awaiting author |
 | 2 | **Pick 1 from best-5** (stage B — `project-memory/RECONSTRUCTION_PLAN.md` §2.1) | author | pending |
 | 3 | **Arabic font gate (D228)**: fetch Amiri + verify libraqm shaping, OR stay romanized | author | pending |
 | 4 | **Audio mode**: B (ambient-only) vs Voice Studio narration (D239) | author | pending |

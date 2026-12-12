@@ -3375,3 +3375,10 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 - Evidence (facts): 12-07 S1 run "this pathetic, we are way behind our target" (outfit drift + beep) · 12-12 sweep rated 1/10 (template leftovers → D447 created) · 12-13 author "garbage nowdays".
 - Reason: author's explicit instruction + his definition of the goal ("better working items").
 - Status: PENDING — opens the first Ch3 session of the workday (12-13/14).
+
+### D450 — Dec 15 upload milestone + tomorrow agenda (2026-12-13 01:0x, author: "from December 15 i think we will start uploading stories at least for pradhaan prashnam and learnquran and haith … we are moving in the right path but slowly, ionsha allah")
+- Decision (author's plan): **Dec 15 = start uploads, minimum Ch1 + Ch2** (Ch3 = slow-burn per D258 · football frozen Jan 2027 — neither in Dec 15 scope).
+- Ch1 minimum path (already true): first video 6:42 READY 12-08 (`data\lesson\bakeoff\2026-12-08_6-42\`) → author upload (his action) — possible any day from now; gates 2–5 (best-5/font D228/audio/Gmail) shape the DAILY cycle after.
+- Ch2 critical path: **author's script = the single blocking input** (D413: "i will write and deliver it to you") → S3 structure → narration (listen gate D386) → build → author gate → upload.
+- Tomorrow (workday): (1) finalize the separated boards (author + agent) · (2) audio lane IF donor details/files arrive (D417 sequence: stage → refs + consent → train 40 k → test line → author listen gate) · (3) close every remaining gap (author's words).
+- Status: ACTIVE plan, recorded 12-13.

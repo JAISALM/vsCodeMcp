@@ -30,7 +30,7 @@
 | 1 | **First script** (D413 — author: "i will write and deliver it to you"; agent picks up at S3, structures per D257) | author | pending |
 | 2 | **Listen verdict** on the 8/8 audio test (D386 ear gate) | author | pending |
 | 3 | **Malayalam news source → daily RAG** (OPEN_ITEMS 2.1) | agent | pending (independent of 1–2) |
-| 4 | **First episode build** (S1–S7 contract · cast SVG sign-off at build · 40 s · D241 cuts · D240 ffprobe) | agent + author gates | pending 1 + 2 |
+| 4 | **First episode build** (S1–S7 contract · cast SVG sign-off at build · 40 s · D241 cuts · D240 ffprobe) — **author target: upload by Dec 15 (D450); item 1 (script) = the single blocking input** | agent + author gates | pending 1 + 2 |
 
 ## SESSION PROTOCOL (per-script)
 1. Author brings script → agent structures beats per D257 (NO creative decisions — D367).
