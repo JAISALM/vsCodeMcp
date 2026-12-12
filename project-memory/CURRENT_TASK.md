@@ -1366,3 +1366,10 @@ Fixes (both copies, re-validated 0/0):
   After author A/B verdict → delete old `Qwen4-35B-A3B-NVFP4.basalt` (43.01 GiB).
 - STATUS: author runs the A/B on :8112 (D192). Fusion test queue still first (W2 v0.3 → W1 →
   olympic → 1-min chain → blender camref).
+## 2026-12-12 ~09:2x IST — EXO2EGO open-weights batch COMPLETE (pwsh-26, 0.6 h, all bytes+sha256 verified)
+- weights\h3\minimax_h3_video_vae_fp16.safetensors — pre-verified (skip)
+- weights\h3\minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors (2.29 GB) OK
+- weights\ego_adapter.safetensors (0.89 GB) OK
+- weights\pi3x\model.safetensors (5.44 GB) + pi3x\config.json OK
+- weights\body\moge-2-vitl-normal\model.pt (1.32 GB) OK
+- REMAINING = GATED only: facebook/sam3 + sam-3d-body-dinov3 (author's Meta access) + SMPL-X registration
