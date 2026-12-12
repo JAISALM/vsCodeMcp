@@ -3055,3 +3055,11 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 ## 2026-12-12 - ideogram bbox: pixel-diff verdict on the 3 post-fix runs (lighthouse answered)
 - 00055/00056/00057 vs input: ~310-322 px changed, all in box-1 (asterisk) region; 0 px in box-2; squiggle crops pixel-identical (sha256 match). Asterisk ~80% erased w/ remnant; squiggles preserved (model reads them as linework).
 - Verdict: mechanism works (model receives caption); embedded sketch strokes are the limit, not faintness or the caption format.
+
+
+## 2026-12-12 stray-mark inpaint tuning (pp_dp logo) — author: "second one still has dots" + "i need to learn that"
+- v4 (thresh110+grain): squiggles gone but grain speckle read as "dots" -> author unhappy.
+- v6 (thresh180): REGRESSION - halos merged squiggles into one >900 component, survived. thresh must stay ~110.
+- v7 (thresh110, NO grain): squiggles gone, smooth fill, linework intact.
+- v8 (grey<200, area<200 speck pass): final faint specks gone. CLEAN.
+- Teachable artifact: utilities/inpaint_stray.py (5-step: threshold -> connected-component isolate -> box-restrict -> dilate -> cv2.inpaint NS; optional grey speck pass). CLI --src --out --boxes --thresh --maxarea --grey.
