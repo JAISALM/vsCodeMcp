@@ -3346,3 +3346,10 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 - CORRECTION to D444 root cause: the "bbox coords stripped" story applies to the LLM-rewrite path only; on the builder path (switch ON, what the author used) the JSON caption incl. bbox arrays reaches CLIPTextEncode intact. The words-mode fix still mattered: pre-fix run (20:39, bbox mode) removed NOTHING; post-fix runs remove the asterisk.
 - PROCESS (author, valid): the 1-minute answer was the pixel diff of his own runs; source archaeology (20 min) was the detour. Next time: diff outputs vs input FIRST.
 - Canary built (author's lighthouse): `workflows\ideogram46_pp\ideogram_canary_add_test.json` (one big top-left box, "add a large red five-pointed star", words mode, validate 0/0) - confirms ADD capability if he still wants it.
+
+
+### D446 stray-mark removal: abandon edit-workflow, direct content-aware inpaint (2026-12-12 22:0x)
+- Author: edit workflow turned the asterisk into a scribble; "photoshop clone or content-aware fill will resolve this"; "atleast the asterisk removed completely" + "make an upscaled version" + "lets work on the image".
+- Method (session_tmp\clean4.py): cv2 connected-components on FULL image -> keep small isolated dark blobs (<900px) -> intersect generous boxes -> cv2.INPAINT_NS r=5 -> paper-grain restore. Preserves linework (roof/cloud/coin) because real strokes are large components; removes asterisk fully + squiggles ~90%.
+- Output: input\pp_dp_final_clean.png. Upscaler workflows\pp_upscale\pp_dp_upscale.json repointed LoadImage->pp_dp_final_clean.png, SaveImage->pp_dp_final_clean_up2048, validated 0/0, UI copy present (author queues, D192).
+- Lesson: for stray-mark cleanup on textured paper, cv2 component-filtered inpaint beats both the edit model and flat median fill.
