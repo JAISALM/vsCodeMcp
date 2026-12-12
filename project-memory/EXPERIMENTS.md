@@ -3063,3 +3063,9 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - v7 (thresh110, NO grain): squiggles gone, smooth fill, linework intact.
 - v8 (grey<200, area<200 speck pass): final faint specks gone. CLEAN.
 - Teachable artifact: utilities/inpaint_stray.py (5-step: threshold -> connected-component isolate -> box-restrict -> dilate -> cv2.inpaint NS; optional grey speck pass). CLI --src --out --boxes --thresh --maxarea --grey.
+
+
+## 2026-12-12 star/line-art undo (pp_dp) — author: "removing the star removed the line art near it; undo, remove only the star"
+- Root cause: component-filter (<900) wrongly removed roof-peak/outline (comp 287, area 490 <900) with the star; squiggle cluster (comp 173) MERGES with real left linework so component filtering can never separate them.
+- Fix: RECT masks — dark(<150/<200) pixels inside TIGHT rects (star 696,628,720,650; squiggle 694,504,780,550) only, dilate 5, cv2.inpaint NS, from ORIGINAL. Roof/outline/cloud/coin untouched (session_tmp/rebuild_rect.py).
+- Lesson: for stray-mark removal next to linework, tight rect masks beat connected-component filters; loose rects/grey thresholds smear cloud/coin edges (the 919-px leftover pass damaged edges -> reverted).
