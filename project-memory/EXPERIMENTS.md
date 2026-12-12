@@ -3069,3 +3069,9 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - Root cause: component-filter (<900) wrongly removed roof-peak/outline (comp 287, area 490 <900) with the star; squiggle cluster (comp 173) MERGES with real left linework so component filtering can never separate them.
 - Fix: RECT masks — dark(<150/<200) pixels inside TIGHT rects (star 696,628,720,650; squiggle 694,504,780,550) only, dilate 5, cv2.inpaint NS, from ORIGINAL. Roof/outline/cloud/coin untouched (session_tmp/rebuild_rect.py).
 - Lesson: for stray-mark removal next to linework, tight rect masks beat connected-component filters; loose rects/grey thresholds smear cloud/coin edges (the 919-px leftover pass damaged edges -> reverted).
+
+
+## 2026-12-12 profile-picture polish on author PS base — color-flip bug
+- Author's PS comp (output/ideogram_4_6_image_edit_photoshop.png) = correct base (full border+pattern comp, red letter).
+- Polish (session_tmp/polish_ps.py): median-smooth non-linework (paper smudge) + mild unsharp -> input/pp_dp_profile_clean.png.
+- BUG: base loaded as RGB then saved with out[:,:,::-1] (BGR flip) -> red letter turned blue. Fix: save RGB as-is (no flip). Verified colors correct after fix.
