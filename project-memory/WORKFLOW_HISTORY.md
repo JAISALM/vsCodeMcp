@@ -2402,3 +2402,7 @@ in `krea2_1click_dataset.json` (node 72) for the 20-image dataset.
 - **Models:** MiniMax H3 ref2va bf16-pruned + ego_adapter (895 MB, `MLShih/casual_exo2ego`) + DMD 8-step turbo (drbaph) + body stack (SAM 3, SAM 3D Body DINOv3, SMPL-X, MoGe-2 ViT-L, Pi3X) — all per `assets.json` (bytes + sha256).
 - **Run (WSL Ubuntu-22.04):** `./run.sh run --video clip.mp4 --person-id 1 --frames 56` ? `outputs/<clip>/generated.mp4` · or `bash demo/launch.sh --port 7860` · `--cpu-offload` for tighter VRAM.
 - **Pending:** author's HF Meta access (sam3 + sam-3d-body) + SMPL-X registration ? gated ~6.4 GB via their `download_huggingface.py` / `download_smplx.py`.
+
+## 12-12 07:5x — bbox region-edit fix
+- `image_ideogram_4_6_image_edit_bbox.json` (repo + UI): boxes enlarged + fill-specified descriptions (D439). Validate: valid=true, 0 errors, 2 expected OFF-path warnings (MagicPrompt/LoRA on the switch-FALSE path), 24/24 converted.
+- Test queue handed to author: bbox(fixed) ? FUSION ? Olympic v3_floral ? long_chain keystone pair ? blender camref. Audio + environment after.

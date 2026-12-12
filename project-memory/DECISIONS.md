@@ -3280,3 +3280,8 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 - **Decision (author):** "we will go with lora and only the SAM 3 items, rest of them should be used as is, with our minimax setup ... i dont want to download things we already have in our system, but a different version."
 - **Why it is safe (evidence):** the pipeline vendors musubi_tuner, whose H3 loader explicitly supports our ComfyUI quantized formats — int8_convrot DiT (filename table + int8_convrot flag + convrot kernels) and nvfp4_awq text encoder (text_encoder_quantization enum). 3-line patches applied (common.py names, inference.py int8_convrot=True, stages.py quantization='nvfp4_awq').
 - **Resulting bill:** ~16.3 GB total (9.9 GB open: ego 0.89 + DMD 2.29 + Pi3X 5.44 + MoGe2 1.32 · 6.4 GB gated: SAM3 3.45 + SAM3D 2.81 + SMPLX 0.11). H3 DiT/CLIP/VAE = our files (copied into weights/h3/, 39 GB).
+
+## D439 — Ideogram 4.6 bbox region-edit: root cause + fix (2026-12-12)
+- **Symptom:** author's box+prompt to remove items were "not acknowledged" — output pixel-identical to input (00053, diff 0.0).
+- **Root cause (evidence):** wiring/caption all verified correct; failure = model produced zero changes because (a) boxes too tight (29x31 px) and (b) bare "remove X" descriptions with no replacement spec — under "keep everything else the same" the model's minimal edit was no edit.
+- **Fix:** enlarged boxes (56x56 / 107x77 px around the verified targets) + fill-specified descriptions; both file copies patched; validate 0 errors. Fallback = MagicPrompt plain-English path (base edit workflow, author-proven).
