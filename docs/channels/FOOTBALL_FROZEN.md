@@ -60,6 +60,13 @@
 - **ANSWER TO HIS QUESTION:** YES — the samples ARE downloadable and now WIREd in: they ship inside the pack repo (`ComfyUI-CodecOPSD\assets\example_inputs\` + `example_outputs\`) — that is "where we downloaded the workflows" and it is exactly what all 6 sample-based files now carry. mbappe set kept in `input\` as the football-lane alternative (swappable, flagged in each Note).
 - **OTHER 17 WORKFLOWS AUDITED (his "expecting the same") — 08:2x:** prompt↔refs dump of every file + media presence in `input\` (all present) → **all consistent EXCEPT ONE real bug:** **Ashmo `Ashmo_StyleTransfer_9style.json` n138** — `widgets_values_named[value]` carried the ABCD E-TEST template leftover (Jaisal walking "through the scene of <Video 1>" — no video wired in Ashmo) which OVERRIDES the positional 464c Styl3_transf3r lane prompt → **synced named=positional (464c, no dangling tags) + Note corrected** → **validate 0/0 (30/30)**. Remaining 5 positional-vs-named deltas = MarkdownNote documentation text only (harmless). Re-verified consistent: olympic/keystone/camref/reframe ×2/S1/behavior ×2/ABCD ×3 (video `distracted_guide.mp4` IS wired n201→n136 s15 + present)/PixelAI/doodle ×2/h3i+IG46 (author usecases).
 
+## 12-13 17:5x IST — AUTHOR VERDICTS ON THE 4 SPEED LANES (recorded; expected trade confirmed)
+- **flex6: "good one"** (57.59 s run · 6 steps) ✅ = quality baseline of the lane.
+- **extra_acceleration: "good"** (30.60 s · 124 frames) ✅.
+- **turbo4: "quality is bad"** (47.38 s · 4 steps) — recorded: 4-step distillation = expected speed/quality trade.
+- **extreme: "low quality"** (20.72 s · 2 steps) — recorded: 2-step = floor of the trade.
+- **Takeaway for Jan 2027 re-activation:** flex6 = quality lane · extra_acceleration = faster-acceptable option · turbo4/extreme = speed probes only. No workflow changes — all 8 remain 0/0 + pack samples intact.
+
 ## SESSION PROTOCOL (when unfrozen, Jan 2027)
 1. Restart check (item 1 → DONE) → **run flex6 first** (judge against staged `pack_example_output_anime_karate_flex6.mp4`).
 2. One workflow per session · D447 audit gate before anything is called "ready".
