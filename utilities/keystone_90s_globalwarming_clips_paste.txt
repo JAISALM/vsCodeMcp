@@ -1,0 +1,83 @@
+# ===== CLIP 1 / 6 (15 s) =====
+subject_definitions:
+<Subject 1> is the adult man shown in <Picture 1>. Preserve his face, hair, build and identity exactly; do not change his age or gender.
+<Picture 2> is the background environment only; it contains no subject and supplies the location and lighting, furniture and props exactly as shown.
+summary:
+[reference generation] <Subject 1> sits on the bed in the environment of <Picture 2>, holds a ceramic mug of coffee, sips slowly, sets the mug down beside him on the bed, and speaks a short monologue to camera in a calm conversational tone.
+retention_analysis:
+<Subject 1>: fully_preserved (face, hair, build, identity)
+<Picture 2>: background_preserved (location, lighting, palette, furniture, every prop in its place)
+detailed_description:
+[Shot 1] At 00:00.000 A medium shot: <Subject 1> sits on the edge of the bed in the environment of <Picture 2>, a ceramic mug of coffee in both hands. He takes a slow sip, holds it, sets the mug down on the bed beside him, leans back slightly, and looks toward the camera. He speaks in a calm, conversational tone: "They keep saying the heat in India is getting worse. The year Delhi crossed fifty degrees for the fourth straight week, I finally started paying attention." His expression is serious but unhurried. Soft consistent light from the room, camera nearly still with a very slow push-in.
+overall_soundscape: a ceiling or table fan hum, a distant city murmur through the window, the quiet ceramic clink of a mug set down, natural room tone.
+non_diegetic_music: NO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.
+
+# ===== CLIP 2 / 6 (15 s) =====
+subject_definitions:
+<Subject 1> is the adult man shown in <Picture 1>. Preserve his face, hair, build and identity exactly; do not change his age or gender.
+<Picture 2> is the background environment only; it contains no subject and supplies the location and lighting, furniture and props exactly as shown.
+summary:
+[reference generation] <Subject 1> stands up from the bed in the environment of <Picture 2>, walks slowly around the room past the desk, turns back toward the camera mid-room, and speaks a short line of dialogue.
+retention_analysis:
+<Subject 1>: fully_preserved (face, hair, build, identity)
+<Picture 2>: background_preserved (location, lighting, palette, furniture, every prop in its place)
+detailed_description:
+[Shot 1] At 00:00.000 <Subject 1> rises from the bed in the environment of <Picture 2>, the mug still on the bed where he left it. He walks slowly around the room, passing the desk, his gaze moving over the furniture, and stops mid-room turning back toward the camera. He speaks in a conversational tone: "It is not just the temperature anymore. It is the power cut at three in the morning, and the well running dry two months earlier than my father's generation knew." Natural room light, camera follows him at a slow walking pace then holds.
+overall_soundscape: footsteps on the floor, the fan hum, a car horn far outside, natural room tone.
+non_diegetic_music: NO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.
+
+# ===== CLIP 3 / 6 (15 s) =====
+subject_definitions:
+<Subject 1> is the adult man shown in <Picture 1>. Preserve his face, hair, build and identity exactly; do not change his age or gender.
+<Picture 2> is the background environment only; it contains no subject and supplies the location and lighting, furniture and props exactly as shown.
+summary:
+[reference generation] <Subject 1> walks to the desk in the environment of <Picture 2>, sits down in the chair, rests his elbows on his knees, glances out the window for a moment, then speaks a short monologue to camera.
+retention_analysis:
+<Subject 1>: fully_preserved (face, hair, build, identity)
+<Picture 2>: background_preserved (location, lighting, palette, furniture, every prop in its place)
+detailed_description:
+[Shot 1] At 00:00.000 <Subject 1> crosses the environment of <Picture 2> to the desk, lowers himself into the chair, rests his elbows on his knees and looks out the window for two slow seconds. He turns back to the camera and speaks, quiet and measured: "My grandfather farmed in this heat. But even he never saw a summer where the rice failed twice in one season." The room light stays consistent, the chair creaks softly as he settles, camera holds steady at medium distance.
+overall_soundscape: the soft creak of a chair, the fan hum, a distant temple bell once, natural room tone.
+non_diegetic_music: NO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.
+
+# ===== CLIP 4 / 6 (15 s) =====
+subject_definitions:
+<Subject 1> is the adult man shown in <Picture 1>. Preserve his face, hair, build and identity exactly; do not change his age or gender.
+<Picture 2> is the background environment only; it contains no subject and supplies the location and lighting, furniture and props exactly as shown.
+summary:
+[reference generation] <Subject 1> sits in the chair in the environment of <Picture 2>, reaches for the item nearest his hand on the desk, picks it up, turns it over in his hands while he speaks one line of dialogue, and keeps holding it.
+retention_analysis:
+<Subject 1>: fully_preserved (face, hair, build, identity)
+<Picture 2>: background_preserved (location, lighting, palette, furniture, every prop in its place)
+detailed_description:
+[Shot 1] At 00:00.000 Still seated in the chair in the environment of <Picture 2>, <Subject 1> reaches for the small item closest to his hand on the desk - a book or the phone - lifts it, turns it slowly over in both hands as he looks at it, then looks to the camera and speaks: "People scroll past the heatwave headlines like any other news. But behind every one of those headlines is a family choosing between drinking water and washing clothes." He keeps the object in his hands. Camera holds at medium, natural room light.
+overall_soundscape: the soft tap of a picked-up object being turned over in the hands, the fan hum, his voice, natural room tone.
+non_diegetic_music: NO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.
+
+# ===== CLIP 5 / 6 (15 s) =====
+subject_definitions:
+<Subject 1> is the adult man shown in <Picture 1>. Preserve his face, hair, build and identity exactly; do not change his age or gender.
+<Picture 2> is the background environment only; it contains no subject and supplies the location and lighting, furniture and props exactly as shown.
+summary:
+[reference generation] <Subject 1> puts the item back on the desk in the environment of <Picture 2> exactly where it was, stands, paces two steps to the window and back, and speaks one line of dialogue with an open-palm gesture.
+retention_analysis:
+<Subject 1>: fully_preserved (face, hair, build, identity)
+<Picture 2>: background_preserved (location, lighting, palette, furniture, every prop in its place)
+detailed_description:
+[Shot 1] At 00:00.000 <Subject 1> sets the object back on the desk in the environment of <Picture 2>, in the same place it came from. He stands, paces two slow steps toward the window, stops, turns with an open-palm gesture toward the camera and speaks: "What can one person do? Less air conditioning, early mornings, shade at noon. It sounds small, but in a country of fourteen billion, small things done by many people is not small at all." Camera follows his short pace, natural light through the window.
+overall_soundscape: footsteps, a window rattling very slightly in the breeze, the fan hum, his voice, natural room tone.
+non_diegetic_music: NO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.
+
+# ===== CLIP 6 / 6 (15 s) =====
+subject_definitions:
+<Subject 1> is the adult man shown in <Picture 1>. Preserve his face, hair, build and identity exactly; do not change his age or gender.
+<Picture 2> is the background environment only; it contains no subject and supplies the location and lighting, furniture and props exactly as shown.
+summary:
+[reference generation] <Subject 1> walks back to the chair in the environment of <Picture 2>, sits, looks out the window at the hazy afternoon light for a long moment, then delivers a closing line to camera.
+retention_analysis:
+<Subject 1>: fully_preserved (face, hair, build, identity)
+<Picture 2>: background_preserved (location, lighting, palette, furniture, every prop in its place)
+detailed_description:
+[Shot 1] At 00:00.000 <Subject 1> walks back to the chair in the environment of <Picture 2>, sits down slowly, and looks out the window at the hazy afternoon light for three long seconds, motionless. He turns his head to the camera and speaks the closing line, quiet and final: "India has survived every summer in its history. The question is not whether we will survive this one. It is whether we will still have summers to survive." He holds eye contact. Camera holds, then the frame rests on him for the final beat.
+overall_soundscape: the fan hum fading very slightly, the city hush outside, natural room tone.
+non_diegetic_music: NO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.
