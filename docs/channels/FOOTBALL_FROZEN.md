@@ -22,13 +22,13 @@
 | # | Item | Where | State |
 |---|------|-------|-------|
 | 1 | **ComfyUI RESTART** — 1st DONE 06:50:35 (CodecOPSD 5/5 classes live-verified); **2nd RESTART PENDING** — loads ComfyUI-piFlow + comfyui-SelfLift (installed 12-13 ~07:0x, import-tested OK) | author's bat | ⚠️ author's timing (D192) |
-| 2 | **CodecOPSD flex6 ⭐ first target** | `codecopsd\CodecOPSD_anime_karate_flex6.json` | ✅ media + refs wired |
-| 3 | CodecOPSD extra_acceleration | `codecopsd\CodecOPSD_anime_karate_extra_acceleration.json` | ✅ same media |
-| 4 | CodecOPSD turbo4 | `codecopsd\CodecOPSD_anime_karate_turbo4.json` | ✅ same media |
-| 5 | CodecOPSD extreme | `codecopsd\CodecOPSD_anime_karate_extreme.json` | ✅ same media · ⚠️ piFlow nodes → 2nd restart |
-| 5a | CodecOPSD pi_h3_dwd (pack sample) | `codecopsd\CodecOPSD_Pi_h3_dwd.json` | ✅ media → mbappe (swap 12-13 07:0x) · ⚠️ piFlow → 2nd restart |
-| 5b | CodecOPSD singularity_pika_flex (pack sample) | `codecopsd\CodecOPSD_singularity_pika_flex.json` | ✅ media → mbappe (swap 12-13 07:0x) · ⚠️ SelfLift → 2nd restart |
-| 6 | desk_setup edit ×2 (standard + extra_acceleration) | `codecopsd\CodecOPSD_desk_setup_edit_image_*.json` | ✅ desk_setup_1..6.jpg staged from CodecOPSD repo (byte-exact) · ⚠️ sol_vae int8_convrot model gap |
+| 2 | **CodecOPSD flex6 ⭐ first target** | `codecopsd\CodecOPSD_anime_karate_flex6.json` | ✅ media + refs wired · **validate 0/0 (12-13 07:3x)** · Note added |
+| 3 | CodecOPSD extra_acceleration | `codecopsd\CodecOPSD_anime_karate_extra_acceleration.json` | ✅ same media · **validate 0/0** · Note added |
+| 4 | CodecOPSD turbo4 | `codecopsd\CodecOPSD_anime_karate_turbo4.json` | ✅ same media · **validate 0/0** · Note added |
+| 5 | CodecOPSD extreme | `codecopsd\CodecOPSD_anime_karate_extreme.json` | ✅ same media · Note added · ⚠️ piFlow ×3 classes → green on 2nd restart |
+| 5a | CodecOPSD pi_h3_dwd (pack sample) | `codecopsd\CodecOPSD_Pi_h3_dwd.json` | ✅ media → mbappe (07:0x) · **vae → `minimax_h3_sol_vae_fp16` (int8 missing — 07:3x fix)** · ⚠️ piFlow ×3 → 2nd restart |
+| 5b | CodecOPSD singularity_pika_flex (pack sample) | `codecopsd\CodecOPSD_singularity_pika_flex.json` | ✅ media → mbappe (07:0x) · **07:3x fixes: UNET → `minimax_h3_ref2va_pruned_int8_convrot` (Singularity pruned missing) · vae → sol fp16 · lora → `pika_h3_flex_ref2va_comfy_bf16` (turbo_8step_hd missing)** · ⚠️ SelfLiftH3Sampler → 2nd restart |
+| 6 | desk_setup edit ×2 (standard + extra_acceleration) | `codecopsd\CodecOPSD_desk_setup_edit_image_*.json` | ✅ desk_setup_1..6.jpg staged (byte-exact) · **07:3x: clip → `qwen3vl_32b_minimax_h3_nvfp4_awq` (int8_convrot missing)** · ⚠️ `codecopsd_minimax_h3_image.safetensors` (2.6 GB) **downloading — job pwsh-49** |
 | 7 | **Mbappé 2 reference images — final author pick** (defaults wired from clip: ref1 sprint t=5 s + ref2 box t=7 s) | `input\` | author's call |
 | 8 | Test media: official Mbappé clip (10 s 1080 p, Konsa moment) | `input\mbappe_2nd_goal_arsenal_konsa_official.mp4` | ✅ |
 | 9 | First match pick + data fetch + PIL board renderer (OPEN_ITEMS 3.1–3.3) | — | frozen with the lane |
@@ -41,6 +41,12 @@
 - Media on server for all 8: anime-karate ×4 + pi_h3_dwd + singularity = mbappe clip + ref1 (+ref2) · desk_setup ×2 = `desk_setup_1..6.jpg` (staged from CodecOPSD repo `comfyui/assets/example_inputs`, byte-exact sizes).
 - Remaining model gap: `sol_vae int8_convrot` **MISSING** (fp16 present) — desk_setup extra_acceleration lane only.
 - pika-flex + turbo LoRA + `pi_h3_2step_dwd_adapter_int8_convrot` **PRESENT** (subfolder paths).
+
+## 12-13 07:3x INPUTS + NOTE SWEEP (author: fill all test inputs + explain each workflow in a Note)
+- **All 8 codecopsd workflows got a `Note` node** (top-left, native shape): what it does, inputs + roles, run caveats, run-order position, restart dependency — the author can read any canvas and know what it does (his words: "im not sure what we are really doing in workflows").
+- Model gaps CLOSED mechanically (closest available of the SAME family, flagged in each Note): missing int8_convrot VAE → `minimax_h3_sol_vae_fp16` (present) · missing Singularity pruned UNET → `minimax_h3_ref2va_pruned_int8_convrot` (present, what flex6/turbo4 use) · missing turbo_8step_hd LoRA → `pika_h3_flex_ref2va_comfy_bf16` (present) · missing `qwen3vl_32b_minimax_h3_int8_convrot` CLIP → `qwen3vl_32b_minimax_h3_nvfp4_awq` (present).
+- **Downloading:** `codecopsd_minimax_h3_image.safetensors` (2.6 GB, `HikariDawn/CodecOPSD-H3-Image`) → `E:\ComfyUI_windows_portable\ComfyUI\models\loras\` (job pwsh-49) — last red item for desk_setup ×2; if the running server hasn't picked up a new LoRA yet, the 2nd restart (item 1) does it.
+- After the 2nd restart, expected final state: **8/8 codecopsd workflows validate 0/0, all inputs filled, all Notes in place.**
 
 ## SESSION PROTOCOL (when unfrozen, Jan 2027)
 1. Restart check (item 1) → CodecOPSD nodes live? → **run flex6 first**.
