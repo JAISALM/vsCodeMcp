@@ -21,21 +21,26 @@
 ## ITEMS (each separate — re-activate Jan 2027, in author's order)
 | # | Item | Where | State |
 |---|------|-------|-------|
-| 1 | **ComfyUI RESTART** (prerequisite — loads CodecOPSD pack `comfy_entrypoint` nodes + `--enable-agent` + manager panel fixes) | author's bat | ⚠️ author's timing (D192) |
+| 1 | **ComfyUI RESTART** — 1st DONE 06:50:35 (CodecOPSD 5/5 classes live-verified); **2nd RESTART PENDING** — loads ComfyUI-piFlow + comfyui-SelfLift (installed 12-13 ~07:0x, import-tested OK) | author's bat | ⚠️ author's timing (D192) |
 | 2 | **CodecOPSD flex6 ⭐ first target** | `codecopsd\CodecOPSD_anime_karate_flex6.json` | ✅ media + refs wired |
 | 3 | CodecOPSD extra_acceleration | `codecopsd\CodecOPSD_anime_karate_extra_acceleration.json` | ✅ same media |
 | 4 | CodecOPSD turbo4 | `codecopsd\CodecOPSD_anime_karate_turbo4.json` | ✅ same media |
-| 5 | CodecOPSD extreme | `codecopsd\CodecOPSD_anime_karate_extreme.json` | ✅ same media |
-| 6 | desk_setup edit ×2 (standard + extra_acceleration) | `codecopsd\CodecOPSD_desk_setup_edit_image_*.json` | ⚠️ 2 models to trace + author's 6 images |
+| 5 | CodecOPSD extreme | `codecopsd\CodecOPSD_anime_karate_extreme.json` | ✅ same media · ⚠️ piFlow nodes → 2nd restart |
+| 5a | CodecOPSD pi_h3_dwd (pack sample) | `codecopsd\CodecOPSD_Pi_h3_dwd.json` | ✅ media → mbappe (swap 12-13 07:0x) · ⚠️ piFlow → 2nd restart |
+| 5b | CodecOPSD singularity_pika_flex (pack sample) | `codecopsd\CodecOPSD_singularity_pika_flex.json` | ✅ media → mbappe (swap 12-13 07:0x) · ⚠️ SelfLift → 2nd restart |
+| 6 | desk_setup edit ×2 (standard + extra_acceleration) | `codecopsd\CodecOPSD_desk_setup_edit_image_*.json` | ✅ desk_setup_1..6.jpg staged from CodecOPSD repo (byte-exact) · ⚠️ sol_vae int8_convrot model gap |
 | 7 | **Mbappé 2 reference images — final author pick** (defaults wired from clip: ref1 sprint t=5 s + ref2 box t=7 s) | `input\` | author's call |
 | 8 | Test media: official Mbappé clip (10 s 1080 p, Konsa moment) | `input\mbappe_2nd_goal_arsenal_konsa_official.mp4` | ✅ |
 | 9 | First match pick + data fetch + PIL board renderer (OPEN_ITEMS 3.1–3.3) | — | frozen with the lane |
 
-## Asset gaps (verified 12-13 00:3x)
-- `sol_vae int8_convrot` **MISSING** (dwd archive only; fp16 present) — desk_setup lane needs it.
-- desk_setup jpgs + dwd community media missing (archive only).
-- pika-flex + turbo LoRA **PRESENT** (subfolder paths).
-- CodecOPSD node set (`CodecOPSDLoRA/Ref2VAEncode/FastSaveVideo/ImageLoRA/ImageConditioning`, `DWD Decode`, `Load LakonLab Adapter`, `pi-Flow Scheduler`) = pack **ON DISK**, loads on restart.
+## Node/pack resolution (verified 12-13 07:1x — author "all workflows miss nodes + inputs" → closed)
+- CodecOPSD 5/5 classes **LIVE on :8188** (after author's 06:50:35 restart): `CodecOPSDRef2VAEncode/CodecOPSDLoRA/FastSaveVideoCodecOPSD/CodecOPSDImageConditioning/CodecOPSDImageLoRA`.
+- **`ComfyUI-piFlow` (Lakonik/ComfyUI-piFlow @ main) INSTALLED 12-13** — provides `DWD Decode`, `Load LakonLab Adapter`, `pi-Flow Scheduler` (+10 more; import-tested OK, zero pip deps) — loads on 2nd restart.
+- **`comfyui-SelfLift` (facok/comfyui-SelfLift @ master) INSTALLED 12-13** — provides `SelfLiftH3Sampler` (+2; import-tested OK) — loads on 2nd restart.
+- All 8 codecopsd workflows: ONLY those 4 classes were unresolved (verified against live object_info, 6360 classes) → 0 unresolved after 2nd restart.
+- Media on server for all 8: anime-karate ×4 + pi_h3_dwd + singularity = mbappe clip + ref1 (+ref2) · desk_setup ×2 = `desk_setup_1..6.jpg` (staged from CodecOPSD repo `comfyui/assets/example_inputs`, byte-exact sizes).
+- Remaining model gap: `sol_vae int8_convrot` **MISSING** (fp16 present) — desk_setup extra_acceleration lane only.
+- pika-flex + turbo LoRA + `pi_h3_2step_dwd_adapter_int8_convrot` **PRESENT** (subfolder paths).
 
 ## SESSION PROTOCOL (when unfrozen, Jan 2027)
 1. Restart check (item 1) → CodecOPSD nodes live? → **run flex6 first**.
