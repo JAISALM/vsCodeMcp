@@ -1,5 +1,13 @@
 # Experiments
 
+## 2026-12-13 22:5x — EXO2EGO first full local run (PASSED) + the 3 setup bugs it surfaced (MEASURED)
+- **Goal:** make the third-person→first-person tool actually run on this box (author's sample bat).
+- **Config:** `E:\exo2ego\casual_exo2ego` (uv CPython 3.12.16 venv, torch 2.10.0+cu128, ~113 GB weights present), RTX 5090, official sample `horsejump-high.mp4` 39 frames.
+- **Bugs found & fixed (in order, each proven by the next run):** (1) bats never activated the venv — WSL PATH has no python; `CONDA_PREFIX` is a no-op for a plain venv → `. ./.venv/bin/activate` in all 3 run-bats · (2) `InductorError: Failed to find C compiler` — triton's one-time CudaUtils build needs gcc; WSL had none; author installed gcc/g++ 11.4 via apt (headers were already in the uv python) · (3) render stage `NotADirectoryError` on `sam_body4d/body_models/SMPLX_NEUTRAL.npz` — git symlinks materialized as 28/21-byte text files (Windows checkout) → real symlinks; repo-wide scan clean.
+- **Result:** doctor PASSED (4/4 checks incl. masked-attention + pytorch3d CUDA rasterization) · sample exit 0 → `outputs\horsejump-high\generated.mp4` (672 KB) + body4d/camera_frustum/lattice/prior/overlay artifacts (overlay = person-detection reference for multi-person clips).
+- **Timing (measured):** ~25 min wall total; generation = **50 denoising steps @ ~10 s/step ≈ 15 min** (this box's schedule — NOT the 8-step the DMD LoRA name suggests) · first 3 stages cache per clip (re-runs reuse) · expect longer for 56/73/90 f.
+- **Conclusion:** kit is GO (run_sample / run_clip / demo). RULE: for any tool checked out from git on Windows, audit for materialized symlinks (small text files containing a path) before blaming the model layer — a broken link looks like a missing weight.
+
 ## 2026-12-13 18:4x — Olympic quality root cause: speed-optimization stack vs the author's "good" lane (MEASURED, fixed)
 - **Goal:** author "olympic very poor quality … which model is best for no degradation … must investigate why".
 - **Method:** lane-diff olympic vs CodecOPSD flex6 (author verdict "good one"), same H3 engine — every node's widgets dumped + server model lists queried (UNETLoader/VAELoader/LoraLoader combos) + H3SparseAttention pack source read.

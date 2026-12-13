@@ -87,6 +87,9 @@ Plain English: *"Start Ubuntu (the Linux inside Windows), go to the tool's folde
 ### Frame counts (the only "setting" you'll touch)
 The tool only accepts lengths of the form **17n + 5** (same 17-frame family as our H3 `length` widget): **22 · 39 · 56 · 73 · 90** (max **107**). The run-clip button uses **56**. Bigger = longer first-person clip; the source clip just needs to have at least that many frames.
 
+### What to expect (measured, official 39-frame sample, 2026-12-13)
+~**25 minutes wall** total, of which the final H3 generation = **50 denoising steps at ~10 s each ≈ 15 min**. The first stages (body/scene/camera) are cached per clip — a re-run of the same clip skips them. 56/73/90-frame clips will take longer in the generation stage. A bat window streaming `Denoising N/50` lines = healthy, leave it alone.
+
 ### Field of view (advanced, browser page / CLI only)
 `--ego_fov_degrees` — default **100** (natural human-ish). Wider = more "gimbal" feel, narrower = telephoto. 0–180 allowed.
 
@@ -110,6 +113,7 @@ The tool only accepts lengths of the form **17n + 5** (same 17-frame family as o
 |---|---|
 | `./run.sh: line 18: exec: python: not found` | **FIXED 2026-12-13** — the bats now activate the tool's own venv (`. ./.venv/bin/activate`) before running. If it ever returns: the venv at `E:\exo2ego\casual_exo2ego\.venv` is the tool's Python (3.12.16 + torch 2.10.0+cu128) — it must be activated in the WSL call. |
 | `InductorError: Failed to find C compiler` (triton) | **ONE-TIME WSL setup** — WSL has no C compiler and triton needs one to build its CUDA utils (first torch.compile ever). In a **WSL terminal** (Start → Ubuntu) run once, password = your WSL Linux password: `sudo apt-get update && sudo apt-get install -y gcc g++` — then re-run the sample. (Python headers verified present; this is the only missing piece.) |
+| `NotADirectoryError ... body_models/SMPLX_NEUTRAL.npz` at the **render** stage | **FIXED 2026-12-13** — `third_party/engine/sam_body4d/body_models` (and `cache_ckpts`) were git symlinks saved as tiny TEXT files (Windows checkout artifact). Repaired to real symlinks → `weights/body-models` / `weights/body`; model verified visible through them; repo-wide scan clean. If it returns: `cat` the file (it contains its own target path), `rm` it, `ln -s <that path> <name>`. |
 | Window prints an error and exits | Copy the **last ~20 lines** — the line naming a stage (`body:` / `scene:` / …) tells you where it broke. Then check `outputs\<clip>\logs\<stage>.log`. |
 | "person looks wrong / not my person" | It picked person #1. Use **browser mode** to click the right box, or `--person-id N` (find N via `overlay.jpg` from the `prepare --until body` step). |
 | Output looks blurry / off | Start from the sample: `exo2ego_run_sample.bat`. If the sample is sharp but yours isn't — your source clip is the variable (motion blur, multiple people, very fast camera moves are the usual suspects). |
