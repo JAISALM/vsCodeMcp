@@ -1,0 +1,137 @@
+# EXO2EGO — COMPLETE BEGINNER GUIDE (no LLM needed to use it)
+
+**What it is:** a tool that takes a **third-person video** (camera in front/side of a person) and turns it into a **first-person video** (what that person sees from their own eyes). Research tool: "Casual Exo2Ego" (UW / NYCU, 2026) — installed locally at `E:\exo2ego\casual_exo2ego\` and run through **5 double-click buttons**.
+
+**The one rule that makes everything make sense:** the buttons (bat files) are Windows. The tool is Linux. So every button is a tiny bridge: *Windows click → hand off to Ubuntu (WSL) → run the tool on the shared RTX 5090 → bring the result back to a Windows folder you can open.* You never type a Linux command.
+
+---
+
+## Part 1 — How EXO2EGO works, step by step
+
+You give it a clip (e.g. 3 seconds of someone walking, filmed from the side). It then walks through **7 stages** (verified from the tool's own source, `src/casual_exo2ego/pipeline.py` → `STAGES = body, scene, camera, render, vae, qwen, validate`). Each stage is one job, and each stage that is already done for a clip is **cached** — re-running the same clip skips finished stages (it prints `reuse <stage>`).
+
+| # | Stage | What it actually does (plain English) |
+|---|---|---|
+| 1 | **body** | Watches every frame and builds a 3D model of the **person** in the clip — their body shape, pose, and motion frame by frame (uses SAM 3 + MoGe-2 + SAM 3D Body + a SMPL-X body model). This is the "who is in this video, and where is their body" stage. |
+| 2 | **scene** | Reconstructs the **3D world around them** — walls, floor, objects — from the same frames (Pi3X). It does NOT invent the room; it recovers the room that was in the video. |
+| 3 | **camera** | Figures out exactly **where your filming camera was** (position + angle) for the clip. Needed to know the geometry between the person's head and the world. |
+| 4 | **render** | The heart of the trick: it **re-renders the scene from inside the person's head** — a first-person "ego view" video — using the body + scene + camera geometry. The default field-of-view is **100°** (tunable, 0–180). This is the reference the video model animates from. |
+| 5 | **vae** | Compresses the ego-view frames into the MiniMax H3 latent format (H3 video VAE fp16) — the "painted canvas" the generator works on. |
+| 6 | **qwen** | Runs the text/conditioning through the Qwen3-VL 32B encoder (the H3 text model) so the generator knows the scene language. |
+| 7 | **generate** (inside the run) | **MiniMax H3** (ref2va, bf16) + its 8-step turbo (DMD) + the tool's own **ego-view adapter LoRA** (`ego_adapter.safetensors` — the part trained specifically for "third-person → first-person") turns the prepared canvas into the final first-person video. |
+| 8 | **validate** | Final self-check of the output file before it's reported done. |
+
+**What that means for you:**
+- The slow part is normal — it is doing 3D reconstruction + a video-model generation, not a filter.
+- If a stage fails, the log for THAT stage is at `E:\exo2ego\casual_exo2ego\outputs\<clip>\logs\<stage>.log` — that file names exactly which step broke.
+- The person is **not** recognized by name — it's "person #1, #2…" in the frame. That's the "pick your person" step (Part 3).
+
+---
+
+## Part 2 — The 5 bat files (what each one really does)
+
+All in **`E:\exo2ego\`** — double-click = run. Each one is short; here is what the important lines do.
+
+### 0) The shared bridge line (all 3 run-bats contain it)
+```
+wsl -d Ubuntu-22.04 -- bash -lc "cd /mnt/e/exo2ego/casual_exo2ego && CONDA_PREFIX=... .venv bash ..."
+```
+Plain English: *"Start Ubuntu (the Linux inside Windows), go to the tool's folder (our E: drive shows up inside Linux as `/mnt/e/...`), make sure it uses the tool's own Python (.venv), and run this command."* That is the whole "Windows → Linux" trick. The bat files translate your Windows path `E:\videos\myclip.mp4` into `/mnt/e/videos/myclip.mp4` for you automatically.
+
+### 1) `exo2ego_status.bat` — 👀 "What's running?"
+- Runs a Linux process list inside WSL and shows any python/exo2ego jobs.
+- **Use it first** (and any time something feels stuck). Empty = nothing running = safe to start.
+
+### 2) `exo2ego_stop.bat` — 🛑 **THE STOP BUTTON**
+- Shows what is alive ("BEFORE"), kills everything python/exo2ego inside WSL, then shows "AFTER" and prints **ALL STOPPED** (or warns if something survived).
+- Safe because **this WSL Ubuntu exists only for EXO2EGO** — nothing else lives there.
+- After this: your 5090 is free again.
+
+### 3) `exo2ego_run_sample.bat` — 🏁 **FIRST TEST (zero prep)**
+- Runs the tool's **own official sample** (`examples/videos/horsejump-high.mp4`, 39 frames) — a horse and rider jumping a hurdle; you get the same scene from the rider's eyes.
+- **If this works, everything works** (weights, GPU, WSL, whole chain proven). If it fails, the problem is the setup — not your clip.
+- Result: `E:\exo2ego\casual_exo2ego\outputs\horsejump-high\generated.mp4`
+
+### 4) `exo2ego_run_clip.bat` — 🎬 **Run YOUR OWN video**
+- Asks you to **paste a Windows path** of your third-person clip (e.g. `E:\videos\myclip.mp4`) — or you can pass it on the command line.
+- Checks the file exists, converts the path to the Linux form, then runs the full pipeline with **56 frames** (the middle option — see frame table below).
+- Prints exactly where the result lands when done: `E:\exo2ego\casual_exo2ego\outputs\<clipname>\generated.mp4`
+- **This is the one you'll use most.**
+
+### 5) `exo2ego_demo.bat` — 🌐 **Browser mode**
+- Starts a **local web page** at `http://127.0.0.1:7860` (this bat window IS the server — while the page is useful, the window must stay open).
+- In the page: **upload your MP4 → click "Detect people" → click the person's box → Generate.** Same pipeline, prettier controls (you can also tick CPU-offload there).
+- Stop it by closing the window or via `exo2ego_stop.bat`.
+
+### 6) `WSL_GUIDE.txt` — 📖 the old short cheat-sheet (this file replaces it as the full version — keep both)
+
+---
+
+## Part 3 — The recommended order (memorize just this)
+
+```
+1. exo2ego_status.bat      → confirm "nothing running"
+2. exo2ego_run_sample.bat  → official sample. Works? → everything works.
+3. exo2ego_run_clip.bat    → YOUR clip (paste the Windows path)
+   (or exo2ego_demo.bat → browser: upload → detect → pick person → generate)
+4. anything wrong          → exo2ego_stop.bat → copy the LAST 20 LINES of the
+                             bat window → that text tells you exactly what happened
+```
+
+**Running your own clip, the full recipe:**
+1. Your source video: **third-person** (person fully visible in frame — side/front, not already first-person), normal MP4, ideally a steady shot. Longer clip = you only *use* part of it (see frames).
+2. `exo2ego_run_clip.bat` → paste the path → it runs.
+3. **Wrong person in a multi-person clip?** The run defaults to **person #1**. To pick: inside the bat's Linux call it's `--person-id N`. Easiest path: use **browser mode** (`exo2ego_demo.bat`) and click the person's box. (CLI equivalent: `./run.sh prepare --video <clip> --until body` → open `outputs/<clip>/overlay.jpg` → it shows the person IDs → re-run with `--person-id N`.)
+4. Result: `E:\exo2ego\casual_exo2ego\outputs\<clipname>\generated.mp4`
+
+### Frame counts (the only "setting" you'll touch)
+The tool only accepts lengths of the form **17n + 5** (same 17-frame family as our H3 `length` widget): **22 · 39 · 56 · 73 · 90** (max **107**). The run-clip button uses **56**. Bigger = longer first-person clip; the source clip just needs to have at least that many frames.
+
+### Field of view (advanced, browser page / CLI only)
+`--ego_fov_degrees` — default **100** (natural human-ish). Wider = more "gimbal" feel, narrower = telephoto. 0–180 allowed.
+
+---
+
+## Part 4 — What the buttons must NOT do (and why)
+
+| Rule | Why |
+|---|---|
+| **Don't queue ComfyUI while an EXO2EGO job runs** (and vice versa) | Same RTX 5090, no hand-off — both get slow. |
+| **A bat window IS the job** — closing it stops the run | The run lives inside that window's WSL call. `exo2ego_stop.bat` is just the polite version. |
+| **Don't start two run-bats at once** | They'd fight over the GPU and each other's output folder. `status` first. |
+| **Don't move files in `E:\exo2ego\casual_exo2ego\`** (weights/, src/, outputs/) | Weights total **~113 GB** and must keep their exact paths (`weights/body/...`, `weights/h3/...`, `weights/ego_adapter.safetensors`). |
+| **First run after a reboot can be slow** | WSL + model loading; the stage lines (`body: ... scene: ...`) streaming by = healthy. |
+
+---
+
+## Part 5 — Troubleshooting (no LLM needed)
+
+| Symptom | Do this |
+|---|---|
+| Window prints an error and exits | Copy the **last ~20 lines** — the line naming a stage (`body:` / `scene:` / …) tells you where it broke. Then check `outputs\<clip>\logs\<stage>.log`. |
+| "person looks wrong / not my person" | It picked person #1. Use **browser mode** to click the right box, or `--person-id N` (find N via `overlay.jpg` from the `prepare --until body` step). |
+| Output looks blurry / off | Start from the sample: `exo2ego_run_sample.bat`. If the sample is sharp but yours isn't — your source clip is the variable (motion blur, multiple people, very fast camera moves are the usual suspects). |
+| Stuck / not progressing | 1) `exo2ego_status.bat` (is it alive?) 2) `exo2ego_stop.bat` 3) re-run. If it hangs at the same stage every time, that stage's log file is the answer. |
+| GPU "out of memory" | Run `exo2ego_status.bat` → stop → retry with **CPU offload**: browser mode has a checkbox; CLI adds `--cpu-offload`. (Slower, smaller footprint.) |
+| Want to prove the GPU is fine at all | Inside the tool: `./run.sh doctor` (via `wsl -d Ubuntu-22.04 -- bash -lc "cd /mnt/e/exo2ego/casual_exo2ego && ./run.sh doctor"`). |
+
+---
+
+## Part 6 — Quick reference (pin this)
+
+```
+INSTALL        E:\exo2ego\casual_exo2ego\          (Linux tool, ~113 GB weights — don't move)
+BUTTONS        E:\exo2ego\exo2ego_*.bat            (status / stop / sample / run_clip / demo)
+RESULTS        E:\exo2ego\casual_exo2ego\outputs\<clipname>\generated.mp4
+STAGE LOGS     E:\exo2ego\casual_exo2ego\outputs\<clipname>\logs\<stage>.log
+BROWSER        http://127.0.0.1:7860               (while exo2ego_demo.bat is open)
+STAGES         body → scene → camera → render → vae → qwen → (H3 generate) → validate
+FRAME RULES    22 · 39 · 56 · 73 · 90 (max 107) — form 17n+5
+DEFAULTS       person #1 · 56 frames · ego FOV 100°
+GPU RULE       EXO2EGO XOR ComfyUI on the 5090 — one at a time
+STOP           exo2ego_stop.bat (or close the run window)
+```
+
+**How a run flows, one line:** `your mp4 → [body 3D person] + [scene 3D world] + [camera pose] → render from the person's eyes (100°) → H3 latent + Qwen conditioning → MiniMax H3 + ego-adapter → first-person mp4 in outputs\`.
+
+*Guide built 2026-12-13 (kit: `docs/EXO2EGO_KIT.md`, setup commit `e3ca501`). All stage names, frame rules and defaults verified from the tool's own source (`pipeline.py`, `README.md`, `run.sh`), not from memory.*

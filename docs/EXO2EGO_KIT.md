@@ -1,5 +1,7 @@
 # EXO2EGO Control Panel (E:\exo2ego\)
 
+**📖 COMPLETE BEGINNER GUIDE (no LLM needed): `docs/EXO2EGO_GUIDE.md` — also copied to `E:\exo2ego\EXO2EGO_GUIDE.md` next to the buttons (2026-12-13): step-by-step pipeline (body→scene→camera→render→vae→qwen→H3+ego-adapter→validate, all 7 stages from source), every bat file explained line by line, run-your-own-clip recipe, person picking, frame rules (22/39/56/73/90, max 107 = 17n+5), FOV 100 default, troubleshooting table, GPU rule.**
+
 Third-person in → first-person out. NOT a ComfyUI workflow — a WSL tool with a 5-button Windows kit.
 Committed `e3ca501`. **Fixed this session:** all bats/sh converted CRLF→LF and `run_clip`/`demo` bats now set
 `CONDA_PREFIX=E:\exo2ego\casual_exo2ego\.venv` (WSL has no conda; the Linux venv python 3.12.16 is used).
