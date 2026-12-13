@@ -108,6 +108,8 @@ The tool only accepts lengths of the form **17n + 5** (same 17-frame family as o
 
 | Symptom | Do this |
 |---|---|
+| `./run.sh: line 18: exec: python: not found` | **FIXED 2026-12-13** — the bats now activate the tool's own venv (`. ./.venv/bin/activate`) before running. If it ever returns: the venv at `E:\exo2ego\casual_exo2ego\.venv` is the tool's Python (3.12.16 + torch 2.10.0+cu128) — it must be activated in the WSL call. |
+| `InductorError: Failed to find C compiler` (triton) | **ONE-TIME WSL setup** — WSL has no C compiler and triton needs one to build its CUDA utils (first torch.compile ever). In a **WSL terminal** (Start → Ubuntu) run once, password = your WSL Linux password: `sudo apt-get update && sudo apt-get install -y gcc g++` — then re-run the sample. (Python headers verified present; this is the only missing piece.) |
 | Window prints an error and exits | Copy the **last ~20 lines** — the line naming a stage (`body:` / `scene:` / …) tells you where it broke. Then check `outputs\<clip>\logs\<stage>.log`. |
 | "person looks wrong / not my person" | It picked person #1. Use **browser mode** to click the right box, or `--person-id N` (find N via `overlay.jpg` from the `prepare --until body` step). |
 | Output looks blurry / off | Start from the sample: `exo2ego_run_sample.bat`. If the sample is sharp but yours isn't — your source clip is the variable (motion blur, multiple people, very fast camera moves are the usual suspects). |
