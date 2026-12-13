@@ -39,11 +39,13 @@
 | 1 | **D449 RESTRUCTURE** — define what a "working item" is per shot/pipeline step (runnable + D447-audited + prompt-in-file + refs verified + shot-level pass/fail) → rebuild the remake pipeline to it | board + contract | **TOMORROW — before any run** |
 | 2 | W2 h3i fusion v0.3 @ 0.8 (jaisal + hibiscus + tattoo) | `minimax_h3_fusion\h3i_fusion_2image_test.json` | ✅ ready (in-UI state intact) |
 | 3 | W1 IG46 fusion | `ideogram46_pp\image_ideogram_4_6_image_edit_fusion.json` | ✅ ready |
-| 4 | Olympic v3_floral 10 s (prompt FIXED — jaisal 100m, named/positional synced) | `movies\motion\test_h3_race_15s_olympic_v3_floral.json` | ✅ validate 0/0 |
-| 5 | Keystone 1-min (prompt FIXED — jaisal + ep1 env; 2 images = author re-pick at run) | `motion_continuity\long_chain_keystone_and_late_lock.json` | ✅ validate 0/0 |
-| 6 | Blender camref (prompt FIXED — identity-agnostic) | `minimax_h3_r2v_blender\h3_r2v_blender_camref_test.json` | ✅ validate 0/0 |
+| 4 | Olympic v3_floral 10 s — **12-13 05:3x re-audit: n138 positional+named = jaisal 2157c, NO spacecraft/helmet; media = jaisal face-lock + portrait** | `movies\motion\test_h3_race_15s_olympic_v3_floral.json` | ✅ validate 0/0 |
+| 5 | Keystone 1-min — **12-13 05:3x: H3PromptIDE n2031 (link 48 → R2V prompt input) was OVERRIDING the fixed jaisal widget with template clown 2714c → synced to jaisal 977c; refs = jaisal + ep1_env ✓** (1 min = H3ClownChain segments, 7×8 s — H3 = 5–15 s per generation, D447-4) | `motion_continuity\long_chain_keystone_and_late_lock.json` | ✅ validate 0/0 |
+| 6 | Blender camref — **12-13 05:3x: named widget still carried template female prompt 2673c (UI prefers named!) → synced to positional agnostic 832c** | `minimax_h3_r2v_blender\h3_r2v_blender_camref_test.json` | ✅ validate 0/0 |
 | 7 | Reframe inpaint (SAM 3.1 layers, rough-cut + grey-128 mask) | `reframe\reframe_h3_inpaint_test.json` | ✅ synthetic media ready · validate 0/0 |
 | 8 | S1 pika_flex 10 s (royal-blue race, prompt to 15s standard) | `test_h3_race3_S1_pika_flex.json` | ✅ delivered 12-11 — author run (D192) |
+
+**12-13 05:3x D447 full re-audit** (all 7 test workflows + media + models + pack — `session_tmp\verify_all_wf.py`): olympic = clean · keystone = IDE fix · camref = named fix (both validate 0/0) · codecopsd ×4 = mbappe clip + 2 refs wired, pack in live tree, 6/6 models on disk (sol_vae fp16 ✓; int8 = desk_setup only) · reframe = official example workflow downloaded (`ReFrameVideo_H3_example_workflow_api.json` — flow: LoadVideo → **ImageToMask → ReframeH3InpaintMask** → R2V; their editor `E:\reframe` :8765 = the timeline/layer UI) + our synthetic test ready · EXO2EGO = bats CRLF + `echo.` + venv PATH fixed (demo + run_clip + run_sample; venv = Linux layout `bin/python` ✓, all weights ✓).
 
 ## SESSION PROTOCOL (one remake / one item per session)
 1. Open with the board's top item (author may reorder — his priority, D367).
