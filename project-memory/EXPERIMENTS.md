@@ -1,5 +1,14 @@
 # Experiments
 
+## 2026-12-14 08:2x — exo2ego camera-stage head-alignment gate: ROOT CAUSE = material scale vs the 20-px head gate (MEASURED, contact sheets + code)
+- **Gate chain (code, `ego_camera/run.py`):** per frame — person observed (mask) ∧ depth confidence ≥0.1 ∧ finite ∧ not depth-edge ∧ head region = rasterized head-mesh ∩ mask ∩ valid ≥1 px (L136-146); per frame fit — head samples ≥ **min_head_points=20** ∧ RANSAC ∧ inliers ≥20 ∧ inlier fraction ≥ **0.5** (L191-200); per track — scale from ≥ **min_scale_frames=5** consistent frames (L204); per frame camera — inliers ≥20 ∧ fraction ≥0.5 ∧ center z>0 (L216); trajectory — reliable ∪ gaps ≤ **max_gap=3** (L227-229); `verify()` = `valid.any()` over ALL people in the window (L264). Defaults: confidence .1, edge .03, tolerance .04, samples 400, ransac 160.
+- **Why a window fails = subject too SMALL at scene res (672×378):** head px ≈ 12-15% of subject height; gate needs ≥20 px → subject ≥ ~25-30% of frame height. Measured from contact sheets (tile 240×135 per 1920×1080 frame, ×8 to 1080p, ×0.35 to scene res):
+  - official sample `examples/videos/horsejump-high.mp4` (1920×1080, 30 fps, 50 f): rider+horse ≈30% height, rider head ≈30+ px scene → **PASS** (their run proved it).
+  - mbappe WIDE broadcast (t=5 s window): players ≈5% height → head ≈4-6 px → **FAIL ~4-5×** (all people; whole-window gate → person ID irrelevant).
+  - mbappe CLOSE-UP DUEL (frames ~55-115 = 2.2-4.6 s): players 30-40% height → head ≈16-26 px → **passes mid-window frames** (edge frames borderline — fine: gate needs ≥5 scale frames + ≥1 valid, not all).
+- **Conclusion:** the gate is a MATERIAL rule (close/medium shot with visible head), not a bug/environment/person issue. Their samples are medium/close by design; wide stadium angles can never pass. **Test data built:** `mbappe_duel_t24_56f.mp4` + `mbappe_duel_t22_56f.mp4` (56 f, verified) = the clip's only close-shot window → the run that tests OUR material against the gate. Option B: 2× center crop-zoom (head ×2 → robust pass; upscale-softness cost) — author's call.
+- **Next:** author runs bat → duel file → Start 0 → Person Enter/2. Camera pass → qwen → H3 = POV from our football clip. Camera fail on duel → crop-zoom option B, or source a closer clip.
+
 ## 2026-12-14 08:0x — Windows .bat + cmd parsing: caret escapes & line endings (EXO2EGO run bat) — 3 bugs proven + fixed (MEASURED)
 - **Context:** the exo2ego `run_clip.bat` Start-second trim silently aborted in the author's window ("terminal was exiting") whenever a non-zero second was typed.
 - **Bug 1 (duration probe):** `for /f "delims=" %%d in ('ffprobe ... 2^>nul') do set DUR=%%d` returned EMPTY → `DUR-EMPTY` guard fired. The identical ffprobe command works direct (console), via `cmd /c` (stdout to console), and via `> file` redirect. **Fix:** file-based probe — `ffprobe ... > %TEMP%\f` then `set /p DUR=<%TEMP%\f` (verified `10.000000`).
