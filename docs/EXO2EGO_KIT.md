@@ -17,7 +17,7 @@ Committed `e3ca501`. **2026-12-13 22:5x — FIRST FULL RUN: PASSED (exit 0).** A
 
 **2026-12-14 09:5x — DUEL RUN #2 (t28s): FIRST FULL 7-STAGE PASS ON OUR MATERIAL ✓✓ → H3 generate 10/50 steps in 51 min (~300 s/step ≈ 4.2 h @ output_size 640, 56 f, DMD uncompiled) → author stopped (correct). Bat NOW ASKS "Stop after stage" (`--until`; verified: `vae` = ego view only ~20-30 min; Enter = full). Hard kill cleans `.work` (no post-kill artifact recovery). Author picks: (a) --until vae now [RECOMMENDATION], (b) overnight full, (c) --steps cut, (d) --output-size 480.**
 
-**2026-12-14 10:0x — H3 300 s/step ROOT-CAUSED = VRAM CONTENTION (author: "something must be wrong"):** 23.3/32.6 GB held by basalt (chat LLM) + ComfyUI (`--reserve-vram 4`) + Brave during the run → ~9 GB free; `cpu_offload:false` + h3 41.1 GB weights → thrash. **Author's standing rule (stop LLM before exo2ego) was correct — the chat stack violated it.** Clean-GPU run + short probe (`model_evaluations` 6-8) = the fix; config cuts don't help. His call.
+**2026-12-14 10:1x — H3 300 s/step: LLM-CONTENTION HYPOTHESIS WITHDRAWN (author stops qwen for every run; the 23.3 GB measurement was the now-stack).** Code anomalies: L201 hardcodes `attention_mode='torch'` (eager) vs loader {flash,flash3,flash4} + config sdpa never consulted; DMD = 8step_turbo file but 50 steps configured; text encoder not loaded (envelope fits clean GPU). Probe = `model_evaluations:8` + L201→'flash' on t28s, clean GPU, his call; report self-reports peak_gpu_bytes+seconds.
 `bash -n` passes on `run.sh` + `demo/launch.sh`.
 
 ## 🎛 The kit (double-click = run)
