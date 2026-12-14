@@ -1,0 +1,780 @@
+{
+ "id": "5bfb8d08-7cbe-4645-890f-cba4a8a399d8",
+ "revision": 0,
+ "version": 0.4,
+ "last_node_id": 50,
+ "last_link_id": 120,
+ "config": {},
+ "extra": {},
+ "groups": [],
+ "nodes": [
+  {
+   "id": 1,
+   "type": "LoadAudio",
+   "pos": [
+    40,
+    60
+   ],
+   "size": [
+    270,
+    136
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadAudio"
+   },
+   "widgets_values": [
+    "jaisal_calm_test.m4a",
+    null,
+    null
+   ]
+  },
+  {
+   "id": 2,
+   "type": "LoadAudio",
+   "pos": [
+    40,
+    230
+   ],
+   "size": [
+    270,
+    136
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadAudio"
+   },
+   "widgets_values": [
+    "jaisal_angry_test.m4a",
+    null,
+    null
+   ]
+  },
+  {
+   "id": 3,
+   "type": "LoadAudio",
+   "pos": [
+    40,
+    400
+   ],
+   "size": [
+    270,
+    136
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadAudio"
+   },
+   "widgets_values": [
+    "mithun_ref_consent.wav",
+    null,
+    null
+   ]
+  },
+  {
+   "id": 4,
+   "type": "HiggsAudioV3EngineNode",
+   "pos": [
+    40,
+    600
+   ],
+   "size": [
+    320,
+    330
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "TTS_ENGINE",
+     "type": "TTS_ENGINE",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "HiggsAudioV3EngineNode"
+   },
+   "widgets_values": [
+    "higgs-audio-v3-tts-4b",
+    "cuda",
+    "auto",
+    "auto",
+    1.0,
+    0.95,
+    50,
+    2048
+   ]
+  },
+  {
+   "id": 24,
+   "type": "LCVoiceChanger",
+   "pos": [
+    400,
+    740
+   ],
+   "size": [
+    300,
+    170
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "*",
+     "link": 101
+    },
+    {
+     "name": "voice",
+     "type": "*",
+     "link": 102
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": []
+    },
+    {
+     "name": "STRING",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LCVoiceChanger"
+   },
+   "widgets_values": [
+    1,
+    8675309,
+    "fixed"
+   ]
+  },
+  {
+   "id": 35,
+   "type": "SaveAudio",
+   "pos": [
+    740,
+    910
+   ],
+   "size": [
+    320,
+    200
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 103
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "SaveAudio"
+   },
+   "widgets_values": [
+    "jaisal_mithun_calm_A_lc"
+   ]
+  },
+  {
+   "id": 26,
+   "type": "ChatterBoxVoiceVCDiogod",
+   "pos": [
+    400,
+    1260
+   ],
+   "size": [
+    300,
+    150
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "source_audio",
+     "type": "AUDIO",
+     "link": 104
+    },
+    {
+     "name": "target_audio",
+     "type": "AUDIO",
+     "link": 105
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ChatterBoxVoiceVCDiogod"
+   },
+   "widgets_values": [
+    1,
+    "auto"
+   ]
+  },
+  {
+   "id": 37,
+   "type": "SaveAudio",
+   "pos": [
+    740,
+    1430
+   ],
+   "size": [
+    320,
+    200
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 106
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "SaveAudio"
+   },
+   "widgets_values": [
+    "jaisal_mithun_calm_B_diogod"
+   ]
+  },
+  {
+   "id": 28,
+   "type": "UnifiedVoiceChangerNode",
+   "pos": [
+    400,
+    1780
+   ],
+   "size": [
+    300,
+    200
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "TTS_engine",
+     "type": "TTS_ENGINE",
+     "link": 107
+    },
+    {
+     "name": "source_audio",
+     "type": "*",
+     "link": 108
+    },
+    {
+     "name": "narrator_target",
+     "type": "*",
+     "link": 109
+    }
+   ],
+   "outputs": [
+    {
+     "name": "converted_audio",
+     "type": "AUDIO",
+     "links": []
+    },
+    {
+     "name": "conversion_info",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "UnifiedVoiceChangerNode"
+   },
+   "widgets_values": [
+    1,
+    30,
+    "smart"
+   ]
+  },
+  {
+   "id": 39,
+   "type": "SaveAudio",
+   "pos": [
+    740,
+    1950
+   ],
+   "size": [
+    320,
+    200
+   ],
+   "flags": {},
+   "order": 9,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 110
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "SaveAudio"
+   },
+   "widgets_values": [
+    "jaisal_mithun_calm_C_higgs"
+   ]
+  },
+  {
+   "id": 30,
+   "type": "LCVoiceChanger",
+   "pos": [
+    400,
+    1760
+   ],
+   "size": [
+    300,
+    170
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "*",
+     "link": 111
+    },
+    {
+     "name": "voice",
+     "type": "*",
+     "link": 112
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": []
+    },
+    {
+     "name": "STRING",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LCVoiceChanger"
+   },
+   "widgets_values": [
+    1,
+    8675309,
+    "fixed"
+   ]
+  },
+  {
+   "id": 41,
+   "type": "SaveAudio",
+   "pos": [
+    740,
+    1930
+   ],
+   "size": [
+    320,
+    200
+   ],
+   "flags": {},
+   "order": 11,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 113
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "SaveAudio"
+   },
+   "widgets_values": [
+    "jaisal_mithun_angry_A_lc"
+   ]
+  },
+  {
+   "id": 32,
+   "type": "ChatterBoxVoiceVCDiogod",
+   "pos": [
+    400,
+    2280
+   ],
+   "size": [
+    300,
+    150
+   ],
+   "flags": {},
+   "order": 12,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "source_audio",
+     "type": "AUDIO",
+     "link": 114
+    },
+    {
+     "name": "target_audio",
+     "type": "AUDIO",
+     "link": 115
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ChatterBoxVoiceVCDiogod"
+   },
+   "widgets_values": [
+    1,
+    "auto"
+   ]
+  },
+  {
+   "id": 43,
+   "type": "SaveAudio",
+   "pos": [
+    740,
+    2450
+   ],
+   "size": [
+    320,
+    200
+   ],
+   "flags": {},
+   "order": 13,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 116
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "SaveAudio"
+   },
+   "widgets_values": [
+    "jaisal_mithun_angry_B_diogod"
+   ]
+  },
+  {
+   "id": 34,
+   "type": "UnifiedVoiceChangerNode",
+   "pos": [
+    400,
+    2800
+   ],
+   "size": [
+    300,
+    200
+   ],
+   "flags": {},
+   "order": 14,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "TTS_engine",
+     "type": "TTS_ENGINE",
+     "link": 117
+    },
+    {
+     "name": "source_audio",
+     "type": "*",
+     "link": 118
+    },
+    {
+     "name": "narrator_target",
+     "type": "*",
+     "link": 119
+    }
+   ],
+   "outputs": [
+    {
+     "name": "converted_audio",
+     "type": "AUDIO",
+     "links": []
+    },
+    {
+     "name": "conversion_info",
+     "type": "STRING",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "UnifiedVoiceChangerNode"
+   },
+   "widgets_values": [
+    1,
+    30,
+    "smart"
+   ]
+  },
+  {
+   "id": 45,
+   "type": "SaveAudio",
+   "pos": [
+    740,
+    2970
+   ],
+   "size": [
+    320,
+    200
+   ],
+   "flags": {},
+   "order": 15,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 120
+    }
+   ],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "SaveAudio"
+   },
+   "widgets_values": [
+    "jaisal_mithun_angry_C_higgs"
+   ]
+  },
+  {
+   "id": 50,
+   "type": "MarkdownNote",
+   "pos": [
+    40,
+    1000
+   ],
+   "size": [
+    700,
+    620
+   ],
+   "flags": {},
+   "order": 16,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "MarkdownNote"
+   },
+   "widgets_values": [
+    "MITHUN EMOTION TEST (calm + angry) — 3 local engines x 2 lines = 6 outputs\nLINE: jaisal_calm_test.m4a / jaisal_angry_test.m4a (input/)  REF: mithun_ref_consent.wav (19.6 s, input/)\n\nA = LCVoiceChanger (LC Voice Studio, ChatterBox VC — true voice conversion: words/timing/feeling preserved, timbre swapped)\nB = ChatterBoxVoiceVCDiogod (diodiogod pack, ChatterBox VC, refinement passes)\nC = UnifiedVoiceChangerNode + Higgs Audio v3 4B (weights ON DISK 8.9 GB — TTS-class: transcribe source, re-speak in Mithun; emotion via engine)\n\nJUDGE per output (author criteria):\n  1) voice = Mithun?   2) words CLEAR (esp. the retroflex ട cluster)?   3) tone right (calm stays calm, angry stays angry)?\n\nEmotion route (LC Voice Studio, needs ~9 GB IndexTTS-2 weights = network): LCDialogue + LCIndexTTSEngine\n  script line format: [Mithun|angry:0.8] <line>   premades: bitter bored excited furious heartbroken nervous sarcastic smug tender terrified\n  8 base emotions: happy angry sad afraid disgusted melancholic surprised calm (+emotion_alpha 0..1)\n\n30-word dialogue (author draft, ~22 words — adjust freely):\n  അന്ന് നമ്മൾ ചേർന്ന് പറഞ്ഞ കാര്യങ്ങൾ, ഞാൻ ഒന്ന് പോലും മറച്ചിട്ടില്ല. പക്ഷേ മറ്റുപേരോട് പറഞ്ഞത് കേട്ടപ്പോൾ, എന്നെക്കുറിച്ച് നീ യഥാർത്ഥത്തിൽ എന്താണ് വിചാരിക്കുന്നത് — അത് എനിക്ക് അറിയാൻ വേണമായിരുന്നു.\n  (\"The things we agreed on that day, I have not hidden one. But when I heard what you told the others, I needed to know what you truly think of me.\")\n\nFriends emotion collection (10 s each, same short line per emotion): calm/content, sad, angry, bitter/sarcastic, fear/nervous, surprise, joy/excited, longing/soft, determination, disgust. Optional: whisper, shout, relief, shame."
+   ]
+  }
+ ],
+ "links": [
+  [
+   101,
+   1,
+   0,
+   24,
+   0,
+   "AUDIO"
+  ],
+  [
+   102,
+   3,
+   0,
+   24,
+   1,
+   "AUDIO"
+  ],
+  [
+   103,
+   24,
+   0,
+   35,
+   0,
+   "AUDIO"
+  ],
+  [
+   104,
+   1,
+   0,
+   26,
+   0,
+   "AUDIO"
+  ],
+  [
+   105,
+   3,
+   0,
+   26,
+   1,
+   "AUDIO"
+  ],
+  [
+   106,
+   26,
+   0,
+   37,
+   0,
+   "AUDIO"
+  ],
+  [
+   107,
+   4,
+   0,
+   28,
+   0,
+   "TTS_ENGINE"
+  ],
+  [
+   108,
+   1,
+   0,
+   28,
+   1,
+   "AUDIO"
+  ],
+  [
+   109,
+   3,
+   0,
+   28,
+   2,
+   "AUDIO"
+  ],
+  [
+   110,
+   28,
+   0,
+   39,
+   0,
+   "AUDIO"
+  ],
+  [
+   111,
+   2,
+   0,
+   30,
+   0,
+   "AUDIO"
+  ],
+  [
+   112,
+   3,
+   0,
+   30,
+   1,
+   "AUDIO"
+  ],
+  [
+   113,
+   30,
+   0,
+   41,
+   0,
+   "AUDIO"
+  ],
+  [
+   114,
+   2,
+   0,
+   32,
+   0,
+   "AUDIO"
+  ],
+  [
+   115,
+   3,
+   0,
+   32,
+   1,
+   "AUDIO"
+  ],
+  [
+   116,
+   32,
+   0,
+   43,
+   0,
+   "AUDIO"
+  ],
+  [
+   117,
+   4,
+   0,
+   34,
+   0,
+   "TTS_ENGINE"
+  ],
+  [
+   118,
+   2,
+   0,
+   34,
+   1,
+   "AUDIO"
+  ],
+  [
+   119,
+   3,
+   0,
+   34,
+   2,
+   "AUDIO"
+  ],
+  [
+   120,
+   34,
+   0,
+   45,
+   0,
+   "AUDIO"
+  ]
+ ]
+}

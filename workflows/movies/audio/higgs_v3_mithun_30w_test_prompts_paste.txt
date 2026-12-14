@@ -1,0 +1,8 @@
+CALM (already wired):
+<|emotion:contemplation|><|prosody:speed_slow|>അന്ന് നമ്മൾ ചേർന്ന് പറഞ്ഞ കാര്യങ്ങൾ, ഞാൻ ഒന്ന് പോലും മറച്ചിട്ടില്ല. പക്ഷേ മറ്റുപേരോട് പറഞ്ഞത് കേട്ടപ്പോൾ, എന്നെക്കുറിച്ച് നീ യഥാർത്ഥത്തിൽ എന്താണ് വിചാരിക്കുന്നത് — അത് എനിക്ക് അറിയാൻ വേണമായിരുന്നു.
+
+ANGRY (paste for run 2):
+<|emotion:anger|><|prosody:speed_slow|>അന്ന് നമ്മൾ ചേർന്ന് പറഞ്ഞ കാര്യങ്ങൾ, ഞാൻ ഒന്ന് പോലും മറച്ചിട്ടില്ല. പക്ഷേ മറ്റുപേരോട് പറഞ്ഞത് കേട്ടപ്പോൾ, എന്നെക്കുറിച്ച് നീ യഥാർത്ഥത്തിൽ എന്താണ് വിചാരിക്കുന്നത് — അത് എനിക്ക് അറിയാൻ വേണമായിരുന്നു.
+
+ALT tags: sadness fear bitterness longing determination relief shame surprise
+ALT styles: shouting whispering | ALT prosody: speed_fast pitch_low pitch_high expressive_high
