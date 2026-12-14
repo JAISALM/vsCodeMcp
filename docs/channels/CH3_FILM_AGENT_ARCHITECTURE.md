@@ -1,6 +1,7 @@
 # CH3 (thejaisalcut) — FILM PRODUCTION: SETUP + WORKFLOW-AGENT ARCHITECTURE + INTEGRATION PLAN
 
 **STATUS: DRAFT v1 — 2026-12-14, awaiting author approval.**
+**13:1x UPDATE: superseded-in-part by [`docs/CHANNEL_ARCHITECTURE_V3.md`](../CHANNEL_ARCHITECTURE_V3.md)** (microservice model · lanes channel-owned — v1's shared `lane-templates/` retracted · voice identity = 3 paths from one profile). THIS FILE REMAINS = the Ch3 service's 8-stage workflow spec + rules seed + Ch3-specific detail.
 Built from the author's plan (12-14): "spec, build, validate, critique, learn — one agent doing everything is what produces the silly errors. Split it into stages, each with a gate." Adapted to OUR setup (the source draft was generic and does not know our rules, paths, or lanes — §2 is the delta).
 
 ---
