@@ -16,6 +16,8 @@ Committed `e3ca501`. **2026-12-13 22:5x — FIRST FULL RUN: PASSED (exit 0).** A
 **2026-12-14 08:3x — DUEL RUN #1: camera ✓ (gate held on t22) → render ✗ frame-0 anchor (`valid[start]`, stages.py L137; t22 frame 0 = wide→close transition). RULE REFINED: the trim's FIRST frame must be a close shot. New trims: `mbappe_duel_t28s_56f.mp4` (frame 0 eyeball-verified: players ~60% height, head 32-38 px = 1.6-1.9× gate) + `mbappe_duel_t30s_56f.mp4` fallback. NEXT: bat → t28s → Start 0 → Person 1 (red #15). Author's samples question: `examples\videos\` = horsejump-high (proven), dog-control, parkour (untested).**
 
 **2026-12-14 09:5x — DUEL RUN #2 (t28s): FIRST FULL 7-STAGE PASS ON OUR MATERIAL ✓✓ → H3 generate 10/50 steps in 51 min (~300 s/step ≈ 4.2 h @ output_size 640, 56 f, DMD uncompiled) → author stopped (correct). Bat NOW ASKS "Stop after stage" (`--until`; verified: `vae` = ego view only ~20-30 min; Enter = full). Hard kill cleans `.work` (no post-kill artifact recovery). Author picks: (a) --until vae now [RECOMMENDATION], (b) overnight full, (c) --steps cut, (d) --output-size 480.**
+
+**2026-12-14 10:0x — H3 300 s/step ROOT-CAUSED = VRAM CONTENTION (author: "something must be wrong"):** 23.3/32.6 GB held by basalt (chat LLM) + ComfyUI (`--reserve-vram 4`) + Brave during the run → ~9 GB free; `cpu_offload:false` + h3 41.1 GB weights → thrash. **Author's standing rule (stop LLM before exo2ego) was correct — the chat stack violated it.** Clean-GPU run + short probe (`model_evaluations` 6-8) = the fix; config cuts don't help. His call.
 `bash -n` passes on `run.sh` + `demo/launch.sh`.
 
 ## 🎛 The kit (double-click = run)

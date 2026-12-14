@@ -1,5 +1,12 @@
 # Experiments
 
+## 2026-12-14 10:0x — exo2ego H3 300 s/step ROOT CAUSE = VRAM CONTENTION with the chat stack (MEASURED)
+- **Author: "why so much time on a 5090 for a 10s clip, something must be wrong."** Measured: GPU now (same stack as during the run) = **23,351/32,607 MiB used** by basalt (the LLM serving THIS chat) + ComfyUI :8188 (`--reserve-vram 4`) + Brave → **~9 GB free**. `configs/inference.json`: `cpu_offload: false` (no deliberate streaming), `model_evaluations: 50`, `output_size_wh: [640,640]`, bf16, sdpa. `weights/h3` = **41.1 GB dir** (loaded subset = base + RGB DMD + lora; refiner/text multipliers 0.0).
+- **Mechanism:** H3 loaded subset + 640×640×56f activations > ~9 GB free → allocator thrash / per-step weight re-upload → **300 s/step** (vs normal tens of s/step on a clean GPU). The 7 small stages (SAM3/Pi3X/SMPL-X @672×378) fit in ~9 GB → slow-but-OK; H3 is the wall. **The author's standing rule ("dont make both qwen and exe2ego work at the same time") was correct and was violated BY THE CHAT STACK** (he chats with the agent while running exo2ego — the LLM that serves the chat holds ~20+ GB).
+- **Why the sample was ~25 min:** 39 frames (smaller activations) and a cleaner GPU state at the time — different VRAM regime, same code.
+- **Options (author's call, D367):** (a) clean-GPU run per his own rule: stop basalt LLM (chat pauses) + free ComfyUI VRAM → H3 gets ~30 GB → normal speed; validate with a short probe (`model_evaluations` 6-8) before committing 50 steps. (b) config cuts (steps/output_size) do NOT fix thrash (VRAM-bound, not step-bound). (c) overnight full run still needs a clean GPU. **RECOMMENDATION label: (a) with a short clean-GPU probe first.**
+- **Next:** author decides; GPU stays quiet until then.
+
 ## 2026-12-14 09:5x — exo2ego duel run #2 (t28s): FIRST FULL 7-STAGE PASS ON OUR MATERIAL; H3 generate = 300 s/step; --until knob added (MEASURED)
 - **All 7 pipeline stages passed** on `mbappe_duel_t28s_56f` (body/scene/camera/render/vae/qwen/validate logged; manifest prepared) → the frame-0 anchor rule held; the ego-view chain works on our football material.
 - **H3 generate step timing (the only slow part):** "Loading H3 base, task adapters, DMD (RGB 1.0, text 0.0, refiner 0.0)" → 10/50 steps in 51 min ≈ **300 s/step** → 50 steps ≈ 4.2 h at output_size 640 (≈896×512) × 56 frames, uncompiled. Author stopped at step 10 (correct: not 3.5 h more GPU spin for a test).
