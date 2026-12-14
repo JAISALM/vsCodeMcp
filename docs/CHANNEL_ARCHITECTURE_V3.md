@@ -1,6 +1,7 @@
 # CHANNEL SYSTEM ARCHITECTURE — v3 (FINAL) — 2026-12-14
 
-**Status:** final pending author approval (his 8 calls, §8).
+**Status:** SUPERSEDED by v4 — [`CHANNEL_ARCHITECTURE_V4.md`](CHANNEL_ARCHITECTURE_V4.md) (author 12-14 13:4x: lifecycle state machine, one-way promotion, kernel pinning, blind EN voice test + pre-decided fallback, frozen layout, minimal fixtures). Kept for reference.
+**Original status:** final pending author approval (his 8 calls, §8).
 **Supersedes:** v1/v2 shared-template assumptions (v1 = [CH3_FILM_AGENT_ARCHITECTURE.md](channels/CH3_FILM_AGENT_ARCHITECTURE.md) — its 8-stage loop REMAINS the Ch3 service's workflow spec; v2's "shared lane-templates" = RETRACTED per author 12-14).
 **Author drivers (12-14, verbatim intent):** "templates are not common across 3 channels… channel 1 has its own architecture, channel 2 has a separate one — 2.5D stickman graphics, I plan to evolve it by integrating **Three.js** properly with more SVG workflows and repos… channel 3 is ComfyUI… **we must do it like microservices, so that one channel change or the additional style switch of channel 1 is not affecting other channels — think like an engineer**" + "**ComfyUI has English dialogues… we can pass the voice through the workflow and Minimax will keep the same voice for that character — we can achieve this by prompting**… so this workflow we need to think of when we are working with production changes."
 

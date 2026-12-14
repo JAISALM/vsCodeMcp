@@ -1,6 +1,6 @@
 # CHANNEL SYSTEM ARCHITECTURE — v4 — 2026-12-14
 
-**Status:** proposed, pending author approval (calls in §10).
+**Status:** APPROVED (author "P1a go", 2026-12-14 13:5x) — executing P1a. Calls in §10: v4 approved; descriptor pick + ch3-film GitHub remote pending (non-blocking for P1a/P1b).
 **Supersedes:** v3 (CHANNEL_ARCHITECTURE_V3.md). v1's 8-stage loop is kept, but restated here as a state machine with one owner per step (§4).
 **What v4 adds over v3:** (a) separation of concerns with ONE responsibility per role (§3), (b) a workflow lifecycle with hard gates so half-cooked workflows cannot be released or handed to the author (§4), (c) a "where does it go" rule and a one-way promotion rule, so the layout is decided ONCE and never restructured (§2, §7), (d) kernel pinning (§2).
 
@@ -192,3 +192,12 @@ More fixtures and rules are added only when a real mistake produces them, not up
 6. First loop shot: **keystone 90 s**
 7. Language order: **EN then ML**
 8. **D437 approve-as-subsumed** (its one-round loop lives inside the §4 lifecycle)
+
+---
+
+## 11. Executability additions (agent, 2026-12-14 — no design change, in P1a scope)
+
+- **A. Lifecycle ledger = the state store for §4.** `ch3-film/workflows/LEDGER.md`: one row per workflow file — file · state · gate evidence (validator report · traceability · verdict path) · last transition (date, who). The compiler enforces "RELEASED/VALIDATED only" **by reading the ledger**. The author opens it to see every file's state. A state machine with no state store is a diagram; the ledger makes it executable and auditable.
+- **B. T949 as a gate, not a habit.** The RELEASED→author handoff gate includes: *shot file present in the ComfyUI UI dir (`E:\comfyUi_latest\...\user\default\workflows\<group>\`) + Test-Path verified* (12-08 lesson: 5 workflows invisible for exactly this reason).
+- **C. Lane type + audio split.** Lane manifest carries `lane_type: comfy-json | wsl-bat | html-render` — non-ComfyUI lanes (exo2ego WSL kit) carry their own assertions (17n+5 frame rule · 56f envelope) instead of being force-fit into ComfyUI checks. Audio: check **CODE** (length/LUFS/clipping/silence/whisper) = kernel `audio\` (generic); check **PARAMETERS** (shot window, LUFS target, language set) = the channel (brief/profile/pack).
+- **Role execution note:** roles = responsibilities + gates + file contracts, executed by the agent in sequence — EXCEPT Critic (fresh-context subagent = true context separation) and Author (human, D192). Story Analyst = agent (structuring, not prose; writer model stays prose-only, D412).
