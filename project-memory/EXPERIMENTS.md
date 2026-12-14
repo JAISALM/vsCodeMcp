@@ -1,5 +1,12 @@
 # Experiments
 
+## 2026-12-14 08:3x — exo2ego duel run #1: camera gate PASSED, render failed on frame-0 lattice anchor (MEASURED)
+- **t22 window (frames 55-111):** body ✓ scene ✓ **camera ✓** (the ≥20-px head gate held — mid-window frames valid) → **render ✗** `ValueError: The first selected frame needs a valid camera for the lattice anchor` (stages.py L137 `if not valid[start]`). Render anchors the lattice/ego-view at the window's FIRST frame; frame 0 = original frame 55 = wide→close transition → invalid camera → raise.
+- **Rule refined:** not just "a close shot somewhere in the window" — **the trim's FIRST frame must be a close shot** (camera gate = any-frame; render gate = frame-0).
+- **New trims:** t28s (frame 0 = original f70: players ~60% height, head ~32-38 px at scene res = 1.6-1.9× gate; first frame eyeball-verified = duel close-up, red #15 + dark #19) + t30s fallback (56 f each, verified). Person 1 = red #15 (biggest box frame 0).
+- **Author's samples question answered:** `examples\videos\` = horsejump-high.mp4 (proven end-to-end), dog-control.mp4, parkour.mp4 (untested) — cross-check material, not needed for this fix.
+- **Next:** author runs bat → t28s → Start 0 → Person 1. Then qwen → H3.
+
 ## 2026-12-14 08:2x — exo2ego camera-stage head-alignment gate: ROOT CAUSE = material scale vs the 20-px head gate (MEASURED, contact sheets + code)
 - **Gate chain (code, `ego_camera/run.py`):** per frame — person observed (mask) ∧ depth confidence ≥0.1 ∧ finite ∧ not depth-edge ∧ head region = rasterized head-mesh ∩ mask ∩ valid ≥1 px (L136-146); per frame fit — head samples ≥ **min_head_points=20** ∧ RANSAC ∧ inliers ≥20 ∧ inlier fraction ≥ **0.5** (L191-200); per track — scale from ≥ **min_scale_frames=5** consistent frames (L204); per frame camera — inliers ≥20 ∧ fraction ≥0.5 ∧ center z>0 (L216); trajectory — reliable ∪ gaps ≤ **max_gap=3** (L227-229); `verify()` = `valid.any()` over ALL people in the window (L264). Defaults: confidence .1, edge .03, tolerance .04, samples 400, ransac 160.
 - **Why a window fails = subject too SMALL at scene res (672×378):** head px ≈ 12-15% of subject height; gate needs ≥20 px → subject ≥ ~25-30% of frame height. Measured from contact sheets (tile 240×135 per 1920×1080 frame, ×8 to 1080p, ×0.35 to scene res):
