@@ -1,5 +1,12 @@
 # Experiments
 
+## 2026-12-14 09:5x — exo2ego duel run #2 (t28s): FIRST FULL 7-STAGE PASS ON OUR MATERIAL; H3 generate = 300 s/step; --until knob added (MEASURED)
+- **All 7 pipeline stages passed** on `mbappe_duel_t28s_56f` (body/scene/camera/render/vae/qwen/validate logged; manifest prepared) → the frame-0 anchor rule held; the ego-view chain works on our football material.
+- **H3 generate step timing (the only slow part):** "Loading H3 base, task adapters, DMD (RGB 1.0, text 0.0, refiner 0.0)" → 10/50 steps in 51 min ≈ **300 s/step** → 50 steps ≈ 4.2 h at output_size 640 (≈896×512) × 56 frames, uncompiled. Author stopped at step 10 (correct: not 3.5 h more GPU spin for a test).
+- **Knob found (pipeline.py L281/L301):** `--until <stage>` stops the pipeline after a named stage (STAGES = body…validate); `generate` (H3) only runs when `until=='validate'`. Bat prompt added + verified both modes (`--until vae` → ego view only, early stages ~20-30 min; Enter → full).
+- **Options for the H3 step (author's call):** (a) --until vae now (see ego view, fast); (b) overnight full (~4.2 h free GPU); (c) --steps cut (DMD = distilled adapter; default 50 may be overkill — quality risk); (d) --output-size 480 (fewer px/step; softness). Kill-side note: hard kill cleans `.work` (TemporaryDirectory unwinds on signal) → stage artifacts not recoverable post-kill; re-run with --until to inspect ego view.
+- **Next:** author picks; recommendation label = (a) first, then (b) if the ego view looks right.
+
 ## 2026-12-14 08:3x — exo2ego duel run #1: camera gate PASSED, render failed on frame-0 lattice anchor (MEASURED)
 - **t22 window (frames 55-111):** body ✓ scene ✓ **camera ✓** (the ≥20-px head gate held — mid-window frames valid) → **render ✗** `ValueError: The first selected frame needs a valid camera for the lattice anchor` (stages.py L137 `if not valid[start]`). Render anchors the lattice/ego-view at the window's FIRST frame; frame 0 = original frame 55 = wide→close transition → invalid camera → raise.
 - **Rule refined:** not just "a close shot somewhere in the window" — **the trim's FIRST frame must be a close shot** (camera gate = any-frame; render gate = frame-0).
