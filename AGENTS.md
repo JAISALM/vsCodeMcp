@@ -1070,13 +1070,13 @@ Then continue the work.
 
 **Writer-task shortcut (2026-10-14):** if the user asks to "continue the script" /
 "continue writing" (Episode 1 or any future episode), the entry point is the
-**self-contained resume brief**:
+**self-contained resume brief** (moved to the ch3-film channel repo 2026-12-14, v4 §7):
 
 ```
-episode1\CONTINUE_SCRIPT.md
+D:\models\ch3-film\screenplay\episode1\CONTINUE_SCRIPT.md
 ```
 
-Read it, write the ONE new file it names (e.g. `episode1\episode1_script_part2.md`),
+Read it, write the ONE new file it names (e.g. `D:\models\ch3-film\screenplay\episode1\episode1_script_part2.md`),
 touch nothing else.
 
 ### Writer-model boundary (2026-10-14)
