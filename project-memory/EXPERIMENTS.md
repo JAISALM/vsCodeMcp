@@ -3170,3 +3170,10 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - Failures: v1 zone-ellipse growth smeared coin reeding/curls; v2 fragment-ridge field growth = blobs; v3 MORPH_OPEN 5x5 erases 2-3px lines entirely; v4 dilate-of-thin-mask caught thin rim fragments. Fix line: median-3 smoothing (kills jaggedness, keeps thin lines).
 - WINNER v5: median-3 mask -> DT field growth, seeds = dark px with dt<4.25 AND dt_max9<3.9 (no thick core nearby), texture guards (coloured-fill dominance>0.8 | gold-adjacency>0.25), speck filter (comp>=30px), TARGET=4.25 half-width, 0.8px feather. 8183 px changed; 0 px outside the dark line-work; thick strokes/reeding/scales/background bit-identical.
 - Script: D:\models\vsCodeMcp\session_tmp\fix_uniform_lines5.py
+
+## 2026-12-15 â€” D459 lane builds (SOLRICKS 1MP + drift90 single-click)
+- **Goal:** author's 18:13 asks â€” (a) 1MP-class upscale of the soft Olympic H3 clip (SOLRICKS GO), (b) single-click 90s drift90.
+- **Config A (upscale):** VRGDG live equivalents of SOLRICKS (loader + LearnedLatentUpscale 1.0) + FL2VA + refiner int8 LoRA + H3 conditioning block; er_sde/beta/4/denoise 0.25. **Result:** validate 0/0 (25 nodes); source Olympic = 1344x768 already 1.03MP -> refine-at-native is the correct application (his "low quality" = softness, not res). Author run pending (D192).
+- **Config B (90s):** 6 chained R2V blocks + in-memory clown continuity + T8 native timeline concat. **Result:** validate 0/0 (71 nodes). First single-click 90s for this project. Author run pending.
+- **Model integrity:** both SOLRICKS files SHA256-verified vs HF SHA256SUMS (exact match) â€” integrity gate closed (no failure, D291 satisfied).
+- **Next:** author runs A first (fast, 15s) to judge SOLRICKS sharpening on the Olympic clip; then B (long, 6x H3 passes). Voice lane = 12-16 (D459a.3).

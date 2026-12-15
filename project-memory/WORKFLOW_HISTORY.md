@@ -2434,3 +2434,17 @@ in `krea2_1click_dataset.json` (node 72) for the 20-image dataset.
 
 ## 2026-12-11 — bbox edit fix (D439): enlarged boxes + fill-specified descs, run 00053 pixel-identical
 ## proof -> zero-changes diagnosis; commit 7ba6146.
+
+## 2026-12-15 â€” D459 SOLRICKS 1MP upscale lane + drift90 single-click 90s (BUILT + VALIDATED 0/0 + T949)
+
+### W-h3-upscale-1mp-v01: video__h3__upscale_1mp__v01.json (movies/motion/)
+- Purpose: SOLRICKS MiniMax-H3-Upscaler lane (D458a GO) â€” sharpen/refine a finished H3 clip at 1MP, audio through.
+- Chain: LoadVideo -> GetVideoComponents -> VAEEncode[pixels] (video VAE int8 convrot) + VAEEncodeAudio (audio VAE fp32) -> VRGDG_MiniMaxH3LatentUpscaleModelLoader [minimax_h3_latent_upscaler_3d_conv_v1_fp16, cuda, bf16] + VRGDG_MiniMaxH3LearnedLatentUpscale [scale 1.0 = native 1344x768] -> LTXVConcatAVLatent -> UNETLoader FL2VA pruned int8 convrot + ChunkFF[4,2048] + LowVRAM[4] + SageAtt + LoraLoaderModelOnly [h3_upscale_refiner_int8 @1.0] + MiniMaxH3ImageConditioning [1344x768, sharpen prompt, NO-music D041 line] -> er_sde + beta + 4 steps + denoise 0.25 -> SamplerCustomAdvanced -> VAEDecode + VAEDecodeAudio -> VHS_VideoCombine [h3_upscale_1mp_olympic, 24fps, crf 16, audio slot 6].
+- Models: refiner int8 1.755 GB (loras) + fp16 upscaler 658.6 MB (latent_upscale_models) â€” BOTH SHA256-verified vs HF (D459b).
+- Dials: denoise 0.25->0.4->0.63 (SOLRICKS tested) Â· scale 1.0->1.5 Â· bf16<->fp16.
+- validate 0/0 (25 nodes). 2026-12-15 18:4x.
+
+### W-drift90-v02: video__keystone__drift90__v02_singleclick.json (movies/motion/)
+- Purpose: AUTHOR'S 18:13 REQUIREMENT â€” one click = 90s film (6x15s beats, zero drift between beats).
+- Architecture: shared chain (ref2va UNET + turbo 8step LoRA + patch chain + SigmaShift[12,3] -> 6 schedulers + 6 LateLocks) + 6 blocks (R2V 480x864x362f + per-clip prompt from keystone paste file + Clown continuity block [Context 39/17 + ShotCounter N + Keyframe keystone/capstone + LateLock step4] + er_sde/beta/8/1 + per-clip seeds + GeiruSaveLatent evidence chain) + in-memory continuity (N's sampler -> N+1's Context previous_shot) + T8 native timeline concat (6 segments, grid-aligned) -> one VAEDecode + VAEDecodeAudio -> VHS [h3_drift90_90s, 2172f = 90.5s @24fps].
+- validate 0/0 (71 nodes, 137 links). 2026-12-15 18:4x. Replaces the 6-run paste flow (v01 stays as fallback).

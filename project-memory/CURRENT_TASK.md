@@ -1558,3 +1558,11 @@ Fixes (both copies, re-validated 0/0):
 - AUTHOR NEXT: close the OLD bat window (old 43 GiB model was serving :8112 since 21:18) → run
   start_basalt_8112.bat → Swift loads on :8112. Then A/B verdict pending; after verdict the old 43 GiB pack
   deletion stands per D-line 12-12 09:2x (author: "we dont want to keep another 43Gb on ssd").
+
+## 2026-12-15 ~18:4x IST â€” D459 DELIVERY COMPLETE (SOLRICKS GO + single-click 90s) + voice deferred to 12-16
+- AUTHOR 18:13 (3 answers): (1) single-click 90s REQUIRED ("is that how things are done or not?") -> DELIVERED (drift90 v02, validate 0/0, T949). (2) Upscaler = "lets try the first one" = SOLRICKS GO + LTX check F: -> kit found local (F:\ltx2.5, option B fallback). (3) Voice = "we will judge TOMRROW" -> ALL voice work deferred to 12-16 (4 mood recordings -> F:\midhun_audio\mood_set\ -> Voice Studio import + A/B + zero-timbre check).
+- DELIVERED 18:4x: (a) `video__h3__upscale_1mp__v01.json` â€” SOLRICKS 1MP refine lane (25 nodes, 0/0) + models downloaded & SHA256-verified + Olympic source staged in input\ (1344x768 362f, already 1.03MP -> scale 1.0 refine; dials denoise 0.25->0.63 / scale 1.5). (b) `video__keystone__drift90__v02_singleclick.json` â€” one click = 90.5s (71 nodes, 0/0; 6 hardcoded CLIP beats + in-memory clown continuity + T8 concat -> single h3_drift90_90s output).
+- RAG EVENING (D291): pid 9028 START 17:30:02 / END 18:17:59 CLEAN + digest written = GREEN.
+- MEMORY: D459a-e in DECISIONS.md; WORKFLOW_HISTORY + EXPERIMENTS updated; commit ch3 (D131).
+- AUTHOR NEXT (his order): run upscale lane first (fast) -> judge sharpening -> run 90s (long). Then 12-16: voice.
+- CARRIED: v3-sheet (his call) Â· D455 missing models Â· D457 LoRA A/B "afterwards" Â· Ch1 upload DUE 12-15 (his files ready: d_visual_6_42.mp4 12.4MB + d_doodle_6_42.mp4 5.2MB) Â· Ch2 blocked on his script (D413) Â· push 69f0fdc pending (egress; ONE clean attempt) Â· h3i/IG46 lane picks Â· exo2ego fix menu Â· P3 blind A/B Â· Ch4 unfreeze Â· Pack v0.2 Â· engine\ split Â· descriptor/LUFS TBD Â· X cookies late Dec 2026 Â· S4U hardening.
