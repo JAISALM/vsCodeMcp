@@ -3681,3 +3681,20 @@ LTX-2.5 Refine (ceiling, realism) → ReCaVSR 2x (secondary, larger videos) → 
    - `PANO_fluxklein9b__360_outpaint__v01` = flux-2-klein-9b + nomadoor ERP-outpaint LoRA (training phrase verbatim as prompt) + ImagePadForOutpaintTargetSize 2048×1024 + InpaintModelConditioning, 8 steps cfg 1.0 (klein distilled), LoadImage = approved plate (author picks, D301). **VALID except 2 missing encoders** (the only errors, named): `t5xxl_fp8_e4m3fn.safetensors` (text_encoders/, ~6.7 GB) + `clip_l.safetensors` (clip/, ~250 MB) — **author GO pending** (no-download rule). Lane goes 0/0 the moment they land.
    - 360 LoRAs staged F:→main tree 12-16 (author's "prepare download in background" = the staging; both verified on disk).
 5. **1MP wide-shot question (author: "why does our 1MP first generation look low quality, is it because it's wider or longer shot?"):** answered 12-16 = physics (720p-class native ≈ 1.03 MP — at 1344×768 a wide shot puts the subject in a small pixel budget → reads soft, not a defect) + lane design (1MP = selection stage; B5/B6 refine lifts to 2K — that's what the Olympic upscale lanes are for) + shot-size lever from our own CAMERA_SHOT_VOCABULARY (action beats read better at MWS/MLS/FS where the subject fills frame; EWS/EST = scene-setting only, keep short) — see reply.
+
+
+### D478 — WORKFLOW TEST REGISTRY (author 12-16 13:23: "i am missing some workflows that i said i will test it out and then im moving on with other work… accumulate all the workflows we havent tested / verified but i asked u to build")
+- **`docs/WORKFLOW_QUEUE.md` is the standing test queue.** Every workflow built/modified gets a row SAME TURN (D131): purpose/test question · repo + UI location · model stack · key params · status.
+- **Status pipeline (advances only on evidence):** `PENDING-BUILD → BUILT → VALIDATED (0/0 + converted) → T949 → QUEUED → TESTED → VERDICT (LOCKED/PARKED/REJECTED + reason + date)`.
+- Backfilled 12-16: 16 active rows (CINE A/B/C · drift90 v04 seam/face + v02 fallback + v03 · Olympic 2MP/1MP · 9 upscale lanes incl. 3 Olympic · PANO ×2) + 5 carryover rows from the author's 12-12 test list (bbox-LUDO · ideogram46 FUSION · h3_r2v_blender camref · motion_continuity keystone pair [author picks] · Olympic v3_floral [superseded by CINE]) + 5 pending-build items (Gate A 3 locations · flux encoders GO · Ideogram trigger · Junjun mimic · voice emotion test).
+- **Continuity = drift90 family** (author: "the continuity shot, i wil test that out") — `video__keystone__drift90__v04_face` (91n) + `__v04_seam` (72n) = the test pair; both 0/0 + T949 ✓ + QUEUED.
+
+### D479 — LORA DOWNLOAD MANDATE (author 12-16: "whenever we download a lora we should get a prepared entry to the lora md and workflow to the workflow md file")
+- Every LoRA/model downloaded OR staged (F:→E:) → SAME TURN: (1) file card in `docs/LORA_LOOKUP.md` (D471 standard) · (2) row/note in `docs/WORKFLOW_QUEUE.md` for every workflow that uses it. No LoRA enters disk without both entries. (12-16 360 LoRA staging = pattern executed.)
+
+### D480 — WORKFLOW DOCUMENTATION BOX (author 12-16: "inside the workflow we should always have a box explaining what the workflow is doing, what are the nodes doing, what are the model details… production project rather than dummy random ai bloated project")
+- Every delivered workflow file carries a MarkdownNote box with EXACTLY: `## <LANE> — purpose` · `WHAT:` · `NODE MAP:` (MODEL STACK/PROMPT/SAMPLER/OUTPUT groups) · `MODEL DETAILS:` (names+sizes+base+licence) · `KEY PARAMS:` (res/steps/cfg/seed/denoise) · `KNOWN GAPS:` (named, D291) · `STATUS:` (BUILT/VALIDATED/T949/QUEUED + date). A workflow without its box is not delivered.
+- Executed 12-16: CINE A/B/C upgraded to full boxes (14 lines, NODE MAP + STATUS) + PANO ×2 STATUS lines appended — repo + UI both trees, verified.
+
+### D481 — SESSION-START BACKLOG REPORT
+- First substantive turn of a session: read `docs/WORKFLOW_QUEUE.md`, report the QUEUED (built+validated+untested) count + top-3 items before new build work. (The anti-forgetting mechanism, paired with D478.)

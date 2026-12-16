@@ -619,6 +619,17 @@ When creating or modifying a workflow:
 
 Do not make large unrelated changes.
 
+## CRITICAL: PRODUCTION HYGIENE MANDATES (2026-12-16, D478-D481 — author: "this way our project become a production project rather than being dummy random ai bloated project")
+
+**D478 — WORKFLOW TEST REGISTRY (mandatory, same turn, D131).** Every workflow that is BUILT or MODIFIED gets a row in `docs/WORKFLOW_QUEUE.md` **in the same turn it is built/modified** — with: purpose/test question · repo + UI location · model stack · key params · status. Status pipeline: `PENDING-BUILD → BUILT → VALIDATED (0/0 + converted count) → T949 (Test-Path ✓) → QUEUED → TESTED → VERDICT (LOCKED/PARKED/REJECTED + reason + date)`. A row's status advances only on evidence (a validation report / a Test-Path / an observed run result). A workflow is never "done" until the author has run it AND a verdict is recorded. This is the anti-forgetting fix (author 12-16: "i am missing some workflows that i said i will test it out and then im moving on with other work").
+
+**D479 — LORA DOWNLOAD MANDATE (mandatory, same turn, D131).** Every LoRA (or model) that is DOWNLOADED or STAGED to disk gets, in the same turn: (1) a file card in `docs/LORA_LOOKUP.md` (name · location · MB · base · trigger · strength · purpose · licence · status — the D471 standard); (2) a row in `docs/WORKFLOW_QUEUE.md` for every workflow that uses it (or a note under the relevant lane). No LoRA enters a models folder without both entries. (Covers downloads AND F:→E: staging — the 12-16 360 LoRA staging is the pattern.)
+
+**D480 — WORKFLOW DOCUMENTATION BOX (mandatory in EVERY workflow file, machine-built or adapted).** Every delivered workflow file carries a `MarkdownNote` documentation box with EXACTLY these sections:
+`## <LANE> — <one-line purpose>` · `WHAT:` what it does · `NODE MAP:` grouped node inventory (MODEL STACK / PROMPT / SAMPLER / OUTPUT — what each does) · `MODEL DETAILS:` names + sizes + base family + licence · `KEY PARAMS:` resolution · steps/cfg/sampler · seed · denoise · `KNOWN GAPS:` missing models / author inputs / risks (named, D291) · `STATUS:` BUILT <date> · VALIDATED <x/x> · T949 ✓/✗ · QUEUED/TESTED/VERDICT. A workflow without its box is not delivered. (Pattern: the 12-16 PANO lanes; the CINE lanes were upgraded to full boxes the same turn.)
+
+**D481 — SESSION-START BACKLOG REPORT.** First substantive turn of a session: read `docs/WORKFLOW_QUEUE.md` and report the QUEUED (built + validated + untested) count and top-3 items before new build work, so the author always sees what is waiting on him.
+
 ## CRITICAL: Workflow file format
 
 **Always save workflows in UI format** — top-level `nodes` is a LIST of node objects
