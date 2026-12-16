@@ -86,7 +86,11 @@ Short-clip scenes (≤5 s beats, the "1 minute = 4-6 beats concatenated" pattern
 
 ## What flips rows to LOCKED (author queues — D192, D487 order)
 
-1. **D488 EQUIVALENCE TEST (author 12-16 16:0x: "same lora in both workflows = same quality as CINE A?" + "we are adding only 2 items: face refinement + overall refinement")** — BEFORE any style verdict, run the 2 same-LoRA tests against the **crisp 00018 reference (on disk, `output\video\MiniMax_H3_00018_.mp4`, 15-12 15:42)**: **A32 `CINE_A_kitchen`** (CINE A + sparse chain — pika workflow + same LoRAs, ~3-6 min) and **A18 `CINE_Croute_A`** (omniref workflow + same style LoRA, prompt+refs aligned to CINE A, ~3 min). Verdict = author's eye vs 00018: **if either matches → that fast lane + 2 refinement passes (A7 face → B5/B6 whole) = production path (11 min retired)**; if not → CINE A (A1, 11 min) is the quality ceiling. Then the style verdict: `CINE_A` (A1) → `CINE_B` (A2) → `CINE_C` (A3); A19/A20 = speed class of the winner.
+1. **D488/D489 EQUIVALENCE TEST — 3-WAY CRISP SET (author 12-16 16:0x "same lora in both workflows = same quality as CINE A?" + 16:30: "we need 3 workflows, i will decide whether we need to run CINE B/C after comparing the CINE A result with other paths … no gray or noisy output")** — run set (all 0/0 + T949 16:3x, **seed 261662374822964 FIXED in all three** = identical noise start, only variables = UNET/attention/schedule):
+   - **A1 `CINE_A`** — crisp reference (the 15:42 recipe: fp16 VAE + pika turbo @1.0 + style @1.0 + trigger, 6 NFE dense, ~11 min) — **run 1st**
+   - **A32 `CINE_A_kitchen`** — pika workflow + same LoRAs, ONLY delta = H3SparseAttention 0.15 (~3-6 min) — **run 2nd**
+   - **A18 `CINE_Croute_A`** — omniref workflow + same style LoRA, prompt+refs aligned byte-identical (~3 min) — **run 3rd**
+   Author compares all 3 (+ crisp **00018 on disk** `output\video\MiniMax_H3_00018_.mp4`): **if A32/A18 match A1 → that fast lane + 2 refinement passes (A7 face → B5/B6 whole) = production path (11 min retired)**; if not → A1 is the ceiling. **CINE B/C verdicts ONLY AFTER this set** (author's call).
 2. **A7 2MP measured run** (one 15 s hero @ 2688×1536): locks row 5.
 3. *(optional, closes the last unmeasured cell)* **pika-kitchen 15 s @ 1 MP** (row 0 file, set 15 s):
    replaces the ~230 s extrapolation with a measured number — then rows 0/1 are both measured.

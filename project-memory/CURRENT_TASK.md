@@ -1,4 +1,9 @@
 ﻿## POINTER: per-channel boards = docs/channels/ (CH1_LEARNHADITH Â· CH2_PRADHANA Â· CH3_JAISALCUT Â· FOOTBALL_FROZEN Â· SESSION_PROTOCOL) â€” master index = docs/PENDING_TASKS.md (D448) Â· EXO2EGO kit = docs/EXO2EGO_KIT.md (author: do not forget in long context)
+## 2026-12-16 16:3x IST â€” D489: 3-WAY CRISP COMPARISON SET READY (author: "we need 3 workflows â€¦ no gray or noisy output, otherwise i will snap")
+- **STATE:** A1 (crisp ref, ~11 min) + A32 (pika+sparse, ~3-6 min) + A18 (omniref+same LoRA, ~3 min) â€” all 0/0 + T949, **seed 261662374822964 fixed in all three** (identical noise; A1/A32 were randomize, A18 had a different fixed seed), crisp audit file-verified (fp16 VAE Â· pika turbo @1.0 Â· style @1.0 Â· prompt byte-identical 2175c + trigger + NO-music Â· refs identical).
+- **AUTHOR'S RUN (D192, his click):** A1 â†’ A32 â†’ A18 â†’ compare all 3 (+ crisp 00018 on disk) â†’ CINE B/C verdict is HIS call after.
+- **MEMORY (same turn):** D489 DECISIONS + CURRENT_TASK + registry A1/A32/A18 rows + matrix 3-way set + commit this turn.
+
 ## 2026-12-16 16:1x IST â€” D488: SAME-LoRA EQUIVALENCE TEST BUILT (author: "same lora in both workflows = same quality as CINE A?" + "2 items: face refinement + overall refinement")
 - **STATE:** A32 `CINE_A_kitchen` (CINE A + sparse, single variable) + A18 `CINE_Croute_A` (omniref + same style LoRA, prompt+refs aligned to CINE A) â€” both 0/0 (26/26) + T949. Verdict target = crisp 00018 on disk (`output\video\MiniMax_H3_00018_.mp4`).
 - **AUTHOR'S NEXT (D192):** run **A32** (pika workflow + same LoRAs, ~3-6 min) and **A18** (omniref workflow + same LoRA, ~3 min) -> compare side-by-side with 00018 -> then the 2 refinement passes (A7 face -> B5/B6 whole) on the winner.
