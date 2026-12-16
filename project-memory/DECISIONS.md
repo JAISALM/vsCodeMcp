@@ -3820,3 +3820,9 @@ LTX-2.5 Refine (ceiling, realism) → ReCaVSR 2x (secondary, larger videos) → 
 - **RULE (codified in AGENTS.md top section, injected into every session):** first substantive turn of every session (fresh OR resumed/compacted) = (1) read PROJECT_STATE.md (full) + CURRENT_TASK.md (tail) + DECISIONS.md (tail) + lane add-ons (channels -> CHANNELS_PLAN + board · workflows -> WORKFLOW_QUEUE per D481 · content -> CAREER per D251); (2) EMIT a visible one-liner `MEMORY LOADED: PROJECT_STATE (<n>L) · DECISIONS -> D<latest> · CURRENT_TASK (<date>) · QUEUE: <n> queued` in the reply; (3) only then answer. A reply without the line = protocol not executed (author-verifiable).
 - **WHY IT FIXES MULTI-CHANNEL:** every parallel session starts from the same ground truth and the author can see the load happened in one glance — no more re-explaining lane facts across channels.
 - **STATUS:** LOCKED 12-16 (in AGENTS.md, effective from the next session start).
+
+## D495a — 2026-12-17 00:0x IST — Qwen4 brain cleanup (author-authorized, asleep order)
+- **Decision:** Swift lane retired. `Swift-Qwen4-35B-A3B-NVFP4.basalt` (32 GB) DELETED 12-17 00:0x (C: free 65.8 → 92 GB). Canonical `D:\basalt\start_basalt_8112.bat` now carries the MXFP8 config (was Swift; same file, same :8112 route, DSH profile `qwen4-basalt` untouched). Redundant `_qwen4_mxfp8` bat merged + deleted.
+- **Kept (explicit author order):** `Qwen4-35B-A3B-NVFP4.basalt` (43 GB, base NVFP4+Q6_K dense) + `start_basalt_8112_qwen4_old.bat` — removal only AFTER MXFP8 A/B + 250 t/s floor confirmed ("not too early, testing and confirm, then only").
+- **Reason:** one config, one brain, zero confusion (D495); Swift = 10/20 on the 20-q coding suite (thread 12-16), strictly below the base — redundant with the base present.
+- **Status:** DONE (verified: no basalt.exe, :8112 free, before delete).
