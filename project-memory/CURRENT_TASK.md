@@ -1586,3 +1586,8 @@ Fixes (both copies, re-validated 0/0):
 - **Junjun item DONE (research):** white-model dance action-templates + character replacement (Jimeng official sample member); our lane = H3 ref2va ref_video (Option A rec) / white-model two-stage (B) / Jimeng (C) — PENDING author's source action video + pick.
 - **3 workflows awaiting author run (validated 0/0, T949 OK):** Olympic 2MP (2016x1152) · drift90 v04a seam (72) · drift90 v04b face (91) + ffmpeg concat one-liner. Author: "after this, i will run the olympic one and continuity workflow".
 - OPEN: author's source action video + A/B/C pick (D462) · DLSS5 pack+runtime (call) · DMAD LoRA (call) · deep-dive candidates 1-8 number pick (deferred) · Voice 12-16 window 12:00-16:00 (Jaisal->Mithun LOCKED, Voice Studio leading) · RAG 17:30 bookend tonight · push pending (ONE attempt) · D455 missing models · D413 Ch2 blocked on script · Ch1 upload.
+
+## CURRENT STATE — 2026-12-16 ~09:10 (post D463)
+- **D463 DONE:** 2MP noise = 1.5× out-of-distribution for the installed 3D latent upscaler (trained: 2/2.25/2.5/4×; README-proven). FIXED: `video__h3__upscale_2k__face__v04.json` (scale 2.0 → 2688x1536, 4.1MP 2K+) — validated 0/0, T949 OK, in Workflows tab. Awaiting author run (STOP LM :8108 first, ~25-35 min).
+- LADDER: 2K = 2.0× (delivered) · 3K = 2.25× (option) · 4K = 4.0× → 5376x3072 → crop 3840x2160, or 2×2 chain · exact 2016x1152 = 2D model download (364 MB, author's call).
+- OPEN: 2K v04 run + verdict · Junjun mimic workflow (author's source action video + A/B/C pick, D462) · drift90 v04a/v04b runs (ready) · DLSS5 pack+runtime · DMAD LoRA · deep-dive candidates 1-8 · Voice 12-16 window 12:00-16:00 (Jaisal→Mithun LOCKED) · RAG 17:30 bookend tonight · push pending (ONE attempt) · D413 Ch2 blocked on script.
