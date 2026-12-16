@@ -86,7 +86,7 @@ Short-clip scenes (≤5 s beats, the "1 minute = 4-6 beats concatenated" pattern
 
 ## What flips rows to LOCKED (author queues — D192, D487 order)
 
-1. **CINE style verdict (D487: quality-first)** — `CINE_A` (A1, pika-class, ~11 min) → `CINE_B` (A2) → `CINE_C` (A3): locks the style. The A18→A19→A20 fast twins then serve the WINNING style at draft speed (~3 min) — run only if/when the author wants the speed class.
+1. **D488 EQUIVALENCE TEST (author 12-16 16:0x: "same lora in both workflows = same quality as CINE A?" + "we are adding only 2 items: face refinement + overall refinement")** — BEFORE any style verdict, run the 2 same-LoRA tests against the **crisp 00018 reference (on disk, `output\video\MiniMax_H3_00018_.mp4`, 15-12 15:42)**: **A32 `CINE_A_kitchen`** (CINE A + sparse chain — pika workflow + same LoRAs, ~3-6 min) and **A18 `CINE_Croute_A`** (omniref workflow + same style LoRA, prompt+refs aligned to CINE A, ~3 min). Verdict = author's eye vs 00018: **if either matches → that fast lane + 2 refinement passes (A7 face → B5/B6 whole) = production path (11 min retired)**; if not → CINE A (A1, 11 min) is the quality ceiling. Then the style verdict: `CINE_A` (A1) → `CINE_B` (A2) → `CINE_C` (A3); A19/A20 = speed class of the winner.
 2. **A7 2MP measured run** (one 15 s hero @ 2688×1536): locks row 5.
 3. *(optional, closes the last unmeasured cell)* **pika-kitchen 15 s @ 1 MP** (row 0 file, set 15 s):
    replaces the ~230 s extrapolation with a measured number — then rows 0/1 are both measured.
