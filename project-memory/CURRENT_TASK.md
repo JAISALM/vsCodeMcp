@@ -1,4 +1,9 @@
 ﻿## POINTER: per-channel boards = docs/channels/ (CH1_LEARNHADITH Â· CH2_PRADHANA Â· CH3_JAISALCUT Â· FOOTBALL_FROZEN Â· SESSION_PROTOCOL) â€” master index = docs/PENDING_TASKS.md (D448) Â· EXO2EGO kit = docs/EXO2EGO_KIT.md (author: do not forget in long context)
+## 2026-12-16 17:55 IST — D493: COMFYUI PRODUCTION HOURS 06:00-18:00 (author: no ComfyUI 6PM-6AM, company electricity charges)
+- **RULE:** runs only 06:00-18:00 IST (start-before-18:00; finishing slightly after OK) · nights = scripts/prep/research only, no GPU · RAG bookends (06:00 + 17:30) fit the window · 12-17 RAG resume reminder (17:20) is inside the window.
+- **AUTHOR'S NEXT (D192):** test the 3 refinement-wired lanes (A32 first, his 3-min workhorse D490, then A1/A18) — all start-eligible now (17:5x).
+
+
 ## 2026-12-16 17:5x IST — D490/D491/D492: 3-MIN WORKHORSE + STRICT ENFORCEMENT + RAG PAUSE
 - **D490 (author 17:2x):** "no quality difference between 11 min and 3 min … i prefer 3 min one" → A32-class (pika+sparse, 20.93 s/it) = DEFAULT production lane; A1 dense = ceiling only on request.
 - **D491 (author ~17:50):** strict enforcement demanded. Root cause of Run-3 (A18 wrong prompt) = stale `widgets_values_named` {'value':1324,'text':373} vs positional 2175c — converter prefers named; the len>1500 alignment filter skipped both. FIXED + codified: `docs/STRICT_ENFORCEMENT.md` (S1 prompt-chain trace, NO length heuristics · S2 refinement chain MANDATORY in-graph · S3 seeds pinned · S4 no-gray from file · S5 3-min default · S6 D478-D481 · S7 standing rules) + AGENTS.md pointer + `session_tmp/strict_audit.py` mechanical gate.

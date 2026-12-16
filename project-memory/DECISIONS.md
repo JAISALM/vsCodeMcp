@@ -3791,3 +3791,9 @@ LTX-2.5 Refine (ceiling, realism) → ReCaVSR 2x (secondary, larger videos) → 
 - **ACTION (done 12-16 ~17:4x):** today's 17:30 RagEvening run (started 17:30:01, Result=0xFFFFFFFF, still spawning children) KILLED (process tree) + VsCodeMcp-RagEvening + VsCodeMcp-RagDaily DISABLED (State=Disabled verified x2).
 - **RESUME:** 12-17 evening — re-enable BOTH tasks before 17:30 (12-17 morning session reads this; reminder set for 12-17 17:20 IST).
 - **STATUS:** ACTIVE PAUSE (12-16 evening + 12-17 morning) -> resume 12-17 17:30 slot.
+
+
+### D493 — COMFYUI PRODUCTION HOURS 06:00–18:00 (author 12-16 17:55: "we are not going to run any workflow after 6PM to 6AM, 6 AM to 6 PM is the production working hours … comfyui will be not running in these hours due to high amount electricity charges at company")
+- **RULE (permanent):** ComfyUI runs only **06:00–18:00 IST**. NO queueing in 18:00–06:00 (company electricity charges). Author uses the night window for scripts / workflow prep / research (no GPU).
+- **IMPLICATIONS:** (1) author-facing run suggestions must fit a start inside 06:00–18:00; (2) RAG bookends (06:00 + 17:30) already fit the window; (3) any long run started near 18:00 may FINISH after 18:00 (acceptable) but must START before; (4) never schedule agent-side GPU work (D192 already forbids agent runs — this also bounds the author's window in planning/replies).
+- **STATUS:** LOCKED 12-16 (permanent operating rule).
