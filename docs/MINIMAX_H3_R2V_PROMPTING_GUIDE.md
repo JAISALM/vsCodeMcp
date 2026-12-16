@@ -3,6 +3,15 @@
 Workspace reference for writing MiniMax H3 R2V prompts. Source: official MiniMax H3
 docs (`VIDEO_PROMPT_WRITING_GUIDE_ref_en.md` + ComfyUI MiniMax H3 tutorial).
 
+> ## 🎯 REALISM STANDARD (2026-12-16, D462) — read before writing or editing ANY prompt
+>
+> **`docs/H3_REALISM_PROMPTING_GUIDE.md` is MANDATORY** (wired into AGENTS.md): the 4-pitfall
+> realism rules (matte skin / low specular / faint flush · restrained expression · irregular
+> timing · last-frame continuation) + the "stunning, people won't be able to tell it's AI"
+> master prompt (verbatim) + the 10-lever application table + the always-present negative list.
+> Every prompt built or edited from 2026-12-16 onward applies it. D041 (NO music) stays
+> top priority and verbatim.
+
 > ## ⚠️ HARD RULE — NO MUSIC (strict, all future scenes)
 >
 > **The user is Muslim and does NOT want instrumental music in any of their videos**

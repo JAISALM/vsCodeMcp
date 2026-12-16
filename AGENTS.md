@@ -887,6 +887,27 @@ the converter — update both. And the `ResolutionSelector` aspect enum is
 `16:9 (Widescreen)` (the template's own `Widescreeen` spelling fails validation).
 See D019.
 
+### CRITICAL (2026-12-16, D462): REALISM PROMPTING STANDARD — mandatory before every H3 prompt
+
+**`docs/H3_REALISM_PROMPTING_GUIDE.md` is MANDATORY for every H3 workflow build and every prompt
+edit** (author 12-16 07:40: "create an md file and wire it in with our agentic loop so that whenever
+we create the workflow it acquires the prompting style and gives us best realism"). Source:
+@iamrichfree's 4-pitfall realism guide + the 3,026-char "people won't be able to tell it's AI"
+master prompt (X post 2131993993072287751, captured verbatim in the guide).
+
+Before writing or editing ANY H3 prompt node:
+1. Read `docs/H3_REALISM_PROMPTING_GUIDE.md`.
+2. Apply the **4 pitfalls**: (a) matte skin / low specular / faint natural flush — (b) restrained
+   expression: faintest smile hint, no teeth showing, no head tilt, no cutesy posing — (c) irregular
+   timing: "blinks slowly and irregularly", NEVER locked seconds — (d) continuation rule: last frame
+   of the previous segment as the i2v start + full style-lock list + "do not redesign the character".
+3. Include the **negative list** (guide §10-9): oily shine/highlights, plastic skin, excessive
+   smoothing, exaggerated/stiff/toothy expressions, head tilt, pale skin, heavy blush, face-swap
+   look, turning to camera, large movements, watermarks, text, extra people, jump cuts.
+4. **Per-delivery check:** state which of the 10 realism levers are active in each delivered
+   workflow's prompts (one line in the reply) — silent omission = the guide is not wired.
+5. **D041 stays top priority:** NO music, verbatim, above every other audio description.
+
 ### MiniMax H3 R2V prompt style (2026-08-27 lesson)
 
 All MiniMax H3 reference-to-video prompts MUST use the official R2V style (see
