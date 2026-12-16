@@ -1612,3 +1612,11 @@ Fixes (both copies, re-validated 0/0):
 - LTX-2.5 lane: BLOCKED on author access on 2 Lightricks repos (URLs given) + read token -> 5 gated files (int8 route 40 GB rec).
 - F: = LTX-2.3 22B trio (bonus), no 2.5 files.
 - ComfyUI PID 10208 (restarted for ReCaVSR pack; UI tabs stale).
+
+## D468 state (10:55 IST)
+- Background/environment workstream OPENED (author: work it while files download; upscaler tests AFTER it's good).
+- 34 canonical plates: 29 KEEP / 5 ALTER (BG5, BG8, BG9, BG12, BG32) — final prompts already locked ? RE-ROLL the 5 (new seeds, D301 acceptance).
+- Order: BG8 (keystone) ? author accepts ? BG5 i2i from new C1 ? BG9 (t2i vs i2i = author's call) ? BG12 + BG32 t2i.
+- Lane krea2_t2i_env_cine.json validate 0/0 + T949 copied; paste file `utilities\env_reroll_5_prompts_paste.txt` (4 t2i lines).
+- Downloads: ReCaVSR transformer ~2.4/6.3 GB (B6 goes 0/0 on completion) · e2b 10.25 GB running · 5 Lightricks files BLOCKED ON AUTHOR'S READ TOKEN (he has access to both repos).
+- F: = LTX-2.3 trio (not 2.5) ? 2.5 downloads stand.

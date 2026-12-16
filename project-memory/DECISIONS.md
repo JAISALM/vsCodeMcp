@@ -3571,3 +3571,28 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 - **Gated URLs (author: most already approved for him; he requests access):** https://huggingface.co/Lightricks/LTX-2.5 (transformer + gemma4-12b + 2 VAEs; 401) + https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Refine-Details (LoRA 1.31GB; 401) + https://huggingface.co/google/gemma-4-E2B-it (public).
 - **Realism ranking:** 1) LTX-2.5 Refine (ceiling) 2) ReCaVSR 2x (secondary, larger videos) 3) H3 hero 4) pixel SR (B3b/B3/B4) 5) SeedVR2 (parked, plastic).
 - **Ops:** ComfyUI RESTARTED for pack load: PID 34668 -> **10208** (identical cmdline, wd E:\comfyUi_latest\ComfyUI_windows_portable), :8188 UP, logs session_tmp\comfy_relaunch_{out,err}.log, UI tabs stale; iclora tile-cap patch now LIVE.
+
+## D468 (2026-12-16, ~10:55 IST) — background/environment workstream OPENED + 5-plate re-roll plan + F: verdict + downloads in flight
+
+### Background/environment (author 10:42: "WE WILL TEST THIS ONCE WE ARE GOOD WITH WORKING ON BACKGROUND AND ENVIRONMENTS / I HOPE WE CAN WORK ON THAT WHILE FILES ARE BEING DOWNLOADED")
+- **Episode 1 = the football film** (Jaisal's tactical India vs Zidhan's physical Brazil; 1950 mind-trip to the '50 World Cup final; 3-1 loss; 360 return; Kerala village). Screenplay canon: `ch3-film\screenplay\episode1\` (v4 final script + EPISODE1_SCREENPLAY.md + CONTINUE_SCRIPT.md).
+- **34 canonical background plates** = `SCREENPLAY_BACKGROUNDS_DETAIL.md` (working doc v2, 11-30) + D301 STRICT PROCESS (R1 closed set · R2 standard tail verbatim · R3 era adds: ADD-1950 (BG1-7,13-22) / ADD-2026-C (BG8-12) / ADD-2026-F (BG28-34) · R4 text rule · 5-item ACCEPTANCE CHECK · i2i derivation rule: derived plates from accepted parent, "the ground must stay identical").
+- **Per-plate status (author's review in the working doc):** 29 KEEP (BG1-4, 6, 7, 10-11, 13-31, 33-34) · **5 ALTER: BG5, BG8, BG9, BG12, BG32** — and the FINAL prompt file (`utilities\env_batch_final_prompts.txt`, 34 lines, BG# = line) ALREADY encodes the locked world for all 5 (both-side galleries 5 rows, silver-star Rockstar Boys flex banner, low fence gap + bund path exit route, scoreboard 0-0) → **the work = RE-ROLL these 5 plates (new seeds, D301 acceptance check on each)**, no prompt rewrites needed.
+- **Re-roll order (dependency chain):** BG8 (C1 = the keystone, Sc6) FIRST → BG5 (B1) = **i2i FROM THE NEW C1** (doc-explicit: derive from accepted parent, amber light, ground identical) → BG9 (C2, "same new ground" — author's call: t2i re-roll = new ground per prompt, or i2i from new BG8 = strict ground identity) → BG12 (C5) + BG32 (F5) = t2i re-rolls.
+- **Lane READY:** `krea2_t2i_env_cine.json` (ch3-film repo) = validate **0/0, 13 nodes** — Krea2 turbo fp8 + Krea2-realism-V2 1.0 + Krea2_Cinematic_Artstyle 0.7 + PixaromaPromptEach batch + KSampler [42, randomize, 10, 1, euler, simple, 1] + SaveImage `ep1_env`. **T949 COPIED** `user\default\workflows\assets\environments\` (Test-Path True).
+- **HAND-PASTE ready:** `utilities\env_reroll_5_prompts_paste.txt` — 4 t2i lines in batch order (BG8, BG9, BG12, BG32) = the author pastes into PixaromaPromptEach (replaces all rows), runs the batch (D192), then D301-accepts each output (his eyes), THEN BG5 i2i from the accepted new BG8.
+- **Existing outputs on disk:** `ep1_env_00001_..00076_.png` (76 plates, Nov 22-29, three batches) + `h3i_env_00001..00005` — the 34 canonical ⊆ 00001-00034; 42 extras = earlier re-rolls/variants.
+- **Lanes on disk (env):** `workflows\assets\environments\krea2_t2i_env.json` (77 KB, base) + `krea2_t2i_env_cine.json` (84 KB, validated) — `workflows\assets\backgrounds\` = empty.
+
+### F: drive verdict (author: "we ave intr verison on f drive, if its not that lets download it")
+- `F:\models_bkp\ltx\` FULL = **ltx-2.3-22b-dev.safetensors 44.0 GB · ltx-2.3-22b-dev-fp8 27.8 GB · ltx-2.3-22b-distilled-fp8 28.2 GB** — LTX-**2.3**, not 2.5.
+- **Not substitutable for the 2.5 lane:** the refine-details IC-LoRA (`ltx-2.5-22b-ic-lora-refine-details-1.0`) + `gemma4-12b-with-proj-ltx-2.5` are 2.5-specific → **the five Lightricks files must be downloaded** (author approved). The 2.3 trio stays as a bonus for a possible 2.3-based lane (pairs with the 2.3 Relight IC-LoRA we have).
+
+### Downloads in flight (10:4x-11:0x)
+- **ReCaVSR transformer_int8_convrot 6.27 GB** — self-downloader job pwsh-116, ~2.4/6.3 GB @ ~4 MB/s, ETA ~15 min → B6 lane goes 0/0 when it lands (author runs).
+- **gemma4_e2b_it_bf16 10.25 GB** (google/gemma-4-E2B-it, public) — comfy-cli download 514fc94c04ff, 2.6% @ ~2.4 MB/s (slow edge) → LTX lane's optional enhancer slot.
+- **5 GATED Lightricks files — BLOCKED ON AUTHOR'S READ TOKEN** (he confirmed: "i have access to both the url" — Lightricks/LTX-2.5 + Lightricks/LTX-2.5-22b-IC-LoRA-Refine-Details): int8 route ≈ 40 GB total (transformer int8-convrot ~21.5 · gemma4-12b-with-proj int8 ~15.4 · video VAE 1.47 · audio VAE 0.36 · refine-details LoRA 1.31 — exact filenames resolved from repo tree at download time). **Author action: HF Settings → Access tokens → read token → hand over** (tier 2 = he downloads manually from the two repo pages, tier 3 = CDP browser via his HF session).
+
+### Author's locked order (10:42, his words)
+LTX-2.5 Refine (ceiling, realism) → ReCaVSR 2x (secondary, larger videos) → H3 hero → pixel SR (B3b/B3/B4) → SeedVR2 (parked, plastic). **Upscaler tests happen AFTER background/environment is good** ("WE WILL TEST THIS ONCE WE ARE GOOD WITH WORKING ON BACKGROUND AND ENVIRONMENTS").
+
