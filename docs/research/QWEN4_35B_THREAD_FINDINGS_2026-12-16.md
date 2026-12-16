@@ -73,3 +73,39 @@ Config deltas that match the thread's findings:
 - Playwright `connect_over_cdp` to user's Brave :9222: WS connects but setup hangs >180 s (Playwright×Brave-159 mismatch; don't retry this path).
 - **WINNER: raw CDP over the ALREADY-OPEN post tab** (`utilities\reddit_cdp_tab.py`, new) — websocket-client `create_connection` + `Runtime.evaluate`, zero new tabs, zero automation fingerprint. 100 comment elements → 95 bodies extracted.
 - New reusable helpers (both in `utilities\`): `reddit_proxy_fetch.py`, `reddit_cdp_comments.py`, `reddit_cdp_tab.py`.
+
+## 6. PACK FORENSICS + ULTIMATE SETUP (verified 12-16 21:3x, BASALTMF headers parsed)
+
+**`.basalt` = basalt's own container** (magic `BASALTMF` v2, 64 KiB header of 128-byte section entries; authoritative `include/basalt/core/model_format.hpp`). One file = weights + tokenizer + MTP drafter + vision projector + GGUF metadata (incl. sampling defaults). Parsed with `session_tmp\parse_basalt.py`.
+
+| | **BASE pack** (46.18 GB) | **SWIFT pack** (34.38 GB) |
+|---|---|---|
+| experts (NVFP4, same in both) | 18.12 GB | 18.12 GB |
+| non-expert weights (`gguf` section) | **24.80 GB** — F32×244, **BF16×404**, **Q6_K×250**, Q8_0×3 | **12.06 GB** — token_embd **Q8_0**, per_layer_embd **IQ4_NL** (lower precision) |
+| i8/fp8 side sections | none (uses `hc8` 0.38 GB) | `dense_i8` 1.42 GB + `head_i8` 0.55 GB + `hc_fp8` 0.35 GB |
+| MTP drafter | 0.30 GB (+dflash2 0.79 GB) | 0.27 GB (+dflash2 0.55 GB) |
+| vision/mmproj | 0.90 GB | 0.90 GB |
+| arch / blocks / ctx | qwen4exp / 40 / **1,048,576** | qwen4exp / 40 / 1,048,576 |
+| **baked sampling defaults** | **temp 1.0**, top-p 0.95, top-k 20 | **temp 1.0**, top-p 0.95, top-k 20 |
+| engine required | basalt-main (12-05 build; reads `hc8`) | **basalt v0.7.3** (reads hc_fp8/dense_i8/head_i8; 12-05 build FAILS on it) |
+
+**Key clarifications (author confusion, answered):**
+- **Basalt = the ENGINE (runtime), NOT the quant.** The quant is **NVFP4** (NVIDIA 4-bit float) = the "4-bit" class. So "basalt q4" = Basalt engine + NVFP4. That's exactly what both our packs are.
+- **"Stick with Unsloth" is a GGUF/llama.cpp-world statement** (Unsloth's dynamic Q4_K_XL/Q5_K quants are top-tier there). It does NOT describe our Basalt/NVFP4 route. We are NOT using Unsloth for Qwen4 — we're using NVFP4 packs on the Basalt engine. Our Qwen3.8-27B (heretic @8108) IS an Unsloth-style GGUF (Q4_K_M).
+- **Qwen4-35B-A3B = MoE, ~3B ACTIVE params/token** (35B total, routed experts). Qwen3.8-27B = DENSE, 27B active/token. So on raw reasoning depth the dense 27B is structurally "deeper" per token; Qwen4's wins are SPEED + long-context (1M) + tool-calling + efficiency. Community "Qwen4 > 3.8" is about base-quant + those axes, not "3B-active MoE out-thinks 27B-dense."
+- **"Qwen4 27B" does not exist (as of our data).** The 27B is Qwen3.8 (prior gen, dense). Qwen4 line = 35B-A3B (MoE). Don't wait for a "Qwen4 27B Unsloth Q4/NVFP4" — the dense model we have today is Qwen3.8-27B.
+
+**Why Qwen4 felt worse than Qwen3.8-27B (data-backed, our stack):**
+1. **Our `qwen4-basalt` @8112 route DEFAULTS to the SWIFT pack** = the lower-precision, "thinner" variant the community flags as weaker on instruction-following (10/20 vs base 19-20/20). The higher-precision BASE pack is on disk but only the A/B "old" side.
+2. **Both packs bake temp 1.0**, and the live bat sets NO temperature override → the engine samples at temp 1.0 (more random/variance). Thread's working configs use **temp 0.2**; community: Qwen "better at lower temperature," default "almost always way too high."
+3. Architecture ceiling (A3B active) — expected on hard-reasoning tasks; use the dense 27B for those.
+
+**THE ULTIMATE SETUP (concrete, on-disk, zero new downloads):**
+- **Daily Qwen4 @8112:** run the **BASE pack** (46.18 GB) via `D:\basalt\start_basalt_8112_qwen4_old.bat` (engine = basalt-main 12-05, which reads its `hc8` section) + add **`--temperature 0.2`** (and optionally `--repetition-penalty 1.05`) to the `basalt.exe serve` line. Keep `--kv int8 --max-context 262144 --vision dynamic --reasoning-effort high`.
+  - (If you specifically want the SWIFT pack for speed: it needs `start_basalt_8112.bat` + v0.7.3 engine, and ALSO add `--temperature 0.2` — but expect the community's "faster but weaker" tradeoff.)
+- **Deep-reasoning tasks:** keep **heretic Qwen3.8-27B Q4_K_M @8108** (27B active, the deeper thinker).
+- **Routing (the real "ultimate"):** one brain per job class — Qwen4-BASE for high-volume agentic/JSON/long-context (speed + 1M ctx + tools); heretic-27B for "why is this wrong" debugging. This is the D436 swap pattern we already run.
+- **Per-task thinking ladder:** small = off/low, agentic/large = high/xhigh (DSH picker, already wired).
+- **No separate build download needed** for the quality fix — the BASE pack is already on disk (sha-verified). The only optional download is an Unsloth GGUF Q4_K_XL base pack *if* we later want the llama.cpp/Unsloth track for A/B; not required.
+
+**Verify the temp flag actually takes effect** (one-line test after author starts the base bat): `curl -s 127.0.0.1:8112/v1/models` then a 20-token completion and check `serve` startup log lists `temperature 0.2` in its sampling items (`serve/server.py` prints `sampling_items(sampling_defaults)`).
