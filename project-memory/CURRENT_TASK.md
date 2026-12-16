@@ -1624,3 +1624,5 @@ Fixes (both copies, re-validated 0/0):
 ### 10:5x — F:\ltx2.5 FOUND the int8 set (4/6 lane files) → copying (pwsh-130). Only missing = gated refine-details LoRA 1.31 GB (author read token or manual). ReCaVSR URL fixed (recavsr/ subfolder, 404 root cause). B5 widgets → int8 names. B5 validate pending copy completion.
 
 ### 11:0x — B5 = 4/6 files ON DISK (F: copy done, real sizes). ckpt_name errors = validator false positive (vendor example fails identically — measured). Only real gap = gated refine LoRA 1.31 GB. e2b 26.8%. B5 ready on LoRA landing.
+
+### 11:33 — D469: env re-roll = Pixaroma batch lane (consistency on details). Lane/paste file/T949 all ready. Author manual-downloading the 1.31 GB LoRA. ReCaVSR 76%, e2b 69%.
