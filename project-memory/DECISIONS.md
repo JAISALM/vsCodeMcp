@@ -3611,3 +3611,11 @@ LTX-2.5 Refine (ceiling, realism) → ReCaVSR 2x (secondary, larger videos) → 
 - **ReCaVSR transformer URL fix (D291):** resolve/main/transformer_int8_convrot.safetensors = 404 (file lives in a SUBFOLDER) — correct = resolve/main/recavsr/transformer_int8_convrot.safetensors (6266.9 MB, repo tree verified). Retry = download f08982bc2bf0.
 - **Downloads (10:5x):** ReCaVSR transformer f08982bc2bf0 (correct path) · e2b 514fc94c04ff 22% of 10.25 GB · F: copy pwsh-130.
 - **B5 remaining gap after copy lands = the ONE gated LoRA** (+ e2b optional enhancer when its download closes).
+
+
+### B5 ckpt_name VALIDATOR FALSE-POSITIVE PROVEN (11:0x, by measurement)
+- The 2 remaining `5014/5504` + `5014/5505` `ckpt_name required_input_missing` errors are a VALIDATOR/CONVERTER false positive for the LTX 2.5 Gemma `*`-type pass-through (5004 output 5 `ltx_2.5_model_checkpoint_path` type `*` → instance 5014 → subgraph 5504/5505), NOT a lane defect.
+- **PROOF (D291 measurement, not guess):** the VENDOR'S OWN official example `custom_nodes\ComfyUI-LTXVideo\example_workflows\2.5\LTX-2.5_V2V_TiledFusion_Upscale.json` validates on THIS machine with the SAME 2 ckpt_name errors (+ its own bf16 name errors). Vendor graph = the reference-correct wiring; our lane matches it structurally (converted_node_count 41, 0 structural).
+- Wiring chain (verified in both our lane and the vendor example): 5004 widget `ltx_2.5_model_checkpoint` (int8-convrot, ON DISK) → output 5 `ltx_2.5_model_checkpoint_path` (type `*`) → link 13817 → instance 5014 input 7 `ckpt_name` (widget INT8 ✓) → promoted input 7 (linkIds 13615/13616) → internal 5504.ckpt_name (link 13615) + 5505.ckpt_name (link 13616). Both internal nodes' named.ckpt_name + positional last slot = int8-convrot (fixed 10:5x).
+- **B5 FINAL STATE (11:0x):** transformer int8 20.0 GB ✓ · gemma4-12b int8 14.3 GB ✓ · video VAE 1.4 GB ✓ · audio VAE 0.3 GB ✓ (all copied F:→E: 10:5x, 4 min 39 s, real sizes verified) · e2b 10.25 GB downloading (26.8%) · **only real gap = gated refine-details LoRA 1.31 GB (author's token or manual download)**.
+- **B5 lane = READY to run the moment the LoRA lands** (e2b optional enhancer resolves when its download closes). UI path (author runs from UI tab) is the vendor's own working pattern — the 2 validator errors do not block the run.
