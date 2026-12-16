@@ -100,7 +100,7 @@
 | `minimax_h3_cinematic_V1.0_official_no_tensor_errors.safetensors` | MAIN | 310 | minimax_h3 | NONE (verified 12-15) | 0.7 std / 0.5 high-motion | TuTu Official V1.0 — same recipe, pruned-adaln removed (100 tensors) | MiniMax H3 Community | IN-USE (bench) |
 | `minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors` | MAIN | 1956 | minimax_h3 (fl2va) | NONE | 1.0, 4 steps | 4-step fl2v turbo 768p | MiniMax H3 Community | SPEED |
 | `minimax_h3_fl2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors` | MAIN | 1956 | minimax_h3 (fl2va) | NONE | 1.0, 8 steps | 8-step fl2v turbo 768p | MiniMax H3 Community | SPEED |
-| `minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors` | MAIN | 1956 | minimax_h3 (fl2va) | NONE | 1.0, 8 steps | 8-step fl2v turbo (non-768p) | MiniMax H3 Community | SPEED |
+| `minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors` | MAIN | 1956 | minimax_h3 (fl2va) | NONE | 1.0, 8 steps | 8-step fl2v turbo (non-768p) — **the author-proven rig v13's exact LoRA** | MiniMax H3 Community | **IN-USE (12-16 gray-fix)** — wired in 2MP + both 1MP H3 refine lanes after UNET (gray root cause 12-16: short-step refine on the non-distilled fl2va UNET needs a turbo-class LoRA) |
 | `minimax_h3_hyperflow_8step_v1.0.safetensors` | MAIN | 2795 | minimax_h3 | NONE | 1.0, 8 steps (sigmas in file) | HyperFlow 8-step (rank-256, licence baked in) | MiniMax H3 Community | SPEED |
 | `minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors` | MAIN | 1956 | minimax_h3 (ref2va) | NONE | 1.0, 4 steps | 4-step ref2v turbo v0.1 | MiniMax H3 Community | SPEED |
 | `minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors` | MAIN | 1956 | minimax_h3 (ref2va) | NONE | 1.0, 8 steps | 8-step ref2v turbo 768p | MiniMax H3 Community | SPEED |
@@ -108,7 +108,7 @@
 | `minimax_h3_turbo_v4_step600_ema_pruned_comfyui.safetensors` | MAIN | 620 | minimax_h3 (pruned-curve) | NONE | 1.0 | turbo v4 pruned (WARN in file: adaln removed — 4-step may degrade) | MiniMax H3 Community | SPEED (caution) |
 | `mvmt_h3_lora_v1_500.safetensors` | MAIN | 310 | minimax_h3 | mvmt | 0.7–1.0 | Motion style (step 500) | MiniMax H3 Community | CANDIDATE (motion) |
 | `pi_h3_2step_dwd_adapter_int8_convrot.safetensors` | MAIN | 2192 | minimax_h3 | NONE | 1.0, 2 steps | pi-H3 2-step DWD (int8 convrot) | MiniMax H3 Community | SPEED |
-| `pika_h3_flex_ref2va_comfy_bf16.safetensors` | MAIN | 1956 | minimax_h3 (ref2va) | NONE | 1.0 | Pika Flex ref2v | MiniMax H3 Community | SPEED/STYLE |
+| `pika_h3_flex_ref2va_comfy_bf16.safetensors` | MAIN | 1956 | minimax_h3 (ref2va) | NONE | 1.0 | Pika Flex ref2v — **the proven functional LoRA for the ref2va Olympic lane** (12-15 15:42 run WITH it = crisp colored; 12-16 13:52 run WITHOUT it = gray decode) | MiniMax H3 Community | **IN-USE (12-16 gray-fix)** — restored into CINE A/B/C model chain (n164) before the style LoRA + base v3_floral (already carried it) |
 | `pika_h3_flex_turbo_4step_ref2va.safetensors` | MAIN | 3912 | minimax_h3 (ref2va) | NONE | 1.0, 4 steps | Pika Flex turbo 4-step | MiniMax H3 Community | SPEED |
 | `qwen-image-edit-2511-multiple-angles-lora.safetensors` | MAIN | 295 | qwen_image_2511 | UNKNOWN | — | Multiple-angles editing (295 MB) | Qwen Research (dev) | CANDIDATE (angles/Gate B) |
 | `qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors` | MAIN | 1680 | qwen3vl-8b (VLM) | n/a (prompt LoRA) | n/a | Ideogram 4.6 MAGIC PROMPT LoRA (VLM prompt loop) | — | UTIL (IG4.6 prompting) |
