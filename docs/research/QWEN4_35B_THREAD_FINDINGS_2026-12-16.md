@@ -127,3 +127,21 @@ Config deltas that match the thread's findings:
 **Read:** Qwen4-35B-A3B is the fastest raw decoder (890 t/s) but the SHALLOWEST (3B active/token). **Qwen3.8-27B dense is the quality ceiling** (27B active/token) AND is the fastest structured-output model (958 t/s — our core workload = ComfyUI JSON/workflow surgery) while staying 575 t/s decode on a 5090. Flash-Next = the MoE "next" (most community-validated basalt model: 174 runs), 535 t/s.
 
 **Recommendation (labeled):** Qwen3.8-27B dense (NVFP4 QAT) as the beast-mode brain — the depth the author says Qwen4 never reaches, at basalt speed, with the best JSON numbers. Alt: Flash-Next. Zero-download fallback: Qwen4 base + `--temperature 0.2`.
+
+## 8. QWEN4 QUALITY LADDER — "is NVFP4 the best we can run? can't we run Q6/better?" (12-16 21:5x, official basalt docs)
+
+Source: `D:\basalt\basalt-v0.7.3-windows-x64\docs\models\qwen4-35b-a3b.md` + `docs\precision\qwen4-35b-a3b.md` (measured on RTX 5090, KLD vs BF16 — lower = closer to full precision).
+
+| Tier (Qwen4-35B-A3B) | Experts | Dense | KLD mean | Top-1 | Notes |
+|---|---|---|---:|---:|---|
+| Swift (current default, ditched) | NVFP4 18.1 GB | int8 rows | ~0.08+ | ~93% | 34.4 GB |
+| **BASE pack (on disk, 46.2 GB)** | NVFP4 | **Q6_K/BF16** | **0.0711** | 93.7% | code-only KLD **0.0144** / top-1 97.63% (code is the NVFP4 strength); chat 0.097 |
+| **MXFP8 (8-bit)** — prebuilt `Qwen4-35B-A3B-MXFP8.basalt` (HF `jesdga/Qwen4-35B-A3B-Basalt`) | MXFP8 | Q8_0 | **0.0390** | 95.37% | "closer to BF16 … and slower"; official |
+| **Q8_0 (8-bit)** — convert (Unsloth UD-Q8_K_XL GGUF or BF16) | Q8_0 | Q8_0 | **0.0345** | 95.69% | 48.6 GB; prompt read 18.4K vs 31.2K t/s (40% slower) |
+| Unsloth UD-Q8_K_XL on llama.cpp | Q8_0 | BF16 | 0.0330 | 95.78% | off-basalt reference |
+
+- **Fit on 5090 32 GB + 64 GB RAM: YES** — basalt officially runs Qwen4 on 16 GB cards with experts spilled to RAM ("adaptive swaps place the ones a conversation uses"); MXFP8/Q8_0 experts (~30-37 GB) split VRAM+RAM on our 64 GB; n-gram table (10.7-20.3 GB) stays on NVMe via `--ple-io direct` (default).
+- **Official 5090 speeds (NVFP4 pack, DFlash2):** conversation 445 t/s · **structured 1,080 t/s (beats Qwen3.8-27B dense's 958)** · prompt 16K = 32.7K t/s · **1M context: all experts in VRAM with `--kv nvfp4`; deep decode @1M = 288 t/s** → Qwen4 = long-context king of the basalt catalog on our HW (27B/Gemma cap at 262K).
+- **Project context (author re-confirmed 22:0x):** Gemma-4-31B Q6 = WRITING lane (not a brain candidate) · brain must do long context + coding + coordination · Qwen4 newer-trained, beats 3.8 on graphics/three.js/GUI.
+- **Guarantee check (honest):** NO guarantee 3.8-27B beats Qwen4 at coding/coordination — thread coding suite favors Qwen4-base (19-20/20); Qwen4 code KLD 0.0144; structured faster (1,080 vs 958 t/s). 27B = depth lane only (27B active/token); author already has it via llama.cpp (heretic, ~20-40 t/s).
+- **Author decision pending (D367):** quant tier for the Qwen4 brain: (a) **MXFP8 8-bit [quality-first, prebuilt, ~40 GB download]** (b) base NVFP4+Q6_K [speed-first, zero download] (c) Q8_0 [max quality, needs convert] — all with `--temperature 0.2` + thinking ladder.
