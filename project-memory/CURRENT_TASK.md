@@ -1,4 +1,10 @@
 ﻿## POINTER: per-channel boards = docs/channels/ (CH1_LEARNHADITH Â· CH2_PRADHANA Â· CH3_JAISALCUT Â· FOOTBALL_FROZEN Â· SESSION_PROTOCOL) â€” master index = docs/PENDING_TASKS.md (D448) Â· EXO2EGO kit = docs/EXO2EGO_KIT.md (author: do not forget in long context)
+## 2026-12-16 18:0x IST — D494: ONE RAG CALL PER DAY @ 08:00 (author: no point fetching more than we can deep-dive)
+- **DONE + VERIFIED:** RagDaily 06:00 → 08:00 (StartBoundary 2026-12-17T08:00:00) · RagEvening REMOVED · reminders: morning check now 08:00, evening check deleted.
+- **PAUSE (D492) unchanged:** next RAG after the 12-17 evening conversation = **12-18 08:00 slot** (re-enable RagDaily before it).
+- **AUTHOR'S NEXT (D192):** test the 3 refinement-wired lanes (A32 first) — window closes 18:00.
+
+
 ## 2026-12-16 17:55 IST — D493: COMFYUI PRODUCTION HOURS 06:00-18:00 (author: no ComfyUI 6PM-6AM, company electricity charges)
 - **RULE:** runs only 06:00-18:00 IST (start-before-18:00; finishing slightly after OK) · nights = scripts/prep/research only, no GPU · RAG bookends (06:00 + 17:30) fit the window · 12-17 RAG resume reminder (17:20) is inside the window.
 - **AUTHOR'S NEXT (D192):** test the 3 refinement-wired lanes (A32 first, his 3-min workhorse D490, then A1/A18) — all start-eligible now (17:5x).

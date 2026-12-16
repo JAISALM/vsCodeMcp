@@ -95,11 +95,14 @@ verbatim in every prompt · D462 realism guide per prompt · D291 strict failure
 failed + what was fixed + next tier) · T949 repo + UI copy SAME TURN, verified by byte-identical
 compare (`strict_audit.py` §2).
 
-## S8 — RAG bookends (D291/D292 + D492 pause)
+## S8 — RAG cadence (D291 + D492 pause + D494)
 
-06:00 open / 17:30 close · audit.log + scheduled.log + skips.log are the evidence surfaces, not
-LastTaskResult · **12-16: author paused RAG — today's evening run killed, both tasks disabled,
-resume 12-17 evening (re-enable before 17:30).**
+**ONE RAG CALL PER DAY, 08:00 IST (D494, author 12-16):** processing beats fetching — no extra
+passes if there is no time to deep-dive every item. `VsCodeMcp-RagDaily` = daily 08:00 (verified) ·
+`VsCodeMcp-RagEvening` REMOVED (verified) · reminders aligned (morning check 08:00, evening deleted).
+audit.log + scheduled.log + skips.log are the evidence surfaces, not LastTaskResult.
+**D492 pause:** no RAG 12-16 evening + 12-17 morning → author conversation 12-17 evening →
+**first resumed slot = 12-18 08:00** (re-enable RagDaily before it).
 
 ---
 

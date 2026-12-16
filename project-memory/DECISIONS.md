@@ -3797,3 +3797,10 @@ LTX-2.5 Refine (ceiling, realism) → ReCaVSR 2x (secondary, larger videos) → 
 - **RULE (permanent):** ComfyUI runs only **06:00–18:00 IST**. NO queueing in 18:00–06:00 (company electricity charges). Author uses the night window for scripts / workflow prep / research (no GPU).
 - **IMPLICATIONS:** (1) author-facing run suggestions must fit a start inside 06:00–18:00; (2) RAG bookends (06:00 + 17:30) already fit the window; (3) any long run started near 18:00 may FINISH after 18:00 (acceptable) but must START before; (4) never schedule agent-side GPU work (D192 already forbids agent runs — this also bounds the author's window in planning/replies).
 - **STATUS:** LOCKED 12-16 (permanent operating rule).
+
+
+### D494 — ONE RAG CALL PER DAY, 08:00 (author 12-16 ~18:0x: "RAG check has to be shifted to 8 AM, and we can stick with one RAG call per day, no use of achieving more information if u dont have enough time to check and deep dive each and every item")
+- **CHANGES (applied + verified 12-16):** (1) `VsCodeMcp-RagDaily` trigger 06:00 → **daily 08:00** (StartBoundary 2026-12-17T08:00:00, DaysInterval 1 — verified); (2) `VsCodeMcp-RagEvening` **REMOVED** (verified gone — one RAG call per day, no evening pass); (3) session reminders aligned: morning check moved 06:00 → 08:00, evening check reminder DELETED.
+- **PRINCIPLE:** information is only as good as the deep-dive behind it — if there is no time to check + deep-dive every item, the extra fetch is noise. Quality of processing > volume of fetching.
+- **PAUSE CONTINUES (D492):** no RAG 12-16 evening (killed) + 12-17 morning (skipped) → author conversation 12-17 evening → **first resumed RAG slot = 12-18 08:00** (re-enable `VsCodeMcp-RagDaily` before that slot, during the 12-17 evening session).
+- **STATUS:** LOCKED 12-16 (standing RAG cadence: one call/day @ 08:00 IST — inside the D493 production window).
