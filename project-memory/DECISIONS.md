@@ -3596,3 +3596,18 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 ### Author's locked order (10:42, his words)
 LTX-2.5 Refine (ceiling, realism) → ReCaVSR 2x (secondary, larger videos) → H3 hero → pixel SR (B3b/B3/B4) → SeedVR2 (parked, plastic). **Upscaler tests happen AFTER background/environment is good** ("WE WILL TEST THIS ONCE WE ARE GOOD WITH WORKING ON BACKGROUND AND ENVIRONMENTS").
 
+
+
+### F:\ltx2.5 DISCOVERY (10:55, resolves the "int version on f drive" thread)
+- **F:\ltx2.5\ = the author's int8 LTX-2.5 set — 4 of the 6 lane files ARE THERE:**
+  - diffusion_models\ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors = 20.5 GB
+  - text_encoders\gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors = 14.66 GB
+  - vae\ltx-2.5-video-vae-bf16.safetensors = 1.40 GB
+  - vae\ltx-2.5-audio-vae-bf16.safetensors = 348 MB
+  - (bonus: latent_upscale_models\ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors 950 MB · 20 LoRAs incl. sdr-to-hdr / day-to-night / clean-plate / layout-to-render · LTX23_audio_vae_bf16 348 MB)
+- **NOT on F: = only the gated ltx-2.5-22b-ic-lora-refine-details-1.0.safetensors (1.31 GB)** (Lightricks/LTX-2.5-22b-IC-LoRA-Refine-Details) — author has access → his HF read token OR manual download of that ONE file to E:\comfyUi_latest\...\models\loras\.
+- **B5 lane widgets FIXED (10:5x):** 5004 ltx_2.5_model_checkpoint → int8-convrot · 5004 gemma4_12b_encoder → int8-convrot · 5014 ckpt_name → int8-convrot (was ltx-2.3-22b-dev, a dangling F:-only file). VAE names already matched the F: files.
+- **Copies F:→E: in flight** (job pwsh-130, 4 files 36.9 GB) — in-flight writes to E: show 0 bytes until the file CLOSES (consistent across comfy-cli + pwsh; completed files show real sizes; E: is local NTFS, not network).
+- **ReCaVSR transformer URL fix (D291):** resolve/main/transformer_int8_convrot.safetensors = 404 (file lives in a SUBFOLDER) — correct = resolve/main/recavsr/transformer_int8_convrot.safetensors (6266.9 MB, repo tree verified). Retry = download f08982bc2bf0.
+- **Downloads (10:5x):** ReCaVSR transformer f08982bc2bf0 (correct path) · e2b 514fc94c04ff 22% of 10.25 GB · F: copy pwsh-130.
+- **B5 remaining gap after copy lands = the ONE gated LoRA** (+ e2b optional enhancer when its download closes).

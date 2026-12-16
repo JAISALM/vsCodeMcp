@@ -1620,3 +1620,5 @@ Fixes (both copies, re-validated 0/0):
 - Lane krea2_t2i_env_cine.json validate 0/0 + T949 copied; paste file `utilities\env_reroll_5_prompts_paste.txt` (4 t2i lines).
 - Downloads: ReCaVSR transformer ~2.4/6.3 GB (B6 goes 0/0 on completion) · e2b 10.25 GB running · 5 Lightricks files BLOCKED ON AUTHOR'S READ TOKEN (he has access to both repos).
 - F: = LTX-2.3 trio (not 2.5) ? 2.5 downloads stand.
+
+### 10:5x â€” F:\ltx2.5 FOUND the int8 set (4/6 lane files) â†’ copying (pwsh-130). Only missing = gated refine-details LoRA 1.31 GB (author read token or manual). ReCaVSR URL fixed (recavsr/ subfolder, 404 root cause). B5 widgets â†’ int8 names. B5 validate pending copy completion.
