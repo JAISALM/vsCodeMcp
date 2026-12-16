@@ -1606,3 +1606,9 @@ Fixes (both copies, re-validated 0/0):
 - BUILT + validated (8 pending-download errors, zero structural) + T949 copied.
 - BLOCKED on author: HF license acceptance (2 Lightricks repos, 401 gated) + read token -> then downloads (int8 route 40 GB rec / bf16 71.4 GB / nvfp4 34 GB).
 - Production pivot next: cinema background/environment + actual Ch3 footages (author endorsed).
+
+## D467 state (10:45 IST)
+- ReCaVSR 2x lane BUILT (1 pending: transformer 6.27GB downloading, job pwsh-116 ~100 min ETA) -> then 0/0 + author runs.
+- LTX-2.5 lane: BLOCKED on author access on 2 Lightricks repos (URLs given) + read token -> 5 gated files (int8 route 40 GB rec).
+- F: = LTX-2.3 22B trio (bonus), no 2.5 files.
+- ComfyUI PID 10208 (restarted for ReCaVSR pack; UI tabs stale).
