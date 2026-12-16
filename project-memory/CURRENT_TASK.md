@@ -1596,3 +1596,8 @@ Fixes (both copies, re-validated 0/0):
 - **D464 DELIVERED:** 2K speed options — (1) SeedVR2 7B sharp 2K v01 (LABELLED REC, ~5-15 min, validated 0/0) · (2) H3 fast 2K v05 (trained 2.0x upscale → decode, no re-render, ~5-8 min, 0 errors) · (3) v04 hero (4-step H3 re-render, 25-35 min, hero shots only). All T949 OK, in Workflows tab. Awaiting author run + verdict.
 - LADDER: 2K daily = SeedVR2 / H3-fast · 4K = SeedVR2 resolution 2160 (one widget) or H3 4.0x trained scale · hero = v04.
 - OPEN: author 2K run + verdict · Junjun mimic workflow (source video + A/B/C pick, D462) · drift90 v04a/v04b runs · DLSS5 pack+runtime · DMAD LoRA · deep-dive candidates 1-8 · Voice 12-16 window (Jaisal→Mithun LOCKED) · RAG 17:30 bookend tonight · push pending (ONE attempt) · D413 Ch2 blocked on script.
+
+## CURRENT STATE — 2026-12-16 ~09:30 (post D465)
+- **A/B MATRIX DELIVERED:** 8 lanes at 2K (7 validated 0/0, B5 = LTX-2.5 blocked on 2 downloads: LTX-2.5 22B transformer + Refine Details IC-LoRA — author's call). Awaiting author's per-lane quality runs on the Olympic clip (fastest first: B3/B4 ~2-5min → B3b → B2 → B1 → A1 → A2 → B5).
+- Claire's full recipe captured (D465): 2× is her quality tier (1× soft), 8n+1 frames, drop last 8, PNG→ffmpeg, no audio (mux), tile cap patch 512→4096/256→2048 or use_tiled_encode off, 45min/3s on 5060Ti = overnight class.
+- OPEN: author lane verdicts · B5 downloads (if chosen) · Junjun mimic workflow (source video + A/B/C, D462) · drift90 v04a/v04b runs · DLSS5 pack+runtime · DMAD LoRA · deep-dive candidates 1-8 · Voice 12-16 window · RAG 17:30 bookend · push pending (ONE attempt) · D413 Ch2 blocked on script.

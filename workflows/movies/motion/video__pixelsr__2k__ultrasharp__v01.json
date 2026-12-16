@@ -1,0 +1,380 @@
+{
+ "version": 0.4,
+ "config": {},
+ "extra": {
+  "workflowRendererVersion": "LG",
+  "ds": {
+   "scale": 0.5242486147411467,
+   "offset": [
+    578.7500746754189,
+    -3155.1505641225203
+   ]
+  },
+  "frontendVersion": "1.47.7",
+  "VHS_latentpreview": false,
+  "VHS_latentpreviewrate": 0,
+  "VHS_MetadataImage": true,
+  "VHS_KeepIntermediate": true
+ },
+ "groups": [],
+ "revision": 0,
+ "id": "59e21a5f-04e5-4767-8aa0-ac18ce9b75c3",
+ "nodes": [
+  {
+   "id": 18,
+   "type": "LoadVideo",
+   "pos": [
+    -500,
+    3760
+   ],
+   "size": [
+    400,
+    380
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "VIDEO",
+     "type": "VIDEO",
+     "links": [
+      41
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadVideo"
+   },
+   "widgets_values": [
+    "h3_upscale_source_olympic_15s.mp4",
+    "image"
+   ]
+  },
+  {
+   "id": 19,
+   "type": "GetVideoComponents",
+   "pos": [
+    -59.72224577811136,
+    4135.93624833053
+   ],
+   "size": [
+    270,
+    118
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "video",
+     "type": "VIDEO",
+     "link": 41
+    }
+   ],
+   "outputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "links": [
+      44
+     ]
+    },
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "links": [
+      42
+     ]
+    },
+    {
+     "name": "fps",
+     "type": "FLOAT",
+     "links": [
+      43
+     ]
+    },
+    {
+     "name": "bit_depth",
+     "type": "INT",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "GetVideoComponents"
+   },
+   "widgets_values": []
+  },
+  {
+   "id": 16,
+   "type": "CreateVideo",
+   "pos": [
+    690,
+    3760
+   ],
+   "size": [
+    270,
+    134
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 47
+    },
+    {
+     "name": "audio",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": 42
+    },
+    {
+     "name": "fps",
+     "type": "FLOAT",
+     "widget": {
+      "name": "fps"
+     },
+     "link": 43
+    }
+   ],
+   "outputs": [
+    {
+     "name": "VIDEO",
+     "type": "VIDEO",
+     "links": [
+      48
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CreateVideo"
+   },
+   "widgets_values": [
+    24,
+    8
+   ]
+  },
+  {
+   "id": 17,
+   "type": "SaveVideo",
+   "pos": [
+    1000,
+    3760
+   ],
+   "size": [
+    640,
+    458
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "video",
+     "type": "VIDEO",
+     "link": 48
+    }
+   ],
+   "outputs": [
+    {
+     "name": "video",
+     "type": "VIDEO",
+     "links": null
+    }
+   ],
+   "properties": {},
+   "widgets_values": [
+    "video/SeedVR2",
+    "auto",
+    "auto"
+   ]
+  },
+  {
+   "id": 101,
+   "type": "UpscaleModelLoader",
+   "pos": [
+    700,
+    420
+   ],
+   "size": [
+    300,
+    60
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "UPSCALE_MODEL",
+     "link": 45
+    }
+   ],
+   "outputs": [
+    {
+     "name": "UPSCALE_MODEL",
+     "type": "UPSCALE_MODEL",
+     "links": [
+      45
+     ]
+    }
+   ],
+   "properties": {},
+   "widgets_values": [
+    "4x-UltraSharp.pth"
+   ]
+  },
+  {
+   "id": 102,
+   "type": "ImageUpscaleWithModel",
+   "pos": [
+    700,
+    520
+   ],
+   "size": [
+    280,
+    90
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "image",
+     "type": "IMAGE",
+     "link": 44
+    },
+    {
+     "name": "upscale_model",
+     "type": "UPSCALE_MODEL",
+     "link": 45
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      46
+     ]
+    }
+   ],
+   "properties": {},
+   "widgets_values": [
+    "nearest-exact",
+    0,
+    "randomize"
+   ]
+  },
+  {
+   "id": 27,
+   "type": "ImageScale",
+   "pos": [
+    950,
+    560
+   ],
+   "size": [
+    280,
+    160
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "image",
+     "type": "IMAGE",
+     "link": 46
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      47
+     ]
+    }
+   ],
+   "properties": {},
+   "widgets_values": [
+    "lanczos",
+    2688,
+    1536,
+    "center"
+   ]
+  }
+ ],
+ "links": [
+  [
+   41,
+   18,
+   0,
+   19,
+   0,
+   "VIDEO"
+  ],
+  [
+   42,
+   19,
+   1,
+   16,
+   1,
+   "AUDIO"
+  ],
+  [
+   43,
+   19,
+   2,
+   16,
+   2,
+   "FLOAT"
+  ],
+  [
+   44,
+   19,
+   0,
+   102,
+   0,
+   "IMAGE"
+  ],
+  [
+   45,
+   101,
+   0,
+   102,
+   1,
+   "UPSCALE_MODEL"
+  ],
+  [
+   47,
+   27,
+   0,
+   16,
+   0,
+   "IMAGE"
+  ],
+  [
+   48,
+   16,
+   0,
+   17,
+   0,
+   "VIDEO"
+  ],
+  [
+   46,
+   102,
+   0,
+   27,
+   0,
+   "IMAGE"
+  ]
+ ],
+ "last_node_id": 102,
+ "last_link_id": 48
+}
