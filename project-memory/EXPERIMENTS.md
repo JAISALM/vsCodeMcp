@@ -3212,3 +3212,11 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - **Conclusion:** short-step sampling (≤8 steps: LCM 6-step, er_sde 4-step) on the non-distilled H3 pruned-int8 UNETs REQUIRES a turbo-class LoRA in the model chain. Style LoRAs (Cinema-MH3-V02 / CinematicMH3 / H3电影感) do not provide this. Missing → under-sampled latent → gray/wavy decode.
 - **Fix + verification:** pika flex ref2va @1.0 → CINE A/B/C n164; fl2v turbo 8step @1.0 → 2MP n129 + 1MP v01 n126 + 1MP v02 n129 (both trees). All 5 + CINE_A_QUICK re-validated 0/0 with FULL converted counts (25/25 x4, 27/27 x2, 26/26) + T949 ✓. Base v3_floral untouched (proven-good config).
 - **Next step:** author runs `CINE_A_QUICK` (~2 min) → colored+crisp = recipe PROVEN → CINE A/B/C full runs (~11 min each) → pick best → upscale chain (B5 → B6 → A1/A2) → 2MP/1MP after pick. If gray persists: D482 next-tier ladder (euler / ref2v turbo v1.1 / 4-step simple) — all on disk.
+
+
+## 2026-12-16 14:4x IST — LoRA↔UNET tensor-fit check (method + result)
+- **Goal:** prove (or kill) the question "can the 166 s C-route (fasth3_omniref_8step) carry the CINE style LoRAs?" without spending GPU time.
+- **Method (zero-cost, byte-level):** parse safetensors headers (8-byte LE header length + JSON) of LoRAs and both UNETs; extract target module names (`blocks.N.attn.{qkv_proj,out_proj}`, `blocks.N.mlp.{fc1,fc2}`) + the set of block indices. LoRA keys carry the `diffusion_model.` prefix (stripped by ComfyUI at apply time); UNET keys are bare.
+- **Result:** LoRA A and B = EXACTLY blocks 0..49 (50/50) × 4 target modules = 416 tensors. C-route UNET = 50 blocks 0..49 with all 4 module names present per block. Ref2va pruned UNET = same 50-block surface. → 100% binding on BOTH routes; no orphaned LoRA targets; no missing modules.
+- **Conclusion:** the D362 C-route (no style LoRA ever tested on it) can carry the CINE style LoRAs. The only new variable in the C-route CINE twins = the distilled fasth3 base's aesthetic response to the style deltas — a quality verdict, which is exactly what the A/B/C test is for.
+- **Deliverable:** `CINE_Croute_{A,B,C}__olympic__v01` (0/0 ×3, 26/26 converted, T949 ✓) — the fast-route CINE verdict set, queued as A18-A20.
