@@ -1,4 +1,11 @@
 ## POINTER: per-channel boards = docs/channels/ (CH1_LEARNHADITH Â· CH2_PRADHANA Â· CH3_JAISALCUT Â· FOOTBALL_FROZEN Â· SESSION_PROTOCOL) â€” master index = docs/PENDING_TASKS.md (D448) Â· EXO2EGO kit = docs/EXO2EGO_KIT.md (author: do not forget in long context)
+## 2026-12-17 05:1x IST — D497: ALL DAILY RAG PAUSED 12-17 → 12-24 (author: low internet, no point without deep-dive)
+- **AUTHOR:** "lets stop all daily RAG till December 25th … we can accumulate items and keep in memory if we want … if that requires more internet speed, its better to avoid this."
+- **VERIFIED:** RagDaily **Disabled** (last run 12-16 06:12 — nothing since) · RagEvening removed (D494) · no RAG processes running · BatchDaily (model downloads, NOT RAG) left Ready — author's call if he wants that paused too.
+- **CARRIED:** 8 DEEP-DIVE candidates from `rag/news/digest_2026-12-16.md` await author's pick → present at first post-pause RAG session (12-25).
+- **RESUME:** one-shot reminder 12-25 07:45 IST → re-enable `VsCodeMcp-RagDaily` before the 08:00 slot.
+
+
 ## 2026-12-16 18:0x IST — D494: ONE RAG CALL PER DAY @ 08:00 (author: no point fetching more than we can deep-dive)
 - **DONE + VERIFIED:** RagDaily 06:00 → 08:00 (StartBoundary 2026-12-17T08:00:00) · RagEvening REMOVED · reminders: morning check now 08:00, evening check deleted.
 - **PAUSE (D492) unchanged:** next RAG after the 12-17 evening conversation = **12-18 08:00 slot** (re-enable RagDaily before it).

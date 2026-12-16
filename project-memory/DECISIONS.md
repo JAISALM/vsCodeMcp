@@ -3826,3 +3826,11 @@ LTX-2.5 Refine (ceiling, realism) → ReCaVSR 2x (secondary, larger videos) → 
 - **Kept (explicit author order):** `Qwen4-35B-A3B-NVFP4.basalt` (43 GB, base NVFP4+Q6_K dense) + `start_basalt_8112_qwen4_old.bat` — removal only AFTER MXFP8 A/B + 250 t/s floor confirmed ("not too early, testing and confirm, then only").
 - **Reason:** one config, one brain, zero confusion (D495); Swift = 10/20 on the 20-q coding suite (thread 12-16), strictly below the base — redundant with the base present.
 - **Status:** DONE (verified: no basalt.exe, :8112 free, before delete).
+
+
+### D497 — ALL DAILY RAG PAUSED 12-17 → 12-24, RESUME 12-25 08:00 (author 12-17 05:09: "lets stop all daily RAG till December 25th — internet speed is low, so we cannot run RAG and there is no use of it if we cannot deep research, we can accumulate items and keep in memory if we want so that we wont loose track, but if that requires more internet speed, its better to avoid this")
+- **SCOPE:** every RAG fetch/index run OFF from 12-17 (incl. today's 08:00 slot) through 12-24. **First resumed slot = 12-25 08:00** — re-enable `VsCodeMcp-RagDaily` BEFORE that slot. Supersedes the D492 "resume 12-18 08:00" plan (never reached — pause extended by author).
+- **STATE (verified 12-17 05:1x):** `VsCodeMcp-RagDaily` = **Disabled** (LastRun 12-16 06:12, nothing after → no RAG fires during the pause) · `VsCodeMcp-RagEvening` already REMOVED (D494) · **no RAG processes running** (process-tree scan clean) · `VsCodeMcp-BatchDaily` = RGBMoCap MODEL DOWNLOADS (rife49 21 MB + sam31 1.7 GB, resume-aware), NOT RAG → left Ready (flagged to author, his call).
+- **CARRIED IN MEMORY (author's "accumulate" allowance — zero extra bandwidth):** the **8 DEEP-DIVE candidates from `rag/news/digest_2026-12-16.md`** (numbered, * = recommended) remain UNPICKED — they get presented to the author in the FIRST post-pause RAG session (12-25 08:00 slot). Nothing lost: digest + this record persist.
+- **MECHANICS:** one-shot resume reminder set 12-25 07:45 IST (re-enable + verify + present candidates). The standing 08:00 morning reminder keeps firing 12-17→12-24; morning sessions read THIS entry (CURRENT_TASK top) and report "paused till 12-25 per D497" instead of starting RAG.
+- **STATUS:** LOCKED 12-17.

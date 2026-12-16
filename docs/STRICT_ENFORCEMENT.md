@@ -101,8 +101,11 @@ compare (`strict_audit.py` §2).
 passes if there is no time to deep-dive every item. `VsCodeMcp-RagDaily` = daily 08:00 (verified) ·
 `VsCodeMcp-RagEvening` REMOVED (verified) · reminders aligned (morning check 08:00, evening deleted).
 audit.log + scheduled.log + skips.log are the evidence surfaces, not LastTaskResult.
-**D492 pause:** no RAG 12-16 evening + 12-17 morning → author conversation 12-17 evening →
-**first resumed slot = 12-18 08:00** (re-enable RagDaily before it).
+**D497 PAUSE (author 12-17 05:09, supersedes the D492 resume plan):** ALL RAG OFF 12-17 → 12-24
+(low internet speed — no fetching without time to deep-dive). RagDaily stays **Disabled** through
+the pause (verified 12-17; no RAG processes running) · **first resumed slot = 12-25 08:00**
+(re-enable RagDaily before it — one-shot reminder 12-25 07:45) · the 8 DEEP-DIVE candidates from
+`digest_2026-12-16.md` carry in memory and get presented at the first post-pause session.
 
 ---
 
