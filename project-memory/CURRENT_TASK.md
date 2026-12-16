@@ -1601,3 +1601,8 @@ Fixes (both copies, re-validated 0/0):
 - **A/B MATRIX DELIVERED:** 8 lanes at 2K (7 validated 0/0, B5 = LTX-2.5 blocked on 2 downloads: LTX-2.5 22B transformer + Refine Details IC-LoRA — author's call). Awaiting author's per-lane quality runs on the Olympic clip (fastest first: B3/B4 ~2-5min → B3b → B2 → B1 → A1 → A2 → B5).
 - Claire's full recipe captured (D465): 2× is her quality tier (1× soft), 8n+1 frames, drop last 8, PNG→ffmpeg, no audio (mux), tile cap patch 512→4096/256→2048 or use_tiled_encode off, 45min/3s on 5060Ti = overnight class.
 - OPEN: author lane verdicts · B5 downloads (if chosen) · Junjun mimic workflow (source video + A/B/C, D462) · drift90 v04a/v04b runs · DLSS5 pack+runtime · DMAD LoRA · deep-dive candidates 1-8 · Voice 12-16 window · RAG 17:30 bookend · push pending (ONE attempt) · D413 Ch2 blocked on script.
+
+## LTX-2.5 lane status (D466, 10:05 IST)
+- BUILT + validated (8 pending-download errors, zero structural) + T949 copied.
+- BLOCKED on author: HF license acceptance (2 Lightricks repos, 401 gated) + read token -> then downloads (int8 route 40 GB rec / bf16 71.4 GB / nvfp4 34 GB).
+- Production pivot next: cinema background/environment + actual Ch3 footages (author endorsed).

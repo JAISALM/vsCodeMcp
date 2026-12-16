@@ -3548,3 +3548,16 @@ everse-any-video/style-sampling chain = frame-by-frame-checked rebuild of any vi
 8. B5 LTX-2.5 Refine 2Ã— (Claire's) â€” BLOCKED on 2 downloads (LTX-2.5 22B transformer + Refine Details IC-LoRA) â€” quality ceiling tier
 **NODE-NAME FACTS (this ComfyUI build, server-proven):** core upscale class = `ImageUpscaleWithModel` (NOT `UpscaleImage`), inputs [image, upscale_model, upscale_method, seed(+control)] Â· `CreateVideo` input named **images** Â· `GetVideoComponents` outputs images/audio/fps/bit_depth Â· `UpscaleModelLoader` [model_name] Â· `ImageScale` [mode,w,h,crop] Â· SR models 4x-UltraSharp/RealESRGAN_x4plus/1x-ITF-SkinDiffDetail copied MAINâ†’RUNNING tree upscale_models (D281 two-tree).
 **RULE (D465):** author A/B-tests EVERY lane before choosing (quality check first). Fast lanes = SR class (minutes); hero/Claire lanes = re-synthesis class (tens of min). LTX lane = downloads first (his call).
+
+## D466 (2026-12-16, ~10:05 IST) — Realism-first ranking + 2K target + LTX-2.5 Refine lane BUILT
+- **Author (realism > sharpness):** SeedVR2 sharpens but "loses realism… plastic look — biggest fear". Claire's LTX upscaler = "astonishing". ReaCVR = tryable, lower priority.
+- **2K CONFIRMED as target (not 4K):** all upscale lanes render 2688x1536 ("the 2k itself was nice").
+- **Pivot (author-proposed, endorsed):** upscalers ready -> cinema background/environment + actual Ch3 footages; Olympic clip = optional baseline reference.
+- **LTX-2.5 lane BUILT + VALIDATED** (8 errors = ALL pending-download, zero structural): `workflows/movies/motion/video__ltx25__refine_2k__olympic__v01.json` (158,880 B, T949 copied Test-Path True) — from OFFICIAL vendor graph (LTX-2.5_V2V_TiledFusion_Upscale.json): tile 1024x576 (trained), overlap 0.5, blend 0.05, 8 distilled sigmas, 97-frame windows (8n+1), vendor pos/neg prompts (plastic in their negative), SaveVideo `video/ltx25_refine_2k_olympic`.
+- **Tile-cap patch APPLIED** `ComfyUI-LTXVideo/iclora.py`: max 512->4096, 256->2048 (Claire's fix; live at next restart).
+- **GemmaAPITextEncode.ckpt_name root-caused** (pack source): must be REAL on-disk LTX checkpoint w/ `gemma_source_checkpoint` metadata -> both slots set to the queued transformer.
+- **DOWNLOADS (author-approved, 166.6 GB free on E:):** Lightricks/LTX-2.5: distilled-transformer bf16 42.02 GB (int8 21.50 / nvfp4 18.72) + gemma4-12b-with-proj bf16 26.26 GB (int8 15.37) + video-vae 1.47 GB + audio-vae 0.36 GB · Refine-Details LoRA 1.31 GB · google/gemma-4-E2B-it (public) `gemma4_e2b_it_bf16`. **Routes: bf16 = 71.4 GB | int8-convrot = 40.0 GB (labelled rec — proven H3 quant path) | nvfp4 = 34 GB.**
+- **GATED 401 (AUTHOR ACTION):** HF account -> "Agree and Access" on both Lightricks repos -> read token -> downloads start.
+- **Realism ranking (D367, his call):** 1) B5 LTX-2.5 Refine (texture synthesis = least plastic; Claire "nice detail in hair and fabric") 2) A2 H3 hero (native look, 25-35 min) 3) B3b/B3/B4 pixel SR (zero drift, 2-6 min) 4) B1/B2 SeedVR2 (sharpest, most plastic risk).
+- **Lightricks spec:** trained on 4K downscale pairs; rebuilds missing fine band consistently; no framing/exposure/color change; "plastic" in vendor negative; 1080p->4K 121 frames ~22 min on PRO 6000 (their card).
+- Push still pending: c26d174 b6c1da5 c2d7506 2e8a542 3ba0a98 92bf1eb — ONE attempt.
