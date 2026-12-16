@@ -1,4 +1,11 @@
-# PRODUCTION ROUTE MATRIX — scenario → lane, locked (2026-12-16, D484 + D485 correction)
+# PRODUCTION ROUTE MATRIX — scenario → lane, locked (2026-12-16, D484 + D485 + D487)
+
+**D487 (12-16 15:5x, author: "i actually think pika h3 can do better than omniref with only image being passed
+as reference" + "we shouldnt compromise on quality at all"):** CONFIRMED from records — image-only refs →
+**pika-class** (flex6 "good one" 12-13 · crisp control 12-15 15:42 · rank-1 speed class 11-30 table); omniref's
+proven wins are **video/audio refs** (D200 omni-ref favourite · 569.8 s with-video fastest). **Quality is the
+primary axis; speed only ranks within a quality-verified class.** CINE style verdict order = **A1 → A2 → A3
+(pika-class first)**; the A18-A20 fast twins = speed class of the WINNING style (drafts), not the verdict path.
 
 **Why this file exists:** author 12-16: "we need this clarity before starting our production work —
 we should not spend this much time on generation and upscaling… think about making a 10 min film in
@@ -30,8 +37,9 @@ The crossover is real and length-dependent — both are in the matrix.
 |---|---|---|---|---|---|---|
 | 0 | **Short clips ≤5 s / drafts / fast iteration / live-class speed** | **Pika H3 Flex + Kitchen INT8 — RANK 1 MEASURED** | `movies\motion\pika_h3_flex_ref2va_kitchen_LOCAL.json` (0/0 ✓ 22/22, 12-16) + `_480p` | **5 s @ 1 MP = 66.86 s (4.98 s/it)** · 15 s ≈ 230 s (extrap, unmeasured) · 480p 15 s ≈ 75-90 s | character/face-focused fine-tune (rank-1 verdict, 11-30) | flex6 pack lane (row Q below) |
 | 1 | **i2v — reference image → video** | **C i2v** | `special\ABCD_test_C_FastH3_OmniRef_TEMPLATE_novideo.json` (0/0 ✓ 22/22) | **~131-166 s (16.2 s/it × 8)** | D200 winner + author favourite | **F pika i2v** `ABCD_test_F_PikaFlex_I2V.json` (0/0 ✓) — motion-class pick |
-| 2 | **ref2v — image(s) + video + audio ref** | **C ref2v** | `special\ABCD_test_C_FastH3_OmniRef_TEMPLATE.json` (0/0 ✓ 24/24) | **569.8 s = D200 fastest with-video** | D200 winner, author favourite | **E pika ref2va** `ABCD_test_E_PikaFlex_Ref2VA.json` (0/0 ✓) — carries CINE style (A1-A3 proven) |
-| 3 | **multi-image style shots** | CINE twins (after verdict) | `movies\motion\CINE_Croute_{A,B,C}__olympic__v01.json` (0/0 ✓ 26/26) | C-route class | pending CINE verdict (D483) | CINE A/B/C originals (A1-A3) |
+| 2a | **ref2v — IMAGE refs only (D487: pika-class confirmed for this class)** | **CINE pika-class A1-A3** (style verdict A1→A2→A3) | `movies\motion\CINE_{A,B,C}__olympic__v01.json` (0/0 ✓, VAE fp16 + turbo LoRA — crisp recipe) | **~11 min/15 s** (87.3 s/it × 6 NFE, D362 + 13:52 run) | flex6 "good one" (12-13) · crisp control (12-15 15:42) · rank-1 speed class (11-30) | E pika ref2va (no style) |
+| 2b | **ref2v — with VIDEO/AUDIO ref** | **C ref2v (omniref)** | `special\ABCD_test_C_FastH3_OmniRef_TEMPLATE.json` (0/0 ✓ 24/24) | **569.8 s = D200 fastest with-video** | D200 omni-ref winner (image+video+audio), author favourite | **E pika ref2va** (0/0 ✓) |
+| 3 | **CINE style verdict (D487: quality-first order)** | **A1 → A2 → A3 (pika-class)** — then A18→A19→A20 (fast twins) = speed class of the WINNING style (drafts) | `movies\motion\CINE_{A,B,C}__olympic__v01.json` (0/0 ✓) · fast twins `CINE_Croute_{A,B,C}` (0/0 ✓ 26/26, VAE fp16 D486) | pika ~11 min · fast twins ~3 min | pending CINE style verdict (D483 fit proven both routes) | — |
 | 4 | **t2v — zero refs** | **C t2v** | `special\ABCD_test_C_FastH3_OmniRef_TEMPLATE_t2v.json` (0/0 ✓ 21/21) | C-class per-step (total unmeasured — flag) | untested total | **E pika t2v** `ABCD_test_E_PikaFlex_T2V.json` |
 | 5 | **Upscale / final grade** | **2MP DIRECT** | `movies\motion\video__h3__upscale_2mp__face__v03.json` (0/0 ✓ 27/27) | **UNMEASURED — one run locks it** | 12-15 15:42 crisp frame from this class | two-pass (A15) |
 | 6 | **Drafts / probe** | CINE_A_QUICK (5 s / 0.4 MP) | `movies\motion\CINE_A_QUICK__olympic__v01.json` (0/0 ✓) | **~2 min** | D482 recipe-proof | — |
@@ -76,9 +84,9 @@ the quality risk:
 Short-clip scenes (≤5 s beats, the "1 minute = 4-6 beats concatenated" pattern) run on **row 0
 (kitchen, 66.86 s/clip measured)** — a 6-beat sequence = ~7 min GPU, not an hour.
 
-## What flips rows to LOCKED (2 runs, author queues — D192)
+## What flips rows to LOCKED (author queues — D192, D487 order)
 
-1. **CINE verdict** — `CINE_Croute_A` (A18, ~4 min) → B → C (fallback A1): locks row 3.
+1. **CINE style verdict (D487: quality-first)** — `CINE_A` (A1, pika-class, ~11 min) → `CINE_B` (A2) → `CINE_C` (A3): locks the style. The A18→A19→A20 fast twins then serve the WINNING style at draft speed (~3 min) — run only if/when the author wants the speed class.
 2. **A7 2MP measured run** (one 15 s hero @ 2688×1536): locks row 5.
 3. *(optional, closes the last unmeasured cell)* **pika-kitchen 15 s @ 1 MP** (row 0 file, set 15 s):
    replaces the ~230 s extrapolation with a measured number — then rows 0/1 are both measured.
