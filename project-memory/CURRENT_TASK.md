@@ -1626,3 +1626,5 @@ Fixes (both copies, re-validated 0/0):
 ### 11:0x — B5 = 4/6 files ON DISK (F: copy done, real sizes). ckpt_name errors = validator false positive (vendor example fails identically — measured). Only real gap = gated refine LoRA 1.31 GB. e2b 26.8%. B5 ready on LoRA landing.
 
 ### 11:33 — D469: env re-roll = Pixaroma batch lane (consistency on details). Lane/paste file/T949 all ready. Author manual-downloading the 1.31 GB LoRA. ReCaVSR 76%, e2b 69%.
+
+### 12:20 — D470: plan cross-checked + licences verified (LTX-2.5/Krea2/Wan2.2/H3 cleared; Ideogram4+QI2.1+flux-klein = dev-only) · LoRA inventory done (no Astro Cinema V2; candidates named) · upscale reorg 9/9 · B5 0 real errors, B6 0/0 · server restarted (PID 14384) · 6 author calls pending.
