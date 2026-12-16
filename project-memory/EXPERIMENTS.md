@@ -3190,3 +3190,16 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - Olympic 15s upscale (author): 227 s = 15.1 s/video-second (1344x768, 4 steps + SOLRICKS).
 - Star7 face pass = small-canvas face-crop re-samples (≤12 steps, ≤4 tracks) ≈ +10-40 s on the 15s lane (→ est. 240-270 s total), ≈ +1-3 min on the 90s lane (→ est. 11-13 min).
 - LTX-2.5 2x refine on 5090 (est. from 5060 Ti 45 min/3s): 15 s ≈ 4-8 min; 90 s ≈ 25-45 min = the 2K/4K "overnight polish" tier, after face is fixed (author: "i dont need 2k… we need proper video" → SOLRICKS+Star7 primary).
+
+## E-1216-01 — drift90 v03 seamless run (12-16 06:24-06:44) — PARTIAL: beats+face OK, 90s decode hard-killed
+- Config: v03 (73 nodes: 6x15s beats 480x864 8 steps er_sde/beta + furniture scene_lock in MatStar7 311 + JoinMatch 310 + Star7 face tail 311-313 @2172f).
+- Result: 6/6 beats saved (06:26-06:34, 8/8 steps, ~11.25 s/it - FASTER than 12-15's 629 s total) · Star7 face repair OK (531.6 s, faces=1, 768x1376) · **final 90s decode hard-killed 06:44:15** (no traceback).
+- Root cause: commit exhaustion - ComfyUI python ~102.7 GB virtual (Event Viewer Resource-Exhaustion-Detector 06:45:43) -> c10.dll access violation 0x0C000005 06:45:45 (D461).
+- Fix: per-beat face pass (v04b) / seam-only + proven decode (v04a) + stop LM :8108 pre-run.
+
+## E-1216-02 — Olympic 15s face lane v02 run (12-16 06:17-06:22) — OK
+- Config: 1344x768 SOLRICKS (VRGDG scale 1.0 + er_sde beta 4 steps 0.25 @1344x768) + Star7 face tail (T2VA, 真人保真/主人物, canvas auto, 7331).
+- Result: OK, outputs `h3_upscale_1mp_olympic_00002{,-audio}.mp4` (21.6/21.9 MB). Author: "came out better" (vs no-face run). 15s-scale Star7 = PROVEN memory-safe.
+
+## E-1216-03 — Olympic 2MP build (12-16) — BUILT + VALIDATED 0/0, RUN PENDING
+- `video__h3__upscale_2mp__face__v03.json` (26 nodes): VRGDG scale 1.5 -> **2016x1152 (2.3 MP)** + conditioning/MatStar7 ctx 2016x1152 + face path. H3 resolution ceiling per Claire's 2MP stage-2 recipe (1952x1088 proven). VRAM: 2.2x 768p tokens; Claire: 15s@2MP OK on 24 GB; we have 32 GB + LowVRAM/SageAtt chain. Author run pending.

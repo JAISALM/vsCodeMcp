@@ -1,0 +1,6334 @@
+{
+ "last_node_id": 310,
+ "last_link_id": 140,
+ "id": "70d504a2-bcd2-4bc5-bef5-f6dd52fda866",
+ "version": 0.4,
+ "config": {},
+ "extra": {},
+ "groups": [],
+ "links": [
+  [
+   1,
+   106,
+   0,
+   107,
+   0,
+   "MODEL"
+  ],
+  [
+   2,
+   107,
+   0,
+   108,
+   0,
+   "MODEL"
+  ],
+  [
+   3,
+   108,
+   0,
+   109,
+   0,
+   "MODEL"
+  ],
+  [
+   4,
+   109,
+   0,
+   110,
+   0,
+   "MODEL"
+  ],
+  [
+   5,
+   110,
+   0,
+   111,
+   0,
+   "MODEL"
+  ],
+  [
+   6,
+   111,
+   0,
+   113,
+   0,
+   "MODEL"
+  ],
+  [
+   7,
+   103,
+   0,
+   200,
+   0,
+   "CLIP"
+  ],
+  [
+   8,
+   104,
+   0,
+   200,
+   6,
+   "VAE"
+  ],
+  [
+   9,
+   105,
+   0,
+   200,
+   7,
+   "VAE"
+  ],
+  [
+   10,
+   101,
+   0,
+   200,
+   9,
+   "IMAGE"
+  ],
+  [
+   11,
+   102,
+   0,
+   200,
+   10,
+   "IMAGE"
+  ],
+  [
+   12,
+   111,
+   0,
+   204,
+   0,
+   "MODEL"
+  ],
+  [
+   13,
+   112,
+   0,
+   207,
+   2,
+   "SAMPLER"
+  ],
+  [
+   14,
+   113,
+   0,
+   207,
+   3,
+   "SIGMAS"
+  ],
+  [
+   15,
+   200,
+   1,
+   201,
+   0,
+   "LATENT"
+  ],
+  [
+   16,
+   202,
+   0,
+   201,
+   9,
+   "INT"
+  ],
+  [
+   17,
+   202,
+   0,
+   203,
+   5,
+   "INT"
+  ],
+  [
+   18,
+   201,
+   0,
+   203,
+   0,
+   "LATENT"
+  ],
+  [
+   19,
+   203,
+   0,
+   204,
+   1,
+   "LATENT"
+  ],
+  [
+   20,
+   204,
+   0,
+   205,
+   0,
+   "MODEL"
+  ],
+  [
+   21,
+   200,
+   0,
+   205,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   22,
+   206,
+   0,
+   207,
+   0,
+   "NOISE"
+  ],
+  [
+   23,
+   205,
+   0,
+   207,
+   1,
+   "GUIDER"
+  ],
+  [
+   24,
+   204,
+   1,
+   207,
+   4,
+   "LATENT"
+  ],
+  [
+   25,
+   207,
+   0,
+   208,
+   0,
+   "LATENT"
+  ],
+  [
+   26,
+   207,
+   0,
+   114,
+   0,
+   "LATENT"
+  ],
+  [
+   27,
+   103,
+   0,
+   220,
+   0,
+   "CLIP"
+  ],
+  [
+   28,
+   104,
+   0,
+   220,
+   6,
+   "VAE"
+  ],
+  [
+   29,
+   105,
+   0,
+   220,
+   7,
+   "VAE"
+  ],
+  [
+   30,
+   101,
+   0,
+   220,
+   9,
+   "IMAGE"
+  ],
+  [
+   31,
+   102,
+   0,
+   220,
+   10,
+   "IMAGE"
+  ],
+  [
+   32,
+   111,
+   0,
+   224,
+   0,
+   "MODEL"
+  ],
+  [
+   33,
+   112,
+   0,
+   227,
+   2,
+   "SAMPLER"
+  ],
+  [
+   34,
+   113,
+   0,
+   227,
+   3,
+   "SIGMAS"
+  ],
+  [
+   35,
+   220,
+   1,
+   221,
+   0,
+   "LATENT"
+  ],
+  [
+   36,
+   222,
+   0,
+   221,
+   9,
+   "INT"
+  ],
+  [
+   37,
+   222,
+   0,
+   223,
+   5,
+   "INT"
+  ],
+  [
+   38,
+   221,
+   0,
+   223,
+   0,
+   "LATENT"
+  ],
+  [
+   39,
+   223,
+   0,
+   224,
+   1,
+   "LATENT"
+  ],
+  [
+   40,
+   224,
+   0,
+   225,
+   0,
+   "MODEL"
+  ],
+  [
+   41,
+   220,
+   0,
+   225,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   42,
+   226,
+   0,
+   227,
+   0,
+   "NOISE"
+  ],
+  [
+   43,
+   225,
+   0,
+   227,
+   1,
+   "GUIDER"
+  ],
+  [
+   44,
+   224,
+   1,
+   227,
+   4,
+   "LATENT"
+  ],
+  [
+   45,
+   227,
+   0,
+   228,
+   0,
+   "LATENT"
+  ],
+  [
+   46,
+   227,
+   0,
+   114,
+   1,
+   "LATENT"
+  ],
+  [
+   47,
+   103,
+   0,
+   240,
+   0,
+   "CLIP"
+  ],
+  [
+   48,
+   104,
+   0,
+   240,
+   6,
+   "VAE"
+  ],
+  [
+   49,
+   105,
+   0,
+   240,
+   7,
+   "VAE"
+  ],
+  [
+   50,
+   101,
+   0,
+   240,
+   9,
+   "IMAGE"
+  ],
+  [
+   51,
+   102,
+   0,
+   240,
+   10,
+   "IMAGE"
+  ],
+  [
+   52,
+   111,
+   0,
+   244,
+   0,
+   "MODEL"
+  ],
+  [
+   53,
+   112,
+   0,
+   247,
+   2,
+   "SAMPLER"
+  ],
+  [
+   54,
+   113,
+   0,
+   247,
+   3,
+   "SIGMAS"
+  ],
+  [
+   55,
+   240,
+   1,
+   241,
+   0,
+   "LATENT"
+  ],
+  [
+   56,
+   242,
+   0,
+   241,
+   9,
+   "INT"
+  ],
+  [
+   57,
+   242,
+   0,
+   243,
+   5,
+   "INT"
+  ],
+  [
+   58,
+   241,
+   0,
+   243,
+   0,
+   "LATENT"
+  ],
+  [
+   59,
+   243,
+   0,
+   244,
+   1,
+   "LATENT"
+  ],
+  [
+   60,
+   244,
+   0,
+   245,
+   0,
+   "MODEL"
+  ],
+  [
+   61,
+   240,
+   0,
+   245,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   62,
+   246,
+   0,
+   247,
+   0,
+   "NOISE"
+  ],
+  [
+   63,
+   245,
+   0,
+   247,
+   1,
+   "GUIDER"
+  ],
+  [
+   64,
+   244,
+   1,
+   247,
+   4,
+   "LATENT"
+  ],
+  [
+   65,
+   247,
+   0,
+   248,
+   0,
+   "LATENT"
+  ],
+  [
+   66,
+   247,
+   0,
+   114,
+   5,
+   "LATENT"
+  ],
+  [
+   67,
+   103,
+   0,
+   260,
+   0,
+   "CLIP"
+  ],
+  [
+   68,
+   104,
+   0,
+   260,
+   6,
+   "VAE"
+  ],
+  [
+   69,
+   105,
+   0,
+   260,
+   7,
+   "VAE"
+  ],
+  [
+   70,
+   101,
+   0,
+   260,
+   9,
+   "IMAGE"
+  ],
+  [
+   71,
+   102,
+   0,
+   260,
+   10,
+   "IMAGE"
+  ],
+  [
+   72,
+   111,
+   0,
+   264,
+   0,
+   "MODEL"
+  ],
+  [
+   73,
+   112,
+   0,
+   267,
+   2,
+   "SAMPLER"
+  ],
+  [
+   74,
+   113,
+   0,
+   267,
+   3,
+   "SIGMAS"
+  ],
+  [
+   75,
+   260,
+   1,
+   261,
+   0,
+   "LATENT"
+  ],
+  [
+   76,
+   262,
+   0,
+   261,
+   9,
+   "INT"
+  ],
+  [
+   77,
+   262,
+   0,
+   263,
+   5,
+   "INT"
+  ],
+  [
+   78,
+   261,
+   0,
+   263,
+   0,
+   "LATENT"
+  ],
+  [
+   79,
+   263,
+   0,
+   264,
+   1,
+   "LATENT"
+  ],
+  [
+   80,
+   264,
+   0,
+   265,
+   0,
+   "MODEL"
+  ],
+  [
+   81,
+   260,
+   0,
+   265,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   82,
+   266,
+   0,
+   267,
+   0,
+   "NOISE"
+  ],
+  [
+   83,
+   265,
+   0,
+   267,
+   1,
+   "GUIDER"
+  ],
+  [
+   84,
+   264,
+   1,
+   267,
+   4,
+   "LATENT"
+  ],
+  [
+   85,
+   267,
+   0,
+   268,
+   0,
+   "LATENT"
+  ],
+  [
+   86,
+   267,
+   0,
+   114,
+   6,
+   "LATENT"
+  ],
+  [
+   87,
+   103,
+   0,
+   280,
+   0,
+   "CLIP"
+  ],
+  [
+   88,
+   104,
+   0,
+   280,
+   6,
+   "VAE"
+  ],
+  [
+   89,
+   105,
+   0,
+   280,
+   7,
+   "VAE"
+  ],
+  [
+   90,
+   101,
+   0,
+   280,
+   9,
+   "IMAGE"
+  ],
+  [
+   91,
+   102,
+   0,
+   280,
+   10,
+   "IMAGE"
+  ],
+  [
+   92,
+   111,
+   0,
+   284,
+   0,
+   "MODEL"
+  ],
+  [
+   93,
+   112,
+   0,
+   287,
+   2,
+   "SAMPLER"
+  ],
+  [
+   94,
+   113,
+   0,
+   287,
+   3,
+   "SIGMAS"
+  ],
+  [
+   95,
+   280,
+   1,
+   281,
+   0,
+   "LATENT"
+  ],
+  [
+   96,
+   282,
+   0,
+   281,
+   9,
+   "INT"
+  ],
+  [
+   97,
+   282,
+   0,
+   283,
+   5,
+   "INT"
+  ],
+  [
+   98,
+   281,
+   0,
+   283,
+   0,
+   "LATENT"
+  ],
+  [
+   99,
+   283,
+   0,
+   284,
+   1,
+   "LATENT"
+  ],
+  [
+   100,
+   284,
+   0,
+   285,
+   0,
+   "MODEL"
+  ],
+  [
+   101,
+   280,
+   0,
+   285,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   102,
+   286,
+   0,
+   287,
+   0,
+   "NOISE"
+  ],
+  [
+   103,
+   285,
+   0,
+   287,
+   1,
+   "GUIDER"
+  ],
+  [
+   104,
+   284,
+   1,
+   287,
+   4,
+   "LATENT"
+  ],
+  [
+   105,
+   287,
+   0,
+   288,
+   0,
+   "LATENT"
+  ],
+  [
+   106,
+   287,
+   0,
+   114,
+   7,
+   "LATENT"
+  ],
+  [
+   107,
+   103,
+   0,
+   300,
+   0,
+   "CLIP"
+  ],
+  [
+   108,
+   104,
+   0,
+   300,
+   6,
+   "VAE"
+  ],
+  [
+   109,
+   105,
+   0,
+   300,
+   7,
+   "VAE"
+  ],
+  [
+   110,
+   101,
+   0,
+   300,
+   9,
+   "IMAGE"
+  ],
+  [
+   111,
+   102,
+   0,
+   300,
+   10,
+   "IMAGE"
+  ],
+  [
+   112,
+   111,
+   0,
+   304,
+   0,
+   "MODEL"
+  ],
+  [
+   113,
+   112,
+   0,
+   307,
+   2,
+   "SAMPLER"
+  ],
+  [
+   114,
+   113,
+   0,
+   307,
+   3,
+   "SIGMAS"
+  ],
+  [
+   115,
+   300,
+   1,
+   301,
+   0,
+   "LATENT"
+  ],
+  [
+   116,
+   302,
+   0,
+   301,
+   9,
+   "INT"
+  ],
+  [
+   117,
+   302,
+   0,
+   303,
+   5,
+   "INT"
+  ],
+  [
+   118,
+   301,
+   0,
+   303,
+   0,
+   "LATENT"
+  ],
+  [
+   119,
+   303,
+   0,
+   304,
+   1,
+   "LATENT"
+  ],
+  [
+   120,
+   304,
+   0,
+   305,
+   0,
+   "MODEL"
+  ],
+  [
+   121,
+   300,
+   0,
+   305,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   122,
+   306,
+   0,
+   307,
+   0,
+   "NOISE"
+  ],
+  [
+   123,
+   305,
+   0,
+   307,
+   1,
+   "GUIDER"
+  ],
+  [
+   124,
+   304,
+   1,
+   307,
+   4,
+   "LATENT"
+  ],
+  [
+   125,
+   307,
+   0,
+   308,
+   0,
+   "LATENT"
+  ],
+  [
+   126,
+   307,
+   0,
+   114,
+   8,
+   "LATENT"
+  ],
+  [
+   127,
+   207,
+   0,
+   221,
+   10,
+   "LATENT"
+  ],
+  [
+   128,
+   227,
+   0,
+   241,
+   10,
+   "LATENT"
+  ],
+  [
+   129,
+   247,
+   0,
+   261,
+   10,
+   "LATENT"
+  ],
+  [
+   130,
+   267,
+   0,
+   281,
+   10,
+   "LATENT"
+  ],
+  [
+   131,
+   287,
+   0,
+   301,
+   10,
+   "LATENT"
+  ],
+  [
+   133,
+   104,
+   0,
+   115,
+   1,
+   "VAE"
+  ],
+  [
+   135,
+   105,
+   0,
+   116,
+   1,
+   "VAE"
+  ],
+  [
+   136,
+   115,
+   0,
+   117,
+   0,
+   "IMAGE"
+  ],
+  [
+   137,
+   116,
+   0,
+   117,
+   6,
+   "AUDIO"
+  ],
+  [
+   138,
+   114,
+   0,
+   310,
+   0,
+   "LATENT"
+  ],
+  [
+   139,
+   310,
+   0,
+   115,
+   0,
+   "LATENT"
+  ],
+  [
+   140,
+   310,
+   0,
+   116,
+   0,
+   "LATENT"
+  ]
+ ],
+ "nodes": [
+  {
+   "id": 101,
+   "type": "LoadImage",
+   "pos": [
+    60,
+    60
+   ],
+   "size": [
+    282,
+    322
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "image",
+     "type": "COMBO",
+     "widget": {
+      "name": "image"
+     },
+     "link": null
+    },
+    {
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      10,
+      30,
+      50,
+      70,
+      90,
+      110
+     ]
+    },
+    {
+     "name": "MASK",
+     "type": "MASK",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadImage"
+   },
+   "widgets_values": [
+    "jaisal_portrait_00001_.png",
+    "image"
+   ]
+  },
+  {
+   "id": 102,
+   "type": "LoadImage",
+   "pos": [
+    60,
+    420
+   ],
+   "size": [
+    282,
+    322
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "image",
+     "type": "COMBO",
+     "widget": {
+      "name": "image"
+     },
+     "link": null
+    },
+    {
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      11,
+      31,
+      51,
+      71,
+      91,
+      111
+     ]
+    },
+    {
+     "name": "MASK",
+     "type": "MASK",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadImage"
+   },
+   "widgets_values": [
+    "ep1_env_00071_.png",
+    "image"
+   ]
+  },
+  {
+   "id": 103,
+   "type": "CLIPLoader",
+   "pos": [
+    420,
+    60
+   ],
+   "size": [
+    360,
+    98
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "clip_name"
+     },
+     "link": null
+    },
+    {
+     "name": "type",
+     "type": "COMBO",
+     "widget": {
+      "name": "type"
+     },
+     "link": null
+    },
+    {
+     "name": "device",
+     "type": "COMBO",
+     "widget": {
+      "name": "device"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CLIP",
+     "type": "CLIP",
+     "links": [
+      7,
+      27,
+      47,
+      67,
+      87,
+      107
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPLoader"
+   },
+   "widgets_values": [
+    "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+    "minimax",
+    "default"
+   ]
+  },
+  {
+   "id": 104,
+   "type": "VAELoader",
+   "pos": [
+    420,
+    200
+   ],
+   "size": [
+    360,
+    58
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "vae_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "vae_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "VAE",
+     "type": "VAE",
+     "links": [
+      8,
+      28,
+      48,
+      68,
+      88,
+      108,
+      133
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAELoader"
+   },
+   "widgets_values": [
+    "minimax_h3_video_vae_int8_convrot.safetensors"
+   ]
+  },
+  {
+   "id": 105,
+   "type": "VAELoader",
+   "pos": [
+    420,
+    290
+   ],
+   "size": [
+    360,
+    58
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "vae_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "vae_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "VAE",
+     "type": "VAE",
+     "links": [
+      9,
+      29,
+      49,
+      69,
+      89,
+      109,
+      135
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAELoader"
+   },
+   "widgets_values": [
+    "minimax_h3_audio_vae_fp32.safetensors"
+   ]
+  },
+  {
+   "id": 106,
+   "type": "UNETLoader",
+   "pos": [
+    420,
+    420
+   ],
+   "size": [
+    360,
+    78
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "unet_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "unet_name"
+     },
+     "link": null
+    },
+    {
+     "name": "weight_dtype",
+     "type": "COMBO",
+     "widget": {
+      "name": "weight_dtype"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      1
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "UNETLoader"
+   },
+   "widgets_values": [
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "default"
+   ]
+  },
+  {
+   "id": 107,
+   "type": "MiniMaxChunkFeedForward",
+   "pos": [
+    820,
+    60
+   ],
+   "size": [
+    320,
+    82
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 1
+    },
+    {
+     "name": "chunks",
+     "type": "INT",
+     "widget": {
+      "name": "chunks"
+     },
+     "link": null
+    },
+    {
+     "name": "seq_threshold",
+     "type": "INT",
+     "widget": {
+      "name": "seq_threshold"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      2
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxChunkFeedForward"
+   },
+   "widgets_values": [
+    4,
+    2048
+   ]
+  },
+  {
+   "id": 108,
+   "type": "MiniMaxLowVRAMAttention",
+   "pos": [
+    820,
+    180
+   ],
+   "size": [
+    320,
+    60
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 2
+    },
+    {
+     "name": "head_chunks",
+     "type": "INT",
+     "widget": {
+      "name": "head_chunks"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      3
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxLowVRAMAttention"
+   },
+   "widgets_values": [
+    4
+   ]
+  },
+  {
+   "id": 109,
+   "type": "MiniMaxH3MemoryEfficientSageAttentionPatch",
+   "pos": [
+    820,
+    280
+   ],
+   "size": [
+    320,
+    40
+   ],
+   "flags": {},
+   "order": 9,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 3
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      4
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxH3MemoryEfficientSageAttentionPatch"
+   }
+  },
+  {
+   "id": 110,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    820,
+    360
+   ],
+   "size": [
+    360,
+    100
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 4
+    },
+    {
+     "name": "lora_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "lora_name"
+     },
+     "link": null
+    },
+    {
+     "name": "strength",
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      5
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly"
+   },
+   "widgets_values": [
+    "minimaxloras\\turbo\\minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_resized_avg_rank_64_bf16.safetensors",
+    1.0
+   ]
+  },
+  {
+   "id": 111,
+   "type": "MiniMaxH3SigmaShift",
+   "pos": [
+    820,
+    500
+   ],
+   "size": [
+    282,
+    82
+   ],
+   "flags": {},
+   "order": 11,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 5
+    },
+    {
+     "name": "shift_video",
+     "type": "FLOAT",
+     "widget": {
+      "name": "shift_video"
+     },
+     "link": null
+    },
+    {
+     "name": "shift_audio",
+     "type": "FLOAT",
+     "widget": {
+      "name": "shift_audio"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      6,
+      12,
+      32,
+      52,
+      72,
+      92,
+      112
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxH3SigmaShift"
+   },
+   "widgets_values": [
+    12,
+    3
+   ]
+  },
+  {
+   "id": 112,
+   "type": "KSamplerSelect",
+   "pos": [
+    820,
+    620
+   ],
+   "size": [
+    300,
+    60
+   ],
+   "flags": {},
+   "order": 12,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "sampler_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "sampler_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "SAMPLER",
+     "type": "SAMPLER",
+     "links": [
+      13,
+      33,
+      53,
+      73,
+      93,
+      113
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "KSamplerSelect"
+   },
+   "widgets_values": [
+    "er_sde"
+   ]
+  },
+  {
+   "id": 113,
+   "type": "BasicScheduler",
+   "pos": [
+    820,
+    720
+   ],
+   "size": [
+    270,
+    110
+   ],
+   "flags": {},
+   "order": 13,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 6
+    },
+    {
+     "name": "scheduler",
+     "type": "COMBO",
+     "widget": {
+      "name": "scheduler"
+     },
+     "link": null
+    },
+    {
+     "name": "steps",
+     "type": "INT",
+     "widget": {
+      "name": "steps"
+     },
+     "link": null
+    },
+    {
+     "name": "denoise",
+     "type": "FLOAT",
+     "widget": {
+      "name": "denoise"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "SIGMAS",
+     "type": "SIGMAS",
+     "links": [
+      14,
+      34,
+      54,
+      74,
+      94,
+      114
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BasicScheduler"
+   },
+   "widgets_values": [
+    "beta",
+    8,
+    1
+   ]
+  },
+  {
+   "id": 114,
+   "type": "MiniMaxH3NativeLatentTimelineConcatT8Advanced",
+   "pos": [
+    1240,
+    60
+   ],
+   "size": [
+    380,
+    260
+   ],
+   "flags": {},
+   "order": 14,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "first_segment",
+     "type": "LATENT",
+     "link": 26
+    },
+    {
+     "name": "second_segment",
+     "type": "LATENT",
+     "link": 46
+    },
+    {
+     "name": "output_device",
+     "type": "COMBO",
+     "widget": {
+      "name": "output_device"
+     },
+     "link": null
+    },
+    {
+     "name": "require_identical_metadata",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "require_identical_metadata"
+     },
+     "link": null
+    },
+    {
+     "name": "additional_segments",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "additional_segments.segment_0",
+     "type": "LATENT",
+     "link": 66
+    },
+    {
+     "name": "additional_segments.segment_1",
+     "type": "LATENT",
+     "link": 86
+    },
+    {
+     "name": "additional_segments.segment_2",
+     "type": "LATENT",
+     "link": 106
+    },
+    {
+     "name": "additional_segments.segment_3",
+     "type": "LATENT",
+     "link": 126
+    }
+   ],
+   "outputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      138
+     ]
+    },
+    {
+     "name": "total_frame_count",
+     "type": "INT",
+     "links": []
+    },
+    {
+     "name": "segment_count",
+     "type": "INT",
+     "links": []
+    },
+    {
+     "name": "audio_latent_steps",
+     "type": "INT",
+     "links": []
+    },
+    {
+     "name": "report_json",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxH3NativeLatentTimelineConcatT8Advanced"
+   },
+   "widgets_values": [
+    "preserve_first",
+    false
+   ]
+  },
+  {
+   "id": 115,
+   "type": "VAEDecode",
+   "pos": [
+    1240,
+    400
+   ],
+   "size": [
+    240,
+    70
+   ],
+   "flags": {},
+   "order": 15,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 139
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 133
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      136
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAEDecode"
+   }
+  },
+  {
+   "id": 116,
+   "type": "VAEDecodeAudio",
+   "pos": [
+    1240,
+    520
+   ],
+   "size": [
+    240,
+    70
+   ],
+   "flags": {},
+   "order": 16,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 140
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 135
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      137
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAEDecodeAudio"
+   }
+  },
+  {
+   "id": 117,
+   "type": "VHS_VideoCombine",
+   "pos": [
+    1560,
+    60
+   ],
+   "size": [
+    420,
+    420
+   ],
+   "flags": {},
+   "order": 17,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 136
+    },
+    {
+     "name": "frame_rate",
+     "type": "FLOAT",
+     "widget": {
+      "name": "frame_rate"
+     },
+     "link": null
+    },
+    {
+     "name": "loop_count",
+     "type": "INT",
+     "widget": {
+      "name": "loop_count"
+     },
+     "link": null
+    },
+    {
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "name": "format",
+     "type": "COMBO",
+     "widget": {
+      "name": "format"
+     },
+     "link": null
+    },
+    {
+     "name": "pingpong",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "pingpong"
+     },
+     "link": null
+    },
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 137
+    },
+    {
+     "name": "crf",
+     "type": "INT",
+     "widget": {
+      "name": "crf"
+     },
+     "link": null
+    },
+    {
+     "name": "pix_fmt",
+     "type": "COMBO",
+     "widget": {
+      "name": "pix_fmt"
+     },
+     "link": null
+    },
+    {
+     "name": "save_metadata",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "save_metadata"
+     },
+     "link": null
+    },
+    {
+     "name": "trim_to_audio",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "trim_to_audio"
+     },
+     "link": null
+    },
+    {
+     "name": "save_output",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "save_output"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "Filenames",
+     "type": "VHS_FILENAMES",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VHS_VideoCombine"
+   },
+   "widgets_values": {
+    "frame_rate": 24,
+    "loop_count": 0,
+    "filename_prefix": "h3_drift90_90s",
+    "format": "video/h264-mp4",
+    "pix_fmt": "yuv420p",
+    "crf": 16,
+    "save_metadata": true,
+    "trim_to_audio": false,
+    "pingpong": false,
+    "save_output": true
+   }
+  },
+  {
+   "id": 200,
+   "type": "MiniMaxH3ReferenceToVideo",
+   "pos": [
+    1150,
+    60
+   ],
+   "size": [
+    360,
+    340
+   ],
+   "flags": {},
+   "order": 100,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 7
+    },
+    {
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": null
+    },
+    {
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": null
+    },
+    {
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": null
+    },
+    {
+     "name": "length",
+     "type": "INT",
+     "widget": {
+      "name": "length"
+     },
+     "link": null
+    },
+    {
+     "name": "ref_image_size",
+     "type": "COMBO",
+     "widget": {
+      "name": "ref_image_size"
+     },
+     "link": null
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 8
+    },
+    {
+     "name": "audio_vae",
+     "type": "VAE",
+     "link": 9
+    },
+    {
+     "name": "ref_images",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_images.ref_image_0",
+     "type": "IMAGE",
+     "link": 10
+    },
+    {
+     "name": "ref_images.ref_image_1",
+     "type": "IMAGE",
+     "link": 11
+    },
+    {
+     "name": "ref_images.ref_image_2",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_videos",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_videos.ref_video_0",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_video_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_video_audios.ref_video_audio_0",
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "name": "ref_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_audios.ref_audio_0",
+     "type": "AUDIO",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      21
+     ]
+    },
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      15
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxH3ReferenceToVideo"
+   },
+   "widgets_values": [
+    "subject_definitions:\n<Subject 1> is the adult man shown in <Picture 1>. Preserve his face, hair, build and identity exactly; do not change his age or gender.\n<Picture 2> is the background environment only; it contains no subject and supplies the location and lighting, furniture and props exactly as shown.\nsummary:\n[reference generation] <Subject 1> sits on the bed in the environment of <Picture 2>, holds a ceramic mug of coffee, sips slowly, sets the mug down beside him on the bed, and speaks a short monologue to camera in a calm conversational tone.\nretention_analysis:\n<Subject 1>: fully_preserved (face, hair, build, identity)\n<Picture 2>: background_preserved (location, lighting, palette, furniture, every prop in its place)\ndetailed_description:\n[Shot 1] At 00:00.000 A medium shot: <Subject 1> sits on the edge of the bed in the environment of <Picture 2>, a ceramic mug of coffee in both hands. He takes a slow sip, holds it, sets the mug down on the bed beside him, leans back slightly, and looks toward the camera. He speaks in a calm, conversational tone: \"They keep saying the heat in India is getting worse. The year Delhi crossed fifty degrees for the fourth straight week, I finally started paying attention.\" His expression is serious but unhurried. Soft consistent light from the room, camera nearly still with a very slow push-in.\noverall_soundscape: a ceiling or table fan hum, a distant city murmur through the window, the quiet ceramic clink of a mug set down, natural room tone.\nnon_diegetic_music: NO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.",
+    480,
+    864,
+    362,
+    "max"
+   ]
+  },
+  {
+   "id": 201,
+   "type": "H3ClownContextExperimental",
+   "pos": [
+    1150,
+    480
+   ],
+   "size": [
+    360,
+    220
+   ],
+   "flags": {},
+   "order": 101,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 15
+    },
+    {
+     "name": "head_frames",
+     "type": "INT",
+     "widget": {
+      "name": "head_frames"
+     },
+     "link": null
+    },
+    {
+     "name": "drop_last",
+     "type": "INT",
+     "widget": {
+      "name": "drop_last"
+     },
+     "link": null
+    },
+    {
+     "name": "drop_first",
+     "type": "INT",
+     "widget": {
+      "name": "drop_first"
+     },
+     "link": null
+    },
+    {
+     "name": "hold_audio",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "hold_audio"
+     },
+     "link": null
+    },
+    {
+     "name": "first_shot",
+     "type": "INT",
+     "widget": {
+      "name": "first_shot"
+     },
+     "link": null
+    },
+    {
+     "name": "audio_drop_last",
+     "type": "INT",
+     "widget": {
+      "name": "audio_drop_last"
+     },
+     "link": null
+    },
+    {
+     "name": "audio_feather_ticks",
+     "type": "INT",
+     "widget": {
+      "name": "audio_feather_ticks"
+     },
+     "link": null
+    },
+    {
+     "name": "degradation_protection",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "degradation_protection"
+     },
+     "link": null
+    },
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "link": 16
+    },
+    {
+     "name": "previous_shot",
+     "type": "LATENT",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      18
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownContextExperimental"
+   },
+   "widgets_values": [
+    39,
+    17,
+    0,
+    false,
+    1,
+    0,
+    0,
+    true
+   ]
+  },
+  {
+   "id": 202,
+   "type": "H3ClownShotCounter",
+   "pos": [
+    1150,
+    740
+   ],
+   "size": [
+    360,
+    140
+   ],
+   "flags": {},
+   "order": 102,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "widget": {
+      "name": "shot_number"
+     },
+     "link": null
+    },
+    {
+     "name": "shot_counter",
+     "type": "COMBO",
+     "widget": {
+      "name": "shot_counter"
+     },
+     "link": null
+    },
+    {
+     "name": "use_classic_counter",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "use_classic_counter"
+     },
+     "link": null
+    },
+    {
+     "name": "latent_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "latent_prefix"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "links": [
+      16,
+      17
+     ]
+    },
+    {
+     "name": "previous_shot",
+     "type": "INT",
+     "links": []
+    },
+    {
+     "name": "continuation",
+     "type": "BOOLEAN",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownShotCounter"
+   },
+   "widgets_values": [
+    1,
+    "follow motion context",
+    true,
+    "h3_ref2va/clip"
+   ]
+  },
+  {
+   "id": 203,
+   "type": "H3ClownKeyframe",
+   "pos": [
+    1150,
+    920
+   ],
+   "size": [
+    360,
+    180
+   ],
+   "flags": {},
+   "order": 103,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 18
+    },
+    {
+     "name": "enabled",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enabled"
+     },
+     "link": null
+    },
+    {
+     "name": "placement",
+     "type": "COMBO",
+     "widget": {
+      "name": "placement"
+     },
+     "link": null
+    },
+    {
+     "name": "source_clip",
+     "type": "INT",
+     "widget": {
+      "name": "source_clip"
+     },
+     "link": null
+    },
+    {
+     "name": "keyframe",
+     "type": "LATENT",
+     "link": null
+    },
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "link": 17
+    },
+    {
+     "name": "latent_folder",
+     "type": "STRING",
+     "widget": {
+      "name": "latent_folder"
+     },
+     "link": null
+    },
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      19
+     ]
+    },
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownKeyframe"
+   },
+   "widgets_values": [
+    true,
+    "keystone front + capstone back",
+    1,
+    "h3_ref2va"
+   ]
+  },
+  {
+   "id": 204,
+   "type": "H3ClownLateLock",
+   "pos": [
+    1150,
+    1140
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 104,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 12
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 19
+    },
+    {
+     "name": "swap_step",
+     "type": "INT",
+     "widget": {
+      "name": "swap_step"
+     },
+     "link": null
+    },
+    {
+     "name": "slots",
+     "type": "COMBO",
+     "widget": {
+      "name": "slots"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      20
+     ]
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "links": [
+      24
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownLateLock"
+   },
+   "widgets_values": [
+    4,
+    "capstone slot (back)"
+   ]
+  },
+  {
+   "id": 205,
+   "type": "BasicGuider",
+   "pos": [
+    1150,
+    1280
+   ],
+   "size": [
+    270,
+    70
+   ],
+   "flags": {},
+   "order": 105,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 20
+    },
+    {
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 21
+    }
+   ],
+   "outputs": [
+    {
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      23
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BasicGuider"
+   }
+  },
+  {
+   "id": 206,
+   "type": "RandomNoise",
+   "pos": [
+    1150,
+    1390
+   ],
+   "size": [
+    288,
+    82
+   ],
+   "flags": {},
+   "order": 106,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise_seed",
+     "type": "INT",
+     "widget": {
+      "name": "noise_seed"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      22
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "RandomNoise"
+   },
+   "widgets_values": [
+    2111,
+    "fixed"
+   ]
+  },
+  {
+   "id": 207,
+   "type": "SamplerCustomAdvanced",
+   "pos": [
+    1150,
+    1510
+   ],
+   "size": [
+    300,
+    200
+   ],
+   "flags": {},
+   "order": 107,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise",
+     "type": "NOISE",
+     "link": 22
+    },
+    {
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 23
+    },
+    {
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 13
+    },
+    {
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 14
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 24
+    }
+   ],
+   "outputs": [
+    {
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      25,
+      26,
+      127
+     ]
+    },
+    {
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SamplerCustomAdvanced"
+   }
+  },
+  {
+   "id": 208,
+   "type": "GeiruSaveLatent",
+   "pos": [
+    1150,
+    1750
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 108,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 25
+    },
+    {
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "name": "clip_index",
+     "type": "INT",
+     "widget": {
+      "name": "clip_index"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "latent_path",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "GeiruSaveLatent"
+   },
+   "widgets_values": [
+    "h3_ref2va/clip",
+    1
+   ]
+  },
+  {
+   "id": 220,
+   "type": "MiniMaxH3ReferenceToVideo",
+   "pos": [
+    1670,
+    60
+   ],
+   "size": [
+    360,
+    340
+   ],
+   "flags": {},
+   "order": 120,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 27
+    },
+    {
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": null
+    },
+    {
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": null
+    },
+    {
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": null
+    },
+    {
+     "name": "length",
+     "type": "INT",
+     "widget": {
+      "name": "length"
+     },
+     "link": null
+    },
+    {
+     "name": "ref_image_size",
+     "type": "COMBO",
+     "widget": {
+      "name": "ref_image_size"
+     },
+     "link": null
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 28
+    },
+    {
+     "name": "audio_vae",
+     "type": "VAE",
+     "link": 29
+    },
+    {
+     "name": "ref_images",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_images.ref_image_0",
+     "type": "IMAGE",
+     "link": 30
+    },
+    {
+     "name": "ref_images.ref_image_1",
+     "type": "IMAGE",
+     "link": 31
+    },
+    {
+     "name": "ref_images.ref_image_2",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_videos",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_videos.ref_video_0",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_video_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_video_audios.ref_video_audio_0",
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "name": "ref_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_audios.ref_audio_0",
+     "type": "AUDIO",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      41
+     ]
+    },
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      35
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxH3ReferenceToVideo"
+   },
+   "widgets_values": [
+    "subject_definitions:\n<Subject 1> is the adult man shown in <Picture 1>. Preserve his face, hair, build and identity exactly; do not change his age or gender.\n<Picture 2> is the background environment only; it contains no subject and supplies the location and lighting, furniture and props exactly as shown.\nsummary:\n[reference generation] <Subject 1> stands up from the bed in the environment of <Picture 2>, walks slowly around the room past the desk, turns back toward the camera mid-room, and speaks a short line of dialogue.\nretention_analysis:\n<Subject 1>: fully_preserved (face, hair, build, identity)\n<Picture 2>: background_preserved (location, lighting, palette, furniture, every prop in its place)\ndetailed_description:\n[Shot 1] At 00:00.000 <Subject 1> rises from the bed in the environment of <Picture 2>, the mug still on the bed where he left it. He walks slowly around the room, passing the desk, his gaze moving over the furniture, and stops mid-room turning back toward the camera. He speaks in a conversational tone: \"It is not just the temperature anymore. It is the power cut at three in the morning, and the well running dry two months earlier than my father's generation knew.\" Natural room light, camera follows him at a slow walking pace then holds.\noverall_soundscape: footsteps on the floor, the fan hum, a car horn far outside, natural room tone.\nnon_diegetic_music: NO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.",
+    480,
+    864,
+    362,
+    "max"
+   ]
+  },
+  {
+   "id": 221,
+   "type": "H3ClownContextExperimental",
+   "pos": [
+    1670,
+    480
+   ],
+   "size": [
+    360,
+    220
+   ],
+   "flags": {},
+   "order": 121,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 35
+    },
+    {
+     "name": "head_frames",
+     "type": "INT",
+     "widget": {
+      "name": "head_frames"
+     },
+     "link": null
+    },
+    {
+     "name": "drop_last",
+     "type": "INT",
+     "widget": {
+      "name": "drop_last"
+     },
+     "link": null
+    },
+    {
+     "name": "drop_first",
+     "type": "INT",
+     "widget": {
+      "name": "drop_first"
+     },
+     "link": null
+    },
+    {
+     "name": "hold_audio",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "hold_audio"
+     },
+     "link": null
+    },
+    {
+     "name": "first_shot",
+     "type": "INT",
+     "widget": {
+      "name": "first_shot"
+     },
+     "link": null
+    },
+    {
+     "name": "audio_drop_last",
+     "type": "INT",
+     "widget": {
+      "name": "audio_drop_last"
+     },
+     "link": null
+    },
+    {
+     "name": "audio_feather_ticks",
+     "type": "INT",
+     "widget": {
+      "name": "audio_feather_ticks"
+     },
+     "link": null
+    },
+    {
+     "name": "degradation_protection",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "degradation_protection"
+     },
+     "link": null
+    },
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "link": 36
+    },
+    {
+     "name": "previous_shot",
+     "type": "LATENT",
+     "link": 127
+    }
+   ],
+   "outputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      38
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownContextExperimental"
+   },
+   "widgets_values": [
+    39,
+    17,
+    0,
+    false,
+    1,
+    0,
+    0,
+    true
+   ]
+  },
+  {
+   "id": 222,
+   "type": "H3ClownShotCounter",
+   "pos": [
+    1670,
+    740
+   ],
+   "size": [
+    360,
+    140
+   ],
+   "flags": {},
+   "order": 122,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "widget": {
+      "name": "shot_number"
+     },
+     "link": null
+    },
+    {
+     "name": "shot_counter",
+     "type": "COMBO",
+     "widget": {
+      "name": "shot_counter"
+     },
+     "link": null
+    },
+    {
+     "name": "use_classic_counter",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "use_classic_counter"
+     },
+     "link": null
+    },
+    {
+     "name": "latent_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "latent_prefix"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "links": [
+      36,
+      37
+     ]
+    },
+    {
+     "name": "previous_shot",
+     "type": "INT",
+     "links": []
+    },
+    {
+     "name": "continuation",
+     "type": "BOOLEAN",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownShotCounter"
+   },
+   "widgets_values": [
+    2,
+    "follow motion context",
+    true,
+    "h3_ref2va/clip"
+   ]
+  },
+  {
+   "id": 223,
+   "type": "H3ClownKeyframe",
+   "pos": [
+    1670,
+    920
+   ],
+   "size": [
+    360,
+    180
+   ],
+   "flags": {},
+   "order": 123,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 38
+    },
+    {
+     "name": "enabled",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enabled"
+     },
+     "link": null
+    },
+    {
+     "name": "placement",
+     "type": "COMBO",
+     "widget": {
+      "name": "placement"
+     },
+     "link": null
+    },
+    {
+     "name": "source_clip",
+     "type": "INT",
+     "widget": {
+      "name": "source_clip"
+     },
+     "link": null
+    },
+    {
+     "name": "keyframe",
+     "type": "LATENT",
+     "link": null
+    },
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "link": 37
+    },
+    {
+     "name": "latent_folder",
+     "type": "STRING",
+     "widget": {
+      "name": "latent_folder"
+     },
+     "link": null
+    },
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      39
+     ]
+    },
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownKeyframe"
+   },
+   "widgets_values": [
+    true,
+    "keystone front + capstone back",
+    1,
+    "h3_ref2va"
+   ]
+  },
+  {
+   "id": 224,
+   "type": "H3ClownLateLock",
+   "pos": [
+    1670,
+    1140
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 124,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 32
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 39
+    },
+    {
+     "name": "swap_step",
+     "type": "INT",
+     "widget": {
+      "name": "swap_step"
+     },
+     "link": null
+    },
+    {
+     "name": "slots",
+     "type": "COMBO",
+     "widget": {
+      "name": "slots"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      40
+     ]
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "links": [
+      44
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownLateLock"
+   },
+   "widgets_values": [
+    4,
+    "capstone slot (back)"
+   ]
+  },
+  {
+   "id": 225,
+   "type": "BasicGuider",
+   "pos": [
+    1670,
+    1280
+   ],
+   "size": [
+    270,
+    70
+   ],
+   "flags": {},
+   "order": 125,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 40
+    },
+    {
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 41
+    }
+   ],
+   "outputs": [
+    {
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      43
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BasicGuider"
+   }
+  },
+  {
+   "id": 226,
+   "type": "RandomNoise",
+   "pos": [
+    1670,
+    1390
+   ],
+   "size": [
+    288,
+    82
+   ],
+   "flags": {},
+   "order": 126,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise_seed",
+     "type": "INT",
+     "widget": {
+      "name": "noise_seed"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      42
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "RandomNoise"
+   },
+   "widgets_values": [
+    2222,
+    "fixed"
+   ]
+  },
+  {
+   "id": 227,
+   "type": "SamplerCustomAdvanced",
+   "pos": [
+    1670,
+    1510
+   ],
+   "size": [
+    300,
+    200
+   ],
+   "flags": {},
+   "order": 127,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise",
+     "type": "NOISE",
+     "link": 42
+    },
+    {
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 43
+    },
+    {
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 33
+    },
+    {
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 34
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 44
+    }
+   ],
+   "outputs": [
+    {
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      45,
+      46,
+      128
+     ]
+    },
+    {
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SamplerCustomAdvanced"
+   }
+  },
+  {
+   "id": 228,
+   "type": "GeiruSaveLatent",
+   "pos": [
+    1670,
+    1750
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 128,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 45
+    },
+    {
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "name": "clip_index",
+     "type": "INT",
+     "widget": {
+      "name": "clip_index"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "latent_path",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "GeiruSaveLatent"
+   },
+   "widgets_values": [
+    "h3_ref2va/clip",
+    2
+   ]
+  },
+  {
+   "id": 240,
+   "type": "MiniMaxH3ReferenceToVideo",
+   "pos": [
+    2190,
+    60
+   ],
+   "size": [
+    360,
+    340
+   ],
+   "flags": {},
+   "order": 140,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 47
+    },
+    {
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": null
+    },
+    {
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": null
+    },
+    {
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": null
+    },
+    {
+     "name": "length",
+     "type": "INT",
+     "widget": {
+      "name": "length"
+     },
+     "link": null
+    },
+    {
+     "name": "ref_image_size",
+     "type": "COMBO",
+     "widget": {
+      "name": "ref_image_size"
+     },
+     "link": null
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 48
+    },
+    {
+     "name": "audio_vae",
+     "type": "VAE",
+     "link": 49
+    },
+    {
+     "name": "ref_images",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_images.ref_image_0",
+     "type": "IMAGE",
+     "link": 50
+    },
+    {
+     "name": "ref_images.ref_image_1",
+     "type": "IMAGE",
+     "link": 51
+    },
+    {
+     "name": "ref_images.ref_image_2",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_videos",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_videos.ref_video_0",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_video_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_video_audios.ref_video_audio_0",
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "name": "ref_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_audios.ref_audio_0",
+     "type": "AUDIO",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      61
+     ]
+    },
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      55
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxH3ReferenceToVideo"
+   },
+   "widgets_values": [
+    "subject_definitions:\n<Subject 1> is the adult man shown in <Picture 1>. Preserve his face, hair, build and identity exactly; do not change his age or gender.\n<Picture 2> is the background environment only; it contains no subject and supplies the location and lighting, furniture and props exactly as shown.\nsummary:\n[reference generation] <Subject 1> walks to the desk in the environment of <Picture 2>, sits down in the chair, rests his elbows on his knees, glances out the window for a moment, then speaks a short monologue to camera.\nretention_analysis:\n<Subject 1>: fully_preserved (face, hair, build, identity)\n<Picture 2>: background_preserved (location, lighting, palette, furniture, every prop in its place)\ndetailed_description:\n[Shot 1] At 00:00.000 <Subject 1> crosses the environment of <Picture 2> to the desk, lowers himself into the chair, rests his elbows on his knees and looks out the window for two slow seconds. He turns back to the camera and speaks, quiet and measured: \"My grandfather farmed in this heat. But even he never saw a summer where the rice failed twice in one season.\" The room light stays consistent, the chair creaks softly as he settles, camera holds steady at medium distance.\noverall_soundscape: the soft creak of a chair, the fan hum, a distant temple bell once, natural room tone.\nnon_diegetic_music: NO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.",
+    480,
+    864,
+    362,
+    "max"
+   ]
+  },
+  {
+   "id": 241,
+   "type": "H3ClownContextExperimental",
+   "pos": [
+    2190,
+    480
+   ],
+   "size": [
+    360,
+    220
+   ],
+   "flags": {},
+   "order": 141,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 55
+    },
+    {
+     "name": "head_frames",
+     "type": "INT",
+     "widget": {
+      "name": "head_frames"
+     },
+     "link": null
+    },
+    {
+     "name": "drop_last",
+     "type": "INT",
+     "widget": {
+      "name": "drop_last"
+     },
+     "link": null
+    },
+    {
+     "name": "drop_first",
+     "type": "INT",
+     "widget": {
+      "name": "drop_first"
+     },
+     "link": null
+    },
+    {
+     "name": "hold_audio",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "hold_audio"
+     },
+     "link": null
+    },
+    {
+     "name": "first_shot",
+     "type": "INT",
+     "widget": {
+      "name": "first_shot"
+     },
+     "link": null
+    },
+    {
+     "name": "audio_drop_last",
+     "type": "INT",
+     "widget": {
+      "name": "audio_drop_last"
+     },
+     "link": null
+    },
+    {
+     "name": "audio_feather_ticks",
+     "type": "INT",
+     "widget": {
+      "name": "audio_feather_ticks"
+     },
+     "link": null
+    },
+    {
+     "name": "degradation_protection",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "degradation_protection"
+     },
+     "link": null
+    },
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "link": 56
+    },
+    {
+     "name": "previous_shot",
+     "type": "LATENT",
+     "link": 128
+    }
+   ],
+   "outputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      58
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownContextExperimental"
+   },
+   "widgets_values": [
+    39,
+    17,
+    0,
+    false,
+    1,
+    0,
+    0,
+    true
+   ]
+  },
+  {
+   "id": 242,
+   "type": "H3ClownShotCounter",
+   "pos": [
+    2190,
+    740
+   ],
+   "size": [
+    360,
+    140
+   ],
+   "flags": {},
+   "order": 142,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "widget": {
+      "name": "shot_number"
+     },
+     "link": null
+    },
+    {
+     "name": "shot_counter",
+     "type": "COMBO",
+     "widget": {
+      "name": "shot_counter"
+     },
+     "link": null
+    },
+    {
+     "name": "use_classic_counter",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "use_classic_counter"
+     },
+     "link": null
+    },
+    {
+     "name": "latent_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "latent_prefix"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "links": [
+      56,
+      57
+     ]
+    },
+    {
+     "name": "previous_shot",
+     "type": "INT",
+     "links": []
+    },
+    {
+     "name": "continuation",
+     "type": "BOOLEAN",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownShotCounter"
+   },
+   "widgets_values": [
+    3,
+    "follow motion context",
+    true,
+    "h3_ref2va/clip"
+   ]
+  },
+  {
+   "id": 243,
+   "type": "H3ClownKeyframe",
+   "pos": [
+    2190,
+    920
+   ],
+   "size": [
+    360,
+    180
+   ],
+   "flags": {},
+   "order": 143,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 58
+    },
+    {
+     "name": "enabled",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enabled"
+     },
+     "link": null
+    },
+    {
+     "name": "placement",
+     "type": "COMBO",
+     "widget": {
+      "name": "placement"
+     },
+     "link": null
+    },
+    {
+     "name": "source_clip",
+     "type": "INT",
+     "widget": {
+      "name": "source_clip"
+     },
+     "link": null
+    },
+    {
+     "name": "keyframe",
+     "type": "LATENT",
+     "link": null
+    },
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "link": 57
+    },
+    {
+     "name": "latent_folder",
+     "type": "STRING",
+     "widget": {
+      "name": "latent_folder"
+     },
+     "link": null
+    },
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      59
+     ]
+    },
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownKeyframe"
+   },
+   "widgets_values": [
+    true,
+    "keystone front + capstone back",
+    1,
+    "h3_ref2va"
+   ]
+  },
+  {
+   "id": 244,
+   "type": "H3ClownLateLock",
+   "pos": [
+    2190,
+    1140
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 144,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 52
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 59
+    },
+    {
+     "name": "swap_step",
+     "type": "INT",
+     "widget": {
+      "name": "swap_step"
+     },
+     "link": null
+    },
+    {
+     "name": "slots",
+     "type": "COMBO",
+     "widget": {
+      "name": "slots"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      60
+     ]
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "links": [
+      64
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownLateLock"
+   },
+   "widgets_values": [
+    4,
+    "capstone slot (back)"
+   ]
+  },
+  {
+   "id": 245,
+   "type": "BasicGuider",
+   "pos": [
+    2190,
+    1280
+   ],
+   "size": [
+    270,
+    70
+   ],
+   "flags": {},
+   "order": 145,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 60
+    },
+    {
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 61
+    }
+   ],
+   "outputs": [
+    {
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      63
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BasicGuider"
+   }
+  },
+  {
+   "id": 246,
+   "type": "RandomNoise",
+   "pos": [
+    2190,
+    1390
+   ],
+   "size": [
+    288,
+    82
+   ],
+   "flags": {},
+   "order": 146,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise_seed",
+     "type": "INT",
+     "widget": {
+      "name": "noise_seed"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      62
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "RandomNoise"
+   },
+   "widgets_values": [
+    2333,
+    "fixed"
+   ]
+  },
+  {
+   "id": 247,
+   "type": "SamplerCustomAdvanced",
+   "pos": [
+    2190,
+    1510
+   ],
+   "size": [
+    300,
+    200
+   ],
+   "flags": {},
+   "order": 147,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise",
+     "type": "NOISE",
+     "link": 62
+    },
+    {
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 63
+    },
+    {
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 53
+    },
+    {
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 54
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 64
+    }
+   ],
+   "outputs": [
+    {
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      65,
+      66,
+      129
+     ]
+    },
+    {
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SamplerCustomAdvanced"
+   }
+  },
+  {
+   "id": 248,
+   "type": "GeiruSaveLatent",
+   "pos": [
+    2190,
+    1750
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 148,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 65
+    },
+    {
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "name": "clip_index",
+     "type": "INT",
+     "widget": {
+      "name": "clip_index"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "latent_path",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "GeiruSaveLatent"
+   },
+   "widgets_values": [
+    "h3_ref2va/clip",
+    3
+   ]
+  },
+  {
+   "id": 260,
+   "type": "MiniMaxH3ReferenceToVideo",
+   "pos": [
+    2710,
+    60
+   ],
+   "size": [
+    360,
+    340
+   ],
+   "flags": {},
+   "order": 160,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 67
+    },
+    {
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": null
+    },
+    {
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": null
+    },
+    {
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": null
+    },
+    {
+     "name": "length",
+     "type": "INT",
+     "widget": {
+      "name": "length"
+     },
+     "link": null
+    },
+    {
+     "name": "ref_image_size",
+     "type": "COMBO",
+     "widget": {
+      "name": "ref_image_size"
+     },
+     "link": null
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 68
+    },
+    {
+     "name": "audio_vae",
+     "type": "VAE",
+     "link": 69
+    },
+    {
+     "name": "ref_images",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_images.ref_image_0",
+     "type": "IMAGE",
+     "link": 70
+    },
+    {
+     "name": "ref_images.ref_image_1",
+     "type": "IMAGE",
+     "link": 71
+    },
+    {
+     "name": "ref_images.ref_image_2",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_videos",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_videos.ref_video_0",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_video_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_video_audios.ref_video_audio_0",
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "name": "ref_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_audios.ref_audio_0",
+     "type": "AUDIO",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      81
+     ]
+    },
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      75
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxH3ReferenceToVideo"
+   },
+   "widgets_values": [
+    "subject_definitions:\n<Subject 1> is the adult man shown in <Picture 1>. Preserve his face, hair, build and identity exactly; do not change his age or gender.\n<Picture 2> is the background environment only; it contains no subject and supplies the location and lighting, furniture and props exactly as shown.\nsummary:\n[reference generation] <Subject 1> sits in the chair in the environment of <Picture 2>, reaches for the item nearest his hand on the desk, picks it up, turns it over in his hands while he speaks one line of dialogue, and keeps holding it.\nretention_analysis:\n<Subject 1>: fully_preserved (face, hair, build, identity)\n<Picture 2>: background_preserved (location, lighting, palette, furniture, every prop in its place)\ndetailed_description:\n[Shot 1] At 00:00.000 Still seated in the chair in the environment of <Picture 2>, <Subject 1> reaches for the small item closest to his hand on the desk - a book or the phone - lifts it, turns it slowly over in both hands as he looks at it, then looks to the camera and speaks: \"People scroll past the heatwave headlines like any other news. But behind every one of those headlines is a family choosing between drinking water and washing clothes.\" He keeps the object in his hands. Camera holds at medium, natural room light.\noverall_soundscape: the soft tap of a picked-up object being turned over in the hands, the fan hum, his voice, natural room tone.\nnon_diegetic_music: NO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.",
+    480,
+    864,
+    362,
+    "max"
+   ]
+  },
+  {
+   "id": 261,
+   "type": "H3ClownContextExperimental",
+   "pos": [
+    2710,
+    480
+   ],
+   "size": [
+    360,
+    220
+   ],
+   "flags": {},
+   "order": 161,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 75
+    },
+    {
+     "name": "head_frames",
+     "type": "INT",
+     "widget": {
+      "name": "head_frames"
+     },
+     "link": null
+    },
+    {
+     "name": "drop_last",
+     "type": "INT",
+     "widget": {
+      "name": "drop_last"
+     },
+     "link": null
+    },
+    {
+     "name": "drop_first",
+     "type": "INT",
+     "widget": {
+      "name": "drop_first"
+     },
+     "link": null
+    },
+    {
+     "name": "hold_audio",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "hold_audio"
+     },
+     "link": null
+    },
+    {
+     "name": "first_shot",
+     "type": "INT",
+     "widget": {
+      "name": "first_shot"
+     },
+     "link": null
+    },
+    {
+     "name": "audio_drop_last",
+     "type": "INT",
+     "widget": {
+      "name": "audio_drop_last"
+     },
+     "link": null
+    },
+    {
+     "name": "audio_feather_ticks",
+     "type": "INT",
+     "widget": {
+      "name": "audio_feather_ticks"
+     },
+     "link": null
+    },
+    {
+     "name": "degradation_protection",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "degradation_protection"
+     },
+     "link": null
+    },
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "link": 76
+    },
+    {
+     "name": "previous_shot",
+     "type": "LATENT",
+     "link": 129
+    }
+   ],
+   "outputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      78
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownContextExperimental"
+   },
+   "widgets_values": [
+    39,
+    17,
+    0,
+    false,
+    1,
+    0,
+    0,
+    true
+   ]
+  },
+  {
+   "id": 262,
+   "type": "H3ClownShotCounter",
+   "pos": [
+    2710,
+    740
+   ],
+   "size": [
+    360,
+    140
+   ],
+   "flags": {},
+   "order": 162,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "widget": {
+      "name": "shot_number"
+     },
+     "link": null
+    },
+    {
+     "name": "shot_counter",
+     "type": "COMBO",
+     "widget": {
+      "name": "shot_counter"
+     },
+     "link": null
+    },
+    {
+     "name": "use_classic_counter",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "use_classic_counter"
+     },
+     "link": null
+    },
+    {
+     "name": "latent_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "latent_prefix"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "links": [
+      76,
+      77
+     ]
+    },
+    {
+     "name": "previous_shot",
+     "type": "INT",
+     "links": []
+    },
+    {
+     "name": "continuation",
+     "type": "BOOLEAN",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownShotCounter"
+   },
+   "widgets_values": [
+    4,
+    "follow motion context",
+    true,
+    "h3_ref2va/clip"
+   ]
+  },
+  {
+   "id": 263,
+   "type": "H3ClownKeyframe",
+   "pos": [
+    2710,
+    920
+   ],
+   "size": [
+    360,
+    180
+   ],
+   "flags": {},
+   "order": 163,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 78
+    },
+    {
+     "name": "enabled",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enabled"
+     },
+     "link": null
+    },
+    {
+     "name": "placement",
+     "type": "COMBO",
+     "widget": {
+      "name": "placement"
+     },
+     "link": null
+    },
+    {
+     "name": "source_clip",
+     "type": "INT",
+     "widget": {
+      "name": "source_clip"
+     },
+     "link": null
+    },
+    {
+     "name": "keyframe",
+     "type": "LATENT",
+     "link": null
+    },
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "link": 77
+    },
+    {
+     "name": "latent_folder",
+     "type": "STRING",
+     "widget": {
+      "name": "latent_folder"
+     },
+     "link": null
+    },
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      79
+     ]
+    },
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownKeyframe"
+   },
+   "widgets_values": [
+    true,
+    "keystone front + capstone back",
+    1,
+    "h3_ref2va"
+   ]
+  },
+  {
+   "id": 264,
+   "type": "H3ClownLateLock",
+   "pos": [
+    2710,
+    1140
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 164,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 72
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 79
+    },
+    {
+     "name": "swap_step",
+     "type": "INT",
+     "widget": {
+      "name": "swap_step"
+     },
+     "link": null
+    },
+    {
+     "name": "slots",
+     "type": "COMBO",
+     "widget": {
+      "name": "slots"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      80
+     ]
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "links": [
+      84
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownLateLock"
+   },
+   "widgets_values": [
+    4,
+    "capstone slot (back)"
+   ]
+  },
+  {
+   "id": 265,
+   "type": "BasicGuider",
+   "pos": [
+    2710,
+    1280
+   ],
+   "size": [
+    270,
+    70
+   ],
+   "flags": {},
+   "order": 165,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 80
+    },
+    {
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 81
+    }
+   ],
+   "outputs": [
+    {
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      83
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BasicGuider"
+   }
+  },
+  {
+   "id": 266,
+   "type": "RandomNoise",
+   "pos": [
+    2710,
+    1390
+   ],
+   "size": [
+    288,
+    82
+   ],
+   "flags": {},
+   "order": 166,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise_seed",
+     "type": "INT",
+     "widget": {
+      "name": "noise_seed"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      82
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "RandomNoise"
+   },
+   "widgets_values": [
+    2444,
+    "fixed"
+   ]
+  },
+  {
+   "id": 267,
+   "type": "SamplerCustomAdvanced",
+   "pos": [
+    2710,
+    1510
+   ],
+   "size": [
+    300,
+    200
+   ],
+   "flags": {},
+   "order": 167,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise",
+     "type": "NOISE",
+     "link": 82
+    },
+    {
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 83
+    },
+    {
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 73
+    },
+    {
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 74
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 84
+    }
+   ],
+   "outputs": [
+    {
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      85,
+      86,
+      130
+     ]
+    },
+    {
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SamplerCustomAdvanced"
+   }
+  },
+  {
+   "id": 268,
+   "type": "GeiruSaveLatent",
+   "pos": [
+    2710,
+    1750
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 168,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 85
+    },
+    {
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "name": "clip_index",
+     "type": "INT",
+     "widget": {
+      "name": "clip_index"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "latent_path",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "GeiruSaveLatent"
+   },
+   "widgets_values": [
+    "h3_ref2va/clip",
+    4
+   ]
+  },
+  {
+   "id": 280,
+   "type": "MiniMaxH3ReferenceToVideo",
+   "pos": [
+    3230,
+    60
+   ],
+   "size": [
+    360,
+    340
+   ],
+   "flags": {},
+   "order": 180,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 87
+    },
+    {
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": null
+    },
+    {
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": null
+    },
+    {
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": null
+    },
+    {
+     "name": "length",
+     "type": "INT",
+     "widget": {
+      "name": "length"
+     },
+     "link": null
+    },
+    {
+     "name": "ref_image_size",
+     "type": "COMBO",
+     "widget": {
+      "name": "ref_image_size"
+     },
+     "link": null
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 88
+    },
+    {
+     "name": "audio_vae",
+     "type": "VAE",
+     "link": 89
+    },
+    {
+     "name": "ref_images",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_images.ref_image_0",
+     "type": "IMAGE",
+     "link": 90
+    },
+    {
+     "name": "ref_images.ref_image_1",
+     "type": "IMAGE",
+     "link": 91
+    },
+    {
+     "name": "ref_images.ref_image_2",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_videos",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_videos.ref_video_0",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_video_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_video_audios.ref_video_audio_0",
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "name": "ref_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_audios.ref_audio_0",
+     "type": "AUDIO",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      101
+     ]
+    },
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      95
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxH3ReferenceToVideo"
+   },
+   "widgets_values": [
+    "subject_definitions:\n<Subject 1> is the adult man shown in <Picture 1>. Preserve his face, hair, build and identity exactly; do not change his age or gender.\n<Picture 2> is the background environment only; it contains no subject and supplies the location and lighting, furniture and props exactly as shown.\nsummary:\n[reference generation] <Subject 1> puts the item back on the desk in the environment of <Picture 2> exactly where it was, stands, paces two steps to the window and back, and speaks one line of dialogue with an open-palm gesture.\nretention_analysis:\n<Subject 1>: fully_preserved (face, hair, build, identity)\n<Picture 2>: background_preserved (location, lighting, palette, furniture, every prop in its place)\ndetailed_description:\n[Shot 1] At 00:00.000 <Subject 1> sets the object back on the desk in the environment of <Picture 2>, in the same place it came from. He stands, paces two slow steps toward the window, stops, turns with an open-palm gesture toward the camera and speaks: \"What can one person do? Less air conditioning, early mornings, shade at noon. It sounds small, but in a country of fourteen billion, small things done by many people is not small at all.\" Camera follows his short pace, natural light through the window.\noverall_soundscape: footsteps, a window rattling very slightly in the breeze, the fan hum, his voice, natural room tone.\nnon_diegetic_music: NO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.",
+    480,
+    864,
+    362,
+    "max"
+   ]
+  },
+  {
+   "id": 281,
+   "type": "H3ClownContextExperimental",
+   "pos": [
+    3230,
+    480
+   ],
+   "size": [
+    360,
+    220
+   ],
+   "flags": {},
+   "order": 181,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 95
+    },
+    {
+     "name": "head_frames",
+     "type": "INT",
+     "widget": {
+      "name": "head_frames"
+     },
+     "link": null
+    },
+    {
+     "name": "drop_last",
+     "type": "INT",
+     "widget": {
+      "name": "drop_last"
+     },
+     "link": null
+    },
+    {
+     "name": "drop_first",
+     "type": "INT",
+     "widget": {
+      "name": "drop_first"
+     },
+     "link": null
+    },
+    {
+     "name": "hold_audio",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "hold_audio"
+     },
+     "link": null
+    },
+    {
+     "name": "first_shot",
+     "type": "INT",
+     "widget": {
+      "name": "first_shot"
+     },
+     "link": null
+    },
+    {
+     "name": "audio_drop_last",
+     "type": "INT",
+     "widget": {
+      "name": "audio_drop_last"
+     },
+     "link": null
+    },
+    {
+     "name": "audio_feather_ticks",
+     "type": "INT",
+     "widget": {
+      "name": "audio_feather_ticks"
+     },
+     "link": null
+    },
+    {
+     "name": "degradation_protection",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "degradation_protection"
+     },
+     "link": null
+    },
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "link": 96
+    },
+    {
+     "name": "previous_shot",
+     "type": "LATENT",
+     "link": 130
+    }
+   ],
+   "outputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      98
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownContextExperimental"
+   },
+   "widgets_values": [
+    39,
+    17,
+    0,
+    false,
+    1,
+    0,
+    0,
+    true
+   ]
+  },
+  {
+   "id": 282,
+   "type": "H3ClownShotCounter",
+   "pos": [
+    3230,
+    740
+   ],
+   "size": [
+    360,
+    140
+   ],
+   "flags": {},
+   "order": 182,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "widget": {
+      "name": "shot_number"
+     },
+     "link": null
+    },
+    {
+     "name": "shot_counter",
+     "type": "COMBO",
+     "widget": {
+      "name": "shot_counter"
+     },
+     "link": null
+    },
+    {
+     "name": "use_classic_counter",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "use_classic_counter"
+     },
+     "link": null
+    },
+    {
+     "name": "latent_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "latent_prefix"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "links": [
+      96,
+      97
+     ]
+    },
+    {
+     "name": "previous_shot",
+     "type": "INT",
+     "links": []
+    },
+    {
+     "name": "continuation",
+     "type": "BOOLEAN",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownShotCounter"
+   },
+   "widgets_values": [
+    5,
+    "follow motion context",
+    true,
+    "h3_ref2va/clip"
+   ]
+  },
+  {
+   "id": 283,
+   "type": "H3ClownKeyframe",
+   "pos": [
+    3230,
+    920
+   ],
+   "size": [
+    360,
+    180
+   ],
+   "flags": {},
+   "order": 183,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 98
+    },
+    {
+     "name": "enabled",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enabled"
+     },
+     "link": null
+    },
+    {
+     "name": "placement",
+     "type": "COMBO",
+     "widget": {
+      "name": "placement"
+     },
+     "link": null
+    },
+    {
+     "name": "source_clip",
+     "type": "INT",
+     "widget": {
+      "name": "source_clip"
+     },
+     "link": null
+    },
+    {
+     "name": "keyframe",
+     "type": "LATENT",
+     "link": null
+    },
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "link": 97
+    },
+    {
+     "name": "latent_folder",
+     "type": "STRING",
+     "widget": {
+      "name": "latent_folder"
+     },
+     "link": null
+    },
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      99
+     ]
+    },
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownKeyframe"
+   },
+   "widgets_values": [
+    true,
+    "keystone front + capstone back",
+    1,
+    "h3_ref2va"
+   ]
+  },
+  {
+   "id": 284,
+   "type": "H3ClownLateLock",
+   "pos": [
+    3230,
+    1140
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 184,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 92
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 99
+    },
+    {
+     "name": "swap_step",
+     "type": "INT",
+     "widget": {
+      "name": "swap_step"
+     },
+     "link": null
+    },
+    {
+     "name": "slots",
+     "type": "COMBO",
+     "widget": {
+      "name": "slots"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      100
+     ]
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "links": [
+      104
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownLateLock"
+   },
+   "widgets_values": [
+    4,
+    "capstone slot (back)"
+   ]
+  },
+  {
+   "id": 285,
+   "type": "BasicGuider",
+   "pos": [
+    3230,
+    1280
+   ],
+   "size": [
+    270,
+    70
+   ],
+   "flags": {},
+   "order": 185,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 100
+    },
+    {
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 101
+    }
+   ],
+   "outputs": [
+    {
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      103
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BasicGuider"
+   }
+  },
+  {
+   "id": 286,
+   "type": "RandomNoise",
+   "pos": [
+    3230,
+    1390
+   ],
+   "size": [
+    288,
+    82
+   ],
+   "flags": {},
+   "order": 186,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise_seed",
+     "type": "INT",
+     "widget": {
+      "name": "noise_seed"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      102
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "RandomNoise"
+   },
+   "widgets_values": [
+    2555,
+    "fixed"
+   ]
+  },
+  {
+   "id": 287,
+   "type": "SamplerCustomAdvanced",
+   "pos": [
+    3230,
+    1510
+   ],
+   "size": [
+    300,
+    200
+   ],
+   "flags": {},
+   "order": 187,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise",
+     "type": "NOISE",
+     "link": 102
+    },
+    {
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 103
+    },
+    {
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 93
+    },
+    {
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 94
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 104
+    }
+   ],
+   "outputs": [
+    {
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      105,
+      106,
+      131
+     ]
+    },
+    {
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SamplerCustomAdvanced"
+   }
+  },
+  {
+   "id": 288,
+   "type": "GeiruSaveLatent",
+   "pos": [
+    3230,
+    1750
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 188,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 105
+    },
+    {
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "name": "clip_index",
+     "type": "INT",
+     "widget": {
+      "name": "clip_index"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "latent_path",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "GeiruSaveLatent"
+   },
+   "widgets_values": [
+    "h3_ref2va/clip",
+    5
+   ]
+  },
+  {
+   "id": 300,
+   "type": "MiniMaxH3ReferenceToVideo",
+   "pos": [
+    3750,
+    60
+   ],
+   "size": [
+    360,
+    340
+   ],
+   "flags": {},
+   "order": 200,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 107
+    },
+    {
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": null
+    },
+    {
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": null
+    },
+    {
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": null
+    },
+    {
+     "name": "length",
+     "type": "INT",
+     "widget": {
+      "name": "length"
+     },
+     "link": null
+    },
+    {
+     "name": "ref_image_size",
+     "type": "COMBO",
+     "widget": {
+      "name": "ref_image_size"
+     },
+     "link": null
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 108
+    },
+    {
+     "name": "audio_vae",
+     "type": "VAE",
+     "link": 109
+    },
+    {
+     "name": "ref_images",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_images.ref_image_0",
+     "type": "IMAGE",
+     "link": 110
+    },
+    {
+     "name": "ref_images.ref_image_1",
+     "type": "IMAGE",
+     "link": 111
+    },
+    {
+     "name": "ref_images.ref_image_2",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_videos",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_videos.ref_video_0",
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "name": "ref_video_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_video_audios.ref_video_audio_0",
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "name": "ref_audios",
+     "type": "COMFY_AUTOGROW_V3",
+     "link": null
+    },
+    {
+     "name": "ref_audios.ref_audio_0",
+     "type": "AUDIO",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      121
+     ]
+    },
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      115
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxH3ReferenceToVideo"
+   },
+   "widgets_values": [
+    "subject_definitions:\n<Subject 1> is the adult man shown in <Picture 1>. Preserve his face, hair, build and identity exactly; do not change his age or gender.\n<Picture 2> is the background environment only; it contains no subject and supplies the location and lighting, furniture and props exactly as shown.\nsummary:\n[reference generation] <Subject 1> walks back to the chair in the environment of <Picture 2>, sits, looks out the window at the hazy afternoon light for a long moment, then delivers a closing line to camera.\nretention_analysis:\n<Subject 1>: fully_preserved (face, hair, build, identity)\n<Picture 2>: background_preserved (location, lighting, palette, furniture, every prop in its place)\ndetailed_description:\n[Shot 1] At 00:00.000 <Subject 1> walks back to the chair in the environment of <Picture 2>, sits down slowly, and looks out the window at the hazy afternoon light for three long seconds, motionless. He turns his head to the camera and speaks the closing line, quiet and final: \"India has survived every summer in its history. The question is not whether we will survive this one. It is whether we will still have summers to survive.\" He holds eye contact. Camera holds, then the frame rests on him for the final beat.\noverall_soundscape: the fan hum fading very slightly, the city hush outside, natural room tone.\nnon_diegetic_music: NO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.",
+    480,
+    864,
+    362,
+    "max"
+   ]
+  },
+  {
+   "id": 301,
+   "type": "H3ClownContextExperimental",
+   "pos": [
+    3750,
+    480
+   ],
+   "size": [
+    360,
+    220
+   ],
+   "flags": {},
+   "order": 201,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 115
+    },
+    {
+     "name": "head_frames",
+     "type": "INT",
+     "widget": {
+      "name": "head_frames"
+     },
+     "link": null
+    },
+    {
+     "name": "drop_last",
+     "type": "INT",
+     "widget": {
+      "name": "drop_last"
+     },
+     "link": null
+    },
+    {
+     "name": "drop_first",
+     "type": "INT",
+     "widget": {
+      "name": "drop_first"
+     },
+     "link": null
+    },
+    {
+     "name": "hold_audio",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "hold_audio"
+     },
+     "link": null
+    },
+    {
+     "name": "first_shot",
+     "type": "INT",
+     "widget": {
+      "name": "first_shot"
+     },
+     "link": null
+    },
+    {
+     "name": "audio_drop_last",
+     "type": "INT",
+     "widget": {
+      "name": "audio_drop_last"
+     },
+     "link": null
+    },
+    {
+     "name": "audio_feather_ticks",
+     "type": "INT",
+     "widget": {
+      "name": "audio_feather_ticks"
+     },
+     "link": null
+    },
+    {
+     "name": "degradation_protection",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "degradation_protection"
+     },
+     "link": null
+    },
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "link": 116
+    },
+    {
+     "name": "previous_shot",
+     "type": "LATENT",
+     "link": 131
+    }
+   ],
+   "outputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      118
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownContextExperimental"
+   },
+   "widgets_values": [
+    39,
+    17,
+    0,
+    false,
+    1,
+    0,
+    0,
+    true
+   ]
+  },
+  {
+   "id": 302,
+   "type": "H3ClownShotCounter",
+   "pos": [
+    3750,
+    740
+   ],
+   "size": [
+    360,
+    140
+   ],
+   "flags": {},
+   "order": 202,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "widget": {
+      "name": "shot_number"
+     },
+     "link": null
+    },
+    {
+     "name": "shot_counter",
+     "type": "COMBO",
+     "widget": {
+      "name": "shot_counter"
+     },
+     "link": null
+    },
+    {
+     "name": "use_classic_counter",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "use_classic_counter"
+     },
+     "link": null
+    },
+    {
+     "name": "latent_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "latent_prefix"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "links": [
+      116,
+      117
+     ]
+    },
+    {
+     "name": "previous_shot",
+     "type": "INT",
+     "links": []
+    },
+    {
+     "name": "continuation",
+     "type": "BOOLEAN",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownShotCounter"
+   },
+   "widgets_values": [
+    6,
+    "follow motion context",
+    true,
+    "h3_ref2va/clip"
+   ]
+  },
+  {
+   "id": 303,
+   "type": "H3ClownKeyframe",
+   "pos": [
+    3750,
+    920
+   ],
+   "size": [
+    360,
+    180
+   ],
+   "flags": {},
+   "order": 203,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 118
+    },
+    {
+     "name": "enabled",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "enabled"
+     },
+     "link": null
+    },
+    {
+     "name": "placement",
+     "type": "COMBO",
+     "widget": {
+      "name": "placement"
+     },
+     "link": null
+    },
+    {
+     "name": "source_clip",
+     "type": "INT",
+     "widget": {
+      "name": "source_clip"
+     },
+     "link": null
+    },
+    {
+     "name": "keyframe",
+     "type": "LATENT",
+     "link": null
+    },
+    {
+     "name": "shot_number",
+     "type": "INT",
+     "link": 117
+    },
+    {
+     "name": "latent_folder",
+     "type": "STRING",
+     "widget": {
+      "name": "latent_folder"
+     },
+     "link": null
+    },
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      119
+     ]
+    },
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownKeyframe"
+   },
+   "widgets_values": [
+    true,
+    "keystone front + capstone back",
+    1,
+    "h3_ref2va"
+   ]
+  },
+  {
+   "id": 304,
+   "type": "H3ClownLateLock",
+   "pos": [
+    3750,
+    1140
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 204,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 112
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 119
+    },
+    {
+     "name": "swap_step",
+     "type": "INT",
+     "widget": {
+      "name": "swap_step"
+     },
+     "link": null
+    },
+    {
+     "name": "slots",
+     "type": "COMBO",
+     "widget": {
+      "name": "slots"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      120
+     ]
+    },
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "links": [
+      124
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "H3ClownLateLock"
+   },
+   "widgets_values": [
+    4,
+    "capstone slot (back)"
+   ]
+  },
+  {
+   "id": 305,
+   "type": "BasicGuider",
+   "pos": [
+    3750,
+    1280
+   ],
+   "size": [
+    270,
+    70
+   ],
+   "flags": {},
+   "order": 205,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 120
+    },
+    {
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 121
+    }
+   ],
+   "outputs": [
+    {
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      123
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BasicGuider"
+   }
+  },
+  {
+   "id": 306,
+   "type": "RandomNoise",
+   "pos": [
+    3750,
+    1390
+   ],
+   "size": [
+    288,
+    82
+   ],
+   "flags": {},
+   "order": 206,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise_seed",
+     "type": "INT",
+     "widget": {
+      "name": "noise_seed"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      122
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "RandomNoise"
+   },
+   "widgets_values": [
+    2666,
+    "fixed"
+   ]
+  },
+  {
+   "id": 307,
+   "type": "SamplerCustomAdvanced",
+   "pos": [
+    3750,
+    1510
+   ],
+   "size": [
+    300,
+    200
+   ],
+   "flags": {},
+   "order": 207,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise",
+     "type": "NOISE",
+     "link": 122
+    },
+    {
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 123
+    },
+    {
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 113
+    },
+    {
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 114
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 124
+    }
+   ],
+   "outputs": [
+    {
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      125,
+      126
+     ]
+    },
+    {
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SamplerCustomAdvanced"
+   }
+  },
+  {
+   "id": 308,
+   "type": "GeiruSaveLatent",
+   "pos": [
+    3750,
+    1750
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 208,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 125
+    },
+    {
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "name": "clip_index",
+     "type": "INT",
+     "widget": {
+      "name": "clip_index"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "latent_path",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "GeiruSaveLatent"
+   },
+   "widgets_values": [
+    "h3_ref2va/clip",
+    6
+   ]
+  },
+  {
+   "id": 310,
+   "type": "MiniMaxH3MCJoinMatchEXPT8",
+   "pos": [
+    600,
+    2200
+   ],
+   "size": [
+    400,
+    300
+   ],
+   "flags": {},
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 138
+    },
+    {
+     "name": "context_latent",
+     "type": "LATENT",
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "links": [
+      139,
+      140
+     ]
+    },
+    {
+     "name": "report_json",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "widgets_values": [
+    true,
+    1.0,
+    22,
+    "keep_pin_T8_exp",
+    "auto",
+    1.5,
+    true,
+    1.5,
+    true,
+    1.5
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxH3MCJoinMatchEXPT8"
+   }
+  }
+ ]
+}

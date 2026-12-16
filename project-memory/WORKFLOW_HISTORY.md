@@ -2459,3 +2459,23 @@ in `krea2_1click_dataset.json` (node 72) for the 20-image dataset.
 - Purpose: TASK 2 (D460) — 90s single-click, seamless (no hard cuts) + furniture lock + face repair.
 - Architecture: validated v02 lane UNCHANGED (shared ref2va chain + 6x R2V beats 480x864x362 + Clown continuity + T8 timeline concat) + 3 changes: (1) scene_lock furniture line appended to ALL 6 beat prompts (exactly the furniture in <Picture 2>, no extras/duplicates) + paste file 6/6 synced; (2) T8 JoinMatch EXPT between concat and decode (enabled, keep_pin_T8_exp, context_length 22, no extra NFE, audio/metadata preserved — the "hard cut" fixer); (3) Star7 face tail (MaterialPromptStar7 Ref2VA context [refs = <Picture 1> subject + <Picture 2> background, 480x864x2172, Lock Source, Max refq] → FaceRefineLatentStar7 [same dials as v02] → ChunkedDecodeStar7 → VHS [h3_drift90_90s]).
 - validate 0/0 (73 nodes, 145 links, 73/73 converted). T949 ✓. 2026-12-15 23:3x.
+
+## video__keystone__drift90__v04_seam (12-16) — BUILT + VALIDATED 0/0 (72/72 converted) + T949 OK — author run pending
+- Purpose: drift90 90s SEAM + FURNITURE verification WITHOUT face pass (memory-safe: proven 90s plain decode).
+- Structure: v02_singleclick + `MiniMaxH3MCJoinMatchEXPT8` node 310 inserted between concat 114 and VAEDecode 115/VAEDecodeAudio 116 (widgets: true, 1.0, 22, keep_pin_T8_exp, auto, 1.5, true, 1.5, true, 1.5).
+- Output: `h3_drift90_90s*.mp4`. Est. ~11 min (12-15 baseline 629 s + JoinMatch, no extra NFE).
+- Verdict target: hard cut gone (seam) + furniture count holds (scene_lock in author's paste).
+
+## video__keystone__drift90__v04_face (12-16) — BUILT + VALIDATED 0/0 (91/91 converted) + T949 OK — author run pending
+- Purpose: drift90 90s WITH face lane, memory-safe (per-beat Star7 @15s proven scale) - D461 fix for the v03 hard-kill.
+- Structure: v02_singleclick - {concat 114, VAEDecode 115/116, VHS 117} + per beat (6x): `MiniMaxH3MaterialPromptStar7` (T2VA, 480x864, 362f, Lock Source, 0.35, Max, furniture-lock prompt) -> `MiniMaxH3FaceRefineLatentStar7` (beat latent in; 真人保真/主人物/canvas auto/seed 7331 - v02 Olympic proven dials) -> `MiniMaxH3ChunkedDecodeStar7` -> VHS save `h3_drift90_v04/beat0N` (24 fps, h264 crf16, audio per beat).
+- Final: 6 beat mp4s -> **ffmpeg concat one-liner** (provided in reply; no audio-concat node installed). Est. ~20-25 min (6x ~2-3 min face passes + beats).
+- Pre-run: stop RVN LM :8108 (free 12-16 GB).
+- Seam note: per-beat RGB concat = v01-level cuts (JoinMatch is latent-level, needs the v04a path) - author verdict call.
+
+## video__h3__upscale_2mp__face__v03 (12-16) — BUILT + VALIDATED 0/0 (26/26 converted) + T949 OK — author run pending
+- Purpose: Olympic 15s at H3 RESOLUTION CEILING (2MP class) - answer to "is 768p the highest quality?" (it is not: 2MP stage-2 = Claire-proven ceiling).
+- Structure: v02 face lane (26 nodes) with node 113 VRGDG scale 1.0 -> **1.5** (= 2016x1152, 2.3 MP, clean 16-multiple grid, no aspect distortion) + node 117 conditioning W/H -> 2016/1152 + node 126 MatStar7 ctx -> 2016/1152/362 + VHS prefix `h3_upscale_2mp_olympic`.
+- Alternative (1 widget): scale 1.4 -> 1888x1072 (2.0 MP, closer to Claire's 1952x1088).
+- 2K/4K tier if 2MP insufficient: LTX-2.5 2x (Claire's 16GB workflow; our LTX25UltimateUpscale node; F:\ltx2.5 kit) - overnight tier (1yguu47: 45 min/3 s on 5060 Ti).
+- Optional polish: DLSS5 1x DLAA i80 (pack + runtime install pending author call).
