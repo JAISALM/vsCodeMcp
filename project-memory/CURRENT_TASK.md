@@ -4982,5 +4982,11 @@
 - **AUDIT:** @8112 DSH route points at the Swift pack (the 10/20 variant per OP); 43 GB base pack (20/20 variant) ready beside it (`start_basalt_8112_qwen4_old.bat`); 8110 bat = --temp 1.0 (too high per thread); **@8110 Heretic Q5 LLM file MISSING (12-05 download incomplete - route dead)**; no Qwen4 server UP tonight.
 - **Author-pick candidates (D367 - none executed):** A/B Swift-vs-base on a fixed task suite · temp -> 0.2-0.3 · re-download 8110 file · thinking-ladder discipline (small=off/low, large=high/xhigh) · depth tasks -> heretic-27B @8108 / Gemma4-31B @8106.
 
+### 21:4x — AUTHOR DECISIONS (this turn): (1) SWIFT DITCHED permanently (was only downloaded for its metrics post; base is the keep) · (2) STAY ON BASALT engine (no llama.cpp track for Qwen4) · (3) wants "beast mode, high quality, not garbage qwen4"
+- **BASALT CATALOG (models.json, v0.7.3):** Qwen3.8-27B (DENSE, 262K ctx, NVFP4 QUASAR-QAT or NVIDIA + DFlash2/UBTree drafter) · Qwen3.8-Flash-Next (MoE, 262K, NVFP4+Q6_K dense / QAD / FP4-Local / EXL3; 174 community runs = most-validated basalt model) · DeepSeek-V4.1-Flash (MoE, 1M) · Hy4-flash (MoE, 1M) · GLM-5.3-Flash (MoE, 1M) · Gemma-4-26B-A4B / 31B / 12B · ERNIE-5.5-Flash · Inkling-2-Mini · Qwen3.6-35B-A3B.
+- **COMMUNITY RUNS (identical machine: RTX 5090 32GB + 64GB RAM, MrTukTuk 11-19):** Qwen3.8-27B NVFP4 = **decode 575 t/s, STRUCTURED 958 t/s (highest of all tested), prefill-16k 18.7k** (accept 33-86%, dflash2) · Qwen3.8-Flash-Next IQ3_XXS = decode 535 t/s, struct 682, prefill 10.4k · Qwen4-35B-A3B (ours, 12-05 run) = decode 890, prefill 15.4k.
+- **RECOMMENDATION (labeled, D367):** Qwen3.8-27B DENSE on basalt = the "beast mode high-quality" brain: 27B ACTIVE/token (vs A3B's 3B) = the depth the author says Qwen4 never reaches; still fast (575 t/s; JSON/structured = fastest at 958 t/s — our main workload); official NVFP4 QAT quant + DFlash2 drafter + vision; ~16 GB fits 5090 fully in VRAM. Alt: Qwen3.8-Flash-Next (MoE "next", 535 t/s). Pack sources: HF `jesdga/Qwen3.8-27B-Basalt` / `jesdga/Qwen3.8-Flash-Next-Basalt` (size + sha to verify before download; network = proxy :8888 tier).
+- **AUTHOR PICK PENDING:** (a) 3.8-27B dense [rec] (b) Flash-Next MoE (c) stay Qwen4 base + --temperature 0.2 (zero download).
+
 
 \n

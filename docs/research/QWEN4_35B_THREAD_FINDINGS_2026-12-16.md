@@ -109,3 +109,21 @@ Config deltas that match the thread's findings:
 - **No separate build download needed** for the quality fix — the BASE pack is already on disk (sha-verified). The only optional download is an Unsloth GGUF Q4_K_XL base pack *if* we later want the llama.cpp/Unsloth track for A/B; not required.
 
 **Verify the temp flag actually takes effect** (one-line test after author starts the base bat): `curl -s 127.0.0.1:8112/v1/models` then a 20-token completion and check `serve` startup log lists `temperature 0.2` in its sampling items (`serve/server.py` prints `sampling_items(sampling_defaults)`).
+
+## 7. "Better than Qwen4 on basalt?" — catalog + measured community runs (12-16 21:4x)
+
+**Author decisions this turn:** Swift ditched permanently · stay on basalt · wants "beast mode, high quality, not garbage qwen4".
+
+**Basalt v0.7.3 model catalog** (`docs/models/models.json`): Qwen3.8-27B (dense, NVFP4 QUASAR-QAT/NVIDIA + DFlash2 or UBTree drafter) · Qwen3.8-Flash-Next (MoE, NVFP4+Q6_K / QAD / FP4-Local / EXL3) · DeepSeek-V4.1-Flash (MoE, 1M ctx) · Hy4-flash (MoE, 1M) · GLM-5.3-Flash (MoE, 1M) · Gemma-4-26B-A4B/31B/12B · ERNIE-5.5-Flash · Inkling-2-Mini · Qwen3.6-35B-A3B. Pack hosts: HF `jesdga/<Model>-Basalt`.
+
+**Measured runs on an IDENTICAL machine (RTX 5090 32 GB + 64 GB RAM, community run 11-19, same preset):**
+
+| Model (quant) | Decode t/s | Structured/JSON t/s | Prose t/s | Prefill-16k t/s | Draft accept |
+|---|---|---|---|---|---|
+| **Qwen3.8-27B (NVFP4 QAT, DFlash2)** | **575** | **958** | 226 | **18.7k** | 33–86% |
+| Qwen3.8-Flash-Next (IQ3_XXS) | 535 | 682 | 319 | 10.4k | 62–94% |
+| Qwen4-35B-A3B (NVFP4, dflash2) — ours | 890 | ~890-class | — | 15.4k | 72–97% |
+
+**Read:** Qwen4-35B-A3B is the fastest raw decoder (890 t/s) but the SHALLOWEST (3B active/token). **Qwen3.8-27B dense is the quality ceiling** (27B active/token) AND is the fastest structured-output model (958 t/s — our core workload = ComfyUI JSON/workflow surgery) while staying 575 t/s decode on a 5090. Flash-Next = the MoE "next" (most community-validated basalt model: 174 runs), 535 t/s.
+
+**Recommendation (labeled):** Qwen3.8-27B dense (NVFP4 QAT) as the beast-mode brain — the depth the author says Qwen4 never reaches, at basalt speed, with the best JSON numbers. Alt: Flash-Next. Zero-download fallback: Qwen4 base + `--temperature 0.2`.
