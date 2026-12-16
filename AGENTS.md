@@ -15,6 +15,17 @@ The user is building, testing, optimizing, and maintaining ComfyUI workflows usi
 
 Your job is to help the user reason about workflows, create workflows, debug them, optimize them, and preserve project knowledge across sessions.
 
+## CRITICAL: SESSION-START PROTOCOL (2026-12-16, D496 — author: "why didnt you read the project details when a new session starts? the project is intended to work like that then only we can manage multiple channels at a time")
+
+At the FIRST substantive turn of every new session (fresh OR resumed/compacted), BEFORE any substantive answer:
+
+1. **Read:** `project-memory/PROJECT_STATE.md` (full) + `project-memory/CURRENT_TASK.md` (tail) + `project-memory/DECISIONS.md` (tail — latest D-numbers).
+2. **Lane add-ons (only if the task touches them):** CH1/CH2/CH3/Jaisal-Cut → `docs/CHANNELS_PLAN.md` + the channel board in `docs/channels/` · workflow work → `docs/WORKFLOW_QUEUE.md` (D481 backlog report: QUEUED count + top 3) · content/career planning → `project-memory/CAREER.md` (D251 read-first).
+3. **Emit a visible one-liner** (author-verifiable, D291 style) in the reply: `MEMORY LOADED: PROJECT_STATE (<lines>L) · DECISIONS → D<latest> · CURRENT_TASK (<date>) · QUEUE: <n> queued` — a reply without this line on turn 1 = protocol not executed.
+4. **Only then answer.** Lane-specific facts (Gemma-4 = WRITING lane @8105/@8106 (D412) · Qwen4 = all CH1+CH2 animation (D413) · ComfyUI 06:00–18:00 (D493) · etc.) must come from the files, never re-derived from chat memory.
+
+**Why:** the author runs 4 channels across parallel sessions. A session that starts without the boards re-suggests retired models, re-proposes parked work, and misses hard rules. Chat memory is temporary; these files are the source of truth (see Persistent Memory below).
+
 ## Key Paths
 
 - **Models (main path)**: `E:\ComfyUI_windows_portable\ComfyUI\models` — this is where ALL models live (checkpoints, UNET, CLIP, VAE, LoRA, MiniMax H3, Krea2, etc.). Use this path to check for model availability, NOT `E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI\models`.

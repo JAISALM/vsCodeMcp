@@ -4995,3 +4995,8 @@
 
 
 \n
+
+### 22:1x — FINAL (author 22:0x): "im fine with getting 250 or more tokens on q8 if thats what it takes" · "i dont want any confusion, or conversion" · "i want the best quality available for my hardware" · "im not sure which one to choose but i want the best"
+- **D495 LOCKED: brain @8112 = Qwen4-35B-A3B-MXFP8 (prebuilt 8-bit, KLD 0.0390)** — best quality at ZERO friction: prebuilt file = no conversion (author's explicit constraint), 8-bit tensor-core decode path (the fast 8-bit route), 1.8x closer to BF16 than current 0.0711. Q8_0 (0.0345) = only +0.0045 KLD, needs a one-time build = rejected on friction.
+- **EXECUTION (this turn, all mechanical):** pack verified on `jesdga/Qwen4-35B-A3B-Basalt` (61,871,688,510 B = 57.62 GB, HTTP 200 via proxy) -> **download job pwsh-344 RUNNING** (curl proxy :8888, resume-capable, byte-verified on completion) -> `D:\basalt\start_basalt_8112_qwen4_mxfp8.bat` written (v0.7.3 engine, proven flag set + `--temperature 0.2`) -> D495/D496 in DECISIONS.md -> D496 SESSION-START PROTOCOL now in AGENTS.md (fixes the "why didnt you read the md files at session start" complaint — every session now reads the boards first + emits a verifiable MEMORY-LOADED line).
+- **NEXT (author, after download completes + byte verify):** start the mxfp8 bat — ONE model at a time: if heretic :8108 is up, `D:\models\qwen\swap_to_qwen.bat` first (D192). Then: t/s measurement (author floor 250; reference 445 on NVFP4) -> if < 250 -> base NVFP4 bat (zero-cost fallback) -> real-task A/B (coding + three.js/GUI).
