@@ -1,8 +1,8 @@
 {
  "id": "e3f2b845-8f2c-4b5a-9caf-eac1029d3e7e",
  "revision": 0,
- "last_node_id": 203,
- "last_link_id": 311,
+ "last_node_id": 230,
+ "last_link_id": 367,
  "nodes": [
   {
    "id": 92,
@@ -175,7 +175,12 @@
      "type": "VAE",
      "links": [
       251,
-      273
+      273,
+      319,
+      324,
+      338,
+      343,
+      355
      ]
     }
    ],
@@ -219,7 +224,12 @@
      "type": "VAE",
      "links": [
       250,
-      274
+      274,
+      320,
+      325,
+      339,
+      344,
+      357
      ]
     }
    ],
@@ -275,7 +285,7 @@
      "name": "AUDIO",
      "type": "AUDIO",
      "links": [
-      259
+      362
      ]
     }
    ],
@@ -318,7 +328,8 @@
      "name": "IMAGE",
      "type": "IMAGE",
      "links": [
-      258
+      321,
+      361
      ]
     }
    ],
@@ -578,7 +589,9 @@
      "name": "CLIP",
      "type": "CLIP",
      "links": [
-      272
+      272,
+      315,
+      318
      ]
     }
    ],
@@ -661,13 +674,13 @@
     {
      "name": "images",
      "type": "IMAGE",
-     "link": 258
+     "link": 358
     },
     {
      "name": "audio",
      "shape": 7,
      "type": "AUDIO",
-     "link": 259
+     "link": 359
     }
    ],
    "outputs": [
@@ -1023,8 +1036,8 @@
     "subject_definitions:\n<Subject 1> is the young Indian man shown in <Picture 1>: ~26 years old, shoulder-length wavy black hair, a light short beard, warm brown round eyes, medium tan skin, wearing a beach shirt with a floral print and a trouser.\nsummary:\n[reference generation] <Subject 1> runs the full 100 meter race on an Olympic athletics track and wins it: launch from the blocks, full sprint through the middle of the straight, crossing the finish line first.\nretention_analysis:\n<Subject 1>: identity, hair and face fully_preserved from <Picture 1>; the floral beach shirt and trouser are his costume for this race.\n<Picture 1>: face identity reference (sole identity anchor).\ndetailed_description:\nASTROCINEMAV01K2T\n[Shot 1] At 00:00.000 A low wide shot on the inside of the track: a full field of eight lanes set on the starting line of a 100 meter dash at an Olympic athletics stadium, red synthetic track, crisp white lane lines, packed stands soft and blurred behind. <Subject 1> in the floral beach shirt is in lane four. The starting pistol cracks; he launches out of the blocks, the field explodes forward, and a fast low tracking shot begins following him from behind along his lane.\n[Shot 2] At 00:05.000 The tracking shot holds at hip level just behind <Subject 1> as he hits full sprint through the middle of the straight: arms pumping, stride lengthening, runners in the adjacent lanes beside or slightly behind him in plain different-colored kits, the crowd a roar of blurred color under flat overcast stadium light.\n[Shot 3] At 00:11.500 The camera swings wide as the field approaches the finish line: <Subject 1> leads by half a stride, he crosses the line first with both arms driving, then eases his pace as he rounds the bend, the finish line and the stadium behind him, a clear winner.\noverall_soundscape:\nSharp starting-gun crack, rhythmic footfalls on the synthetic track that quicken into a dense sprint rhythm, heavy breathing, a stadium crowd roar that swells as he crosses the line.\nnon_diegetic_music:\nNO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only."
    ],
    "widgets_values_named": {
-    "value": "subject_definitions:\n<Subject 1> is the plane in <Picture 1>: a yellow propeller plane climbing vertically with a smoke trail.\n<Subject 2> is the setting in <Picture 1>: a towering cumulus cloud against a near-black sky.\n\nsummary:\n[reference generation] The target video is a 5-second, multi-cut cinematic aviation film. The plane climbs vertically, stalls at the top and tumbles into a dramatic dive.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1], [Shot 2]): fully_preserved - the yellow plane and white smoke trail are retained.\n<Subject 2> (appears in [Shot 1], [Shot 2]): fully_preserved - the towering cumulus and dark sky are retained.\n\ndetailed_description:\nThe target video is a striking, high-contrast aerial film with bright sunlit clouds, deep dark sky and dynamic camera moves.\n[Shot 1] A wide shot matches <Picture 1>: <Subject 1> climbs straight up above <Subject 2>, smoke trail curling, and the camera tilts up with it.\n[Shot 2] At 00:02.000, the shot cuts to a beautiful close-up of the propeller and yellow nose as it slows at the top; the plane stalls, flips over and the camera follows it diving toward the bright cloud.\n\noverall_soundscape:\nStraining engine, wind, a sudden silence at the stall and a roaring dive.\n\nnon_diegetic_music:\nTense rising strings that break into a thrilling crescendo.",
-    "text": "Jaisal, the 26-year-old Indian man with wavy black hair and a plain black t-shirt (shown in <Picture 1>), moves through the scene of <Video 1>, following its motion, camera and performance exactly. Cinematic 16:9, shallow depth of field, moody overcast light. Natural ambient sound only - footsteps, rain, wind, distant traffic. NO music, NO melody, NO beat, NO soundtrack."
+    "value": "subject_definitions:\n<Subject 1> is the young Indian man shown in <Picture 1>: ~26 years old, shoulder-length wavy black hair, a light short beard, warm brown round eyes, medium tan skin, wearing a beach shirt with a floral print and a trouser.\nsummary:\n[reference generation] <Subject 1> runs the full 100 meter race on an Olympic athletics track and wins it: launch from the blocks, full sprint through the middle of the straight, crossing the finish line first.\nretention_analysis:\n<Subject 1>: identity, hair and face fully_preserved from <Picture 1>; the floral beach shirt and trouser are his costume for this race.\n<Picture 1>: face identity reference (sole identity anchor).\ndetailed_description:\nASTROCINEMAV01K2T\n[Shot 1] At 00:00.000 A low wide shot on the inside of the track: a full field of eight lanes set on the starting line of a 100 meter dash at an Olympic athletics stadium, red synthetic track, crisp white lane lines, packed stands soft and blurred behind. <Subject 1> in the floral beach shirt is in lane four. The starting pistol cracks; he launches out of the blocks, the field explodes forward, and a fast low tracking shot begins following him from behind along his lane.\n[Shot 2] At 00:05.000 The tracking shot holds at hip level just behind <Subject 1> as he hits full sprint through the middle of the straight: arms pumping, stride lengthening, runners in the adjacent lanes beside or slightly behind him in plain different-colored kits, the crowd a roar of blurred color under flat overcast stadium light.\n[Shot 3] At 00:11.500 The camera swings wide as the field approaches the finish line: <Subject 1> leads by half a stride, he crosses the line first with both arms driving, then eases his pace as he rounds the bend, the finish line and the stadium behind him, a clear winner.\noverall_soundscape:\nSharp starting-gun crack, rhythmic footfalls on the synthetic track that quicken into a dense sprint rhythm, heavy breathing, a stadium crowd roar that swells as he crosses the line.\nnon_diegetic_music:\nNO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only.",
+    "text": "subject_definitions:\n<Subject 1> is the young Indian man shown in <Picture 1>: ~26 years old, shoulder-length wavy black hair, a light short beard, warm brown round eyes, medium tan skin, wearing a beach shirt with a floral print and a trouser.\nsummary:\n[reference generation] <Subject 1> runs the full 100 meter race on an Olympic athletics track and wins it: launch from the blocks, full sprint through the middle of the straight, crossing the finish line first.\nretention_analysis:\n<Subject 1>: identity, hair and face fully_preserved from <Picture 1>; the floral beach shirt and trouser are his costume for this race.\n<Picture 1>: face identity reference (sole identity anchor).\ndetailed_description:\nASTROCINEMAV01K2T\n[Shot 1] At 00:00.000 A low wide shot on the inside of the track: a full field of eight lanes set on the starting line of a 100 meter dash at an Olympic athletics stadium, red synthetic track, crisp white lane lines, packed stands soft and blurred behind. <Subject 1> in the floral beach shirt is in lane four. The starting pistol cracks; he launches out of the blocks, the field explodes forward, and a fast low tracking shot begins following him from behind along his lane.\n[Shot 2] At 00:05.000 The tracking shot holds at hip level just behind <Subject 1> as he hits full sprint through the middle of the straight: arms pumping, stride lengthening, runners in the adjacent lanes beside or slightly behind him in plain different-colored kits, the crowd a roar of blurred color under flat overcast stadium light.\n[Shot 3] At 00:11.500 The camera swings wide as the field approaches the finish line: <Subject 1> leads by half a stride, he crosses the line first with both arms driving, then eases his pace as he rounds the bend, the finish line and the stadium behind him, a clear winner.\noverall_soundscape:\nSharp starting-gun crack, rhythmic footfalls on the synthetic track that quicken into a dense sprint rhythm, heavy breathing, a stadium crowd roar that swells as he crosses the line.\nnon_diegetic_music:\nNO music, NO instrumental music, NO musical instruments, NO melody, NO beat, NO rhythm, NO soundtrack, NO song. Natural ambient sounds only."
    },
    "color": "#322",
    "bgcolor": "#533"
@@ -1138,7 +1151,8 @@
      "type": "MODEL",
      "links": [
       286,
-      287
+      287,
+      312
      ]
     }
    ],
@@ -1695,8 +1709,1500 @@
     "Node name for S&R": "MarkdownNote"
    },
    "widgets_values": [
-    "## CINE_Croute_A__olympic__v01 — CINE A style on C-ROUTE (FastH3 OmniRef, D200 winner, 166s/15s@1MP class) — same Olympic prompt + trigger\nWHAT: CINE A/B/C style verdict on the FAST route — C-route = FastH3 OmniRef (D200 winner 10-25/30, author favourite 10-30, 166.1s controlled for 15s@1MP, 16.2 s/it, 8 steps). One variable vs the other twins = the style LoRA (Cinema-MH3-V02_000010000.safetensors @ 1.0).\nFIT PROOF (12-16): style LoRA targets exactly blocks 0..49 attn.qkv_proj/out_proj + mlp.fc1/fc2; fasth3_omniref_8step UNET carries the identical 50-block surface (tensor-name verified) — 100% binding, same as the ref2va route.\nNODE MAP: n127 UNET(fasth3_omniref_8step 22.2GB) -> n202 STYLE LoRA -> n143 BlockSparseAttention(vsa) -> n126 BasicGuider -> n125 SamplerCustomAdvanced(euler, n124 BasicScheduler simple/8/1) ; n138 prompt(6-section D041 + ASTROCINEMAV01K2T) ; n136 H3ReferenceToVideo 1344x768 362f ; n119 VAE int8_convrot ; n120 audio VAE fp32 ; n92 SaveVideo\nMODEL DETAILS: fasth3_omniref_8step_pruned_int8_convrot (22.2 GB, FastVideo/FastH3-Omni — H3 Community licence) + qwen3vl_32b nvfp4_awq (15 GB) + video VAE int8_convrot (2.8 GB) + audio VAE fp32 (0.6 GB) + style LoRA 155 MB (MiniMax H3 Community)\nKEY PARAMS: 1344x768 (1 MP) · 362 f (15 s) · 8 steps euler/simple (the proven C-route schedule — UNET is a turbo architecture, NO turbo-LoRA needed; D482 rule N/A here) · seed fixed (base lane) · NKD race curve 362f\nKNOWN GAPS: style response on the distilled fasth3 base = NEW (D362 tested C without style LoRA — binding is proven, aesthetic response is the test)\nSTATUS: BUILT 12-16 14:4x · VALIDATED (pending) · T949 (pending) · QUEUED (author: CINE verdict on the fast route)\n"
+    "## CINE_Croute_A__olympic__v01 — CINE A style on C-ROUTE (FastH3 OmniRef, D200 winner, 166s/15s@1MP class) — same Olympic prompt + trigger\nWHAT: CINE A/B/C style verdict on the FAST route — C-route = FastH3 OmniRef (D200 winner 10-25/30, author favourite 10-30, 166.1s controlled for 15s@1MP, 16.2 s/it, 8 steps). One variable vs the other twins = the style LoRA (Cinema-MH3-V02_000010000.safetensors @ 1.0).\nFIT PROOF (12-16): style LoRA targets exactly blocks 0..49 attn.qkv_proj/out_proj + mlp.fc1/fc2; fasth3_omniref_8step UNET carries the identical 50-block surface (tensor-name verified) — 100% binding, same as the ref2va route.\nNODE MAP: n127 UNET(fasth3_omniref_8step 22.2GB) -> n202 STYLE LoRA -> n143 BlockSparseAttention(vsa) -> n126 BasicGuider -> n125 SamplerCustomAdvanced(euler, n124 BasicScheduler simple/8/1) ; n138 prompt(6-section D041 + ASTROCINEMAV01K2T) ; n136 H3ReferenceToVideo 1344x768 362f ; n119 VAE int8_convrot ; n120 audio VAE fp32 ; n92 SaveVideo\nMODEL DETAILS: fasth3_omniref_8step_pruned_int8_convrot (22.2 GB, FastVideo/FastH3-Omni — H3 Community licence) + qwen3vl_32b nvfp4_awq (15 GB) + video VAE int8_convrot (2.8 GB) + audio VAE fp32 (0.6 GB) + style LoRA 155 MB (MiniMax H3 Community)\nKEY PARAMS: 1344x768 (1 MP) · 362 f (15 s) · 8 steps euler/simple (the proven C-route schedule — UNET is a turbo architecture, NO turbo-LoRA needed; D482 rule N/A here) · seed fixed (base lane) · NKD race curve 362f\nKNOWN GAPS: style response on the distilled fasth3 base = NEW (D362 tested C without style LoRA — binding is proven, aesthetic response is the test)\nSTATUS: BUILT 12-16 14:4x · VALIDATED (pending) · T949 (pending) · QUEUED (author: CINE verdict on the fast route)\n\n## REFINE TAIL (D491, wired 12-16 18:0x): generation -> [PASS 1 FACE] GetVideoComponents -> VAEEncode(+Audio) -> LearnedLatentUpscale 1.0 -> ConcatAV -> 4-step er_sde/beta/0.25 refine (refiner LoRA h3_upscale_refiner_int8 @1.0 + SigmaShift 12/3 + material prompt) -> MiniMaxH3FaceRefineLatentStar7 (face_yolov8m, real-person fidelity, main character) -> ChunkedDecodeStar7 -> [PASS 2 OVERALL] same encode/refine pass -> VAEDecode(+Audio) -> VHS. Seed 261662374822964 fixed in refine passes."
    ]
+  },
+  {
+   "type": "RandomNoise",
+   "size": [
+    288,
+    82
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise_seed",
+     "type": "INT",
+     "widget": {
+      "name": "noise_seed"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      330,
+      349
+     ]
+    }
+   ],
+   "widgets_values": [
+    261662374822964,
+    "fixed"
+   ],
+   "id": 204,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "KSamplerSelect",
+   "size": [
+    300,
+    60
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "sampler_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "sampler_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "SAMPLER",
+     "type": "SAMPLER",
+     "links": [
+      332,
+      351
+     ]
+    }
+   ],
+   "widgets_values": [
+    "er_sde"
+   ],
+   "id": 205,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "BasicScheduler",
+   "size": [
+    270,
+    110
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 360
+    },
+    {
+     "name": "scheduler",
+     "type": "COMBO",
+     "widget": {
+      "name": "scheduler"
+     },
+     "link": null
+    },
+    {
+     "name": "steps",
+     "type": "INT",
+     "widget": {
+      "name": "steps"
+     },
+     "link": null
+    },
+    {
+     "name": "denoise",
+     "type": "FLOAT",
+     "widget": {
+      "name": "denoise"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "SIGMAS",
+     "type": "SIGMAS",
+     "links": [
+      333,
+      352
+     ]
+    }
+   ],
+   "widgets_values": [
+    "beta",
+    4,
+    0.25
+   ],
+   "id": 206,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "LoraLoaderModelOnly",
+   "size": [
+    360,
+    100
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 312
+    },
+    {
+     "name": "lora_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "lora_name"
+     },
+     "link": null
+    },
+    {
+     "name": "strength",
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      313
+     ]
+    }
+   ],
+   "widgets_values": [
+    "h3_upscale_refiner_int8.safetensors",
+    1.0
+   ],
+   "id": 207,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "MiniMaxH3SigmaShift",
+   "size": [
+    282,
+    82
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 313
+    },
+    {
+     "name": "shift_video",
+     "type": "FLOAT",
+     "widget": {
+      "name": "shift_video"
+     },
+     "link": null
+    },
+    {
+     "name": "shift_audio",
+     "type": "FLOAT",
+     "widget": {
+      "name": "shift_audio"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      314,
+      317,
+      360
+     ]
+    }
+   ],
+   "widgets_values": [
+    12,
+    3
+   ],
+   "id": 208,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "BasicGuider",
+   "size": [
+    270,
+    70
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 314
+    },
+    {
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 316
+    }
+   ],
+   "outputs": [
+    {
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      331,
+      350
+     ]
+    }
+   ],
+   "id": 209,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "MiniMaxH3ImageConditioning",
+   "size": [
+    420,
+    140
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 315
+    },
+    {
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": null
+    },
+    {
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": null
+    },
+    {
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      316
+     ]
+    },
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "widgets_values": [
+    "Sharpen and enhance fine detail across every frame. Keep the scene, framing, characters, objects and motion exactly as they are. Natural ambient sound only. NO music, NO instrumental music, NO melody, NO beat.",
+    1344,
+    768
+   ],
+   "id": 210,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "VRGDG_MiniMaxH3LatentUpscaleModelLoader",
+   "size": [
+    400,
+    98
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "model_name"
+     },
+     "link": null
+    },
+    {
+     "name": "device",
+     "type": "COMBO",
+     "widget": {
+      "name": "device"
+     },
+     "link": null
+    },
+    {
+     "name": "precision",
+     "type": "COMBO",
+     "widget": {
+      "name": "precision"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "upscale_model",
+     "type": "VRGDG_MINIMAX_H3_LATENT_UPSCALE_MODEL",
+     "links": [
+      327,
+      346
+     ]
+    }
+   ],
+   "widgets_values": [
+    "minimax_h3_latent_upscaler_3d_conv_v1_fp16.safetensors",
+    "cuda",
+    "bf16"
+   ],
+   "id": 211,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "GetVideoComponents",
+   "size": [
+    360,
+    120
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "video",
+     "type": "VIDEO",
+     "link": 363
+    }
+   ],
+   "outputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "links": [
+      322
+     ]
+    },
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "links": [
+      323
+     ]
+    },
+    {
+     "name": "fps",
+     "type": "FLOAT",
+     "links": []
+    },
+    {
+     "name": "bit_depth",
+     "type": "COMBO",
+     "links": []
+    },
+    {
+     "name": "color_space",
+     "type": "COMBO",
+     "links": []
+    }
+   ],
+   "id": 212,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "VAEEncode",
+   "size": [
+    320,
+    60
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "pixels",
+     "type": "IMAGE",
+     "link": 322
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 324
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      326
+     ]
+    }
+   ],
+   "id": 213,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "VAEEncodeAudio",
+   "size": [
+    320,
+    60
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 323
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 325
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      329
+     ]
+    }
+   ],
+   "id": 214,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "VRGDG_MiniMaxH3LearnedLatentUpscale",
+   "size": [
+    320,
+    82
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 326
+    },
+    {
+     "name": "upscale_model",
+     "type": "VRGDG_MINIMAX_H3_LATENT_UPSCALE_MODEL",
+     "link": 327
+    },
+    {
+     "name": "scale",
+     "type": "FLOAT",
+     "widget": {
+      "name": "scale"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      328
+     ]
+    }
+   ],
+   "widgets_values": [
+    1.0
+   ],
+   "id": 215,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "LTXVConcatAVLatent",
+   "size": [
+    320,
+    60
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "video_latent",
+     "type": "LATENT",
+     "link": 328
+    },
+    {
+     "name": "audio_latent",
+     "type": "LATENT",
+     "link": 329
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      334
+     ]
+    }
+   ],
+   "id": 216,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "SamplerCustomAdvanced",
+   "size": [
+    300,
+    220
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise",
+     "type": "NOISE",
+     "link": 330
+    },
+    {
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 331
+    },
+    {
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 332
+    },
+    {
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 333
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 334
+    }
+   ],
+   "outputs": [
+    {
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      335
+     ]
+    },
+    {
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "id": 217,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "MiniMaxH3MaterialPromptStar7",
+   "size": [
+    416,
+    696
+   ],
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 317
+    },
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 318
+    },
+    {
+     "name": "video_vae",
+     "type": "VAE",
+     "link": 319
+    },
+    {
+     "name": "audio_vae",
+     "type": "VAE",
+     "link": 320
+    },
+    {
+     "name": "drive_audio",
+     "type": "AUDIO",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "final_audio",
+     "type": "AUDIO",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "first_frame",
+     "type": "IMAGE",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "last_frame",
+     "type": "IMAGE",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_images.ref_image_0",
+     "type": "IMAGE",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_images.ref_image_1",
+     "type": "IMAGE",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_images.ref_image_2",
+     "type": "IMAGE",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_images.ref_image_3",
+     "type": "IMAGE",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_images.ref_image_4",
+     "type": "IMAGE",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_images.ref_image_5",
+     "type": "IMAGE",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_video_0",
+     "type": "IMAGE",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_video_1",
+     "type": "IMAGE",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_video_2",
+     "type": "IMAGE",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_video_audio_0",
+     "type": "AUDIO",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_video_audio_1",
+     "type": "AUDIO",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_video_audio_2",
+     "type": "AUDIO",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_audio_0",
+     "type": "AUDIO",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_audio_1",
+     "type": "AUDIO",
+     "link": null,
+     "shape": 7
+    },
+    {
+     "name": "ref_audio_2",
+     "type": "AUDIO",
+     "link": null,
+     "shape": 7
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": []
+    },
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": []
+    },
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": []
+    },
+    {
+     "name": "mux_audio",
+     "type": "AUDIO",
+     "links": []
+    },
+    {
+     "name": "refine_context",
+     "type": "STAR7_H3_REFINE_CONTEXT",
+     "links": [
+      367
+     ]
+    },
+    {
+     "name": "report",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "widgets_values": [
+    "Sharpen and enhance fine detail across every frame. Keep the scene, framing, characters, objects and motion exactly as they are. Natural ambient sound only. NO music, NO instrumental music, NO melody, NO beat.",
+    1344,
+    768,
+    362,
+    "文生视频 / T2VA",
+    "锁定原音 / Lock Source",
+    0.35,
+    "保留高分辨率参考 / Max（显存较高）"
+   ],
+   "id": 218,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "MiniMaxH3FaceRefineLatentStar7",
+   "size": [
+    407,
+    734
+   ],
+   "inputs": [
+    {
+     "name": "sampled_av_latent",
+     "type": "LATENT",
+     "link": 335
+    },
+    {
+     "name": "refine_context",
+     "type": "STAR7_H3_REFINE_CONTEXT",
+     "link": 367
+    },
+    {
+     "name": "enable_refine",
+     "type": "BOOLEAN",
+     "link": null,
+     "widget": {
+      "name": "enable_refine"
+     }
+    },
+    {
+     "name": "face_detector",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "face_detector"
+     }
+    },
+    {
+     "name": "face_lora",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "face_lora"
+     }
+    },
+    {
+     "name": "face_lora_strength",
+     "type": "FLOAT",
+     "link": null,
+     "widget": {
+      "name": "face_lora_strength"
+     }
+    },
+    {
+     "name": "face_attention",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "face_attention"
+     }
+    },
+    {
+     "name": "face_count",
+     "type": "INT",
+     "link": null,
+     "widget": {
+      "name": "face_count"
+     }
+    },
+    {
+     "name": "preset",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "preset"
+     }
+    },
+    {
+     "name": "target_face",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "target_face"
+     }
+    },
+    {
+     "name": "refine_steps",
+     "type": "INT",
+     "link": null,
+     "widget": {
+      "name": "refine_steps"
+     }
+    },
+    {
+     "name": "custom_strength",
+     "type": "FLOAT",
+     "link": null,
+     "widget": {
+      "name": "custom_strength"
+     }
+    },
+    {
+     "name": "custom_canvas",
+     "type": "COMBO",
+     "link": null,
+     "widget": {
+      "name": "custom_canvas"
+     }
+    },
+    {
+     "name": "custom_crop_context",
+     "type": "FLOAT",
+     "link": null,
+     "widget": {
+      "name": "custom_crop_context"
+     }
+    },
+    {
+     "name": "custom_blend",
+     "type": "FLOAT",
+     "link": null,
+     "widget": {
+      "name": "custom_blend"
+     }
+    },
+    {
+     "name": "custom_feather",
+     "type": "INT",
+     "link": null,
+     "widget": {
+      "name": "custom_feather"
+     }
+    },
+    {
+     "name": "seed",
+     "type": "INT",
+     "link": null,
+     "widget": {
+      "name": "seed"
+     }
+    },
+    {
+     "name": "preserve_repair_detail",
+     "type": "BOOLEAN",
+     "link": null,
+     "widget": {
+      "name": "preserve_repair_detail"
+     }
+    }
+   ],
+   "outputs": [
+    {
+     "name": "refined_av_latent",
+     "type": "LATENT",
+     "links": [
+      337
+     ]
+    },
+    {
+     "name": "report",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "widgets_values": [
+    true,
+    "face_yolov8m.pt",
+    "继承一采",
+    1,
+    "继承一采",
+    1,
+    "真人保真",
+    "主人物",
+    4,
+    0.3,
+    "自动",
+    2.6,
+    0.9,
+    20,
+    261662374822964,
+    "fixed",
+    true
+   ],
+   "id": 219,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "MiniMaxH3ChunkedDecodeStar7",
+   "size": [
+    228,
+    70
+   ],
+   "inputs": [
+    {
+     "name": "av_latent",
+     "type": "LATENT",
+     "link": 337
+    },
+    {
+     "name": "video_vae",
+     "type": "VAE",
+     "link": 338
+    },
+    {
+     "name": "audio_vae",
+     "type": "VAE",
+     "link": 339
+    }
+   ],
+   "outputs": [
+    {
+     "name": "frames",
+     "type": "IMAGE",
+     "links": [
+      340,
+      364
+     ]
+    },
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "links": [
+      365
+     ]
+    },
+    {
+     "name": "report",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "widgets_values": null,
+   "id": 220,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "GetVideoComponents",
+   "size": [
+    360,
+    120
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "video",
+     "type": "VIDEO",
+     "link": 366
+    }
+   ],
+   "outputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "links": [
+      341
+     ]
+    },
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "links": [
+      342
+     ]
+    },
+    {
+     "name": "fps",
+     "type": "FLOAT",
+     "links": []
+    },
+    {
+     "name": "bit_depth",
+     "type": "COMBO",
+     "links": []
+    },
+    {
+     "name": "color_space",
+     "type": "COMBO",
+     "links": []
+    }
+   ],
+   "id": 221,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "VAEEncode",
+   "size": [
+    320,
+    60
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "pixels",
+     "type": "IMAGE",
+     "link": 341
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 343
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      345
+     ]
+    }
+   ],
+   "id": 222,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "VAEEncodeAudio",
+   "size": [
+    320,
+    60
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 342
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 344
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      348
+     ]
+    }
+   ],
+   "id": 223,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "VRGDG_MiniMaxH3LearnedLatentUpscale",
+   "size": [
+    320,
+    82
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "latent",
+     "type": "LATENT",
+     "link": 345
+    },
+    {
+     "name": "upscale_model",
+     "type": "VRGDG_MINIMAX_H3_LATENT_UPSCALE_MODEL",
+     "link": 346
+    },
+    {
+     "name": "scale",
+     "type": "FLOAT",
+     "widget": {
+      "name": "scale"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      347
+     ]
+    }
+   ],
+   "widgets_values": [
+    1.0
+   ],
+   "id": 224,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "LTXVConcatAVLatent",
+   "size": [
+    320,
+    60
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "video_latent",
+     "type": "LATENT",
+     "link": 347
+    },
+    {
+     "name": "audio_latent",
+     "type": "LATENT",
+     "link": 348
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      353
+     ]
+    }
+   ],
+   "id": 225,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "SamplerCustomAdvanced",
+   "size": [
+    300,
+    220
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "noise",
+     "type": "NOISE",
+     "link": 349
+    },
+    {
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 350
+    },
+    {
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 351
+    },
+    {
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 352
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 353
+    }
+   ],
+   "outputs": [
+    {
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      354,
+      356
+     ]
+    },
+    {
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "id": 226,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "VAEDecode",
+   "size": [
+    240,
+    70
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 354
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 355
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      358
+     ]
+    }
+   ],
+   "id": 227,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "type": "VAEDecodeAudio",
+   "size": [
+    240,
+    70
+   ],
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 356
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 357
+    }
+   ],
+   "outputs": [
+    {
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": [
+      359
+     ]
+    }
+   ],
+   "id": 228,
+   "pos": [
+    0,
+    0
+   ]
+  },
+  {
+   "id": 229,
+   "type": "CreateVideo",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    270,
+    150
+   ],
+   "flags": {},
+   "order": 20,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 361
+    },
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 362
+    }
+   ],
+   "outputs": [
+    {
+     "name": "VIDEO",
+     "type": "VIDEO",
+     "links": [
+      363
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CreateVideo",
+    "cnr_id": "comfy-core",
+    "ver": "0.33.0"
+   },
+   "widgets_values": [
+    24,
+    8,
+    "sRGB",
+    "none"
+   ],
+   "widgets_values_named": {
+    "fps": 24,
+    "bit_depth": 8,
+    "color_space": "sRGB",
+    "codec": "none"
+   }
+  },
+  {
+   "id": 230,
+   "type": "CreateVideo",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    270,
+    150
+   ],
+   "flags": {},
+   "order": 20,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "images",
+     "type": "IMAGE",
+     "link": 364
+    },
+    {
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 365
+    }
+   ],
+   "outputs": [
+    {
+     "name": "VIDEO",
+     "type": "VIDEO",
+     "links": [
+      366
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CreateVideo",
+    "cnr_id": "comfy-core",
+    "ver": "0.33.0"
+   },
+   "widgets_values": [
+    24,
+    8,
+    "sRGB",
+    "none"
+   ],
+   "widgets_values_named": {
+    "fps": 24,
+    "bit_depth": 8,
+    "color_space": "sRGB",
+    "codec": "none"
+   }
   }
  ],
  "links": [
@@ -1747,22 +3253,6 @@
    125,
    3,
    "SIGMAS"
-  ],
-  [
-   258,
-   122,
-   0,
-   130,
-   0,
-   "IMAGE"
-  ],
-  [
-   259,
-   121,
-   0,
-   130,
-   1,
-   "AUDIO"
   ],
   [
    270,
@@ -1971,6 +3461,430 @@
    "202",
    0,
    "MODEL"
+  ],
+  [
+   312,
+   143,
+   0,
+   207,
+   0,
+   ""
+  ],
+  [
+   313,
+   207,
+   0,
+   208,
+   0,
+   ""
+  ],
+  [
+   314,
+   208,
+   0,
+   209,
+   0,
+   ""
+  ],
+  [
+   315,
+   128,
+   0,
+   210,
+   0,
+   ""
+  ],
+  [
+   316,
+   210,
+   0,
+   209,
+   1,
+   ""
+  ],
+  [
+   317,
+   208,
+   0,
+   218,
+   0,
+   ""
+  ],
+  [
+   318,
+   128,
+   0,
+   218,
+   1,
+   ""
+  ],
+  [
+   319,
+   119,
+   0,
+   218,
+   2,
+   ""
+  ],
+  [
+   320,
+   120,
+   0,
+   218,
+   3,
+   ""
+  ],
+  [
+   322,
+   212,
+   0,
+   213,
+   0,
+   ""
+  ],
+  [
+   323,
+   212,
+   1,
+   214,
+   0,
+   ""
+  ],
+  [
+   324,
+   119,
+   0,
+   213,
+   1,
+   ""
+  ],
+  [
+   325,
+   120,
+   0,
+   214,
+   1,
+   ""
+  ],
+  [
+   326,
+   213,
+   0,
+   215,
+   0,
+   ""
+  ],
+  [
+   327,
+   211,
+   0,
+   215,
+   1,
+   ""
+  ],
+  [
+   328,
+   215,
+   0,
+   216,
+   0,
+   ""
+  ],
+  [
+   329,
+   214,
+   0,
+   216,
+   1,
+   ""
+  ],
+  [
+   330,
+   204,
+   0,
+   217,
+   0,
+   ""
+  ],
+  [
+   331,
+   209,
+   0,
+   217,
+   1,
+   ""
+  ],
+  [
+   332,
+   205,
+   0,
+   217,
+   2,
+   ""
+  ],
+  [
+   333,
+   206,
+   0,
+   217,
+   3,
+   ""
+  ],
+  [
+   334,
+   216,
+   0,
+   217,
+   4,
+   ""
+  ],
+  [
+   335,
+   217,
+   0,
+   219,
+   0,
+   ""
+  ],
+  [
+   337,
+   219,
+   0,
+   220,
+   0,
+   ""
+  ],
+  [
+   338,
+   119,
+   0,
+   220,
+   1,
+   ""
+  ],
+  [
+   339,
+   120,
+   0,
+   220,
+   2,
+   ""
+  ],
+  [
+   341,
+   221,
+   0,
+   222,
+   0,
+   ""
+  ],
+  [
+   342,
+   221,
+   1,
+   223,
+   0,
+   ""
+  ],
+  [
+   343,
+   119,
+   0,
+   222,
+   1,
+   ""
+  ],
+  [
+   344,
+   120,
+   0,
+   223,
+   1,
+   ""
+  ],
+  [
+   345,
+   222,
+   0,
+   224,
+   0,
+   ""
+  ],
+  [
+   346,
+   211,
+   0,
+   224,
+   1,
+   ""
+  ],
+  [
+   347,
+   224,
+   0,
+   225,
+   0,
+   ""
+  ],
+  [
+   348,
+   223,
+   0,
+   225,
+   1,
+   ""
+  ],
+  [
+   349,
+   204,
+   0,
+   226,
+   0,
+   ""
+  ],
+  [
+   350,
+   209,
+   0,
+   226,
+   1,
+   ""
+  ],
+  [
+   351,
+   205,
+   0,
+   226,
+   2,
+   ""
+  ],
+  [
+   352,
+   206,
+   0,
+   226,
+   3,
+   ""
+  ],
+  [
+   353,
+   225,
+   0,
+   226,
+   4,
+   ""
+  ],
+  [
+   354,
+   226,
+   0,
+   227,
+   0,
+   ""
+  ],
+  [
+   355,
+   119,
+   0,
+   227,
+   1,
+   ""
+  ],
+  [
+   356,
+   226,
+   0,
+   228,
+   0,
+   ""
+  ],
+  [
+   357,
+   120,
+   0,
+   228,
+   1,
+   ""
+  ],
+  [
+   358,
+   227,
+   0,
+   130,
+   0,
+   ""
+  ],
+  [
+   359,
+   228,
+   0,
+   130,
+   1,
+   ""
+  ],
+  [
+   360,
+   208,
+   0,
+   206,
+   0,
+   ""
+  ],
+  [
+   361,
+   122,
+   0,
+   229,
+   0,
+   ""
+  ],
+  [
+   362,
+   121,
+   0,
+   229,
+   1,
+   ""
+  ],
+  [
+   363,
+   229,
+   0,
+   212,
+   0,
+   ""
+  ],
+  [
+   364,
+   220,
+   0,
+   230,
+   0,
+   ""
+  ],
+  [
+   365,
+   220,
+   1,
+   230,
+   1,
+   ""
+  ],
+  [
+   366,
+   230,
+   0,
+   221,
+   0,
+   ""
+  ],
+  [
+   367,
+   218,
+   4,
+   219,
+   1,
+   ""
   ]
  ],
  "groups": [

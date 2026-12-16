@@ -630,6 +630,12 @@ Do not make large unrelated changes.
 
 **D481 — SESSION-START BACKLOG REPORT.** First substantive turn of a session: read `docs/WORKFLOW_QUEUE.md` and report the QUEUED (built + validated + untested) count and top-3 items before new build work, so the author always sees what is waiting on him.
 
+**D490-D492 (2026-12-16, author: "i want strict enforcement … stricter rules for each and every instruction i gave") — DELIVERY GATES: read `docs/STRICT_ENFORCEMENT.md` BEFORE building/modifying ANY workflow. Non-negotiable gates:**
+- **S1 Prompt-chain:** trace the conditioning slot's `link` → source node; that node's `widgets_values` AND every `widgets_values_named` text key must equal the canonical prompt (len/trigger/NO-music/`<Picture 1>`). Converter PREFERS the named dict — a stale named entry under a length filter = the 12-16 Run-3 wrong prompt. NO length heuristics when syncing text.
+- **S2 Refinement chain mandatory:** final lane = generation → face pass (`MiniMaxH3FaceRefineLatentStar7` + material prompt via its **output[4]**, scheduler MODEL input wired, `CreateVideo` before every `GetVideoComponents`, face widget tail `[seed, control='fixed', preserve=True]`) → overall pass → save. Raw generation without the chain = not delivered.
+- **S3 Seeds pinned 261662374822964 fixed in every RandomNoise + face node. S4 No gray (D482): pika-class UNET requires pika turbo @1.0 in chain; VAE fp16 — verified from the file. S5 A32-class 3-min lane = default workhorse (author 12-16). S7 D192/D367/D041/D462 unchanged.**
+- **Procedure (every delivery):** `session_tmp/strict_audit.py` ALL PASS → `validate_workflow` 0/0 + no pruning ×every lane → registry row + doc box SAME TURN → memory + commit SAME TURN → reply names the evidence. A gate failure = stop + D291 root-cause with evidence. Never "probably fine".
+
 ## CRITICAL: Workflow file format
 
 **Always save workflows in UI format** — top-level `nodes` is a LIST of node objects

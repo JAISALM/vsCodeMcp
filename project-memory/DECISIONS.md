@@ -3773,3 +3773,21 @@ LTX-2.5 Refine (ceiling, realism) → ReCaVSR 2x (secondary, larger videos) → 
 - **EXPECTED-DIFFERENCE FLAGS (honest, so "noisy" is never a surprise):** A32's ONE delta = H3SparseAttention 0.15 + denser_early (pack note: "no percentage is lossless") â€” that IS the test variable; if A32's output is noisier than A1, that is the sparse cost, measured. A18's VSA = the C-route's standard attention (the D200 favourite 166.1 s run's recipe) â€” not a new risk.
 - **VALIDATION (16:3x, post-seed-pin):** A1 0/0 (25/25) Â· A32 0/0 (26/26) Â· A18 0/0 (26/26) â€” zero warnings, zero pruning.
 
+
+
+### D490 — 3-MIN WORKHORSE VERDICT (author 12-16 17:2x: "for now i dont see any quality difference between 11 min and 3 min worklos, i prefer 3 min one")
+- **DECISION:** A32-class (pika + kitchen sparse, 6/6 @20.93 s/it ~ 3 min) = DEFAULT production lane for the CINE A family. A1 (dense, 95.42 s/it, 10:25) = crisp reference / ceiling — only on explicit author request.
+- **EVIDENCE (author's run logs 12-16):** A1 6/6 @95.42 s/it (10:25) · A32 6/6 @20.93 s/it (184.28 s, Comfy Kitchen INT8 Sparse active) · A18 8/8 @18.90 s/it (~2:31, omniref 21140MB) — author saw no quality difference between 11-min and 3-min outputs.
+- **STATUS:** LOCKED 12-16 (final verdict still gated by the refinement chain — D491).
+
+### D491 — STRICT ENFORCEMENT (author 12-16 ~17:50: "i want to enforce strict rule that these kind of silly mistake wont happen again / i want more and more stricter rules for each and every instruction i gave")
+- **ROOT CAUSE (Run-3, A18 wrong prompt):** n138 positional = canonical 2175c, but widgets_values_named was STALE {'value': 1324, 'text': 373}; the UI->API converter PREFERS the named dict; the alignment script's len>1500 filter skipped both stale entries. FIXED (named + positional = 2175, verified) + codified below.
+- **THE GATES (docs/STRICT_ENFORCEMENT.md + AGENTS.md pointer, same turn):** S1 prompt-chain integrity (slot->link->source trace; EVERY named text key + positional = canonical; NO length heuristics) · S2 refinement chain MANDATORY in every delivered lane (PASS 1 face: MiniMaxH3FaceRefineLatentStar7 + MaterialPromptStar7 **output[4]** -> PASS 2 overall: 4-step er_sde/beta/0.25 + refiner LoRA @1.0 + SigmaShift 12/3; CreateVideo before every GetVideoComponents; BasicScheduler MODEL input wired; face widget tail [seed=261662374822964, control='fixed', preserve=True]) · S3 seed 261662374822964 fixed in every RandomNoise + face node · S4 no-gray (D482) verified from file · S5 A32-class 3-min = default · S6 D478-D481 same-turn hygiene · S7 D192/D367/D041/D462 unchanged.
+- **MECHANICAL VERIFICATION (12-16, ALL PASS x3 lanes):** session_tmp/strict_audit.py (header numeric-0.4 + counters + repo/UI byte-identity (T949) + reverse-BFS reachability of ALL 27 grafted nodes from SaveVideo + R2V prompt slot->link 279->n138 = 2175c canonical in positional AND named + trigger/NO-music/<Picture 1> + seeds pinned + refine chain present) + validate_workflow 0/0 + ZERO pruning warnings x3.
+- **GRAPHS WIRE (12-16 17:4x-18:0x):** the missing refinement chain (author: "both are missing") is now IN-GRAPH in all 3 lanes — 27 new nodes each, shapes copied verbatim from the proven video__h3__upscale_1mp__face__v02 / v01 lanes; validator-caught regressions fixed same turn (scheduler model input, CreateVideo VIDEO bridge x2, face widget tail, refine_context output[4]).
+- **STATUS:** LOCKED 12-16. A gate failure = stop + D291 root-cause with evidence. Never "probably fine".
+
+### D492 — RAG PAUSE (author 12-16 ~17:55: "dont run RAG now … also dont run RAG today, lets pause it and conver tomorrow evening, tomorrow morning RAG also we can stop")
+- **ACTION (done 12-16 ~17:4x):** today's 17:30 RagEvening run (started 17:30:01, Result=0xFFFFFFFF, still spawning children) KILLED (process tree) + VsCodeMcp-RagEvening + VsCodeMcp-RagDaily DISABLED (State=Disabled verified x2).
+- **RESUME:** 12-17 evening — re-enable BOTH tasks before 17:30 (12-17 morning session reads this; reminder set for 12-17 17:20 IST).
+- **STATUS:** ACTIVE PAUSE (12-16 evening + 12-17 morning) -> resume 12-17 17:30 slot.
