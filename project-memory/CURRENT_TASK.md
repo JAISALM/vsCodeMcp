@@ -1,4 +1,4 @@
-﻿## POINTER: per-channel boards = docs/channels/ (CH1_LEARNHADITH Â· CH2_PRADHANA Â· CH3_JAISALCUT Â· FOOTBALL_FROZEN Â· SESSION_PROTOCOL) â€” master index = docs/PENDING_TASKS.md (D448) Â· EXO2EGO kit = docs/EXO2EGO_KIT.md (author: do not forget in long context)
+## POINTER: per-channel boards = docs/channels/ (CH1_LEARNHADITH Â· CH2_PRADHANA Â· CH3_JAISALCUT Â· FOOTBALL_FROZEN Â· SESSION_PROTOCOL) â€” master index = docs/PENDING_TASKS.md (D448) Â· EXO2EGO kit = docs/EXO2EGO_KIT.md (author: do not forget in long context)
 ## 2026-12-16 18:0x IST — D494: ONE RAG CALL PER DAY @ 08:00 (author: no point fetching more than we can deep-dive)
 - **DONE + VERIFIED:** RagDaily 06:00 → 08:00 (StartBoundary 2026-12-17T08:00:00) · RagEvening REMOVED · reminders: morning check now 08:00, evening check deleted.
 - **PAUSE (D492) unchanged:** next RAG after the 12-17 evening conversation = **12-18 08:00 slot** (re-enable RagDaily before it).
@@ -4976,6 +4976,11 @@
 
 
 \n### 13:50 â€” D478 WORKFLOW_QUEUE.md registry standard (16 active + 5 carryover + 5 pending rows) Â· D479 LoRA download mandate (lookup + queue entry same turn) Â· D480 workflow documentation-box standard (CINE A/B/C + PANO Ã—2 boxes upgraded, both trees) Â· D481 session-start backlog report Â· AGENTS.md mandates written (before 'Workflow file format'). Author: start now â€” CINE A/B/C â†’ pick best â†’ upscalers one-by-one (B5â†’B6â†’A1/A2) â†’ continuity (drift90 v04 seam/face). Flux encoders GO pending (~7 GB).
+
+### 21:2x - Qwen4-35B-A3B poor-performance investigation (author: "very poor performance from qwen 4, small and larger tasks")
+- r/LocalLLM 1ykqnlg fetched + all 95 comments (raw-CDP-on-open-tab tier; log in EXPERIMENTS) · analysis = `docs\research\QWEN4_35B_THREAD_FINDINGS_2026-12-16.md`.
+- **AUDIT:** @8112 DSH route points at the Swift pack (the 10/20 variant per OP); 43 GB base pack (20/20 variant) ready beside it (`start_basalt_8112_qwen4_old.bat`); 8110 bat = --temp 1.0 (too high per thread); **@8110 Heretic Q5 LLM file MISSING (12-05 download incomplete - route dead)**; no Qwen4 server UP tonight.
+- **Author-pick candidates (D367 - none executed):** A/B Swift-vs-base on a fixed task suite · temp -> 0.2-0.3 · re-download 8110 file · thinking-ladder discipline (small=off/low, large=high/xhigh) · depth tasks -> heretic-27B @8108 / Gemma4-31B @8106.
 
 
 \n
