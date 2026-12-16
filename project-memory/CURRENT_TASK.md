@@ -1591,3 +1591,8 @@ Fixes (both copies, re-validated 0/0):
 - **D463 DONE:** 2MP noise = 1.5× out-of-distribution for the installed 3D latent upscaler (trained: 2/2.25/2.5/4×; README-proven). FIXED: `video__h3__upscale_2k__face__v04.json` (scale 2.0 → 2688x1536, 4.1MP 2K+) — validated 0/0, T949 OK, in Workflows tab. Awaiting author run (STOP LM :8108 first, ~25-35 min).
 - LADDER: 2K = 2.0× (delivered) · 3K = 2.25× (option) · 4K = 4.0× → 5376x3072 → crop 3840x2160, or 2×2 chain · exact 2016x1152 = 2D model download (364 MB, author's call).
 - OPEN: 2K v04 run + verdict · Junjun mimic workflow (author's source action video + A/B/C pick, D462) · drift90 v04a/v04b runs (ready) · DLSS5 pack+runtime · DMAD LoRA · deep-dive candidates 1-8 · Voice 12-16 window 12:00-16:00 (Jaisal→Mithun LOCKED) · RAG 17:30 bookend tonight · push pending (ONE attempt) · D413 Ch2 blocked on script.
+
+## CURRENT STATE — 2026-12-16 ~09:18 (post D464)
+- **D464 DELIVERED:** 2K speed options — (1) SeedVR2 7B sharp 2K v01 (LABELLED REC, ~5-15 min, validated 0/0) · (2) H3 fast 2K v05 (trained 2.0x upscale → decode, no re-render, ~5-8 min, 0 errors) · (3) v04 hero (4-step H3 re-render, 25-35 min, hero shots only). All T949 OK, in Workflows tab. Awaiting author run + verdict.
+- LADDER: 2K daily = SeedVR2 / H3-fast · 4K = SeedVR2 resolution 2160 (one widget) or H3 4.0x trained scale · hero = v04.
+- OPEN: author 2K run + verdict · Junjun mimic workflow (source video + A/B/C pick, D462) · drift90 v04a/v04b runs · DLSS5 pack+runtime · DMAD LoRA · deep-dive candidates 1-8 · Voice 12-16 window (Jaisal→Mithun LOCKED) · RAG 17:30 bookend tonight · push pending (ONE attempt) · D413 Ch2 blocked on script.
