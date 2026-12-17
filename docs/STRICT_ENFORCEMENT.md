@@ -37,31 +37,49 @@ the workflow … no refinement node which will make overall video better without
 upscaling … both are missing")
 
 Every delivered generation lane = **generation → PASS 1 FACE → PASS 2 OVERALL → save**:
-- PASS 1 (face): decode → `CreateVideo` → `GetVideoComponents` → `VAEEncode`(+Audio) →
-  `LearnedLatentUpscale 1.0` → `LTXVConcatAVLatent` → 4-step `er_sde` / `beta`/4/0.25 refine pass
-  (model chain + `h3_upscale_refiner_int8 @1.0` + `MiniMaxH3SigmaShift 12/3` + 209-char material
-  prompt) → **`MiniMaxH3FaceRefineLatentStar7`** (face_yolov8m · 真人保真 · 主人物 · 4 steps ·
-  canvas 自动 · blend 0.9 · feather 20 · preserve_repair_detail True) ←
-  `MiniMaxH3MaterialPromptStar7` **output [4] = refine_context** (NOT output 0) →
-  `MiniMaxH3ChunkedDecodeStar7`.
+- PASS 1 (face) = **PRODUCTION MODULE (D499, `h3_refine_upscale_production` — the all-the-details reference)**:
+  gen `VAEDecode` → `H3FaceTrackCrop` (face_yolov8m, per_frame, gaussian, auto_capped_768) → per-frame
+  face crop + transform + canvas_w/h → `MiniMaxH3ReferenceToVideo` (face conditioning: shared canonical
+  prompt + refs face_lock/portrait; width/height = tracker canvas; length = gen frame count) →
+  `H3InjectVideoLatent` (encodes the REAL crop into the AV latent = img2img anchor, not a zero-regen) →
+  [`fl2va` UNET → `turbo_4step_768p @0.75` → `MiniMaxH3NativeAudioLock`] → `H3PerFrameDenoise`
+  (denoise scaled PER-FRAME by face size: 0.8 small → 0.35 large) → `er_sde` / `simple`/4/
+  **base denoise 0.45** (n102 FLOW-MATCHING dial) → `VAEDecode` (fp16) → `H3FaceStitch` (face_only,
+  feather 24, fade_out; base = GEN output) → face-refined video (body/background = unshifted gen pixels).
+  *(D491 Star7 face patch — refined the WHOLE frame at 0.25 then patched one face canvas — SUPERSEDED;
+  it is the 00022 ghosting root cause.)*
 - PASS 2 (overall, "not a major upscaling"): same encode → refine pass (no face node) →
   `VAEDecode`(+Audio) → `CreateVideo` → `SaveVideo`.
 
 **Hard-wired shapes (validator-caught, do not regress):**
 - **D498 (12-17 00022 ghosting, frame-verified):** a refine/upscale pass is a MODEL-CLASS operation — it must run the proven v02 recipe on its OWN model chain: `UNETLoader minimax_h3_fl2va_pruned_int8_convrot` → `LoraLoaderModelOnly minimax_h3_fl2v_turbo_8step @1.0` → `h3_upscale_refiner_int8 @1.0` → `MiniMaxH3SigmaShift 12/3`. NEVER on the generation lane's stack (ref2va + pika turbo + CINE/style LoRAs — a style LoRA in the refine pass visibly dissolves the subject: 12-17 06:57 run, 00022). **AUDITED mechanically:** `strict_audit.py` D498 gate checks the refiner's model chain for the fl2va base + fl2v turbo and for the absence of ref2va/Cinema/pika — a lane that fails this gate is not delivered.
+- **D499 (12-17, 00022 face-pass ghosting, frame-verified):** the FACE pass is the PRODUCTION MODULE on its OWN chain — `H3FaceTrackCrop` → `MiniMaxH3ReferenceToVideo`(face) → `H3InjectVideoLatent` → `UNETLoader minimax_h3_fl2va` → `LoraLoaderModelOnly minimax_h3_fl2v_turbo_4step_v1.0_768p @0.75` → `MiniMaxH3NativeAudioLock` → `H3PerFrameDenoise` → `er_sde` / `simple`/4/**base 0.45** → `VAEDecode` → `H3FaceStitch`. **n102 FLOW-MATCHING DIAL (the 00022 bug, stated once):** H3 is flow matching — `sigma = shift·t/(1+(shift−1)·t)`; base **0.25 @shift12 = effective 0.800** (a REWRITE of the subject = ghost) vs base **0.45 @shift12 = effective ~0.62** (a REFINE). The face scheduler MUST be `simple`/4/0.45 (NOT `beta`/4/0.25); `H3PerFrameDenoise` MUST feed the face sampler's `latent_image`; `H3FaceStitch.base_images` MUST be the gen `VAEDecode`. **AUDITED mechanically:** `strict_audit.py` D499 face-pass gate checks the NativeAudioLock model chain (turbo_4step_768p@0.75 + fl2va), the `simple`/4/0.45 scheduler, the per-frame-denoise→sampler wire, and the stitch base — a lane that fails this gate is not delivered.
 - `BasicScheduler` (core) HAS a `model` link input — feed it the sigma-shifted model (v02 n111→n121).
   A scheduler without its model input = `required_input_missing`.
 - `GetVideoComponents` input `video` expects **VIDEO** type — `VAEDecode`/`ChunkedDecodeStar7`
   produce **IMAGE**. Insert `CreateVideo` (24fps/sRGB) between them (the A1 family's own
   IMAGE→VIDEO converter).
-- `FaceRefineStar7` widget tail (UI order): `[...custom_feather(20), seed, control_after_generate,
+- *(D491 historical, SUPERSEDED by D499 — Star7 nodes no longer in the lanes.)* `FaceRefineStar7`
+  widget tail (UI order): `[...custom_feather(20), seed, control_after_generate,
   preserve_repair_detail]` — 17 values: seed=INT, control=STRING ('fixed'), preserve=BOOL (True).
   The hidden control widget between seed and preserve is the one that mis-mapped in Run-1 of the
   graft ("preserve_repair_detail: expected BOOLEAN, got int" = seed landed on preserve).
+- **D499 production-module shapes (validator-relevant, do not regress):** `H3FaceTrackCrop`
+  widgets = `[bbox face_yolov8m.pt, conf 0.35, top_k 3, 512, 512, "auto_capped_768", 21, 51,
+  "gaussian", "per_frame", true, 0.28, "largest_face", segm person_yolov8m-seg.pt, 0.5]`, outputs
+  `[crops, transform, preview, report, canvas_w, canvas_h]`. `H3FaceStitch` widgets =
+  `["face_only", 24, 24, 1, 1, "fade_out", false]`, outputs `[images]`; `base_images` MUST be the
+  gen `VAEDecode` (refine the face ONTO the unshifted base). `H3PerFrameDenoise` widgets =
+  `[0.8, 0.35, "absolute_px", 30, 120, 1, 9]`. `MiniMaxH3NativeAudioLock` outputs =
+  `[model, av_latent, exact_audio]`. `SamplerCustomAdvanced` outputs = `[output, denoised_output]` —
+  the face `VAEDecode` takes slot **0 (`output`)**, NOT a slot named `samples`.
 
-**Verify:** `strict_audit.py` §6 (face node + chunk decode + material prompt + 3 samplers) +
-`validate_workflow` 0/0 + reverse-BFS reachability of EVERY grafted node from the save node
-(`strict_audit.py` §3 — "all 27 grafted nodes reachable" ×3 lanes, 12-16).
+**Verify:** `strict_audit.py` §6 (production face module present: H3FaceTrackCrop / H3InjectVideoLatent /
+MiniMaxH3NativeAudioLock / H3PerFrameDenoise / H3FaceStitch + MiniMaxH3SigmaShift + ≥3 samplers) + §6c
+(D499 face-pass gate: turbo_4step_768p@0.75 + fl2va + simple/4/0.45 + per-frame-denoise→sampler + stitch
+base = gen VAEDecode) + §6b (D498 overall-pass gate) + `validate_workflow` 0/0 (converted = total − Note
+nodes, no pruning) + reverse-BFS reachability of EVERY grafted node from the save node
+(`strict_audit.py` §3 — "all 32 grafted nodes reachable" ×3 lanes, 12-17).
 
 ## S3 — Seed determinism (D489)
 

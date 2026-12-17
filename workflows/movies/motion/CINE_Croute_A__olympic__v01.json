@@ -1,8 +1,8 @@
 {
  "id": "e3f2b845-8f2c-4b5a-9caf-eac1029d3e7e",
  "revision": 0,
- "last_node_id": 232,
- "last_link_id": 369,
+ "last_node_id": 245,
+ "last_link_id": 405,
  "nodes": [
   {
    "id": 92,
@@ -119,10 +119,10 @@
    "title": "Note: Fast Video FastH3",
    "properties": {},
    "widgets_values": [
-    "## CINE_Croute_A \u2014 CINE A style on FAST route (D488 test 1/2: same LoRA, different UNET)\nWHAT: fasth3_omniref_8step (native-turbo C route) + Cinema-MH3-V02 @1.0 + trigger \u2014 the SAME style LoRA as CINE A, on the omniref UNET. Tests the author's question (12-16 16:0x): 'same lora in both workflows = same quality as CINE A?'\nNODE MAP: MODEL: n127 UNET fasth3_omniref_8step (22.2 GB, native 8-step turbo \u2014 D482 N/A) -> n202 Cinema-MH3-V02 @1.0 (style) -> n142 ModelAttentionBackend kitchen -> n143 BlockSparseAttention vsa -> n126 BasicGuider -> n125 SamplerCustomAdvanced (euler + simple/8) | PROMPT: n138 v3_floral Olympic D041 \u2014 **ALIGNED 12-16 16:1x to CINE A's EXACT 2175-char prompt** (was 2296 base version) for apples-to-apples vs 00018 | REFS: jaisal_face_lock + jaisal_portrait (VERIFIED identical to CINE A, slots 0-1) | OUTPUT: SaveVideo\nMODEL DETAILS: UNET fasth3_omniref_8step_pruned_int8_convrot (50 blocks, D483 fit proof 100% binding) | LoRA Cinema-MH3-V02_000010000 (D475) | VAE minimax_h3_video_vae_fp16 (D486 fix) | CLIP qwen3vl_32b_nvfp4_awq | H3 Community licence + credit (D470)\nKEY PARAMS: 1344x768 | 362 f (15 s) | 8 steps euler/simple | VSA 0.15 | seed fixed\nKNOWN GAPS: style-on-C-route never run before (D483: only new variable = aesthetic response); VSA = 'no percentage lossless' (pack note)\nSTATUS: BUILT 12-16 14:4x | D486 VAE fp16 15:5x | D488 prompt aligned 16:1x | VALIDATED PENDING | T949 PENDING | QUEUED (D488 test 1/2 \u2014 verdict target = crisp 00018 on disk)\nD498 (12-17 07:4x): REFINE STACK FIXED to proven v02 recipe - fl2va UNET + fl2v_turbo_8step + h3_upscale_refiner_int8 + SigmaShift(12,3). 00022 ghosting root cause: refine pass ran on the GEN stack (ref2va + pika turbo + CINE style LoRA). DECISIONS D498."
+    "## CINE_Croute_A — CINE A style on FAST route (D488 test 1/2: same LoRA, different UNET)\nWHAT: fasth3_omniref_8step (native-turbo C route) + Cinema-MH3-V02 @1.0 + trigger — the SAME style LoRA as CINE A, on the omniref UNET. Tests the author's question (12-16 16:0x): 'same lora in both workflows = same quality as CINE A?'\nNODE MAP: MODEL: n127 UNET fasth3_omniref_8step (22.2 GB, native 8-step turbo — D482 N/A) -> n202 Cinema-MH3-V02 @1.0 (style) -> n142 ModelAttentionBackend kitchen -> n143 BlockSparseAttention vsa -> n126 BasicGuider -> n125 SamplerCustomAdvanced (euler + simple/8) | PROMPT: n138 v3_floral Olympic D041 — **ALIGNED 12-16 16:1x to CINE A's EXACT 2175-char prompt** (was 2296 base version) for apples-to-apples vs 00018 | REFS: jaisal_face_lock + jaisal_portrait (VERIFIED identical to CINE A, slots 0-1) | OUTPUT: SaveVideo\nMODEL DETAILS: UNET fasth3_omniref_8step_pruned_int8_convrot (50 blocks, D483 fit proof 100% binding) | LoRA Cinema-MH3-V02_000010000 (D475) | VAE minimax_h3_video_vae_fp16 (D486 fix) | CLIP qwen3vl_32b_nvfp4_awq | H3 Community licence + credit (D470)\nKEY PARAMS: 1344x768 | 362 f (15 s) | 8 steps euler/simple | VSA 0.15 | seed fixed\nKNOWN GAPS: style-on-C-route never run before (D483: only new variable = aesthetic response); VSA = 'no percentage lossless' (pack note)\nSTATUS: BUILT 12-16 14:4x | D486 VAE fp16 15:5x | D488 prompt aligned 16:1x | VALIDATED PENDING | T949 PENDING | QUEUED (D488 test 1/2 — verdict target = crisp 00018 on disk)\nD498 (12-17 07:4x): REFINE STACK FIXED to proven v02 recipe - fl2va UNET + fl2v_turbo_8step + h3_upscale_refiner_int8 + SigmaShift(12,3). 00022 ghosting root cause: refine pass ran on the GEN stack (ref2va + pika turbo + CINE style LoRA). DECISIONS D498."
    ],
    "widgets_values_named": {
-    "text": "## FastVideo FastH3 OmniRef\n\n[FastH3 OmniRef](https://huggingface.co/FastVideo/FastH3-OmniRef-Comfy) is FastVideo's reference-to-video checkpoint on top of MiniMax H3: the distilled student (step 3500) trained with trajectory-based PDD and a joint DMD loss, so it renders synchronized video and audio in **8 sampling steps**. VSA is trained on 128-token tiles; ComfyUI runs 64-token tiles and the difference is not visible, since the larger tile only speeds up the native kernel on datacenter GPUs.\n\n## About this workflow\n\nThis template runs the **reference-to-video (ref2va)** task with the `MiniMaxH3ReferenceToVideo` node. Reference images are woven into the packed sequence, so a character, a product or a location can be reused across shots while the model still generates the performance and the audio.\n\n**Key inputs**\n\n- **ref_images**: up to 9 reference images; two are wired here (`<Picture 1>` identity, `<Picture 2>` location). Add more slots on the node if you need them.\n- **ref_videos / ref_audios**: optional, up to 3 each. A reference video can carry its own soundtrack.\n- **prompt**: address the inputs by tag in connection order (`<Picture 1>`, `<Picture 2>`, \u2026), then describe the shot, the motion and one line of dialogue; the audio follows the description.\n- **ref_image_size**: `match` downscales references to the output resolution (faster), `max` keeps up to a 2048px short edge for stronger identity fidelity at the cost of speed.\n- **Duration \u2192 length**: the `Float (Duration)` value is converted to the 17k+5 frame grid the model expects (5 s = 124 frames at 24fps).\n\n## Required settings\n\n- **Model Sparse Attention** must stay on method `vsa` with `keep_percent` 10: FastH3 checkpoints are trained with VSA and must never run plain block-sparse attention. `sol-attn` and `sla` are not compatible.\n- **Model Attention Backend** only picks the dense fallback used before `start_percent` and under `min_tokens`; `comfy kitchen attention` is the int8 kernel.\n- **MiniMaxH3SigmaShift** 12 / 3 is this checkpoint's video / audio shift. The FastH3 V2 text-to-video recipe (video shift 10) is not an OmniRef recipe, so do not copy it here.\n\n## Checkpoints\n\nTwo diffusion files are published for this model: the int8 convrot export used here (22.2 GB) and a bf16 export (44.2 GB). Load exactly one of them; the text encoders and VAEs are shared with the FastH3 V2 packaging. The NVFP4 AWQ option in the text encoder folder is a text encoder, not an NVFP4 export of this diffusion model.\n\n## Scope\n\nThis checkpoint is distilled for reference-to-video. Plain text-to-video works but is not its strength; use **FastVideo FastH3: Text to Video** or **Image to Video** for those tasks."
+    "text": "## FastVideo FastH3 OmniRef\n\n[FastH3 OmniRef](https://huggingface.co/FastVideo/FastH3-OmniRef-Comfy) is FastVideo's reference-to-video checkpoint on top of MiniMax H3: the distilled student (step 3500) trained with trajectory-based PDD and a joint DMD loss, so it renders synchronized video and audio in **8 sampling steps**. VSA is trained on 128-token tiles; ComfyUI runs 64-token tiles and the difference is not visible, since the larger tile only speeds up the native kernel on datacenter GPUs.\n\n## About this workflow\n\nThis template runs the **reference-to-video (ref2va)** task with the `MiniMaxH3ReferenceToVideo` node. Reference images are woven into the packed sequence, so a character, a product or a location can be reused across shots while the model still generates the performance and the audio.\n\n**Key inputs**\n\n- **ref_images**: up to 9 reference images; two are wired here (`<Picture 1>` identity, `<Picture 2>` location). Add more slots on the node if you need them.\n- **ref_videos / ref_audios**: optional, up to 3 each. A reference video can carry its own soundtrack.\n- **prompt**: address the inputs by tag in connection order (`<Picture 1>`, `<Picture 2>`, …), then describe the shot, the motion and one line of dialogue; the audio follows the description.\n- **ref_image_size**: `match` downscales references to the output resolution (faster), `max` keeps up to a 2048px short edge for stronger identity fidelity at the cost of speed.\n- **Duration → length**: the `Float (Duration)` value is converted to the 17k+5 frame grid the model expects (5 s = 124 frames at 24fps).\n\n## Required settings\n\n- **Model Sparse Attention** must stay on method `vsa` with `keep_percent` 10: FastH3 checkpoints are trained with VSA and must never run plain block-sparse attention. `sol-attn` and `sla` are not compatible.\n- **Model Attention Backend** only picks the dense fallback used before `start_percent` and under `min_tokens`; `comfy kitchen attention` is the int8 kernel.\n- **MiniMaxH3SigmaShift** 12 / 3 is this checkpoint's video / audio shift. The FastH3 V2 text-to-video recipe (video shift 10) is not an OmniRef recipe, so do not copy it here.\n\n## Checkpoints\n\nTwo diffusion files are published for this model: the int8 convrot export used here (22.2 GB) and a bf16 export (44.2 GB). Load exactly one of them; the text encoders and VAEs are shared with the FastH3 V2 packaging. The NVFP4 AWQ option in the text encoder folder is a text encoder, not an NVFP4 export of this diffusion model.\n\n## Scope\n\nThis checkpoint is distilled for reference-to-video. Plain text-to-video works but is not its strength; use **FastVideo FastH3: Text to Video** or **Image to Video** for those tasks."
    },
    "color": "#222",
    "bgcolor": "#000"
@@ -146,10 +146,10 @@
    "title": "Note: Model Links",
    "properties": {},
    "widgets_values": [
-    "## Input assets\n- `QWEN21_JAISAL_sheet.png` in `input\\` (stage after any fresh 09j run: `python D:\\models\\vsCodeMcp\\utilities\\stage_09j_sheet.py`).\n- `jaisal_face_ref.png` in `input\\` (already present \u2014 movie-look face close-up, same person)."
+    "## Input assets\n- `QWEN21_JAISAL_sheet.png` in `input\\` (stage after any fresh 09j run: `python D:\\models\\vsCodeMcp\\utilities\\stage_09j_sheet.py`).\n- `jaisal_face_ref.png` in `input\\` (already present — movie-look face close-up, same person)."
    ],
    "widgets_values_named": {
-    "text": "## Input Asset\n\n- [yellow_plane_ref.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/yellow_plane_ref.png)\n\n## Model Links\n\n- [Hugging Face:Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3)\n- [Hugging Face:FastVideo/FastH3-OmniRef-Comfy](https://huggingface.co/FastVideo/FastH3-OmniRef-Comfy)\n\n**vae**\n\n- [minimax_h3_video_vae_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors) (2.62 GB)\n- [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors) (577.2 MB)\n\n**diffusion_models**\n\n- [fasth3_omniref_8step_pruned_int8_convrot.safetensors](https://huggingface.co/FastVideo/FastH3-OmniRef-Comfy/resolve/main/diffusion_models/fasth3_omniref_8step_pruned_int8_convrot.safetensors)\n\n**text_encoders**\n\n- [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors) (14.61 GB)\n\n\n## Model Storage Location\n\n```\n\ud83d\udcc2 ComfyUI/\n\u251c\u2500\u2500 \ud83d\udcc2 models/\n\u2502   \u251c\u2500\u2500 \ud83d\udcc2 vae/\n\u2502   \u2502   \u251c\u2500\u2500 minimax_h3_video_vae_int8_convrot.safetensors\n\u2502   \u2502   \u2514\u2500\u2500 minimax_h3_audio_vae_fp32.safetensors\n\u2502   \u251c\u2500\u2500 \ud83d\udcc2 diffusion_models/\n\u2502   \u2502   \u2514\u2500\u2500 fasth3_omniref_8step_pruned_int8_convrot.safetensors\n\u2502   \u2514\u2500\u2500 \ud83d\udcc2 text_encoders/\n\u2502       \u2514\u2500\u2500 qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors\n```\n\n## Report Issue\n\nNote: Please update ComfyUI first ([guide](https://docs.comfy.org/installation/update_comfyui)) and prepare required models. Desktop/Cloud updates follow stable releases, so some nightly-supported models may not be available yet.\n\n- Cannot run / runtime errors: [ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)\n- UI / frontend issues: [ComfyUI_frontend/issues](https://github.com/Comfy-Org/ComfyUI_frontend/issues)\n- Workflow issues: [workflow_templates/issues](https://github.com/Comfy-Org/workflow_templates/issues)\n"
+    "text": "## Input Asset\n\n- [yellow_plane_ref.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/yellow_plane_ref.png)\n\n## Model Links\n\n- [Hugging Face:Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3)\n- [Hugging Face:FastVideo/FastH3-OmniRef-Comfy](https://huggingface.co/FastVideo/FastH3-OmniRef-Comfy)\n\n**vae**\n\n- [minimax_h3_video_vae_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_int8_convrot.safetensors) (2.62 GB)\n- [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors) (577.2 MB)\n\n**diffusion_models**\n\n- [fasth3_omniref_8step_pruned_int8_convrot.safetensors](https://huggingface.co/FastVideo/FastH3-OmniRef-Comfy/resolve/main/diffusion_models/fasth3_omniref_8step_pruned_int8_convrot.safetensors)\n\n**text_encoders**\n\n- [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors) (14.61 GB)\n\n\n## Model Storage Location\n\n```\n📂 ComfyUI/\n├── 📂 models/\n│   ├── 📂 vae/\n│   │   ├── minimax_h3_video_vae_int8_convrot.safetensors\n│   │   └── minimax_h3_audio_vae_fp32.safetensors\n│   ├── 📂 diffusion_models/\n│   │   └── fasth3_omniref_8step_pruned_int8_convrot.safetensors\n│   └── 📂 text_encoders/\n│       └── qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors\n```\n\n## Report Issue\n\nNote: Please update ComfyUI first ([guide](https://docs.comfy.org/installation/update_comfyui)) and prepare required models. Desktop/Cloud updates follow stable releases, so some nightly-supported models may not be available yet.\n\n- Cannot run / runtime errors: [ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)\n- UI / frontend issues: [ComfyUI_frontend/issues](https://github.com/Comfy-Org/ComfyUI_frontend/issues)\n- Workflow issues: [workflow_templates/issues](https://github.com/Comfy-Org/workflow_templates/issues)\n"
    },
    "color": "#222",
    "bgcolor": "#000"
@@ -176,11 +176,11 @@
      "links": [
       251,
       273,
-      319,
-      324,
-      338,
       343,
-      355
+      355,
+      372,
+      382,
+      400
      ]
     }
    ],
@@ -225,11 +225,10 @@
      "links": [
       250,
       274,
-      320,
-      325,
-      339,
       344,
-      357
+      357,
+      373,
+      386
      ]
     }
    ],
@@ -285,7 +284,8 @@
      "name": "AUDIO",
      "type": "AUDIO",
      "links": [
-      362
+      387,
+      405
      ]
     }
    ],
@@ -328,8 +328,8 @@
      "name": "IMAGE",
      "type": "IMAGE",
      "links": [
-      321,
-      361
+      379,
+      401
      ]
     }
    ],
@@ -591,7 +591,7 @@
      "links": [
       272,
       315,
-      318
+      371
      ]
     }
    ],
@@ -979,7 +979,8 @@
      "name": "IMAGE",
      "type": "IMAGE",
      "links": [
-      278
+      278,
+      374
      ]
     },
     {
@@ -1022,7 +1023,8 @@
      "name": "STRING",
      "type": "STRING",
      "links": [
-      279
+      279,
+      376
      ]
     }
    ],
@@ -1227,9 +1229,7 @@
     {
      "name": "IMAGE",
      "type": "IMAGE",
-     "links": [
-      300
-     ]
+     "links": []
     },
     {
      "name": "MASK",
@@ -1239,9 +1239,7 @@
     {
      "name": "AUDIO",
      "type": "AUDIO",
-     "links": [
-      302
-     ]
+     "links": []
     }
    ],
    "properties": {
@@ -1298,7 +1296,7 @@
     {
      "name": "image",
      "type": "IMAGE",
-     "link": 300
+     "link": null
     },
     {
      "name": "width",
@@ -1315,9 +1313,7 @@
     {
      "name": "IMAGE",
      "type": "IMAGE",
-     "links": [
-      301
-     ]
+     "links": []
     }
    ],
    "properties": {
@@ -1384,7 +1380,8 @@
      "name": "IMAGE",
      "type": "IMAGE",
      "links": [
-      305
+      305,
+      375
      ]
     },
     {
@@ -1708,7 +1705,7 @@
     "Node name for S&R": "MarkdownNote"
    },
    "widgets_values": [
-    "## CINE_Croute_A__olympic__v01 \u2014 CINE A style on C-ROUTE (FastH3 OmniRef, D200 winner, 166s/15s@1MP class) \u2014 same Olympic prompt + trigger\nWHAT: CINE A/B/C style verdict on the FAST route \u2014 C-route = FastH3 OmniRef (D200 winner 10-25/30, author favourite 10-30, 166.1s controlled for 15s@1MP, 16.2 s/it, 8 steps). One variable vs the other twins = the style LoRA (Cinema-MH3-V02_000010000.safetensors @ 1.0).\nFIT PROOF (12-16): style LoRA targets exactly blocks 0..49 attn.qkv_proj/out_proj + mlp.fc1/fc2; fasth3_omniref_8step UNET carries the identical 50-block surface (tensor-name verified) \u2014 100% binding, same as the ref2va route.\nNODE MAP: n127 UNET(fasth3_omniref_8step 22.2GB) -> n202 STYLE LoRA -> n143 BlockSparseAttention(vsa) -> n126 BasicGuider -> n125 SamplerCustomAdvanced(euler, n124 BasicScheduler simple/8/1) ; n138 prompt(6-section D041 + ASTROCINEMAV01K2T) ; n136 H3ReferenceToVideo 1344x768 362f ; n119 VAE int8_convrot ; n120 audio VAE fp32 ; n92 SaveVideo\nMODEL DETAILS: fasth3_omniref_8step_pruned_int8_convrot (22.2 GB, FastVideo/FastH3-Omni \u2014 H3 Community licence) + qwen3vl_32b nvfp4_awq (15 GB) + video VAE int8_convrot (2.8 GB) + audio VAE fp32 (0.6 GB) + style LoRA 155 MB (MiniMax H3 Community)\nKEY PARAMS: 1344x768 (1 MP) \u00b7 362 f (15 s) \u00b7 8 steps euler/simple (the proven C-route schedule \u2014 UNET is a turbo architecture, NO turbo-LoRA needed; D482 rule N/A here) \u00b7 seed fixed (base lane) \u00b7 NKD race curve 362f\nKNOWN GAPS: style response on the distilled fasth3 base = NEW (D362 tested C without style LoRA \u2014 binding is proven, aesthetic response is the test)\nSTATUS: BUILT 12-16 14:4x \u00b7 VALIDATED (pending) \u00b7 T949 (pending) \u00b7 QUEUED (author: CINE verdict on the fast route)\n\n## REFINE TAIL (D491, wired 12-16 18:0x): generation -> [PASS 1 FACE] GetVideoComponents -> VAEEncode(+Audio) -> LearnedLatentUpscale 1.0 -> ConcatAV -> 4-step er_sde/beta/0.25 refine (refiner LoRA h3_upscale_refiner_int8 @1.0 + SigmaShift 12/3 + material prompt) -> MiniMaxH3FaceRefineLatentStar7 (face_yolov8m, real-person fidelity, main character) -> ChunkedDecodeStar7 -> [PASS 2 OVERALL] same encode/refine pass -> VAEDecode(+Audio) -> VHS. Seed 261662374822964 fixed in refine passes."
+    "## CINE_Croute_A__olympic__v01 — CINE A style on C-ROUTE (FastH3 OmniRef, D200 winner, 166s/15s@1MP class) — same Olympic prompt + trigger\nWHAT: CINE A/B/C style verdict on the FAST route — C-route = FastH3 OmniRef (D200 winner 10-25/30, author favourite 10-30, 166.1s controlled for 15s@1MP, 16.2 s/it, 8 steps). One variable vs the other twins = the style LoRA (Cinema-MH3-V02_000010000.safetensors @ 1.0).\nFIT PROOF (12-16): style LoRA targets exactly blocks 0..49 attn.qkv_proj/out_proj + mlp.fc1/fc2; fasth3_omniref_8step UNET carries the identical 50-block surface (tensor-name verified) — 100% binding, same as the ref2va route.\nNODE MAP: n127 UNET(fasth3_omniref_8step 22.2GB) -> n202 STYLE LoRA -> n143 BlockSparseAttention(vsa) -> n126 BasicGuider -> n125 SamplerCustomAdvanced(euler, n124 BasicScheduler simple/8/1) ; n138 prompt(6-section D041 + ASTROCINEMAV01K2T) ; n136 H3ReferenceToVideo 1344x768 362f ; n119 VAE int8_convrot ; n120 audio VAE fp32 ; n92 SaveVideo\nMODEL DETAILS: fasth3_omniref_8step_pruned_int8_convrot (22.2 GB, FastVideo/FastH3-Omni — H3 Community licence) + qwen3vl_32b nvfp4_awq (15 GB) + video VAE int8_convrot (2.8 GB) + audio VAE fp32 (0.6 GB) + style LoRA 155 MB (MiniMax H3 Community)\nKEY PARAMS: 1344x768 (1 MP) · 362 f (15 s) · 8 steps euler/simple (the proven C-route schedule — UNET is a turbo architecture, NO turbo-LoRA needed; D482 rule N/A here) · seed fixed (base lane) · NKD race curve 362f\nKNOWN GAPS: style response on the distilled fasth3 base = NEW (D362 tested C without style LoRA — binding is proven, aesthetic response is the test)\nSTATUS: BUILT 12-16 14:4x · VALIDATED (pending) · T949 (pending) · QUEUED (author: CINE verdict on the fast route)\n\n## REFINE TAIL (D499, rebuilt 12-17 08:1x — PRODUCTION FACE MODULE + D498 OVERALL)\ngeneration -> [PASS 1 FACE = production module (h3_refine_upscale_production, the \"all the details\" reference)]\n  H3FaceTrackCrop (face_yolov8m, per_frame, gaussian smooth, auto_capped_768) -> per-frame face crop + transform + canvas_w/h\n  -> MiniMaxH3ReferenceToVideo (face conditioning: shared canonical prompt n138 + refs n149 face_lock / n162 portrait; width/height = tracker canvas; length 362) -> positive + zero AV latent\n  -> H3InjectVideoLatent (encodes the REAL face crop into the AV latent = img2img anchor, not a zero-regen)\n  -> [fl2va UNET -> minimax_h3_fl2v_turbo_4step_768p @0.75 -> MiniMaxH3NativeAudioLock (audio locked; video-only denoise)]\n  -> H3PerFrameDenoise (denoise scaled PER-FRAME by face size: 0.8 small-face -> 0.35 large-face)\n  -> er_sde / simple / 4 steps / base denoise 0.45  (n102 FLOW-MATCHING dial: sigma = shift*t/(1+(shift-1)*t); 0.45 @shift12 = effective ~0.62 = a REFINE, not the 0.800 rewrite that 0.25 was)\n  -> VAEDecode (fp16) -> H3FaceStitch (face_only, feather 24, fade_out; base = GEN output, refined = face crop) -> face-refined video (body/background = unshifted gen pixels)\n-> [PASS 2 OVERALL = D498 proven v02 recipe] GetVideoComponents -> VAEEncode(+Audio) -> LearnedLatentUpscale 1.0 -> ConcatAV -> fl2va + turbo_8step + h3_upscale_refiner_int8 + SigmaShift(12,3), er_sde/beta/4/0.25 -> VAEDecode(+Audio) -> VHS.\nWHY D499 (root cause of 00022 ghosting, D291): the D491 Star7 face patch refined the WHOLE frame at 0.25 then patched one face canvas — the whole-frame refine re-derived the subject (semi-transparent ghost). The production module refines ONLY the tracked face crop (img2img anchored to real pixels, per-frame denoise, audio locked) and stitches it back onto the unshifted gen base — face improved, body/background untouched.\nSEED: 261662374822964 fixed (gen + face + overall).\nSTATUS: BUILT + VALIDATED 12-17 08:1x (validate 0/0 errors x3, strict_audit ALL PASS x3 incl. D499 face-pass gate, T949 byte-identical x3) -> QUEUED (author runs A32 kitchen first, D192, 06:00-18:00 D493).\n"
    ]
   },
   {
@@ -1733,7 +1730,6 @@
      "name": "NOISE",
      "type": "NOISE",
      "links": [
-      330,
       349
      ]
     }
@@ -1770,7 +1766,6 @@
      "name": "SAMPLER",
      "type": "SAMPLER",
      "links": [
-      332,
       351
      ]
     }
@@ -1827,7 +1822,6 @@
      "name": "SIGMAS",
      "type": "SIGMAS",
      "links": [
-      333,
       352
      ]
     }
@@ -1928,7 +1922,6 @@
      "type": "MODEL",
      "links": [
       314,
-      317,
       360
      ]
     }
@@ -1967,7 +1960,6 @@
      "name": "GUIDER",
      "type": "GUIDER",
      "links": [
-      331,
       350
      ]
     }
@@ -2079,7 +2071,6 @@
      "name": "upscale_model",
      "type": "VRGDG_MINIMAX_H3_LATENT_UPSCALE_MODEL",
      "links": [
-      327,
       346
      ]
     }
@@ -2090,687 +2081,6 @@
     "bf16"
    ],
    "id": 211,
-   "pos": [
-    0,
-    0
-   ]
-  },
-  {
-   "type": "GetVideoComponents",
-   "size": [
-    360,
-    120
-   ],
-   "mode": 0,
-   "inputs": [
-    {
-     "name": "video",
-     "type": "VIDEO",
-     "link": 363
-    }
-   ],
-   "outputs": [
-    {
-     "name": "images",
-     "type": "IMAGE",
-     "links": [
-      322
-     ]
-    },
-    {
-     "name": "audio",
-     "type": "AUDIO",
-     "links": [
-      323
-     ]
-    },
-    {
-     "name": "fps",
-     "type": "FLOAT",
-     "links": []
-    },
-    {
-     "name": "bit_depth",
-     "type": "COMBO",
-     "links": []
-    },
-    {
-     "name": "color_space",
-     "type": "COMBO",
-     "links": []
-    }
-   ],
-   "id": 212,
-   "pos": [
-    0,
-    0
-   ]
-  },
-  {
-   "type": "VAEEncode",
-   "size": [
-    320,
-    60
-   ],
-   "mode": 0,
-   "inputs": [
-    {
-     "name": "pixels",
-     "type": "IMAGE",
-     "link": 322
-    },
-    {
-     "name": "vae",
-     "type": "VAE",
-     "link": 324
-    }
-   ],
-   "outputs": [
-    {
-     "name": "LATENT",
-     "type": "LATENT",
-     "links": [
-      326
-     ]
-    }
-   ],
-   "id": 213,
-   "pos": [
-    0,
-    0
-   ]
-  },
-  {
-   "type": "VAEEncodeAudio",
-   "size": [
-    320,
-    60
-   ],
-   "mode": 0,
-   "inputs": [
-    {
-     "name": "audio",
-     "type": "AUDIO",
-     "link": 323
-    },
-    {
-     "name": "vae",
-     "type": "VAE",
-     "link": 325
-    }
-   ],
-   "outputs": [
-    {
-     "name": "LATENT",
-     "type": "LATENT",
-     "links": [
-      329
-     ]
-    }
-   ],
-   "id": 214,
-   "pos": [
-    0,
-    0
-   ]
-  },
-  {
-   "type": "VRGDG_MiniMaxH3LearnedLatentUpscale",
-   "size": [
-    320,
-    82
-   ],
-   "mode": 0,
-   "inputs": [
-    {
-     "name": "latent",
-     "type": "LATENT",
-     "link": 326
-    },
-    {
-     "name": "upscale_model",
-     "type": "VRGDG_MINIMAX_H3_LATENT_UPSCALE_MODEL",
-     "link": 327
-    },
-    {
-     "name": "scale",
-     "type": "FLOAT",
-     "widget": {
-      "name": "scale"
-     },
-     "link": null
-    }
-   ],
-   "outputs": [
-    {
-     "name": "LATENT",
-     "type": "LATENT",
-     "links": [
-      328
-     ]
-    }
-   ],
-   "widgets_values": [
-    1.0
-   ],
-   "id": 215,
-   "pos": [
-    0,
-    0
-   ]
-  },
-  {
-   "type": "LTXVConcatAVLatent",
-   "size": [
-    320,
-    60
-   ],
-   "mode": 0,
-   "inputs": [
-    {
-     "name": "video_latent",
-     "type": "LATENT",
-     "link": 328
-    },
-    {
-     "name": "audio_latent",
-     "type": "LATENT",
-     "link": 329
-    }
-   ],
-   "outputs": [
-    {
-     "name": "LATENT",
-     "type": "LATENT",
-     "links": [
-      334
-     ]
-    }
-   ],
-   "id": 216,
-   "pos": [
-    0,
-    0
-   ]
-  },
-  {
-   "type": "SamplerCustomAdvanced",
-   "size": [
-    300,
-    220
-   ],
-   "mode": 0,
-   "inputs": [
-    {
-     "name": "noise",
-     "type": "NOISE",
-     "link": 330
-    },
-    {
-     "name": "guider",
-     "type": "GUIDER",
-     "link": 331
-    },
-    {
-     "name": "sampler",
-     "type": "SAMPLER",
-     "link": 332
-    },
-    {
-     "name": "sigmas",
-     "type": "SIGMAS",
-     "link": 333
-    },
-    {
-     "name": "latent_image",
-     "type": "LATENT",
-     "link": 334
-    }
-   ],
-   "outputs": [
-    {
-     "name": "output",
-     "type": "LATENT",
-     "links": [
-      335
-     ]
-    },
-    {
-     "name": "denoised_output",
-     "type": "LATENT",
-     "links": []
-    }
-   ],
-   "id": 217,
-   "pos": [
-    0,
-    0
-   ]
-  },
-  {
-   "type": "MiniMaxH3MaterialPromptStar7",
-   "size": [
-    416,
-    696
-   ],
-   "inputs": [
-    {
-     "name": "model",
-     "type": "MODEL",
-     "link": 317
-    },
-    {
-     "name": "clip",
-     "type": "CLIP",
-     "link": 318
-    },
-    {
-     "name": "video_vae",
-     "type": "VAE",
-     "link": 319
-    },
-    {
-     "name": "audio_vae",
-     "type": "VAE",
-     "link": 320
-    },
-    {
-     "name": "drive_audio",
-     "type": "AUDIO",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "final_audio",
-     "type": "AUDIO",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "first_frame",
-     "type": "IMAGE",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "last_frame",
-     "type": "IMAGE",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_images.ref_image_0",
-     "type": "IMAGE",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_images.ref_image_1",
-     "type": "IMAGE",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_images.ref_image_2",
-     "type": "IMAGE",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_images.ref_image_3",
-     "type": "IMAGE",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_images.ref_image_4",
-     "type": "IMAGE",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_images.ref_image_5",
-     "type": "IMAGE",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_video_0",
-     "type": "IMAGE",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_video_1",
-     "type": "IMAGE",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_video_2",
-     "type": "IMAGE",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_video_audio_0",
-     "type": "AUDIO",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_video_audio_1",
-     "type": "AUDIO",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_video_audio_2",
-     "type": "AUDIO",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_audio_0",
-     "type": "AUDIO",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_audio_1",
-     "type": "AUDIO",
-     "link": null,
-     "shape": 7
-    },
-    {
-     "name": "ref_audio_2",
-     "type": "AUDIO",
-     "link": null,
-     "shape": 7
-    }
-   ],
-   "outputs": [
-    {
-     "name": "model",
-     "type": "MODEL",
-     "links": []
-    },
-    {
-     "name": "positive",
-     "type": "CONDITIONING",
-     "links": []
-    },
-    {
-     "name": "av_latent",
-     "type": "LATENT",
-     "links": []
-    },
-    {
-     "name": "mux_audio",
-     "type": "AUDIO",
-     "links": []
-    },
-    {
-     "name": "refine_context",
-     "type": "STAR7_H3_REFINE_CONTEXT",
-     "links": [
-      367
-     ]
-    },
-    {
-     "name": "report",
-     "type": "STRING",
-     "links": []
-    }
-   ],
-   "widgets_values": [
-    "Sharpen and enhance fine detail across every frame. Keep the scene, framing, characters, objects and motion exactly as they are. Natural ambient sound only. NO music, NO instrumental music, NO melody, NO beat.",
-    1344,
-    768,
-    362,
-    "\u6587\u751f\u89c6\u9891 / T2VA",
-    "\u9501\u5b9a\u539f\u97f3 / Lock Source",
-    0.35,
-    "\u4fdd\u7559\u9ad8\u5206\u8fa8\u7387\u53c2\u8003 / Max\uff08\u663e\u5b58\u8f83\u9ad8\uff09"
-   ],
-   "id": 218,
-   "pos": [
-    0,
-    0
-   ]
-  },
-  {
-   "type": "MiniMaxH3FaceRefineLatentStar7",
-   "size": [
-    407,
-    734
-   ],
-   "inputs": [
-    {
-     "name": "sampled_av_latent",
-     "type": "LATENT",
-     "link": 335
-    },
-    {
-     "name": "refine_context",
-     "type": "STAR7_H3_REFINE_CONTEXT",
-     "link": 367
-    },
-    {
-     "name": "enable_refine",
-     "type": "BOOLEAN",
-     "link": null,
-     "widget": {
-      "name": "enable_refine"
-     }
-    },
-    {
-     "name": "face_detector",
-     "type": "COMBO",
-     "link": null,
-     "widget": {
-      "name": "face_detector"
-     }
-    },
-    {
-     "name": "face_lora",
-     "type": "COMBO",
-     "link": null,
-     "widget": {
-      "name": "face_lora"
-     }
-    },
-    {
-     "name": "face_lora_strength",
-     "type": "FLOAT",
-     "link": null,
-     "widget": {
-      "name": "face_lora_strength"
-     }
-    },
-    {
-     "name": "face_attention",
-     "type": "COMBO",
-     "link": null,
-     "widget": {
-      "name": "face_attention"
-     }
-    },
-    {
-     "name": "face_count",
-     "type": "INT",
-     "link": null,
-     "widget": {
-      "name": "face_count"
-     }
-    },
-    {
-     "name": "preset",
-     "type": "COMBO",
-     "link": null,
-     "widget": {
-      "name": "preset"
-     }
-    },
-    {
-     "name": "target_face",
-     "type": "COMBO",
-     "link": null,
-     "widget": {
-      "name": "target_face"
-     }
-    },
-    {
-     "name": "refine_steps",
-     "type": "INT",
-     "link": null,
-     "widget": {
-      "name": "refine_steps"
-     }
-    },
-    {
-     "name": "custom_strength",
-     "type": "FLOAT",
-     "link": null,
-     "widget": {
-      "name": "custom_strength"
-     }
-    },
-    {
-     "name": "custom_canvas",
-     "type": "COMBO",
-     "link": null,
-     "widget": {
-      "name": "custom_canvas"
-     }
-    },
-    {
-     "name": "custom_crop_context",
-     "type": "FLOAT",
-     "link": null,
-     "widget": {
-      "name": "custom_crop_context"
-     }
-    },
-    {
-     "name": "custom_blend",
-     "type": "FLOAT",
-     "link": null,
-     "widget": {
-      "name": "custom_blend"
-     }
-    },
-    {
-     "name": "custom_feather",
-     "type": "INT",
-     "link": null,
-     "widget": {
-      "name": "custom_feather"
-     }
-    },
-    {
-     "name": "seed",
-     "type": "INT",
-     "link": null,
-     "widget": {
-      "name": "seed"
-     }
-    },
-    {
-     "name": "preserve_repair_detail",
-     "type": "BOOLEAN",
-     "link": null,
-     "widget": {
-      "name": "preserve_repair_detail"
-     }
-    }
-   ],
-   "outputs": [
-    {
-     "name": "refined_av_latent",
-     "type": "LATENT",
-     "links": [
-      337
-     ]
-    },
-    {
-     "name": "report",
-     "type": "STRING",
-     "links": []
-    }
-   ],
-   "widgets_values": [
-    true,
-    "face_yolov8m.pt",
-    "\u7ee7\u627f\u4e00\u91c7",
-    1,
-    "\u7ee7\u627f\u4e00\u91c7",
-    1,
-    "\u771f\u4eba\u4fdd\u771f",
-    "\u4e3b\u4eba\u7269",
-    4,
-    0.3,
-    "\u81ea\u52a8",
-    2.6,
-    0.9,
-    20,
-    261662374822964,
-    "fixed",
-    true
-   ],
-   "id": 219,
-   "pos": [
-    0,
-    0
-   ]
-  },
-  {
-   "type": "MiniMaxH3ChunkedDecodeStar7",
-   "size": [
-    228,
-    70
-   ],
-   "inputs": [
-    {
-     "name": "av_latent",
-     "type": "LATENT",
-     "link": 337
-    },
-    {
-     "name": "video_vae",
-     "type": "VAE",
-     "link": 338
-    },
-    {
-     "name": "audio_vae",
-     "type": "VAE",
-     "link": 339
-    }
-   ],
-   "outputs": [
-    {
-     "name": "frames",
-     "type": "IMAGE",
-     "links": [
-      340,
-      364
-     ]
-    },
-    {
-     "name": "audio",
-     "type": "AUDIO",
-     "links": [
-      365
-     ]
-    },
-    {
-     "name": "report",
-     "type": "STRING",
-     "links": []
-    }
-   ],
-   "widgets_values": null,
-   "id": 220,
    "pos": [
     0,
     0
@@ -3098,59 +2408,6 @@
    ]
   },
   {
-   "id": 229,
-   "type": "CreateVideo",
-   "pos": [
-    0,
-    0
-   ],
-   "size": [
-    270,
-    150
-   ],
-   "flags": {},
-   "order": 20,
-   "mode": 0,
-   "inputs": [
-    {
-     "name": "images",
-     "type": "IMAGE",
-     "link": 361
-    },
-    {
-     "name": "audio",
-     "type": "AUDIO",
-     "link": 362
-    }
-   ],
-   "outputs": [
-    {
-     "name": "VIDEO",
-     "type": "VIDEO",
-     "links": [
-      363
-     ]
-    }
-   ],
-   "properties": {
-    "Node name for S&R": "CreateVideo",
-    "cnr_id": "comfy-core",
-    "ver": "0.33.0"
-   },
-   "widgets_values": [
-    24,
-    8,
-    "sRGB",
-    "none"
-   ],
-   "widgets_values_named": {
-    "fps": 24,
-    "bit_depth": 8,
-    "color_space": "sRGB",
-    "codec": "none"
-   }
-  },
-  {
    "id": 230,
    "type": "CreateVideo",
    "pos": [
@@ -3168,12 +2425,12 @@
     {
      "name": "images",
      "type": "IMAGE",
-     "link": 364
+     "link": 404
     },
     {
      "name": "audio",
      "type": "AUDIO",
-     "link": 365
+     "link": 405
     }
    ],
    "outputs": [
@@ -3240,7 +2497,8 @@
      "name": "MODEL",
      "type": "MODEL",
      "links": [
-      368
+      368,
+      383
      ]
     }
    ],
@@ -3288,6 +2546,1102 @@
    "widgets_values": [
     "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
     1.0
+   ]
+  },
+  {
+   "type": "H3FaceTrackCrop",
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 379
+    },
+    {
+     "localized_name": "identity_reference",
+     "name": "identity_reference",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "localized_name": "detector",
+     "name": "detector",
+     "type": "COMBO",
+     "widget": {
+      "name": "detector"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "confidence",
+     "name": "confidence",
+     "type": "FLOAT",
+     "widget": {
+      "name": "confidence"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "crop_factor",
+     "name": "crop_factor",
+     "type": "FLOAT",
+     "widget": {
+      "name": "crop_factor"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "canvas_width",
+     "name": "canvas_width",
+     "type": "INT",
+     "widget": {
+      "name": "canvas_width"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "canvas_height",
+     "name": "canvas_height",
+     "type": "INT",
+     "widget": {
+      "name": "canvas_height"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "canvas_mode",
+     "name": "canvas_mode",
+     "type": "COMBO",
+     "widget": {
+      "name": "canvas_mode"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "smooth_window",
+     "name": "smooth_window",
+     "type": "INT",
+     "widget": {
+      "name": "smooth_window"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "size_smooth_window",
+     "name": "size_smooth_window",
+     "type": "INT",
+     "widget": {
+      "name": "size_smooth_window"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "smooth_method",
+     "name": "smooth_method",
+     "type": "COMBO",
+     "widget": {
+      "name": "smooth_method"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "size_mode",
+     "name": "size_mode",
+     "type": "COMBO",
+     "widget": {
+      "name": "size_mode"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "identity_track",
+     "name": "identity_track",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "identity_track"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "identity_threshold",
+     "name": "identity_threshold",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "identity_threshold"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "select",
+     "name": "select",
+     "shape": 7,
+     "type": "COMBO",
+     "widget": {
+      "name": "select"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "fallback_detector",
+     "name": "fallback_detector",
+     "shape": 7,
+     "type": "COMBO",
+     "widget": {
+      "name": "fallback_detector"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "fallback_head_frac",
+     "name": "fallback_head_frac",
+     "shape": 7,
+     "type": "FLOAT",
+     "widget": {
+      "name": "fallback_head_frac"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "crops",
+     "name": "crops",
+     "type": "IMAGE",
+     "links": [
+      381
+     ]
+    },
+    {
+     "localized_name": "transform",
+     "name": "transform",
+     "type": "H3FACEXFORM",
+     "links": [
+      390,
+      403
+     ]
+    },
+    {
+     "localized_name": "preview",
+     "name": "preview",
+     "type": "IMAGE",
+     "links": []
+    },
+    {
+     "localized_name": "report",
+     "name": "report",
+     "type": "STRING",
+     "links": []
+    },
+    {
+     "localized_name": "canvas_w",
+     "name": "canvas_w",
+     "type": "INT",
+     "links": [
+      377
+     ]
+    },
+    {
+     "localized_name": "canvas_h",
+     "name": "canvas_h",
+     "type": "INT",
+     "links": [
+      378
+     ]
+    }
+   ],
+   "title": "2. Track + crop  (per-frame)",
+   "properties": {
+    "cnr_id": "comfyui_fearnworksnodes",
+    "ver": "0.1.2",
+    "Node name for S&R": "H3FaceTrackCrop",
+    "ue_properties": {
+     "widget_ue_connectable": {
+      "detector": true,
+      "confidence": true,
+      "crop_factor": true,
+      "canvas_width": true,
+      "canvas_height": true,
+      "canvas_mode": true,
+      "smooth_window": true,
+      "size_smooth_window": true,
+      "smooth_method": true,
+      "size_mode": true,
+      "identity_track": true,
+      "identity_threshold": true,
+      "select": true,
+      "fallback_detector": true,
+      "fallback_head_frac": true
+     },
+     "version": "7.8",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "widgets_values": [
+    "bbox\\face_yolov8m.pt",
+    0.35,
+    3,
+    512,
+    512,
+    "auto_capped_768",
+    21,
+    51,
+    "gaussian",
+    "per_frame",
+    true,
+    0.28,
+    "largest_face",
+    "segm\\person_yolov8m-seg.pt",
+    0.5
+   ],
+   "id": 233,
+   "pos": [
+    4600,
+    200
+   ],
+   "size": [
+    340,
+    520
+   ]
+  },
+  {
+   "type": "MiniMaxH3ReferenceToVideo",
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 371
+    },
+    {
+     "name": "vae",
+     "shape": 7,
+     "type": "VAE",
+     "link": 372
+    },
+    {
+     "name": "audio_vae",
+     "shape": 7,
+     "type": "VAE",
+     "link": 373
+    },
+    {
+     "label": "ref_image_0",
+     "name": "ref_images.ref_image_0",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 374
+    },
+    {
+     "name": "ref_images.ref_image_1",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": 375
+    },
+    {
+     "label": "ref_video_0",
+     "name": "ref_videos.ref_video_0",
+     "shape": 7,
+     "type": "IMAGE",
+     "link": null
+    },
+    {
+     "label": "ref_video_audio_0",
+     "name": "ref_video_audios.ref_video_audio_0",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "label": "ref_audio_0",
+     "name": "ref_audios.ref_audio_0",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "name": "ref_audios.ref_audio_1",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "name": "ref_audios.ref_audio_2",
+     "shape": 7,
+     "type": "AUDIO",
+     "link": null
+    },
+    {
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": 376
+    },
+    {
+     "name": "width",
+     "type": "INT",
+     "widget": {
+      "name": "width"
+     },
+     "link": 377
+    },
+    {
+     "name": "height",
+     "type": "INT",
+     "widget": {
+      "name": "height"
+     },
+     "link": 378
+    },
+    {
+     "name": "length",
+     "type": "INT",
+     "widget": {
+      "name": "length"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "links": [
+      392
+     ]
+    },
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      380
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "MiniMaxH3ReferenceToVideo",
+    "cnr_id": "comfy-core",
+    "ver": "0.33.0"
+   },
+   "widgets_values": [
+    "face_refine",
+    512,
+    512,
+    362,
+    "match"
+   ],
+   "color": "#322",
+   "bgcolor": "#533",
+   "id": 234,
+   "pos": [
+    4600,
+    440
+   ],
+   "size": [
+    340,
+    520
+   ]
+  },
+  {
+   "type": "H3InjectVideoLatent",
+   "inputs": [
+    {
+     "localized_name": "av_latent",
+     "name": "av_latent",
+     "type": "LATENT",
+     "link": 380
+    },
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 381
+    },
+    {
+     "localized_name": "vae",
+     "name": "vae",
+     "type": "VAE",
+     "link": 382
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "av_latent",
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      385
+     ]
+    },
+    {
+     "localized_name": "report",
+     "name": "report",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "title": "4. Inject real video -> img2img",
+   "properties": {
+    "cnr_id": "comfyui_fearnworksnodes",
+    "ver": "0.1.2",
+    "Node name for S&R": "H3InjectVideoLatent",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "version": "7.8",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "widgets_values": [],
+   "color": "#1f1f48",
+   "bgcolor": "rgba(24,24,27,.9)",
+   "id": 235,
+   "pos": [
+    4600,
+    680
+   ],
+   "size": [
+    320,
+    160
+   ]
+  },
+  {
+   "type": "LoraLoaderModelOnly",
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "cnr_id": "comfy-core",
+    "ver": "0.33.0",
+    "models": [
+     {
+      "name": "pika_h3_flex_ref2va_v1_bf16.safetensors",
+      "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/pika_h3_flex_ref2va_v1_bf16.safetensors",
+      "directory": "loras"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 383
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      384
+     ]
+    }
+   ],
+   "widgets_values": [
+    "minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors",
+    0.75
+   ],
+   "id": 236,
+   "pos": [
+    4600,
+    920
+   ],
+   "size": [
+    320,
+    160
+   ]
+  },
+  {
+   "type": "MiniMaxH3NativeAudioLock",
+   "inputs": [
+    {
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 384
+    },
+    {
+     "localized_name": "av_latent",
+     "name": "av_latent",
+     "type": "LATENT",
+     "link": 385
+    },
+    {
+     "localized_name": "audio_vae",
+     "name": "audio_vae",
+     "type": "VAE",
+     "link": 386
+    },
+    {
+     "localized_name": "audio",
+     "name": "audio",
+     "type": "AUDIO",
+     "link": 387
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      388,
+      391,
+      393
+     ]
+    },
+    {
+     "localized_name": "av_latent",
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      389
+     ]
+    },
+    {
+     "localized_name": "exact_audio",
+     "name": "exact_audio",
+     "type": "AUDIO",
+     "links": []
+    }
+   ],
+   "title": "5. Lock audio -> LIPSYNC",
+   "properties": {
+    "Node name for S&R": "MiniMaxH3NativeAudioLock",
+    "cnr_id": "comfyui_fearnworksnodes",
+    "ver": "0.1.2",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "version": "7.8",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "color": "#232",
+   "bgcolor": "#353",
+   "id": 237,
+   "pos": [
+    4600,
+    1160
+   ],
+   "size": [
+    320,
+    160
+   ]
+  },
+  {
+   "type": "H3PerFrameDenoise",
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 388
+    },
+    {
+     "localized_name": "av_latent",
+     "name": "av_latent",
+     "type": "LATENT",
+     "link": 389
+    },
+    {
+     "localized_name": "transform",
+     "name": "transform",
+     "type": "H3FACEXFORM",
+     "link": 390
+    },
+    {
+     "localized_name": "strength_small_face",
+     "name": "strength_small_face",
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_small_face"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "strength_large_face",
+     "name": "strength_large_face",
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_large_face"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "scale_mode",
+     "name": "scale_mode",
+     "type": "COMBO",
+     "widget": {
+      "name": "scale_mode"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_px_small",
+     "name": "face_px_small",
+     "type": "FLOAT",
+     "widget": {
+      "name": "face_px_small"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "face_px_large",
+     "name": "face_px_large",
+     "type": "FLOAT",
+     "widget": {
+      "name": "face_px_large"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "gamma",
+     "name": "gamma",
+     "type": "FLOAT",
+     "widget": {
+      "name": "gamma"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "smooth_frames",
+     "name": "smooth_frames",
+     "type": "INT",
+     "widget": {
+      "name": "smooth_frames"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "av_latent",
+     "name": "av_latent",
+     "type": "LATENT",
+     "links": [
+      398
+     ]
+    },
+    {
+     "localized_name": "report",
+     "name": "report",
+     "type": "STRING",
+     "links": []
+    }
+   ],
+   "title": "5b. Per-frame denoise (by face size)",
+   "properties": {
+    "cnr_id": "comfyui_fearnworksnodes",
+    "ver": "0.1.2",
+    "Node name for S&R": "H3PerFrameDenoise",
+    "ue_properties": {
+     "widget_ue_connectable": {
+      "strength_small_face": true,
+      "strength_large_face": true,
+      "scale_mode": true,
+      "face_px_small": true,
+      "face_px_large": true,
+      "gamma": true,
+      "smooth_frames": true
+     },
+     "version": "7.8",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "widgets_values": [
+    0.8,
+    0.35,
+    "absolute_px",
+    30,
+    120,
+    1,
+    9
+   ],
+   "color": "#006691",
+   "bgcolor": "rgba(24,24,27,.9)",
+   "id": 238,
+   "pos": [
+    4600,
+    1400
+   ],
+   "size": [
+    340,
+    300
+   ]
+  },
+  {
+   "type": "BasicGuider",
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 391
+    },
+    {
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 392
+    }
+   ],
+   "outputs": [
+    {
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      395
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BasicGuider",
+    "cnr_id": "comfy-core",
+    "ver": "0.33.0"
+   },
+   "id": 239,
+   "pos": [
+    4600,
+    1640
+   ],
+   "size": [
+    320,
+    160
+   ]
+  },
+  {
+   "type": "BasicScheduler",
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 393
+    }
+   ],
+   "outputs": [
+    {
+     "name": "SIGMAS",
+     "type": "SIGMAS",
+     "links": [
+      397
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BasicScheduler",
+    "cnr_id": "comfy-core",
+    "ver": "0.33.0"
+   },
+   "widgets_values": [
+    "simple",
+    4,
+    0.45
+   ],
+   "id": 240,
+   "pos": [
+    4600,
+    1880
+   ],
+   "size": [
+    320,
+    160
+   ]
+  },
+  {
+   "type": "KSamplerSelect",
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "SAMPLER",
+     "type": "SAMPLER",
+     "links": [
+      396
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "KSamplerSelect",
+    "cnr_id": "comfy-core",
+    "ver": "0.33.0"
+   },
+   "widgets_values": [
+    "er_sde"
+   ],
+   "id": 241,
+   "pos": [
+    4600,
+    2120
+   ],
+   "size": [
+    320,
+    160
+   ]
+  },
+  {
+   "type": "RandomNoise",
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      394
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "RandomNoise",
+    "cnr_id": "comfy-core",
+    "ver": "0.33.0"
+   },
+   "widgets_values": [
+    261662374822964,
+    "fixed"
+   ],
+   "id": 242,
+   "pos": [
+    4600,
+    2360
+   ],
+   "size": [
+    320,
+    160
+   ]
+  },
+  {
+   "type": "SamplerCustomAdvanced",
+   "inputs": [
+    {
+     "name": "noise",
+     "type": "NOISE",
+     "link": 394
+    },
+    {
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 395
+    },
+    {
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 396
+    },
+    {
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 397
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 398
+    }
+   ],
+   "outputs": [
+    {
+     "name": "output",
+     "type": "LATENT",
+     "links": [
+      399
+     ]
+    },
+    {
+     "name": "denoised_output",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SamplerCustomAdvanced",
+    "cnr_id": "comfy-core",
+    "ver": "0.33.0"
+   },
+   "id": 243,
+   "pos": [
+    4600,
+    2600
+   ],
+   "size": [
+    320,
+    160
+   ]
+  },
+  {
+   "type": "VAEDecode",
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 399
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 400
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      402
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAEDecode",
+    "cnr_id": "comfy-core",
+    "ver": "0.33.0"
+   },
+   "id": 244,
+   "pos": [
+    4600,
+    2840
+   ],
+   "size": [
+    320,
+    160
+   ]
+  },
+  {
+   "type": "H3FaceStitch",
+   "inputs": [
+    {
+     "localized_name": "base_images",
+     "name": "base_images",
+     "type": "IMAGE",
+     "link": 401
+    },
+    {
+     "localized_name": "refined_crops",
+     "name": "refined_crops",
+     "type": "IMAGE",
+     "link": 402
+    },
+    {
+     "localized_name": "transform",
+     "name": "transform",
+     "type": "H3FACEXFORM",
+     "link": 403
+    },
+    {
+     "localized_name": "masks",
+     "name": "masks",
+     "shape": 7,
+     "type": "MASK",
+     "link": null
+    },
+    {
+     "localized_name": "paste_region",
+     "name": "paste_region",
+     "type": "COMBO",
+     "widget": {
+      "name": "paste_region"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "mask_dilation",
+     "name": "mask_dilation",
+     "type": "INT",
+     "widget": {
+      "name": "mask_dilation"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "feather",
+     "name": "feather",
+     "type": "INT",
+     "widget": {
+      "name": "feather"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "colour_match",
+     "name": "colour_match",
+     "type": "FLOAT",
+     "widget": {
+      "name": "colour_match"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "blend",
+     "name": "blend",
+     "type": "FLOAT",
+     "widget": {
+      "name": "blend"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "undetected_frames",
+     "name": "undetected_frames",
+     "type": "COMBO",
+     "widget": {
+      "name": "undetected_frames"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "feather_scales_with_crop",
+     "name": "feather_scales_with_crop",
+     "shape": 7,
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "feather_scales_with_crop"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "links": [
+      404
+     ]
+    }
+   ],
+   "title": "9. Stitch back",
+   "properties": {
+    "cnr_id": "comfyui_fearnworksnodes",
+    "ver": "0.1.2",
+    "Node name for S&R": "H3FaceStitch",
+    "ue_properties": {
+     "widget_ue_connectable": {
+      "paste_region": true,
+      "mask_dilation": true,
+      "feather": true,
+      "colour_match": true,
+      "blend": true,
+      "undetected_frames": true,
+      "feather_scales_with_crop": true
+     },
+     "version": "7.8",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "widgets_values": [
+    "face_only",
+    24,
+    24,
+    1,
+    1,
+    "fade_out",
+    false
+   ],
+   "color": "#1f1f48",
+   "bgcolor": "rgba(24,24,27,.9)",
+   "id": 245,
+   "pos": [
+    4600,
+    3080
+   ],
+   "size": [
+    340,
+    220
    ]
   }
  ],
@@ -3589,174 +3943,6 @@
    ""
   ],
   [
-   317,
-   208,
-   0,
-   218,
-   0,
-   ""
-  ],
-  [
-   318,
-   128,
-   0,
-   218,
-   1,
-   ""
-  ],
-  [
-   319,
-   119,
-   0,
-   218,
-   2,
-   ""
-  ],
-  [
-   320,
-   120,
-   0,
-   218,
-   3,
-   ""
-  ],
-  [
-   322,
-   212,
-   0,
-   213,
-   0,
-   ""
-  ],
-  [
-   323,
-   212,
-   1,
-   214,
-   0,
-   ""
-  ],
-  [
-   324,
-   119,
-   0,
-   213,
-   1,
-   ""
-  ],
-  [
-   325,
-   120,
-   0,
-   214,
-   1,
-   ""
-  ],
-  [
-   326,
-   213,
-   0,
-   215,
-   0,
-   ""
-  ],
-  [
-   327,
-   211,
-   0,
-   215,
-   1,
-   ""
-  ],
-  [
-   328,
-   215,
-   0,
-   216,
-   0,
-   ""
-  ],
-  [
-   329,
-   214,
-   0,
-   216,
-   1,
-   ""
-  ],
-  [
-   330,
-   204,
-   0,
-   217,
-   0,
-   ""
-  ],
-  [
-   331,
-   209,
-   0,
-   217,
-   1,
-   ""
-  ],
-  [
-   332,
-   205,
-   0,
-   217,
-   2,
-   ""
-  ],
-  [
-   333,
-   206,
-   0,
-   217,
-   3,
-   ""
-  ],
-  [
-   334,
-   216,
-   0,
-   217,
-   4,
-   ""
-  ],
-  [
-   335,
-   217,
-   0,
-   219,
-   0,
-   ""
-  ],
-  [
-   337,
-   219,
-   0,
-   220,
-   0,
-   ""
-  ],
-  [
-   338,
-   119,
-   0,
-   220,
-   1,
-   ""
-  ],
-  [
-   339,
-   120,
-   0,
-   220,
-   2,
-   ""
-  ],
-  [
    341,
    221,
    0,
@@ -3917,59 +4103,11 @@
    ""
   ],
   [
-   361,
-   122,
-   0,
-   229,
-   0,
-   ""
-  ],
-  [
-   362,
-   121,
-   0,
-   229,
-   1,
-   ""
-  ],
-  [
-   363,
-   229,
-   0,
-   212,
-   0,
-   ""
-  ],
-  [
-   364,
-   220,
-   0,
-   230,
-   0,
-   ""
-  ],
-  [
-   365,
-   220,
-   1,
-   230,
-   1,
-   ""
-  ],
-  [
    366,
    230,
    0,
    221,
    0,
-   ""
-  ],
-  [
-   367,
-   218,
-   4,
-   219,
-   1,
    ""
   ],
   [
@@ -3987,6 +4125,286 @@
    207,
    0,
    "MODEL"
+  ],
+  [
+   371,
+   128,
+   0,
+   234,
+   0,
+   "CLIP"
+  ],
+  [
+   372,
+   119,
+   0,
+   234,
+   1,
+   "VAE"
+  ],
+  [
+   373,
+   120,
+   0,
+   234,
+   2,
+   "VAE"
+  ],
+  [
+   374,
+   137,
+   0,
+   234,
+   3,
+   "IMAGE"
+  ],
+  [
+   375,
+   162,
+   0,
+   234,
+   4,
+   "IMAGE"
+  ],
+  [
+   376,
+   138,
+   0,
+   234,
+   10,
+   "STRING"
+  ],
+  [
+   377,
+   233,
+   4,
+   234,
+   11,
+   "INT"
+  ],
+  [
+   378,
+   233,
+   5,
+   234,
+   12,
+   "INT"
+  ],
+  [
+   379,
+   122,
+   0,
+   233,
+   0,
+   "IMAGE"
+  ],
+  [
+   380,
+   234,
+   1,
+   235,
+   0,
+   "LATENT"
+  ],
+  [
+   381,
+   233,
+   0,
+   235,
+   1,
+   "IMAGE"
+  ],
+  [
+   382,
+   119,
+   0,
+   235,
+   2,
+   "VAE"
+  ],
+  [
+   383,
+   231,
+   0,
+   236,
+   0,
+   "MODEL"
+  ],
+  [
+   384,
+   236,
+   0,
+   237,
+   0,
+   "MODEL"
+  ],
+  [
+   385,
+   235,
+   0,
+   237,
+   1,
+   "AV_LATENT"
+  ],
+  [
+   386,
+   120,
+   0,
+   237,
+   2,
+   "VAE"
+  ],
+  [
+   387,
+   121,
+   0,
+   237,
+   3,
+   "AUDIO"
+  ],
+  [
+   388,
+   237,
+   0,
+   238,
+   0,
+   "MODEL"
+  ],
+  [
+   389,
+   237,
+   1,
+   238,
+   1,
+   "AV_LATENT"
+  ],
+  [
+   390,
+   233,
+   1,
+   238,
+   2,
+   "H3FACEXFORM"
+  ],
+  [
+   391,
+   237,
+   0,
+   239,
+   0,
+   "MODEL"
+  ],
+  [
+   392,
+   234,
+   0,
+   239,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   393,
+   237,
+   0,
+   240,
+   0,
+   "MODEL"
+  ],
+  [
+   394,
+   242,
+   0,
+   243,
+   0,
+   "NOISE"
+  ],
+  [
+   395,
+   239,
+   0,
+   243,
+   1,
+   "GUIDER"
+  ],
+  [
+   396,
+   241,
+   0,
+   243,
+   2,
+   "SAMPLER"
+  ],
+  [
+   397,
+   240,
+   0,
+   243,
+   3,
+   "SIGMAS"
+  ],
+  [
+   398,
+   238,
+   0,
+   243,
+   4,
+   "LATENT"
+  ],
+  [
+   399,
+   243,
+   0,
+   244,
+   0,
+   "LATENT"
+  ],
+  [
+   400,
+   119,
+   0,
+   244,
+   1,
+   "VAE"
+  ],
+  [
+   401,
+   122,
+   0,
+   245,
+   0,
+   "IMAGE"
+  ],
+  [
+   402,
+   244,
+   0,
+   245,
+   1,
+   "IMAGE"
+  ],
+  [
+   403,
+   233,
+   1,
+   245,
+   2,
+   "H3FACEXFORM"
+  ],
+  [
+   404,
+   245,
+   0,
+   230,
+   0,
+   "IMAGE"
+  ],
+  [
+   405,
+   121,
+   0,
+   230,
+   1,
+   "AUDIO"
   ]
  ],
  "groups": [
