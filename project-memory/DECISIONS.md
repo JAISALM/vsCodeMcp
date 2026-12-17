@@ -3834,3 +3834,8 @@ LTX-2.5 Refine (ceiling, realism) → ReCaVSR 2x (secondary, larger videos) → 
 - **CARRIED IN MEMORY (author's "accumulate" allowance — zero extra bandwidth):** the **8 DEEP-DIVE candidates from `rag/news/digest_2026-12-16.md`** (numbered, * = recommended) remain UNPICKED — they get presented to the author in the FIRST post-pause RAG session (12-25 08:00 slot). Nothing lost: digest + this record persist.
 - **MECHANICS:** one-shot resume reminder set 12-25 07:45 IST (re-enable + verify + present candidates). The standing 08:00 morning reminder keeps firing 12-17→12-24; morning sessions read THIS entry (CURRENT_TASK top) and report "paused till 12-25 per D497" instead of starting RAG.
 - **STATUS:** LOCKED 12-17.
+## D498 (2026-12-17 07:25 IST, author) - MXFP8 DL TRACKING = TERMINAL ONLY
+Decision: the DSH 5-min auto-watch is RETIRED (schedule-cbc787e3 deleted). Single source of truth = the author's smart_download.ps1 console session (curl -C - resume chain, one writer, stall-killer, byte-exact completion).
+Reason: the schedule auto-fired on every qwen session start; author wants one tracker, in the terminal, where he can see it.
+Standing rule: future sessions must NOT auto-resume download watch protocols; verify download status only when asked.
+Status: ACTIVE (download in progress, ~69.8% at retirement, ETA ~18-Dec 04:00-05:00 IST at quota throttle).
