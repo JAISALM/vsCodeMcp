@@ -5092,3 +5092,11 @@
 - **A10:** cold-init class (38.2 GB > 32.6 GB VRAM); ~15-30 min realistic if author wants it (today ~15 min left or tomorrow window).
 - **A8:** D509 multi-hour → tomorrow 06:00 dedicated window (his call).
 - **Author's question answered (options, his call):** SeedVR2 3B (natural + ReCaVSR-class speed, lane exists A12 row) · PixelSR ×3 (fastest, plastic-leaning) · ReCaVSR (fixed) · LTX-2.5 (most natural, slow) · H3 face (medium, heavy init).
+
+## 17:5x (12-17) — MOVIE-TEST PIPELINE BUILT (D511) — RUNS TOMORROW 06:00+ ONLY
+
+- **A9 = TESTED 43.61 s (8.44 fps) = the practical upscaler (author's verdict).** A8/A10 = PARKED as upscalers (author: "be practical ... no one runs upscaler for 2 hours on 5090 for 15 s video").
+- **Plasticity = inherited from source (author's hypothesis, agreed) → tomorrow = natural photo → video → upscale ("first movie test").**
+- **Lanes (all 0/0 + T949, prefix `20261218_firstmovietest`):** M1 photo→video (CINE C stack, D507 style @0.85, 6 steps, seed pinned) `movietest\MOVIE_TEST_M1__photo2video__v01` · M2 ReCaVSR 2K `MOVIE_TEST_M2__reca__2k__v01` · M3 SeedVR2 3B 2K (if plastic persists) `MOVIE_TEST_M3__seedvr2__3b__2k__v01`.
+- **AUTHOR'S INPUTS (before tomorrow 06:00, D367):** (1) which natural photo (candidates listed in D511) · (2) scene one-liner (or keep the Olympic close-up default).
+- **Run order (author, D493):** M1 → M2 → (M3 if needed) → verdict D478 → upscaler LOCK → D499 face pipeline. M2/M3 need M1's output selected in their LoadVideo (node 18) — manual handoff.

@@ -1,0 +1,294 @@
+{
+  "id": "e17a2b05-07bc-4bb4-96cd-59c99260d839",
+  "revision": 0,
+  "version": 0.4,
+  "config": {},
+  "extra": {},
+  "groups": [],
+  "nodes": [
+    {
+      "id": 18,
+      "type": "LoadVideo",
+      "pos": [
+        60,
+        280
+      ],
+      "size": [
+        340,
+        300
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "localized_name": "VIDEO",
+          "name": "VIDEO",
+          "type": "VIDEO",
+          "links": [
+            52
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "LoadVideo"
+      },
+      "widgets_values": [
+        "MiniMax_H3_00028_.mp4",
+        "image"
+      ]
+    },
+    {
+      "id": 104,
+      "type": "ReCaVSRLoader",
+      "pos": [
+        60,
+        20
+      ],
+      "size": [
+        340,
+        80
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "RECAVSR",
+          "links": [
+            51
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ReCaVSRLoader"
+      },
+      "widgets_values": [
+        "transformer_int8_convrot.safetensors"
+      ]
+    },
+    {
+      "id": 102,
+      "type": "ReCaVSRUpscale",
+      "pos": [
+        480,
+        20
+      ],
+      "size": [
+        340,
+        340
+      ],
+      "flags": {},
+      "order": 2,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "model",
+          "name": "model",
+          "type": "RECAVSR",
+          "link": 51
+        },
+        {
+          "localized_name": "video",
+          "name": "video",
+          "type": "VIDEO",
+          "link": 52
+        },
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "localized_name": "scale",
+          "name": "scale",
+          "type": "FLOAT",
+          "widget": {
+            "name": "scale"
+          }
+        },
+        {
+          "localized_name": "color_fix",
+          "name": "color_fix",
+          "type": "COMBO",
+          "widget": {
+            "name": "color_fix"
+          }
+        },
+        {
+          "localized_name": "seed",
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          }
+        },
+        {
+          "localized_name": "decoder",
+          "name": "decoder",
+          "type": "COMBO",
+          "widget": {
+            "name": "decoder"
+          }
+        },
+        {
+          "localized_name": "vae",
+          "name": "vae",
+          "type": "VAE",
+          "link": null
+        },
+        {
+          "localized_name": "kernels",
+          "name": "kernels",
+          "type": "COMBO",
+          "widget": {
+            "name": "kernels"
+          }
+        },
+        {
+          "localized_name": "kv_offload",
+          "name": "kv_offload",
+          "type": "BOOLEAN",
+          "widget": {
+            "name": "kv_offload"
+          }
+        },
+        {
+          "localized_name": "encoder",
+          "name": "encoder",
+          "type": "COMBO",
+          "widget": {
+            "name": "encoder"
+          }
+        },
+        {
+          "localized_name": "fps",
+          "name": "fps",
+          "type": "FLOAT",
+          "widget": {
+            "name": "fps"
+          }
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "video",
+          "name": "video",
+          "type": "VIDEO",
+          "links": [
+            53
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "ReCaVSRUpscale"
+      },
+      "widgets_values": [
+        2.0,
+        "wavelet",
+        42,
+        "fixed",
+        "flashdecoder",
+        "fast",
+        false,
+        "auto",
+        30.0
+      ]
+    },
+    {
+      "id": 17,
+      "type": "SaveVideo",
+      "pos": [
+        900,
+        280
+      ],
+      "size": [
+        340,
+        320
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "video",
+          "name": "video",
+          "type": "VIDEO",
+          "link": 53
+        },
+        {
+          "localized_name": "audio",
+          "name": "audio",
+          "type": "AUDIO",
+          "link": null
+        }
+      ],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "SaveVideo"
+      },
+      "widgets_values": [
+        "20261218_firstmovietest_up_reca",
+        "auto",
+        "auto",
+        "auto"
+      ]
+    },
+    {
+      "id": 105,
+      "type": "MarkdownNote",
+      "pos": [
+        40,
+        420
+      ],
+      "size": [
+        360,
+        420
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "widgets_values": [
+        "## MOVIE_TEST_M2 — ReCaVSR 2x upscale (FIRST MOVIE TEST, stage 2)\nWHAT: 2x upscale of M1 output (1344x768 → 2688x1536, 2K) with ReCaVSR — PROVEN 43.61 s / 8.44 fps on the Olympic 15 s clip (author run 12-17 17:4x, D511). Practical upscaler (D510/D511, author: \"recavsr was fast, 43 second is all it took\").\nNODE MAP: 18 LoadVideo (M1 output — AUTHOR SELECTS 20261218_firstmovietest_gen_0000x_.mp4 from input\\) → 102 ReCaVSRUpscale (scale 2.0, wavelet color fix, seed 42 fixed, flashdecoder, fast kernels, auto encoder) ← 104 ReCaVSRLoader (transformer_int8_convrot.safetensors) → 17 SaveVideo prefix 20261218_firstmovietest_up_reca\nMODEL DETAILS: ReCaVSR transformer int8 convrot 5,976 MB (on disk, proven)\nKEY PARAMS: scale 2.0 · color_fix wavelet · seed 42 fixed · one-step streaming (21 frames then 8)\nKNOWN GAPS: input = M1 output (manual handoff, author selects the file in node 18)\nSTATUS: BUILT 12-17 17:5x · VALIDATED 0/0 (4/4) · T949 ✓ · QUEUED — RUN AFTER M1 (D493)"
+      ]
+    }
+  ],
+  "links": [
+    [
+      51,
+      104,
+      0,
+      102,
+      0,
+      "RECAVSR"
+    ],
+    [
+      52,
+      18,
+      0,
+      102,
+      1,
+      "VIDEO"
+    ],
+    [
+      53,
+      102,
+      0,
+      17,
+      0,
+      "VIDEO"
+    ]
+  ],
+  "last_node_id": 105,
+  "last_link_id": 53
+}
