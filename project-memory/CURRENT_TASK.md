@@ -5059,3 +5059,10 @@
 - **DONE:** H3SparseAttention `[0.15, true]` (A32's exact node 165, verbatim) grafted into A33/A34/A35 gen chains (n145 -> n165 -> n150) → all 3 lanes = A32-class fast lane (00023-proven: 20.96 s/it, quality rated good; the pack's recommended 15% setting). 28 nodes/lane · validate 0/0 (26/26 converted, 0 warnings, no pruning) ×3 · T949 repo copies sha256-identical · registry rows = FAST LANE QUEUED · run order A33 -> A34 -> A35 (≈3 min/lane).
 - **AUTHOR NEXT:** run A33 (fast) → verdict frames (t=0/5/10 s cuts + face close-up) → A34 → A35. Dense-run reference output stays at `output\video\MiniMax_H3_00024_.mp4`.
 - **D150 Rule 2 at queue time:** brain state = author's call (D500) — up now for this agent session; before each run: author decides keep-up (shared VRAM) or down (clean); agent confirms nvidia-smi + brain process AT QUOTE TIME.
+
+## 2026-12-17 14:4x IST — STATE: A33 verdict (works, stylized) + REALISM LoRA added to all 3 lanes + D504 loop rule
+
+- **A33 fast lane (00025, 14:24):** author: workflow WORKING (speed fix held) — but colors exaggerated + plastic/AI skin = A-lane v2 LoRA reads stylized (not complaining — data). B/C next.
+- **DONE (author instruction D505):** `minimax-h3-facial-realism-closeup-cp2000.safetensors` (71.1 MB, live-tree loras dir) @0.75 + trigger "Facial Realism" (subject line, positional+named) added to A33/A34/A35 — 29 nodes, validate 0/0 (27/27 conv) x3, T949 sha256, registry updated.
+- **D504 (new hard rule):** create-loop = SCENE (stated + confirmed) -> QUESTION (what the shot must answer) -> BUILD -> VALIDATION (0/0 + audit + T949) -> AUTHOR FRAME VERDICT (recorded before next lane).
+- **AUTHOR NEXT:** run A33 (realism stack, rerun) -> A34 -> A35 → verdicts → LoRA A/B/C decision. D150 at queue time: author's call brain up/down (D500).

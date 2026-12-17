@@ -3263,3 +3263,9 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - **Control (00023, same day, same process/UNet/LoRA/resolution/steps/seed, brain down):** A32-class core WITH H3SparseAttention [0.15, true] = 20.96 s/it (126 s gen stage).
 - **Conclusion:** per-step speed on this machine is set by the H3-Optimizations attention path: Kitchen INT8 Sparse (A32-class) ~21 s/it vs existing-ComfyUI dense (A1-class) ~98 s/it at 1344x768x121f. A1-class = quality lane (~10-11 min), A32-class = workhorse (~3 min, S5 default). Verdict on A33 quality PENDING (author).
 - **Next:** author picks dense-vs-sparse core for the 3-lane comparison (D503 options a/b).
+
+## EXP-1217-05 — A33 fast-lane run + A-lane verdict: style LoRA = stylized (exaggerated colors, plastic/AI skin); realism LoRA added (2026-12-17)
+
+- **Config:** `CINE_A__olympic__gen__v02` (fast lane = A32-class H3SparseAttention [0.15, true]) · A = Cinema-MH3-V02 @1.0 + trigger ASTROCINEMAV01K2T · 1344x768 · 15 s · 3 hard cuts · seed 261662374822964 · prompt 3514c.
+- **Result:** RUN OK 14:2x (output `video\MiniMax_H3_00025_.mp4`) — fast-lane speed confirmed by author ("this workflow is working"). VERDICT (author 14:41): **realistic view not there — colors exaggerated, plastic and AI skin** = A-lane (v2 LoRA) reads STYLIZED, not the realism target.
+- **Follow-up (author instruction, D505):** MiniMax realism LoRA `minimax-h3-facial-realism-closeup-cp2000` @0.75 + trigger "Facial Realism" grafted into all 3 lanes (node 166) — A33 rerun + A34 + A35 pending.
