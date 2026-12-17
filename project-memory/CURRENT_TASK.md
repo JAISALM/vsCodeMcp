@@ -5079,3 +5079,9 @@
 - **Author's pick:** A8 (LTX-2.5, "which will take time") -> A9 (ReCaVSR) -> A10 (H3-native face). A11/A12/A15 parked.
 - **Done (LAYERS executed 16:1x-16:3x, RUN THE LAYERS confirmed by author):** source `MiniMax_H3_00028_.mp4` (C winner) in `input\` + LoadVideo re-pointed x3 + `_cinec` output prefixes + A8 ckpt root-cause FIXED (stale positional ckpt + Reroute link 13817 cut) + **validate 0/0 x3** (41/41 · 4/4 · 26/26) + T949 sha256 identical x3 + registry rows A8/A9/A10 = READY/RUN FIRST/2nd/3rd.
 - **NEXT (author, in ComfyUI UI, before 18:00):** run A8 -> A9 -> A10 (D192) on `workflows\upscale\` · D150: confirm nvidia-smi + brain down at quote time · then verdict D478 (rank the 3 outputs on skin detail / motion artifacts / color) -> LOCKED upscaler -> D499 face pipeline.
+
+## 17:1x (12-17) — A8 0-PROGRESS ROOT-CAUSED (D509) — SCHEDULING = AUTHOR'S CALL
+
+- A8 1st attempt 16:41→17:04 = 0/8 steps: pre-phase (150 tile-cond + cold 20.5 GB stream + 6 Gemma encodes) + step-1 cold = the 16:55 silence. NOT a hang (all loaded, staged, canvas on GPU). Multi-hour class on 32 GB (37.2 GB weights > VRAM → mandatory streaming).
+- **Open decision (author):** (A) A9+A10 now (fit before 18:00) + A8 tomorrow 06:00 dedicated window [fits 12 h] · (B) A8 now past 18:00 (breaks D493) · (C) shrink A8 (720p and/or 49-frame windows).
+- After A9+A10 outputs: verdict D478 (rank A8/A9/A10 on skin detail / motion artifacts / color) → LOCKED upscaler → D499 face pipeline.
