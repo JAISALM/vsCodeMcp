@@ -60,9 +60,9 @@
 
 | File | MB | trained | role / notes |
 |---|---|---|---|
-| `Cinema-MH3-V02_000010000.safetensors` | 155 | **step 10000, ep 5** (Cinema-MH3-V02) | **Astroburner v2 — the paid one, landed free 12-15** (HF mirror `poopooness/H3-Loras`, SHA-size + metadata verified). Trigger `ASTROCINEMAV01K2T` at description start. 1,852-caption training + camera-position categories |
-| `CinematicMH3-V01.safetensors` | 155 | step 3000, ep 2 | **Astroburner v1** (free original, same trigger). v2 = expanded training of the same recipe |
-| `H3电影感V2.0.safetensors` | 155 | step 4500 (H3一致性) | **TuTu_1018 Cinematic V2** — quality/stability LoRA (plastic-look, limb, auto-cut, long-take, streaking fixes). **No trigger, rec 0.85**. Most popular of the family (11.4k dl). SHA-verified = Civitai 2890588 |
+| `Cinema-MH3-V02_000010000.safetensors` | 155 | **step 10000, ep 5** (Cinema-MH3-V02) | **Astroburner v2 — the paid one, landed free 12-15** (HF mirror `poopooness/H3-Loras`, SHA-size + metadata verified). Trigger `ASTROCINEMAV01K2T` at description start. 1,852-caption training + camera-position categories · **VERDICT 12-17 (author): COMPETING FOR TOP TIER — bright, motion lacks quality, useful in some cases** (A lane) |
+| `CinematicMH3-V01.safetensors` | 155 | step 3000, ep 2 | **Astroburner v1** (free original, same trigger). v2 = expanded training of the same recipe · **VERDICT 12-17 (author): 3rd — not top tier** (B lane) |
+| `H3电影感V2.0.safetensors` | 155 | step 4500 (H3一致性) | **TuTu_1018 Cinematic V2** — quality/stability LoRA (plastic-look, limb, auto-cut, long-take, streaking fixes). **No trigger, rec 0.85**. Most popular of the family (11.4k dl). SHA-verified = Civitai 2890588 · **VERDICT 12-17 (author): TOP TIER — LOCKED as style LoRA for next phase** (realistic motion, slightly undertone color) (C lane, video 00028) |
 | `minimax_h3_cinematic_V1.0_official_no_tensor_errors.safetensors` | 310 | 电影质感融合 原融合80加22750占20 | **TuTu Official V1 — pruned+unpruned-compatible** (剪枝与非剪枝通用). No trigger, 0.7 std / 0.5 high-motion. SHA-verified 12-15 |
 | `minimax_h3_cinematic_V1.0_official_full.safetensors` | 619 | same recipe, 516 T (+adaln) | **TuTu Official V1 — full file** (larger variant, same LoRA). SHA-verified 12-15 |
 | `Style_transfer_DS_step1080.safetensors` | 155 | — | style transfer (H3 layout, `default.weight` variant) |
@@ -174,8 +174,8 @@
 
 ## Quick facts for the cinematic bench (current project)
 
-- **Style/cinematography (needs trigger):** Astroburner `Cinema-MH3-V02` (paid, free-landed) + `CinematicMH3-V01` — trigger `ASTROCINEMAV01K2T` at description start.
-- **Quality/stability (no trigger):** TuTu `H3电影感V2.0` @ 0.85 (most popular, newest) + the two Official V1 files @ 0.7 (0.5 in high motion).
+- **Style/cinematography (needs trigger):** Astroburner `Cinema-MH3-V02` (paid, free-landed) + `CinematicMH3-V01` — trigger `ASTROCINEMAV01K2T` at description start · **VERDICT 12-17: V02 = COMPETING (bright, motion quality) · V01 = 3rd.**
+- **Quality/stability (no trigger):** TuTu `H3电影感V2.0` @ 0.85 (most popular, newest) + the two Official V1 files @ 0.7 (0.5 in high motion) · **VERDICT 12-17: H3电影感V2.0 @0.85 = TOP TIER (author) — LOCKED as the style LoRA; winner output 00028 = source for the upscaler trio (A8/A9/A10).**
 - **Speed lanes:** H3 turbo 4/8-step (fl2v + ref2v), HyperFlow 8-step, turbo_v4 pruned, pi-H3 2-step, Pika Flex turbo 4-step.
 - **Character lock (Krea2 image lane):** `krea2jaisal_v3` / `krea2zidhan_v3` + `krea2_identity_edit_v1_2` (ref_boost 4.0) + `Krea2_Cinematic_Artstyle` @ 0.7 — the proven ch1/ch3 reference-image pipeline (D023/D025).
 - **Size classes (H3):** ~155 MB = rank-64 recipe · ~310 MB = rank-128/fuller · ~620 MB = large/full · ~1.9 GB = turbo with extra params.

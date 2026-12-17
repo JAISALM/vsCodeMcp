@@ -5066,3 +5066,10 @@
 - **DONE (author instruction D505):** `minimax-h3-facial-realism-closeup-cp2000.safetensors` (71.1 MB, live-tree loras dir) @0.75 + trigger "Facial Realism" (subject line, positional+named) added to A33/A34/A35 — 29 nodes, validate 0/0 (27/27 conv) x3, T949 sha256, registry updated.
 - **D504 (new hard rule):** create-loop = SCENE (stated + confirmed) -> QUESTION (what the shot must answer) -> BUILD -> VALIDATION (0/0 + audit + T949) -> AUTHOR FRAME VERDICT (recorded before next lane).
 - **AUTHOR NEXT:** run A33 (realism stack, rerun) -> A34 -> A35 → verdicts → LoRA A/B/C decision. D150 at queue time: author's call brain up/down (D500).
+
+## 16:0x (12-17) — A/B/C LORA TEST COMPLETE (D507)
+
+- **ALL 3 RUNS DONE (author):** 00026 = A (15:38, 7.64 MB) · 00027 = B (15:43, 7.56 MB) · 00028 = C (15:49, 5.1 MB). Fast lane held (~5 min each incl. decode).
+- **VERDICT (author):** **C (H3电影感V2.0 @0.85) = TOP TIER (locked as style LoRA)** · A (Cinema-MH3-V02 @1.0) = COMPETING (bright, motion quality) · B (CinematicMH3-V01 @1.0) = 3rd. Common: all slow-mo (structural — no motion dial on H3 node; 15 s + low action + L6). C plastic look partly = AI-rendered refs (verified by viewing).
+- **LoRA sheet UPDATED (mandatory, author):** LORA_LOOKUP.md + LoRA_INVENTORY.md verdicts written; queue rows A33/A34/A35 = VERDICT.
+- **NEXT (author: "and then we will go with upscalers"):** upscaler trio **A8/A9/A10** (+A11) on winner **00028** — all pre-built + validated (12-16); mechanical = repoint input source to 00028. **GATE: author says "run the layers" first (D506 addendum).**
