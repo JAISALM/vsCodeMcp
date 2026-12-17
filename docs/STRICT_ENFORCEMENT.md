@@ -48,6 +48,7 @@ Every delivered generation lane = **generation → PASS 1 FACE → PASS 2 OVERAL
   `VAEDecode`(+Audio) → `CreateVideo` → `SaveVideo`.
 
 **Hard-wired shapes (validator-caught, do not regress):**
+- **D498 (12-17 00022 ghosting, frame-verified):** a refine/upscale pass is a MODEL-CLASS operation — it must run the proven v02 recipe on its OWN model chain: `UNETLoader minimax_h3_fl2va_pruned_int8_convrot` → `LoraLoaderModelOnly minimax_h3_fl2v_turbo_8step @1.0` → `h3_upscale_refiner_int8 @1.0` → `MiniMaxH3SigmaShift 12/3`. NEVER on the generation lane's stack (ref2va + pika turbo + CINE/style LoRAs — a style LoRA in the refine pass visibly dissolves the subject: 12-17 06:57 run, 00022). **AUDITED mechanically:** `strict_audit.py` D498 gate checks the refiner's model chain for the fl2va base + fl2v turbo and for the absence of ref2va/Cinema/pika — a lane that fails this gate is not delivered.
 - `BasicScheduler` (core) HAS a `model` link input — feed it the sigma-shifted model (v02 n111→n121).
   A scheduler without its model input = `required_input_missing`.
 - `GetVideoComponents` input `video` expects **VIDEO** type — `VAEDecode`/`ChunkedDecodeStar7`

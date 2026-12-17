@@ -1,4 +1,12 @@
 ## POINTER: per-channel boards = docs/channels/ (CH1_LEARNHADITH Â· CH2_PRADHANA Â· CH3_JAISALCUT Â· FOOTBALL_FROZEN Â· SESSION_PROTOCOL) â€” master index = docs/PENDING_TASKS.md (D448) Â· EXO2EGO kit = docs/EXO2EGO_KIT.md (author: do not forget in long context)
+## 2026-12-17 07:4x IST — D498: CINE REFINE STACK FIXED (00022 ghosting root-caused)
+- **AUTHOR:** "the original 3 min workflow now took this much time and produced absolute garbage … check the output, take a screenshot and compare the quality … this is a big issue."
+- **DIAGNOSIS (evidence):** 00022 (12-17 06:57, kitchen+A refine) = central runner GHOSTED/semi-transparent (frames at session_tmp\frames\g_t*.png) vs crisp 00021 + 00018 (b21/b18 frames). Gen pass clean (log: 6/6 @21 s/it) → defect = refine passes.
+- **ROOT CAUSE:** graft put the refine pass on the GEN model chain (ref2va + pika turbo + CINE style LoRA). Proven v02 recipe (00018 crisp) = fl2va + fl2v_turbo + refiner + SigmaShift(12,3).
+- **FIX + GATES:** all 3 CINE lanes (+2 nodes: fl2va UNETLoader + fl2v turbo LoRA → refiner). strict_audit PASS ×3 (new D498 mechanical gate added) · validate 0/0 ×3 · T949 ×3.
+- **NEXT (author, D192):** re-run A32 `CINE_A_kitchen__olympic__v01` inside 06:00–18:00 → verdict vs 00018. A1/A18 await that verdict.
+
+
 ## 2026-12-17 05:1x IST — D497: ALL DAILY RAG PAUSED 12-17 → 12-24 (author: low internet, no point without deep-dive)
 - **AUTHOR:** "lets stop all daily RAG till December 25th … we can accumulate items and keep in memory if we want … if that requires more internet speed, its better to avoid this."
 - **VERIFIED:** RagDaily **Disabled** (last run 12-16 06:12 — nothing since) · RagEvening removed (D494) · no RAG processes running · BatchDaily (model downloads, NOT RAG) left Ready — author's call if he wants that paused too.
