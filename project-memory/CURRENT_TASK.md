@@ -5073,3 +5073,9 @@
 - **VERDICT (author):** **C (H3电影感V2.0 @0.85) = TOP TIER (locked as style LoRA)** · A (Cinema-MH3-V02 @1.0) = COMPETING (bright, motion quality) · B (CinematicMH3-V01 @1.0) = 3rd. Common: all slow-mo (structural — no motion dial on H3 node; 15 s + low action + L6). C plastic look partly = AI-rendered refs (verified by viewing).
 - **LoRA sheet UPDATED (mandatory, author):** LORA_LOOKUP.md + LoRA_INVENTORY.md verdicts written; queue rows A33/A34/A35 = VERDICT.
 - **NEXT (author: "and then we will go with upscalers"):** upscaler trio **A8/A9/A10** (+A11) on winner **00028** — all pre-built + validated (12-16); mechanical = repoint input source to 00028. **GATE: author says "run the layers" first (D506 addendum).**
+
+## 16:2x (12-17) — UPSCALER TRIO READY ON 00028 (D508) — RUN BEFORE 18:00 (author)
+
+- **Author's pick:** A8 (LTX-2.5, "which will take time") -> A9 (ReCaVSR) -> A10 (H3-native face). A11/A12/A15 parked.
+- **Done (LAYERS executed 16:1x-16:3x, RUN THE LAYERS confirmed by author):** source `MiniMax_H3_00028_.mp4` (C winner) in `input\` + LoadVideo re-pointed x3 + `_cinec` output prefixes + A8 ckpt root-cause FIXED (stale positional ckpt + Reroute link 13817 cut) + **validate 0/0 x3** (41/41 · 4/4 · 26/26) + T949 sha256 identical x3 + registry rows A8/A9/A10 = READY/RUN FIRST/2nd/3rd.
+- **NEXT (author, in ComfyUI UI, before 18:00):** run A8 -> A9 -> A10 (D192) on `workflows\upscale\` · D150: confirm nvidia-smi + brain down at quote time · then verdict D478 (rank the 3 outputs on skin detail / motion artifacts / color) -> LOCKED upscaler -> D499 face pipeline.
