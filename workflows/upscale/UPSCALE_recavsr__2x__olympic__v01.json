@@ -192,6 +192,7 @@
         2.0,
         "wavelet",
         42,
+        "fixed",
         "flashdecoder",
         "fast",
         false,

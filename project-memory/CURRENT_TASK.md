@@ -5085,3 +5085,10 @@
 - A8 1st attempt 16:41→17:04 = 0/8 steps: pre-phase (150 tile-cond + cold 20.5 GB stream + 6 Gemma encodes) + step-1 cold = the 16:55 silence. NOT a hang (all loaded, staged, canvas on GPU). Multi-hour class on 32 GB (37.2 GB weights > VRAM → mandatory streaming).
 - **Open decision (author):** (A) A9+A10 now (fit before 18:00) + A8 tomorrow 06:00 dedicated window [fits 12 h] · (B) A8 now past 18:00 (breaks D493) · (C) shrink A8 (720p and/or 49-frame windows).
 - After A9+A10 outputs: verdict D478 (rank A8/A9/A10 on skin detail / motion artifacts / color) → LOCKED upscaler → D499 face pipeline.
+
+## 17:4x (12-17) — A9 BUG FIXED (D510) · A10 DIAGNOSED · UPSCALER OPTIONS ON THE TABLE
+
+- **A9 ReCaVSR: FIXED + 0/0 + T949** — hidden seed-control widget (UI) was shifting decoder/kernels/encoder; `"fixed"` inserted at index 3. Author: re-run in UI = `workflows\upscale\UPSCALE_recavsr__2x__olympic__v01` (fast lane, minutes). NOTE: open the file in a FRESH tab (stale canvas keeps the 8-value array) — AGENTS.md rule 7.
+- **A10:** cold-init class (38.2 GB > 32.6 GB VRAM); ~15-30 min realistic if author wants it (today ~15 min left or tomorrow window).
+- **A8:** D509 multi-hour → tomorrow 06:00 dedicated window (his call).
+- **Author's question answered (options, his call):** SeedVR2 3B (natural + ReCaVSR-class speed, lane exists A12 row) · PixelSR ×3 (fastest, plastic-leaning) · ReCaVSR (fixed) · LTX-2.5 (most natural, slow) · H3 face (medium, heavy init).
