@@ -5107,3 +5107,10 @@
 - **Evidence:** M0 `MOVIE_TEST_M0__natural_photo__v01` = 0/0 (20/20) + T949 · M1 v2 = 0/0 (26/26) + T949 · M2/M3 unchanged (0/0, D511) · prefixes `20261218_firstmovietest_photo` / `_gen` / `_up_reca` / `_up_seedvr2`.
 - **Author's calls (D367):** character = Jaisal default (Zidhan = one-word swap) · costume default = navy jersey + white shorts + gold medal (adjustable).
 - **RUN ORDER (author, in-window, D493):** M0 → M1 (select M0 output in node 149) → M2 → (M3 if plastic persists) → verdict (D478) → upscaler LOCK → D499 face pipeline.
+
+## 06:4x (12-18) — M0 base CORRECTED (D513) — Krea2 + realism + v3 LoRas — RUN NOW (in-window)
+
+- **Author 06:40:** H3 Image M0 = plastic, wrong — use OUR krea2 realism + jaisal/zidhan LoRA v3 workflows ("i dont want any plastic photos") · lenovo lora = try as well for realism · H3 Image = not for future natural-photo references.
+- **M0-K `MOVIE_TEST_M0__krea2__realism_v3__v01` = 0/0 (22/22) + T949 ✓** (k2d base + jaisal_v3/zidhan_v3 @1.0 + triggers jaiv3/zidv3 + r3alism + LoRA chain ENABLED (was bypassed mode 4) + node-side link bookkeeping fixed) — DUAL output Jaisal + Zidhan, one run — author picks → M1 node 149.
+- **M0L (lenovo) = BLOCKED** — `lenovo_krea2.safetensors` missing (not in 87 live LoRAs, not on disk, 3 trees) — author: place file / name path → re-validate same turn.
+- **RUN ORDER (author, in-window, D493):** M0-K → pick → M1 v2 → M2 → (M3 if plastic persists) → verdict → LOCK → D499.

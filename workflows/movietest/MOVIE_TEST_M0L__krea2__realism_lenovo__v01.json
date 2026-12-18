@@ -1,0 +1,1519 @@
+{
+  "id": "k2d-jaisal-zidhan-v3",
+  "revision": 0,
+  "last_node_id": 974,
+  "last_link_id": 30,
+  "nodes": [
+    {
+      "id": 55,
+      "type": "UNETLoader",
+      "pos": [
+        -500,
+        -900
+      ],
+      "size": [
+        336,
+        84
+      ],
+      "flags": {},
+      "order": 16,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            3,
+            15
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "UNETLoader",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "krea2_turbo_fp8_scaled.safetensors",
+        "default"
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 56,
+      "type": "CLIPLoader",
+      "pos": [
+        -500,
+        -700
+      ],
+      "size": [
+        336,
+        120
+      ],
+      "flags": {},
+      "order": 10,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "CLIP",
+          "type": "CLIP",
+          "links": [
+            1,
+            7,
+            8,
+            19,
+            20
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.25.0",
+        "Node name for S&R": "CLIPLoader",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "clip_name": true,
+            "type": true,
+            "device": true
+          },
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "qwen3vl_4b_fp8_scaled.safetensors",
+        "krea2",
+        "default"
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 57,
+      "type": "VAELoader",
+      "pos": [
+        -500,
+        -500
+      ],
+      "size": [
+        336,
+        60
+      ],
+      "flags": {},
+      "order": 1,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [
+        {
+          "name": "VAE",
+          "type": "VAE",
+          "slot_index": 0,
+          "links": [
+            13,
+            25
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.25.0",
+        "Node name for S&R": "VAELoader",
+        "ue_properties": {
+          "widget_ue_connectable": {
+            "vae_name": true
+          },
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [
+        "qwen_image_vae.safetensors"
+      ],
+      "color": "#222",
+      "bgcolor": "#000"
+    },
+    {
+      "id": 82,
+      "type": "EmptySD3LatentImage",
+      "pos": [
+        700,
+        -950
+      ],
+      "size": [
+        320,
+        90
+      ],
+      "flags": {},
+      "order": 5,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "width",
+          "name": "width",
+          "type": "COMBO",
+          "widget": {
+            "name": "width"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "height",
+          "name": "height",
+          "type": "COMBO",
+          "widget": {
+            "name": "height"
+          },
+          "link": null
+        },
+        {
+          "localized_name": "batch_size",
+          "name": "batch_size",
+          "type": "COMBO",
+          "widget": {
+            "name": "batch_size"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "LATENT",
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            11,
+            23
+          ]
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "EmptySD3LatentImage"
+      },
+      "widgets_values": [
+        1440,
+        2560,
+        1
+      ]
+    },
+    {
+      "id": 85,
+      "type": "CLIPTextEncode",
+      "pos": [
+        1100,
+        -950
+      ],
+      "size": [
+        684,
+        288
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 30,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 1
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            2
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "CLIPTextEncode",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        ""
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 90,
+      "type": "ConditioningZeroOut",
+      "pos": [
+        1500,
+        -950
+      ],
+      "size": [
+        300,
+        48
+      ],
+      "flags": {
+        "collapsed": true
+      },
+      "order": 33,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "conditioning",
+          "type": "CONDITIONING",
+          "link": 2
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            10,
+            22
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.25.0",
+        "Node name for S&R": "ConditioningZeroOut",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": [],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 950,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        0,
+        -400
+      ],
+      "size": [
+        288,
+        84
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 3
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            4
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "krea2_turbo_lora_rank_64_bf16.safetensors",
+        0.7
+      ]
+    },
+    {
+      "id": 960,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        400,
+        -400
+      ],
+      "size": [
+        288,
+        84
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 4
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            5
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "Krea2-realism-V2.safetensors",
+        0.8
+      ]
+    },
+    {
+      "id": 970,
+      "type": "ApplyKrea2NegPiP",
+      "pos": [
+        800,
+        -400
+      ],
+      "size": [
+        372,
+        180
+      ],
+      "flags": {},
+      "order": 27,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 29
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 7
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "links": [
+            6
+          ]
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "links": [
+            6
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "blue-pen5805/ComfyUI-krea2-negpip",
+        "ver": "ad98c02334ca328d6e5c3faee3faae7c551851bb",
+        "Node name for S&R": "ApplyKrea2NegPiP",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        1.0,
+        false,
+        0,
+        27,
+        1
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 840,
+      "type": "CLIPTextEncode",
+      "pos": [
+        1100,
+        -400
+      ],
+      "size": [
+        684,
+        288
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 30,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 8
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            9
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "CLIPTextEncode",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "jaiv3, r3alism, Photorealistic portrait of a 26-year-old young man from Kerala (a Keralite), warm medium TAN skin tone, slim oval face, soft NARROW rounded nose, ALMOND shaped eyes, THIN defined lips, MEDIUM WAVY black hair (wavy texture, front and sides falling to about eyebrow length, NOT tied back, NOT a bun, NOT too short), clean-shaven with a very faint light stubble shadow, slim build standing on an Olympic athletics track in soft overcast light right after the 100m final, the stadium crowd a soft blur of colour and motion behind him, wearing a navy blue Olympic team track jersey with white side trim, white track shorts, white sneakers, and a gold medal on a ribbon around his neck, soft even diffused light, natural film grain, photorealistic skin with real pores and subtle natural texture, matte skin with low specular and low saturation, restrained expression with faintest smile hint and no teeth and no head tilt, high detail, sharp focus, ONLY ONE person, no other people, no duplicates, no red cheeks, no heavy blush, no oily shine, no plastic skin, no excessive smoothing, no watermarks, no text"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 530,
+      "type": "KSampler",
+      "pos": [
+        1950,
+        -400
+      ],
+      "size": [
+        336,
+        840
+      ],
+      "flags": {},
+      "order": 38,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 6
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 9
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 10
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 11
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "name": "denoise",
+          "type": "FLOAT",
+          "widget": {
+            "name": "denoise"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            12
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.28.0",
+        "Node name for S&R": "KSampler",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        820,
+        "fixed",
+        12,
+        1,
+        "er_sde",
+        "simple",
+        1
+      ],
+      "color": "#53656d",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 540,
+      "type": "VAEDecode",
+      "pos": [
+        2400,
+        -400
+      ],
+      "size": [
+        156,
+        60
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 39,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 12
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 13
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            14
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.25.0",
+        "Node name for S&R": "VAEDecode",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 290,
+      "type": "SaveImage",
+      "pos": [
+        2800,
+        -400
+      ],
+      "size": [
+        320,
+        90
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 14
+        },
+        {
+          "localized_name": "filename_prefix",
+          "name": "filename_prefix",
+          "type": "COMBO",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "20261218_firstmovietest_photo_jaisal_lenovo"
+      ]
+    },
+    {
+      "id": 951,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        0,
+        50
+      ],
+      "size": [
+        288,
+        84
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 15
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            16
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "krea2_turbo_lora_rank_64_bf16.safetensors",
+        0.7
+      ]
+    },
+    {
+      "id": 961,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        400,
+        50
+      ],
+      "size": [
+        288,
+        84
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 16
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            17
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "Krea2-realism-V2.safetensors",
+        0.8
+      ]
+    },
+    {
+      "id": 971,
+      "type": "ApplyKrea2NegPiP",
+      "pos": [
+        800,
+        50
+      ],
+      "size": [
+        372,
+        180
+      ],
+      "flags": {},
+      "order": 27,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 30
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 19
+        }
+      ],
+      "outputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "links": [
+            18
+          ]
+        },
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "links": [
+            18
+          ]
+        }
+      ],
+      "properties": {
+        "aux_id": "blue-pen5805/ComfyUI-krea2-negpip",
+        "ver": "ad98c02334ca328d6e5c3faee3faae7c551851bb",
+        "Node name for S&R": "ApplyKrea2NegPiP",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        1.0,
+        false,
+        0,
+        27,
+        1
+      ],
+      "color": "#322",
+      "bgcolor": "#533"
+    },
+    {
+      "id": 841,
+      "type": "CLIPTextEncode",
+      "pos": [
+        1100,
+        50
+      ],
+      "size": [
+        684,
+        288
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 30,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "clip",
+          "type": "CLIP",
+          "link": 20
+        }
+      ],
+      "outputs": [
+        {
+          "name": "CONDITIONING",
+          "type": "CONDITIONING",
+          "links": [
+            21
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "CLIPTextEncode",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "zidv3, r3alism, Photorealistic portrait of a 26-year-old young man from Kerala (a Keralite), warm medium TAN skin tone, ROUND face with fuller rounder cheeks, BROAD WIDE nose (wider nose bridge, distinct from a narrow nose), ROUNDER WIDER set eyes (rounder than almond), FULLER THICKER lips, SHORT neat black hair (short crop, closely trimmed on the sides, as in a clean short style), FULL short dense trimmed beard, slim build standing on an Olympic athletics track in soft overcast light right after the 100m final, the stadium crowd a soft blur of colour and motion behind him, wearing a navy blue Olympic team track jersey with white side trim, white track shorts, white sneakers, and a gold medal on a ribbon around his neck, soft even diffused light, natural film grain, photorealistic skin with real pores and subtle natural texture, matte skin with low specular and low saturation, restrained expression with faintest smile hint and no teeth and no head tilt, high detail, sharp focus, ONLY ONE person, no other people, no duplicates, no red cheeks, no heavy blush, no oily shine, no plastic skin, no excessive smoothing, no watermarks, no text"
+      ],
+      "color": "#232",
+      "bgcolor": "#353"
+    },
+    {
+      "id": 531,
+      "type": "KSampler",
+      "pos": [
+        1950,
+        50
+      ],
+      "size": [
+        336,
+        840
+      ],
+      "flags": {},
+      "order": 38,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 18
+        },
+        {
+          "name": "positive",
+          "type": "CONDITIONING",
+          "link": 21
+        },
+        {
+          "name": "negative",
+          "type": "CONDITIONING",
+          "link": 22
+        },
+        {
+          "name": "latent_image",
+          "type": "LATENT",
+          "link": 23
+        },
+        {
+          "name": "seed",
+          "type": "INT",
+          "widget": {
+            "name": "seed"
+          },
+          "link": null
+        },
+        {
+          "name": "steps",
+          "type": "INT",
+          "widget": {
+            "name": "steps"
+          },
+          "link": null
+        },
+        {
+          "name": "denoise",
+          "type": "FLOAT",
+          "widget": {
+            "name": "denoise"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "LATENT",
+          "type": "LATENT",
+          "links": [
+            24
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.28.0",
+        "Node name for S&R": "KSampler",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        821,
+        "fixed",
+        12,
+        1,
+        "er_sde",
+        "simple",
+        1
+      ],
+      "color": "#53656d",
+      "bgcolor": "#3f5159"
+    },
+    {
+      "id": 541,
+      "type": "VAEDecode",
+      "pos": [
+        2400,
+        50
+      ],
+      "size": [
+        156,
+        60
+      ],
+      "flags": {
+        "collapsed": false
+      },
+      "order": 39,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "samples",
+          "type": "LATENT",
+          "link": 24
+        },
+        {
+          "name": "vae",
+          "type": "VAE",
+          "link": 25
+        }
+      ],
+      "outputs": [
+        {
+          "name": "IMAGE",
+          "type": "IMAGE",
+          "links": [
+            26
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.25.0",
+        "Node name for S&R": "VAEDecode",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "version": "7.8",
+          "input_ue_unconnectable": {}
+        }
+      },
+      "widgets_values": []
+    },
+    {
+      "id": 291,
+      "type": "SaveImage",
+      "pos": [
+        2800,
+        50
+      ],
+      "size": [
+        320,
+        90
+      ],
+      "flags": {},
+      "order": 12,
+      "mode": 0,
+      "inputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "link": 26
+        },
+        {
+          "localized_name": "filename_prefix",
+          "name": "filename_prefix",
+          "type": "COMBO",
+          "widget": {
+            "name": "filename_prefix"
+          },
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "localized_name": "images",
+          "name": "images",
+          "type": "IMAGE",
+          "links": null
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "SaveImage"
+      },
+      "widgets_values": [
+        "20261218_firstmovietest_photo_zidhan_lenovo"
+      ]
+    },
+    {
+      "id": 972,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        740,
+        -180
+      ],
+      "size": [
+        288,
+        84
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 5
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            27
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "krea2jaisal_v3.safetensors",
+        1.0
+      ]
+    },
+    {
+      "id": 973,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        740,
+        270
+      ],
+      "size": [
+        288,
+        84
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 17
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            28
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "krea2zidhan_v3.safetensors",
+        1.0
+      ]
+    },
+    {
+      "id": 974,
+      "type": "MarkdownNote",
+      "pos": [
+        -400,
+        20
+      ],
+      "size": [
+        380,
+        480
+      ],
+      "flags": {},
+      "order": 99,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "properties": {
+        "Node name for S&R": "MarkdownNote"
+      },
+      "widgets_values": [
+        "## MOVIE_TEST_M0L (v-KREA2 + LENOVO) — natural cinematic photo, FIRST MOVIE TEST stage 0 (author 12-18 06:40: Krea2 + realism + our jaisal/zidhan LoRA v3 — the H3 Image base of v01 is REJECTED, plastic look)\nWHAT: Generate CLEAN natural (non-plastic, no cheek-redness) cinematic photos of Jaisal AND Zidhan on the Olympic track (dual chain, one run, author picks). Output → the single identity reference for M1 (author fix #3: current AI-refs make MiniMax add reddish cheeks).\nNODE MAP (base = author's special\\k2d_jaisal_zidhan_v3 lane, copied intact): MODEL: 55 UNETLoader krea2_turbo_fp8_scaled · CHAIN A (Jaisal): 950 krea2_turbo LoRA @0.7 → 960 Krea2-realism-V2 @0.8 → NEW 972 **krea2jaisal_v3 @1.0** (trigger jaiv3, lane krea2_jaisal2_cine) → 970 ApplyKrea2NegPiP · CHAIN B (Zidhan): 951 @0.7 → 961 realism-V2 @0.8 → NEW 973 **krea2zidhan_v3 @1.0** (trigger zidv3, jaiv3-pattern — author to correct if different) → 971 NegPiP · PROMPT: 840/841 = author's v3 character blocks VERBATIM + triggers + Olympic track scene (navy jersey/white shorts/gold medal) + realism/no-redness tail · SAMPLER: 530/531 KSampler [820/821, fixed, 12 steps, cfg 1, er_sde, simple] · LATENT: 82 EmptySD3LatentImage 1440×2560 (3:4, 3.7MP) · CLIP: 56 qwen3vl_4b_fp8_scaled/krea2 · VAE: 57 qwen_image_vae · NEG: 85 empty + 90/92 ConditioningZeroOut + NegPiP · OUTPUT: 290/291 SaveImage (dated prefixes)\nMODEL DETAILS: krea2_turbo_fp8_scaled + qwen3vl_4b_fp8_scaled + qwen_image_vae · LoRAs: krea2_turbo_lora_rank_64_bf16 @0.7 (author's) · Krea2-realism-V2 @0.8 (author's, on disk 1490MB) · krea2jaisal_v3 @1.0 · krea2zidhan_v3 @1.0 (both on disk 1490MB, main models tree)\nKEY PARAMS: 1440×2560 3:4 · 12 steps · cfg 1 · er_sde/simple · seeds 820/821 fixed (author's Krea2 lane values) · denoise 1.0 · prefixes 20261218_firstmovietest_photo_jaisal / _zidhan\nKNOWN GAPS: Zidhan trigger zidv3 = inferred from jaiv3 pattern (author to confirm) · costume = scene default (author may adjust) · pick one output → select in M1 node 149\nLENОВО VARIANT (author 12-18 06:40: \"we have lenovo lora also for krea2, we can try that one as well for realism\"): 975/976 lenovo_krea2 @1.0 (author’s proven ON-strength from Krea2_jaisal_v2_test PowerLora stack) after each character LoRA · prefixes ..._lenovo\nSTATUS: BUILT 12-18 06:4x · VALIDATION: 2 ERRORS (lenovo_krea2.safetensors NOT in the 87 live-server LoRAs — file missing on disk, 3 trees searched) · T949 ✓ · BLOCKED — AUTHOR: place lenovo_krea2.safetensors in models\\loras (or name its path) → re-validate same turn"
+      ]
+    },
+    {
+      "id": 975,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        1080,
+        40
+      ],
+      "size": [
+        288,
+        84
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 27
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            29
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "lenovo_krea2.safetensors",
+        1.0
+      ]
+    },
+    {
+      "id": 976,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        1080,
+        490
+      ],
+      "size": [
+        288,
+        84
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 28
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            30
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "lenovo_krea2.safetensors",
+        1.0
+      ]
+    }
+  ],
+  "links": [
+    [
+      1,
+      56,
+      0,
+      85,
+      0,
+      "CLIP"
+    ],
+    [
+      2,
+      85,
+      0,
+      90,
+      0,
+      "CONDITIONING"
+    ],
+    [
+      3,
+      55,
+      0,
+      950,
+      0,
+      "MODEL"
+    ],
+    [
+      4,
+      950,
+      0,
+      960,
+      0,
+      "MODEL"
+    ],
+    [
+      5,
+      960,
+      0,
+      972,
+      0,
+      "MODEL"
+    ],
+    [
+      6,
+      970,
+      0,
+      530,
+      0,
+      "MODEL"
+    ],
+    [
+      7,
+      56,
+      0,
+      970,
+      1,
+      "CLIP"
+    ],
+    [
+      8,
+      56,
+      0,
+      840,
+      0,
+      "CLIP"
+    ],
+    [
+      9,
+      840,
+      0,
+      530,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      10,
+      90,
+      0,
+      530,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      11,
+      82,
+      0,
+      530,
+      3,
+      "LATENT"
+    ],
+    [
+      12,
+      530,
+      0,
+      540,
+      0,
+      "LATENT"
+    ],
+    [
+      13,
+      57,
+      0,
+      540,
+      1,
+      "VAE"
+    ],
+    [
+      14,
+      540,
+      0,
+      290,
+      0,
+      "IMAGE"
+    ],
+    [
+      15,
+      55,
+      0,
+      951,
+      0,
+      "MODEL"
+    ],
+    [
+      16,
+      951,
+      0,
+      961,
+      0,
+      "MODEL"
+    ],
+    [
+      17,
+      961,
+      0,
+      973,
+      0,
+      "MODEL"
+    ],
+    [
+      18,
+      971,
+      0,
+      531,
+      0,
+      "MODEL"
+    ],
+    [
+      19,
+      56,
+      0,
+      971,
+      1,
+      "CLIP"
+    ],
+    [
+      20,
+      56,
+      0,
+      841,
+      0,
+      "CLIP"
+    ],
+    [
+      21,
+      841,
+      0,
+      531,
+      1,
+      "CONDITIONING"
+    ],
+    [
+      22,
+      90,
+      0,
+      531,
+      2,
+      "CONDITIONING"
+    ],
+    [
+      23,
+      82,
+      0,
+      531,
+      3,
+      "LATENT"
+    ],
+    [
+      24,
+      531,
+      0,
+      541,
+      0,
+      "LATENT"
+    ],
+    [
+      25,
+      57,
+      0,
+      541,
+      1,
+      "VAE"
+    ],
+    [
+      26,
+      541,
+      0,
+      291,
+      0,
+      "IMAGE"
+    ],
+    [
+      27,
+      972,
+      0,
+      975,
+      0,
+      "MODEL"
+    ],
+    [
+      28,
+      973,
+      0,
+      976,
+      0,
+      "MODEL"
+    ],
+    [
+      29,
+      975,
+      0,
+      970,
+      0,
+      "MODEL"
+    ],
+    [
+      30,
+      976,
+      0,
+      971,
+      0,
+      "MODEL"
+    ]
+  ]
+}
