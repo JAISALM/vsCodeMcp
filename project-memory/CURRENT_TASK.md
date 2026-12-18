@@ -5100,3 +5100,10 @@
 - **Lanes (all 0/0 + T949, prefix `20261218_firstmovietest`):** M1 photo→video (CINE C stack, D507 style @0.85, 6 steps, seed pinned) `movietest\MOVIE_TEST_M1__photo2video__v01` · M2 ReCaVSR 2K `MOVIE_TEST_M2__reca__2k__v01` · M3 SeedVR2 3B 2K (if plastic persists) `MOVIE_TEST_M3__seedvr2__3b__2k__v01`.
 - **AUTHOR'S INPUTS (before tomorrow 06:00, D367):** (1) which natural photo (candidates listed in D511) · (2) scene one-liner (or keep the Olympic close-up default).
 - **Run order (author, D493):** M1 → M2 → (M3 if needed) → verdict D478 → upscaler LOCK → D499 face pipeline. M2/M3 need M1's output selected in their LoadVideo (node 18) — manual handoff.
+
+## 06:1x (12-18) — MOVIE-TEST v2 BUILT (D512) — RUN NOW (in-window)
+
+- **Author's 3-point fixes applied:** (1) costume explicit in prompt + SINGLE reference (node 162 removed; 2 refs not needed — his question, confirmed) · (2) FAST action 3-cut + match-cut anchors (no slow-mo; his match cuts in the edit) · (3) **M0 natural-photo stage** (H3 Image 16MP pose-ref lane; identity `jaisal_face_frontal.png` + pose ref) → its output = M1's reference (red-cheek fix).
+- **Evidence:** M0 `MOVIE_TEST_M0__natural_photo__v01` = 0/0 (20/20) + T949 · M1 v2 = 0/0 (26/26) + T949 · M2/M3 unchanged (0/0, D511) · prefixes `20261218_firstmovietest_photo` / `_gen` / `_up_reca` / `_up_seedvr2`.
+- **Author's calls (D367):** character = Jaisal default (Zidhan = one-word swap) · costume default = navy jersey + white shorts + gold medal (adjustable).
+- **RUN ORDER (author, in-window, D493):** M0 → M1 (select M0 output in node 149) → M2 → (M3 if plastic persists) → verdict (D478) → upscaler LOCK → D499 face pipeline.
