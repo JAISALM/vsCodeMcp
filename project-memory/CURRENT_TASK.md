@@ -5300,3 +5300,8 @@
 - Lenovo = "Lenovo UltraReal" by Danrisi (Civitai 1662740). Local 45 MB file = the QWEN variant (hash A988CEEB = Civitai Qwen version) — why T14 ghosted. REAL Krea2 variant (109 MB, sha 6967840059E5 = published hash) downloaded + header-verified Krea2-native (28 blocks/6144 hidden) + live.
 - T17 (A51) = winner + Lenovo @0.8 + cfg 4.0 (author's own recipe) — 0/0, T949 ✓. T14 + M0L now point at the real file (re-run valid).
 - AUTHOR NEXT: run T17 (real Lenovo) + T15/T16 (skin fix) → pick → M1 video.
+
+## 2026-12-18 16:5x IST (T18 FINAL HI-RES BUILT — AWAITING AUTHOR RUN)
+- T15 verdict: Jaisal good / Zidhan beard painted + left-cheek smudge (image-inspected 16:4x, confirmed author read).
+- T18 (A52) = winner + REAL Lenovo @0.8 + cfg4 + skin fix @ 1600x2336 (3.74 MP, 2:3) — 0/0 + T949 ✓.
+- AUTHOR NEXT: run T18 → verdict → photo pick → M1 video → M2/M3.
