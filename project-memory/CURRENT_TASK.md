@@ -5206,3 +5206,7 @@
 - Author asked to record the generated video + topic into the list, and re-explain CH1 architecture.
 - Appended ledger.jsonl row: q_21_87 (21:87-88, Yunus in the darkness), file 21-87_doodle_v4.mp4, status delivered, doodle lane. Ledger now 3 rows (launch bukhari:1, q_6_42, q_21_87). Engine interval-gate will not repeat 21:87 (verse 30d).
 - Topic store recap for author: corpus.json (review queue) + ledger.jsonl (used TRUTH) + ledger_export.csv (sheet) + Java API :8090.
+## 2026-12-18 09:4x IST - CH1 upload plan: 2 videos ready, uploads start 2026-12-26
+- Author: "give me the path, im going to upload it soon on the channels, now we have 2 videos, we will start our upload on december 26th".
+- Upload paths: V1 6:42 = data\lesson\bakeoff\2026-12-08_6-42\d_visual_6_42.mp4 (locked style-1 dawn film; doodle alternate d_doodle_6_42.mp4). V2 21:87 = data\lesson\bakeoff\2026-12-18_21-87\21-87_doodle_v4.mp4 (final, complete dua).
+- UPLOAD START = 2026-12-26 (author's date). 8 accounts EN+ML x YT/IG/FB/X.
