@@ -5139,3 +5139,8 @@
 - DSH profile (C:\Users\user\.dsh\profiles\web\cordis.patch.yml): qwen4-basalt model id -> C:\models\qwen\qwen4\Qwen4-35B-A3B-MXFP8.basalt; displayName/name -> basalt max (max 57.6G / q4 46.2G - bat picks, D499); A/B comment -> new bat names. SWIFT no longer a live reference anywhere (history logs kept as records).
 - bench_qwen4.bat/.py error hints -> start_basalt_max_8112.bat.
 - FLOW NOW (all double-click): [if :8108 up: D:\models\qwen\swap_to_qwen.bat] -> D:\basalt\start_basalt_max_8112.bat -> D:\basalt\bench_qwen4.bat (250 t/s floor, D495) -> A/B -> retire q4 only after PASS.
+## 2026-12-18 08:0x IST - D495 FLOOR CLEARED: bench_qwen4 = 366 / 327 t/s PASS (floor 250) on basalt max (MXFP8)
+- Server up (author started start_basalt_max_8112.bat; log: vision=gpu0, images=on, kv=int8, ctx=262144, spec=8, temp=0.2; loaded 33.8GiB cuda0=26.4 + ram=7.4; video off = FFmpeg DLLs absent, VIDEO input only - images unaffected).
+- Bench bugs found + fixed same turn: (1) bench_qwen4.py docstring had C:\Users -> \U unicodeescape SyntaxError (script never ran before; my earlier bat test only exercised the server-down path) -> docstring made raw r"""; (2) bench_qwen4.bat verdict echo had parens inside a parenthesized if-block -> cmd ". was unexpected at this time" -> parens removed from echo text. Re-run: exit 0, clean.
+- RESULTS: run1 366 t/s PASS, run2 327 t/s PASS (512 tok @ temp 0.2, warmup 128 discarded). Sample output coherent. D495 floor (250) CLEARED on first measurement.
+- NEXT (author): A/B real tasks on max lane; q4 bat (start_basalt_q4_8112.bat) KEPT until A/B confirmed, then retire. Vision confirmed ON (images=on); video input needs FFmpeg DLLs if ever wanted.
