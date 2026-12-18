@@ -5178,3 +5178,8 @@
 - Author: "a little bit lower, right above the head, not too close".
 - Lowered the ? arc: center y 1450->1486, left/right y 1502->1538 (rot origins + pop svgOrigins updated to match). Arc now hugs right above the round head with a small gap.
 - Presented 8/15. AWAITING author go for delivery render.
+## 2026-12-18 10:0x IST - CH1 v2 author feedback round 7 (? sequential + pop SFX)
+- Author: "? coming one after another, not all of them, thats the animation pattern; the question mark should go as well; pop art meaning one ? and another with a pop sound".
+- Confirmed sequential pop-in (3/4.4/5.8s). Added pop SFX: synthesized assets/pop.wav (make_pop.py, stdlib wave, 120ms decaying sine sweep 900->300Hz) + 3 <audio> clips (pop1/2/3 track 3) at 3/4.4/5.8s. SFX not music -> D041 holds.
+- Staggered EXIT: q1 22s, q2 22.6s, q3 23.2s (one after another), replacing group fade.
+- check ok=True. AWAITING author go for delivery render.
