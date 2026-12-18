@@ -3277,3 +3277,9 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - **Mitigations (in force):** free VRAM before photo runs (stop Qwen Brain / CPU-only during 06:00-18:00 window, or close heavy tabs) — author's call (Brain powers DSH GUI); re-queue until clean (author already does this; 00002 proves it works); prompt keeps "natural film grain" (D462) = grain-permission line, remove only if grain persists after VRAM discipline.
 - **Yellow-cast analysis (author question 14:5x):** clean 00002 = warm golden outdoor render (model's "outdoors in Kerala" rendition + prompt's "warm ... TAN skin tone" wording + natural Kerala light). Not VAE (wan_2.1 decodes neutral — clean control was neutral). Tested via A46 (T12) white-balance negative.
 - **Next:** A45 T11 (winner @1440×2560) → A46 T12 (white balance) → A47 T13 (krea2RealVae_v10) → photo pick → M1 video.
+
+## 2026-12-18 — lenovo_krea2 realism LoRA: located, staged, wired
+- Search lesson (author's catch): the LoRA was never in the model trees (live or legacy) — it was in the F: BACKUP (`F:\models_bkp\loras\`, 45 MB, 2026-04-24). D513's "not on disk (3 trees)" was correct for the trees searched; the F: backup was the missing 4th location (it was already a known pattern — LORA_LOOKUP's F-BKP lines). RULE: "file missing" conclusions must include the F:\models_bkp backup before reporting.
+- Staged as `lenovo_krea2.safetensors` (the name used by the M0L lane + the author's own Krea2_jaisal_v2_test PowerLora stack — keep the name lanes already reference, not the source filename). sha256 identical F:→live.
+- M0L lane (M0-K stack + lenovo @1.0) unblocked: 0/0 (24/24). T14 (winner stack + lenovo @1.0, after Krea2-realism-V2 @0.8): 0/0 (25/25). Both T949 sha256 ✓.
+- Open: lenovo trigger unknown (author's test lane prompt shows no lenovo-specific trigger) → if likeness shifts in T14, suspect lenovo/char interaction (strength 0.8 or slot-order swap = next option, author call).

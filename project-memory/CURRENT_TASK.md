@@ -5284,3 +5284,8 @@
   - **A47 T13_realvae** — T11 + **krea2RealVae_v10** (Krea2-specific realism VAE, live-verified in server VAE list) → "push our limits" decode option.
 - **Standing finding (in EXPERIMENTS.md):** T3 7-run matrix = 1 clean / 6 grainy, same file + fixed seed = NON-DETERMINISTIC. GPU at 31.6/32.6 GB with Qwen Brain (llama-server, live GPU process) + 2× Brave + ComfyUI = VRAM contention is the standing suspect for grain re-appearance. Mitigation: free VRAM before photo runs (Brain stop/CPU-only during window = author's call, D500/D367) + re-queue until clean.
 - **NEXT (author runs, D192):** T11 → (yellow persists?) T12 → (want more?) T13 → photo pick → M1 video → M2 ReCa / M3 SeedVR2 upscalers.
+
+## 2026-12-18 15:1x IST (LENOVO FOUND + T14 BUILT)
+- LENOVO KREA2 REALISM LORA: found at `F:\models_bkp\loras\lenovo.safetensors` (45 MB) → staged as `lenovo_krea2.safetensors` in live loras (sha256 match) → live-verified. M0L lane UNBLOCKED (0/0, 24/24). T14 = winner + lenovo @1.0 built (A48, 0/0 25/25, T949 ✓).
+- AUTHOR ASKED (15:0x): what changed in T11-T13 vs the winner? → T11 = size only (1440×2560) · T12 = + white-balance negative (yellow) · T13 = + krea2RealVae_v10 (VAE realism) · **T14 = + lenovo_krea2 @1.0 (the realism LoRA he said he actually needs)**.
+- NEXT: author runs T14 (realism LoRA) + T11 (production size) → verdict → photo pick → M1 video.
