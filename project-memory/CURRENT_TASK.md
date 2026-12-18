@@ -5310,3 +5310,11 @@
 - AUTHOR: run T18 now (3.74 MP final hi-res); 2-LoRA-in-one-image = check Krea2-Regional + perfectgf's solution.
 - DONE: januspluto/ComfyUI-Krea2-Regional + perfectgf/ComfyUI-Krea2-Enhancer v1.4.2 CLONED into live custom_nodes; old ComfyUI-Krea2T-Enhancer (older perfectgf build) retired to custom_nodes_backup; paywall = LDS member tier (Patreon) — the node pack itself is free, nothing to bypass.
 - WAITING: T18 output (author) → restart → verify nodes → build 2-char test lane → validate/T949/registry → author runs.
+
+## 2026-12-18 17:5x IST (T18 REJECTED + RESTART DONE + T19/T20 BUILT & QUEUED)
+- **T18 (A52) = TESTED → REJECTED (skin persist, author 17:24)** — grain-line swap was masking, not a fix (evidence: T18 pair inspected @3.74 MP). Registry A52 verdict recorded.
+- **Restart gate CLEARED**: PID 35848 → **PID 10300** live :8188; both packs' node classes registered (per-class object_info 200).
+- **T19 (A53) = Route A regional (januspluto) — BUILT, VALIDATED 0/0, T949 ✓** · **T20 (A54) = Route B token-only (perfectgf) — BUILT, VALIDATED 0/0, T949 ✓** — both @1792×1024 two-shot, seed 820, in `workflows\movietest\` + UI `movietest\`.
+- **QUEUED backlog (D481)**: A50 T16 · A51 T17 (both unreported) · A53 T19 · A54 T20 = 4 queued.
+- **AUTHOR 17:24 four-part (answered this cycle)**: (1) proof the 2-LoRA solution is free+proven = test suite 24/24 + README + `report` self-check + our A/B lanes; (2) januspluto ComfyUI-Krea2-Regional = Route A CONFIRMED; (3) 9-layer pipeline on BOTH lanes = DONE (T19/T20); (4) skin = re-diagnosed, levers presented (desi-realism RECOMMENDED, his call D367).
+- **NEXT (author runs, D192)**: T19 + T20 (2-char frame A/B) → verdict → photo pick → M1 video (wire winner) → M2 ReCa / M3 SeedVR2 · skin lane A55 = author's lever pick (desi-realism download + D479 card + build, same turn).
