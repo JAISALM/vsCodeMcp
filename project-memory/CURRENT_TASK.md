@@ -5154,3 +5154,7 @@
 - HyperFrames check ok=True after fixing: contrast error (cream-on-cream -> dark ink-banner plates behind dark-beat text) + no-sound (wired ambient_natural_doodle.wav as <audio id=amb>). Remaining warnings weighed: rotation-orbit (sun-center, intentional), safe-area (same geometry author approved on 6:42).
 - Soul fix: kneeling cream figure faded at 24s left B4 empty -> added #d-fig2 dark standing figure cross-fade 27-29s (the saved one stands in the light).
 - Beat-center frames (5/15/28/35/39.75) presented to author = D367 frame-review gate. NEXT: author picks/adjusts -> then delivery render (hyperframes render) + ffprobe + package.
+## 2026-12-18 09:0x IST - CH1 v2 author feedback round 1 (colors/animation/fish)
+- Author on B1/B2: "colors are off ... go with different color [for sadness]" + "animations looks off" + "i see a doodle of fish too in first two".
+- Fixes: night #17132e(warm indigo) -> #2a3844 cold slate-blue (sadness tone); plates -> #22303c; REMOVED the whale outline (read as a fish) - solitude now lone figure + sea swells; kneeling-fig head dark disc -> cream outline ring; added breathing bob; call gesture +/-120 flail -> +/-105 smoother.
+- Re-snapshotted 5/15, presented. AWAITING author: confirm tone + name the specific animation still off (vague "looks off") before delivery render.
