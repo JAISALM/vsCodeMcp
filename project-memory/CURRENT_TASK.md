@@ -5162,3 +5162,7 @@
 - Author: "this is good, but whats the whole wave? we can put the wave inside his brain or near his head, or add a circle with question mark/asterisks/hash symbols".
 - Implemented option A: REMOVED full-width sea (#d-sea + its sway/fade tweens); added #d-mindwave = two small wavy strokes INSIDE the kneeling figure's head ring (the turmoil of the mind) with a subtle undulate tween. Full-width ocean gone; solitude reads clean.
 - Option B (thought-bubble circle with ?/*/#) offered to author as alternative; awaiting his pick + go for delivery render.
+## 2026-12-18 09:2x IST - CH1 v2 author feedback round 3 (bigger question mark)
+- Author: "more, or add bigger question mark around the head round ??"
+- Added #d-qmark = big cream "?" (Cormorant 132px, rotate 14) arcing at the head's upper-right, fade-in at 3s + gentle wobble (+/-7deg), fades out at 24s with the figure. Kept the small head-wave. B4/light stays clean (? gone).
+- Presented 5/15. AWAITING author go for delivery render.
