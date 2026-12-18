@@ -407,6 +407,40 @@ Mechanical/engineering work (build, wire, validate, download, memory, commits) i
 affected — do it without asking.
 
 ---
+# CRITICAL: MANDATORY — Download & Rule-Bypass Protocol (2026-12-18 18:3x IST, author HARD rule — D518)
+
+**Author, 2026-12-18: "make sure any agents running in any session in this workspace must
+obey the rules i created, no one should bypass it, it must ask the question first if
+bypassing any rule is the viable best option — make it mandatory."** Trigger: the
+desi-realism download — started without checkpoint, escalated past curl without asking,
+ignored the 200 kb/s bandwidth context.
+
+**Applies to ALL agents in this workspace, ALL sessions — no exceptions:**
+
+**D518-1 — Download protocol (every file transfer):**
+1. **State the destination BEFORE starting:** exact target directory + filename + expected
+   size + source URL. A download whose destination is not stated is not started.
+2. **Order is mandatory:** (1) `curl -L` (browser UA retry if 403/404) → (2) on curl
+   failure (access wall / 403 / 429 / JS-gated) → **ASK the user for approval and wait**,
+   or the user downloads manually in their own browser → (3) driving the user's REAL
+   browser (CDP / Playwright on the user's profile) ONLY with explicit approval given in
+   that session, save path pinned.
+3. **Bandwidth awareness:** before any large transfer, acknowledge the current network
+   context (e.g. 200 kb/s cap) and state the estimated duration. "It will finish
+   eventually" is the author's call, not the agent's to assume away.
+
+**D518-2 — Rule-bypass protocol (general):** any action that bypasses or deviates from an
+established rule (this file, DECISIONS.md, or an in-session author instruction) → **ASK
+FIRST**: name the rule being bypassed + why the bypass is the viable best option + the
+exact alternative. Silently bypassing a rule is a process violation even when the outcome
+is good.
+
+**D518-3 — No silent escalation:** each escalation tier (curl → ask → approved browser
+automation → user manual) is a decision point; the agent stops at the first "ask" tier and
+waits. Batching multiple decision points into one unapproved run is a violation
+("crossing this much decisions on a single iteration is unacceptable" — author, 2026-12-18).
+
+---
 # Web Search & Fetch Defaults (2026-10-24, user directive)
 
 **Never use the built-in `web_search` tool** — it is the DeepSeek-backed provider

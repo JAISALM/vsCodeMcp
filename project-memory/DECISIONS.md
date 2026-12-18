@@ -4040,3 +4040,14 @@ Status: ACTIVE (download in progress, ~69.8% at retirement, ETA ~18-Dec 04:00-05
 - Standing caveat: same-lane re-runs flip clean↔grainy with GPU VRAM state (7-run T3 matrix: 1/7 clean; GPU 31.6/32.6 GB with Qwen Brain + 2× Brave live) — free VRAM before runs, re-queue until clean (EXPERIMENTS.md 12-18).
 - Alternatives considered: Rebalance (A42), 30 steps (A43), char@0.7 (A41), beta57 (A44) — all grainy 12-18; char-LoRA retrain/strength grid = fallback tier only (A40-A44 notes).
 - Current status: LOCKED-pending (author confirms from the T11 production-size run; then photo pick + M1).
+
+## D518 (2026-12-18 18:3x IST) — MANDATORY Download & Rule-Bypass Protocol (ALL agents, ALL sessions)
+- Date: 2026-12-18 (18:3x, after the desi-realism download incident)
+- Decision (author, verbatim): "make sure any agents running in any session in this workspace must obey the rules i created, no one should bypass it, it must ask the question first if bypassing any rule is the viable best option — make it mandatory."
+- Trigger: desi-realism download (218 MB) — started without checkpointing the destination, escalated past curl without asking, ignored the 200 kb/s bandwidth context; author: "crossing this much decisions on a single iteration is unacceptable."
+- Codified in `AGENTS.md` (workspace-wide, every session loads it; section sits in the first third so it survives the 65 KB instruction-truncation budget):
+  - **D518-1 Download protocol:** (1) state destination + filename + size + source BEFORE starting; (2) order mandatory: `curl -L` first → on curl failure (access/403/429/JS) ASK for approval and wait, or user manual browser download → driving the user's REAL browser (CDP/Playwright) ONLY with explicit in-session approval, save path pinned; (3) bandwidth awareness: acknowledge network context + state estimated duration before large transfers.
+  - **D518-2 Rule-bypass protocol (general):** any deviation from an established rule → ASK FIRST: name the rule + why the bypass is the viable best option + the exact alternative. Silently bypassing = process violation even when the outcome is good.
+  - **D518-3 No silent escalation:** each tier (curl → ask → approved browser automation → user manual) is a decision point; stop at the first "ask" tier and wait. No batching multiple decision points into one unapproved run.
+- Reason: production-grade process control (D478–D481 lineage); the agent must be checkpoint-driven, not momentum-driven.
+- Current status: MANDATORY, workspace-wide, all sessions, effective immediately.
