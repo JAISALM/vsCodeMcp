@@ -5193,3 +5193,7 @@
 - New message: B1 hook "Do you feel pain? Depression?" / "Stay - the Quran answers the dark." ; B2 "The Quran says: Yunus called -" / dua transliteration ; B3 verse two frames + cite ; B4 "He heard him. He hears you." / "No darkness is the last word." (reflection layer).
 - Pacing: flow per bumped (0.30-0.34 -> 0.36-0.40) for slower word-land.
 - Presented 4-beat contact sheet. AWAITING author go for re-render.
+## 2026-12-18 09:2x IST - CH1 VIDEO 2 FINAL DELIVERED (v3, restructured message)
+- Author: "great this is good" (approved restructured message). Re-rendered: data\lesson\bakeoff\2026-12-18_21-87\21-87_doodle_v3.mp4 (40.0s, 1080x1920, 30fps, h264+AAC stereo, 6.5MB, -q delivery, 26.4s render). Supersedes v2.
+- ffprobe gate D240 PASS. MANIFEST.md updated to v3 (beats + render line). Presented v3 + manifest.
+- PENDING author gates: EN/ML captions wording + author upload to 8 accounts.
