@@ -5202,3 +5202,7 @@
 - Fixed: b2b now the COMPLETE dua "La ilaha illa anta, subhanaka, inni kuntu minaz-zalimin." (38px, max-width 940, wraps if needed; verified one clean line at 17s, no overflow).
 - Re-rendered v4: data\lesson\bakeoff\2026-12-18_21-87\21-87_doodle_v4.mp4 (40.0s, 1080x1920, 30fps, h264+AAC, 6.6MB). ffprobe PASS. Manifest updated to v4. Presented v4.
 - PENDING: EN/ML captions wording + author upload.
+## 2026-12-18 09:3x IST - CH1: 21:87 logged to ledger + architecture re-explained
+- Author asked to record the generated video + topic into the list, and re-explain CH1 architecture.
+- Appended ledger.jsonl row: q_21_87 (21:87-88, Yunus in the darkness), file 21-87_doodle_v4.mp4, status delivered, doodle lane. Ledger now 3 rows (launch bukhari:1, q_6_42, q_21_87). Engine interval-gate will not repeat 21:87 (verse 30d).
+- Topic store recap for author: corpus.json (review queue) + ledger.jsonl (used TRUTH) + ledger_export.csv (sheet) + Java API :8090.
