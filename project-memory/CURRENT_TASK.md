@@ -5225,3 +5225,8 @@
 - TRIGGER VERIFICATION (D516): v3 triggers = `jaiv3`/`zidv3` (DECISIONS checkpoint-pick + EXPERIMENTS cast-lock + WORKFLOW_LOOKUP). "You did not name me" = dataset FOLDER name, not a trigger — earlier "trigger mismatch" misdiagnosis RETRACTED. v2 = `jeskv`/`dlor`. AI-Toolkit ("ostric") config `trigger_word: null` → triggers live in dataset captions. v3 LoRAs on disk (1490 MB each) + turbo UNet verified.
 - Author approved rebuild: "lets revuild things for jaisal v3 and zidhane v3 … run the architectured, do step by step and structurely, dont make any mistakes".
 - REBUILT `first_movie_test_photo_krea2_jaisal_zidhan_v3_v01.json` (D506 9-layer): header fixed (numeric `version 0.4` — the wire-drop bug) · Kerala outdoor + SHARP (no blur) · `jaiv3`/`zidv3` triggers · Zidane muscular · node 85 negative kept (intentional Krea2-turbo handling). VALIDATED 0/0 (22/22, converted_from_ui, no pruning) · T949 byte-identical · registry row updated. QUEUED — author runs (D192; D493 window). Next: author picks output → wire M1 node 149 → video → ReCa upscale → verdict/LOCK → D499 face pipeline.
+
+## 2026-12-18 10:5x IST - CINE v3 lane: author confirms cast + costume (printed/floral shirt)
+- Author: "go as per the cast, jaisal is slim, zidhane is not" + "letsgo with simople casual shirt, printed shirt or something floral".
+- CONFIRMED: Jaisal = slim, Zidane = muscular (matches cast-lock). Costume = casual printed/floral shirt.
+- Updated first_movie_test_photo_krea2_jaisal_zidhan_v3_v01.json: both prompts' costume -> "casual printed shirt with a floral pattern"; doc box KNOWN GAPS updated (build + costume confirmed). Re-VALIDATED 0/0 (22/22, converted_from_ui, no pruning) - T949 byte-identical (sha256 BC816B3E...). QUEUED - author runs (D192; D493 window).
