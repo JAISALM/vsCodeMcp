@@ -5197,3 +5197,8 @@
 - Author: "great this is good" (approved restructured message). Re-rendered: data\lesson\bakeoff\2026-12-18_21-87\21-87_doodle_v3.mp4 (40.0s, 1080x1920, 30fps, h264+AAC stereo, 6.5MB, -q delivery, 26.4s render). Supersedes v2.
 - ffprobe gate D240 PASS. MANIFEST.md updated to v3 (beats + render line). Presented v3 + manifest.
 - PENDING author gates: EN/ML captions wording + author upload to 8 accounts.
+## 2026-12-18 09:2x IST - CH1 VIDEO 2 v4 (complete dua, no truncation)
+- Author: "la ilaha illa anta subhanakka ... instead of dots cant we add complete ask? this is misleading right?" -> correct: truncated dua with ellipsis is misleading.
+- Fixed: b2b now the COMPLETE dua "La ilaha illa anta, subhanaka, inni kuntu minaz-zalimin." (38px, max-width 940, wraps if needed; verified one clean line at 17s, no overflow).
+- Re-rendered v4: data\lesson\bakeoff\2026-12-18_21-87\21-87_doodle_v4.mp4 (40.0s, 1080x1920, 30fps, h264+AAC, 6.6MB). ffprobe PASS. Manifest updated to v4. Presented v4.
+- PENDING: EN/ML captions wording + author upload.
