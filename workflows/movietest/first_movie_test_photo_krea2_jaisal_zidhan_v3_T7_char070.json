@@ -1,0 +1,1513 @@
+{
+ "id": "k2d-jaisal-zidhan-v3-T7",
+ "revision": 0,
+ "last_node_id": 996,
+ "last_link_id": 994,
+ "version": 0.4,
+ "config": {},
+ "extra": {},
+ "groups": [],
+ "nodes": [
+  {
+   "id": 55,
+   "type": "UNETLoader",
+   "pos": [
+    -500,
+    -900
+   ],
+   "size": [
+    336,
+    84
+   ],
+   "flags": {},
+   "order": 16,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      3,
+      15
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.27.0",
+    "Node name for S&R": "UNETLoader",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    "krea2_raw_bf16.safetensors",
+    "default"
+   ],
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 56,
+   "type": "CLIPLoader",
+   "pos": [
+    -500,
+    -700
+   ],
+   "size": [
+    336,
+    120
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "CLIP",
+     "type": "CLIP",
+     "links": [
+      1,
+      7,
+      8,
+      19,
+      20
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.25.0",
+    "Node name for S&R": "CLIPLoader",
+    "ue_properties": {
+     "widget_ue_connectable": {
+      "clip_name": true,
+      "type": true,
+      "device": true
+     },
+     "version": "7.8",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "widgets_values": [
+    "qwen3vl_4b_fp8_scaled.safetensors",
+    "krea2",
+    "default"
+   ],
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 57,
+   "type": "VAELoader",
+   "pos": [
+    -500,
+    -500
+   ],
+   "size": [
+    336,
+    60
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [
+    {
+     "name": "VAE",
+     "type": "VAE",
+     "slot_index": 0,
+     "links": [
+      13,
+      25
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.25.0",
+    "Node name for S&R": "VAELoader",
+    "ue_properties": {
+     "widget_ue_connectable": {
+      "vae_name": true
+     },
+     "version": "7.8",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "widgets_values": [
+    "wan_2.1_vae.pth"
+   ],
+   "color": "#222",
+   "bgcolor": "#000"
+  },
+  {
+   "id": 82,
+   "type": "EmptySD3LatentImage",
+   "pos": [
+    700,
+    -950
+   ],
+   "size": [
+    320,
+    90
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "width",
+     "name": "width",
+     "type": "COMBO",
+     "widget": {
+      "name": "width"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "height",
+     "name": "height",
+     "type": "COMBO",
+     "widget": {
+      "name": "height"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "batch_size",
+     "name": "batch_size",
+     "type": "COMBO",
+     "widget": {
+      "name": "batch_size"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "LATENT",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      11,
+      23
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "EmptySD3LatentImage"
+   },
+   "widgets_values": [
+    832,
+    1216,
+    1
+   ]
+  },
+  {
+   "id": 85,
+   "type": "CLIPTextEncode",
+   "pos": [
+    1100,
+    -950
+   ],
+   "size": [
+    684,
+    288
+   ],
+   "flags": {
+    "collapsed": false
+   },
+   "order": 30,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 1
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      2
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.27.0",
+    "Node name for S&R": "CLIPTextEncode",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    ""
+   ],
+   "color": "#232",
+   "bgcolor": "#353"
+  },
+  {
+   "id": 90,
+   "type": "ConditioningZeroOut",
+   "pos": [
+    1500,
+    -950
+   ],
+   "size": [
+    300,
+    48
+   ],
+   "flags": {
+    "collapsed": true
+   },
+   "order": 33,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 2
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      10,
+      22
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.25.0",
+    "Node name for S&R": "ConditioningZeroOut",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "version": "7.8",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "widgets_values": [],
+   "color": "#322",
+   "bgcolor": "#533"
+  },
+  {
+   "id": 950,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    0,
+    -400
+   ],
+   "size": [
+    288,
+    84
+   ],
+   "flags": {},
+   "order": 24,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 3
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      4
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.27.0",
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    "krea2_turbo_lora_rank_64_bf16.safetensors",
+    0.45
+   ]
+  },
+  {
+   "id": 960,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    400,
+    -400
+   ],
+   "size": [
+    288,
+    84
+   ],
+   "flags": {},
+   "order": 24,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 4
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      5
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.27.0",
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    "Krea2-realism-V2.safetensors",
+    0.8
+   ]
+  },
+  {
+   "id": 970,
+   "type": "ApplyKrea2NegPiP",
+   "pos": [
+    800,
+    -400
+   ],
+   "size": [
+    372,
+    180
+   ],
+   "flags": {},
+   "order": 27,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 27
+    },
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 7
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      6
+     ]
+    },
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "links": [
+      6
+     ]
+    }
+   ],
+   "properties": {
+    "aux_id": "blue-pen5805/ComfyUI-krea2-negpip",
+    "ver": "ad98c02334ca328d6e5c3faee3faae7c551851bb",
+    "Node name for S&R": "ApplyKrea2NegPiP",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    1.0,
+    false,
+    0,
+    27,
+    1
+   ],
+   "color": "#322",
+   "bgcolor": "#533"
+  },
+  {
+   "id": 840,
+   "type": "CLIPTextEncode",
+   "pos": [
+    1100,
+    -400
+   ],
+   "size": [
+    684,
+    288
+   ],
+   "flags": {
+    "collapsed": false
+   },
+   "order": 30,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 8
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      9
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.27.0",
+    "Node name for S&R": "CLIPTextEncode",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    "jaiv3, Photorealistic portrait of a 26-year-old young man from Kerala (a Keralite), warm medium TAN skin tone, slim oval face, soft NARROW rounded nose, ALMOND shaped eyes, THIN defined lips, MEDIUM WAVY black hair (wavy texture, front and sides falling to about eyebrow length, NOT tied back, NOT a bun, NOT too short), clean-shaven with a very faint light stubble shadow, slim build standing outdoors in Kerala in soft natural daylight, lush tropical greenery softly blurred behind him, wearing a casual printed shirt with a floral pattern, soft even natural light, natural film grain, photorealistic skin with real pores and subtle natural texture, matte skin with low specular and low saturation, restrained expression with faintest smile hint and no teeth and no head tilt, high detail, sharp focus, ONLY ONE person, no other people, no duplicates, no red cheeks, no heavy blush, no oily shine, no plastic skin, no excessive smoothing, no watermarks, no text"
+   ],
+   "color": "#232",
+   "bgcolor": "#353"
+  },
+  {
+   "id": 530,
+   "type": "KSampler",
+   "pos": [
+    1950,
+    -400
+   ],
+   "size": [
+    336,
+    840
+   ],
+   "flags": {},
+   "order": 38,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 993
+    },
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "link": 9
+    },
+    {
+     "name": "negative",
+     "type": "CONDITIONING",
+     "link": 10
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 11
+    },
+    {
+     "name": "seed",
+     "type": "INT",
+     "widget": {
+      "name": "seed"
+     },
+     "link": null
+    },
+    {
+     "name": "steps",
+     "type": "INT",
+     "widget": {
+      "name": "steps"
+     },
+     "link": null
+    },
+    {
+     "name": "denoise",
+     "type": "FLOAT",
+     "widget": {
+      "name": "denoise"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      12
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.28.0",
+    "Node name for S&R": "KSampler",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    820,
+    "fixed",
+    16,
+    2.5,
+    "euler",
+    "bong_tangent",
+    1
+   ],
+   "color": "#53656d",
+   "bgcolor": "#3f5159"
+  },
+  {
+   "id": 540,
+   "type": "VAEDecode",
+   "pos": [
+    2400,
+    -400
+   ],
+   "size": [
+    156,
+    60
+   ],
+   "flags": {
+    "collapsed": false
+   },
+   "order": 39,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 12
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 13
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      14
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.25.0",
+    "Node name for S&R": "VAEDecode",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "version": "7.8",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "widgets_values": []
+  },
+  {
+   "id": 290,
+   "type": "SaveImage",
+   "pos": [
+    2800,
+    -400
+   ],
+   "size": [
+    320,
+    90
+   ],
+   "flags": {},
+   "order": 12,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 14
+    },
+    {
+     "localized_name": "filename_prefix",
+     "name": "filename_prefix",
+     "type": "COMBO",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SaveImage"
+   },
+   "widgets_values": [
+    "20261218_T3_rawrecipe_photo_jaisal"
+   ]
+  },
+  {
+   "id": 951,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    0,
+    50
+   ],
+   "size": [
+    288,
+    84
+   ],
+   "flags": {},
+   "order": 24,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 15
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      16
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.27.0",
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    "krea2_turbo_lora_rank_64_bf16.safetensors",
+    0.45
+   ]
+  },
+  {
+   "id": 961,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    400,
+    50
+   ],
+   "size": [
+    288,
+    84
+   ],
+   "flags": {},
+   "order": 24,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 16
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      17
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.27.0",
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    "Krea2-realism-V2.safetensors",
+    0.8
+   ]
+  },
+  {
+   "id": 971,
+   "type": "ApplyKrea2NegPiP",
+   "pos": [
+    800,
+    50
+   ],
+   "size": [
+    372,
+    180
+   ],
+   "flags": {},
+   "order": 27,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 28
+    },
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 19
+    }
+   ],
+   "outputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      18
+     ]
+    },
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "links": [
+      18
+     ]
+    }
+   ],
+   "properties": {
+    "aux_id": "blue-pen5805/ComfyUI-krea2-negpip",
+    "ver": "ad98c02334ca328d6e5c3faee3faae7c551851bb",
+    "Node name for S&R": "ApplyKrea2NegPiP",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    1.0,
+    false,
+    0,
+    27,
+    1
+   ],
+   "color": "#322",
+   "bgcolor": "#533"
+  },
+  {
+   "id": 841,
+   "type": "CLIPTextEncode",
+   "pos": [
+    1100,
+    50
+   ],
+   "size": [
+    684,
+    288
+   ],
+   "flags": {
+    "collapsed": false
+   },
+   "order": 30,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "clip",
+     "type": "CLIP",
+     "link": 20
+    }
+   ],
+   "outputs": [
+    {
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      21
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.27.0",
+    "Node name for S&R": "CLIPTextEncode",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    "zidv3, Photorealistic portrait of a 26-year-old young man from Kerala (a Keralite), warm medium TAN skin tone, ROUND face with fuller rounder cheeks, BROAD WIDE nose (wider nose bridge, distinct from a narrow nose), ROUNDER WIDER set eyes (rounder than almond), FULLER THICKER lips, SHORT neat black hair (short crop, closely trimmed on the sides, as in a clean short style), FULL short dense trimmed beard, muscular build standing outdoors in Kerala in soft natural daylight, lush tropical greenery softly blurred behind him, wearing a casual printed shirt with a floral pattern, soft even natural light, natural film grain, photorealistic skin with real pores and subtle natural texture, matte skin with low specular and low saturation, restrained expression with faintest smile hint and no teeth and no head tilt, high detail, sharp focus, ONLY ONE person, no other people, no duplicates, no red cheeks, no heavy blush, no oily shine, no plastic skin, no excessive smoothing, no watermarks, no text"
+   ],
+   "color": "#232",
+   "bgcolor": "#353"
+  },
+  {
+   "id": 531,
+   "type": "KSampler",
+   "pos": [
+    1950,
+    50
+   ],
+   "size": [
+    336,
+    840
+   ],
+   "flags": {},
+   "order": 38,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 994
+    },
+    {
+     "name": "positive",
+     "type": "CONDITIONING",
+     "link": 21
+    },
+    {
+     "name": "negative",
+     "type": "CONDITIONING",
+     "link": 22
+    },
+    {
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 23
+    },
+    {
+     "name": "seed",
+     "type": "INT",
+     "widget": {
+      "name": "seed"
+     },
+     "link": null
+    },
+    {
+     "name": "steps",
+     "type": "INT",
+     "widget": {
+      "name": "steps"
+     },
+     "link": null
+    },
+    {
+     "name": "denoise",
+     "type": "FLOAT",
+     "widget": {
+      "name": "denoise"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      24
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.28.0",
+    "Node name for S&R": "KSampler",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    821,
+    "fixed",
+    16,
+    2.5,
+    "euler",
+    "bong_tangent",
+    1
+   ],
+   "color": "#53656d",
+   "bgcolor": "#3f5159"
+  },
+  {
+   "id": 541,
+   "type": "VAEDecode",
+   "pos": [
+    2400,
+    50
+   ],
+   "size": [
+    156,
+    60
+   ],
+   "flags": {
+    "collapsed": false
+   },
+   "order": 39,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "samples",
+     "type": "LATENT",
+     "link": 24
+    },
+    {
+     "name": "vae",
+     "type": "VAE",
+     "link": 25
+    }
+   ],
+   "outputs": [
+    {
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      26
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.25.0",
+    "Node name for S&R": "VAEDecode",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "version": "7.8",
+     "input_ue_unconnectable": {}
+    }
+   },
+   "widgets_values": []
+  },
+  {
+   "id": 291,
+   "type": "SaveImage",
+   "pos": [
+    2800,
+    50
+   ],
+   "size": [
+    320,
+    90
+   ],
+   "flags": {},
+   "order": 12,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 26
+    },
+    {
+     "localized_name": "filename_prefix",
+     "name": "filename_prefix",
+     "type": "COMBO",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "links": null
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SaveImage"
+   },
+   "widgets_values": [
+    "20261218_T3_rawrecipe_photo_zidhan"
+   ]
+  },
+  {
+   "id": 972,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    740,
+    -180
+   ],
+   "size": [
+    288,
+    84
+   ],
+   "flags": {},
+   "order": 24,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 5
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      27
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.27.0",
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    "krea2jaisal_v3.safetensors",
+    0.7
+   ]
+  },
+  {
+   "id": 973,
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    740,
+    270
+   ],
+   "size": [
+    288,
+    84
+   ],
+   "flags": {},
+   "order": 24,
+   "mode": 0,
+   "inputs": [
+    {
+     "name": "model",
+     "type": "MODEL",
+     "link": 17
+    }
+   ],
+   "outputs": [
+    {
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      28
+     ]
+    }
+   ],
+   "properties": {
+    "cnr_id": "comfy-core",
+    "ver": "0.27.0",
+    "Node name for S&R": "LoraLoaderModelOnly",
+    "ue_properties": {
+     "widget_ue_connectable": {},
+     "input_ue_unconnectable": {},
+     "version": "7.8"
+    }
+   },
+   "widgets_values": [
+    "krea2zidhan_v3.safetensors",
+    0.7
+   ]
+  },
+  {
+   "id": 974,
+   "type": "MarkdownNote",
+   "pos": [
+    -400,
+    20
+   ],
+   "size": [
+    380,
+    480
+   ],
+   "flags": {},
+   "order": 99,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "MarkdownNote"
+   },
+   "widgets_values": [
+    "## CINE - v3 photo SETTINGS SWEEP T7 (12-18, after T3 'same but slight improvement')\nWHAT: T3 + char LoRA strength 1.0 -> 0.7 (972/973). Only untested lever vs the unanchored-delta amplification theory (T2 tested 0.6 on the DEAD turbo lane; raw lane never went below 1.0). If grain drops proportionally = delta amplification confirmed -> production strength = measured band.\nNODE MAP: v3-v01 lane + proven RAW recipe (A38/T3): 55 UNETLoader krea2_raw_bf16 -> 950/951 turbo @0.45 -> 960/961 Krea2-realism-V2 @0.8 -> 972/973 krea2jaisal_v3/krea2zidhan_v3 @1.0 (jaiv3, / zidv3, - D516) -> 970/971 NegPiP -> 995/996 ModelSamplingAuraFlow [5.0, flow] -> 530/531 KSampler -> 540/541 VAEDecode (57 wan_2.1_vae) -> 290/291 SaveImage. PROMPT: 840/841 (D462 verbatim) -> 970/971. LATENT: 82 (832x1216). 974 this doc box. THIS LANE DELTA: T3 + char LoRA strength 1.0 -> 0.7 (972/973). Only untested lever vs the unanchored-delta amplification theory (T2 tested 0.6 on the DEAD turbo lane; raw lane never went below 1.0). If grain drops proportionally.\nMODEL DETAILS: krea2_raw_bf16 25 GB | turbo LoRA 448 MB @0.45 | Krea2-realism-V2 448 MB @0.8 | krea2jaisal_v3 / krea2zidhan_v3 ~1.4 GB @1.0 (trained on krea2_raw_bf16) | qwen3vl_4b_fp8 CLIP | wan_2.1_vae\nKEY PARAMS: 832x1216 | 16 steps | cfg 2.5 | euler/bong_tangent | wan_2.1_vae | seeds 820/821 FIXED | char v3 @0.7\nKNOWN GAPS: identity may weaken slightly at 0.7 \u2014 check likeness holds (D516)\nSTATUS: BUILT 12-18 | VALIDATED <x/x> | T949 pending | QUEUED (A41) - single-variable sweep, author run order = registry order"
+   ]
+  },
+  {
+   "id": 995,
+   "type": "ModelSamplingAuraFlow",
+   "pos": [
+    1650,
+    420
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 40,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 6
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      993
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ModelSamplingAuraFlow"
+   },
+   "widgets_values": [
+    5.0,
+    "flow"
+   ]
+  },
+  {
+   "id": 996,
+   "type": "ModelSamplingAuraFlow",
+   "pos": [
+    1650,
+    420
+   ],
+   "size": [
+    320,
+    100
+   ],
+   "flags": {},
+   "order": 40,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 18
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "links": [
+      994
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ModelSamplingAuraFlow"
+   },
+   "widgets_values": [
+    5.0,
+    "flow"
+   ]
+  }
+ ],
+ "links": [
+  [
+   1,
+   56,
+   0,
+   85,
+   0,
+   "CLIP"
+  ],
+  [
+   2,
+   85,
+   0,
+   90,
+   0,
+   "CONDITIONING"
+  ],
+  [
+   3,
+   55,
+   0,
+   950,
+   0,
+   "MODEL"
+  ],
+  [
+   4,
+   950,
+   0,
+   960,
+   0,
+   "MODEL"
+  ],
+  [
+   5,
+   960,
+   0,
+   972,
+   0,
+   "MODEL"
+  ],
+  [
+   6,
+   970,
+   0,
+   995,
+   0,
+   "MODEL"
+  ],
+  [
+   7,
+   56,
+   0,
+   970,
+   1,
+   "CLIP"
+  ],
+  [
+   8,
+   56,
+   0,
+   840,
+   0,
+   "CLIP"
+  ],
+  [
+   9,
+   840,
+   0,
+   530,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   10,
+   90,
+   0,
+   530,
+   2,
+   "CONDITIONING"
+  ],
+  [
+   11,
+   82,
+   0,
+   530,
+   3,
+   "LATENT"
+  ],
+  [
+   12,
+   530,
+   0,
+   540,
+   0,
+   "LATENT"
+  ],
+  [
+   13,
+   57,
+   0,
+   540,
+   1,
+   "VAE"
+  ],
+  [
+   14,
+   540,
+   0,
+   290,
+   0,
+   "IMAGE"
+  ],
+  [
+   15,
+   55,
+   0,
+   951,
+   0,
+   "MODEL"
+  ],
+  [
+   16,
+   951,
+   0,
+   961,
+   0,
+   "MODEL"
+  ],
+  [
+   17,
+   961,
+   0,
+   973,
+   0,
+   "MODEL"
+  ],
+  [
+   18,
+   971,
+   0,
+   996,
+   0,
+   "MODEL"
+  ],
+  [
+   19,
+   56,
+   0,
+   971,
+   1,
+   "CLIP"
+  ],
+  [
+   20,
+   56,
+   0,
+   841,
+   0,
+   "CLIP"
+  ],
+  [
+   21,
+   841,
+   0,
+   531,
+   1,
+   "CONDITIONING"
+  ],
+  [
+   22,
+   90,
+   0,
+   531,
+   2,
+   "CONDITIONING"
+  ],
+  [
+   23,
+   82,
+   0,
+   531,
+   3,
+   "LATENT"
+  ],
+  [
+   24,
+   531,
+   0,
+   541,
+   0,
+   "LATENT"
+  ],
+  [
+   25,
+   57,
+   0,
+   541,
+   1,
+   "VAE"
+  ],
+  [
+   26,
+   541,
+   0,
+   291,
+   0,
+   "IMAGE"
+  ],
+  [
+   27,
+   972,
+   0,
+   970,
+   0,
+   "MODEL"
+  ],
+  [
+   28,
+   973,
+   0,
+   971,
+   0,
+   "MODEL"
+  ],
+  [
+   993,
+   995,
+   0,
+   530,
+   0,
+   "MODEL"
+  ],
+  [
+   994,
+   996,
+   0,
+   531,
+   0,
+   "MODEL"
+  ]
+ ]
+}

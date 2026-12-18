@@ -5261,3 +5261,16 @@
   - T5 (A39): T3 recipe @1440x2560 (production size) — `..._v3_T5_rawrecipe1440.json`
 - BUILD BUG (fixed): inserted AuraFlow without retargeting KSampler inputs[0].link (6/18 -> 993/994) = AuraFlow PRUNED (2 warnings). Fixed + re-validated clean. RULE: mid-chain model insertion must retarget downstream node's inputs[].link; validate pruning warnings = detection, never ignore.
 - NEXT: author runs T3 (Jaisal+Zidane in one file) -> if clean: T5 (size check) -> PRODUCTION PHOTO LANE = T3/T5 recipe -> M1 photo pick -> video. If T3 still noisy: Rebalance / anti-plastic negative / beta57 tier (all named in ref file).
+
+## 2026-12-18 ~14:4x IST (T3 verdict = "same but slight improvement" -> SETTINGS SWEEP T6-T10 built)
+- AUTHOR (14:2x, after running T3): "still the same but there is some improvement, i think we can do something better if we really checked on it and now that we have the workflow from the post also, we can try achieve the best quality by doing adjustment on the settings" = GO for a systematic settings sweep.
+- DELIVERED (all 0/0 + 0 warn + converted-clean + T949 sha256, registry A40-A44, Workflows tab → movietest): single-variable ladder on T3 (each = T3 + ONE setting):
+  | # | Lane | Change | Evidence |
+  |---|---|---|---|
+  | 1 | T6 (A40) | anti-plastic negative (ref node 301 texture lines) | reference OP recipe carries it; T3 had EMPTY neg |
+  | 2 | T9 (A43) | 16 -> 30 steps | training config's own sample_steps = 30 |
+  | 3 | T7 (A41) | char v3 @0.7 | only untested strength on raw lane |
+  | 4 | T8 (A42) | Rebalance [2.5, layer weights] on positive | reference branch A |
+  | 5 | T10 (A44) | beta57 scheduler | reference branch C |
+- (Run order above = my labeled recommendation, D367 — author may reorder.)
+- NEXT: author runs the ladder (D493 window till 18:00) -> verdicts -> winner lever = production photo lane (T3+lever, 1440x2560 shape) -> photo pick -> M1 video. All 5 fail -> char-LoRA-on-raw-base standing suspect (every noisy run has it; only clean run has none) -> strength grid / retrain = author's call.

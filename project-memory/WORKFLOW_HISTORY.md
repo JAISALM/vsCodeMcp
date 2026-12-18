@@ -2503,3 +2503,16 @@ in `krea2_1click_dataset.json` (node 72) for the 20-image dataset.
 ## first_movie_test_photo_krea2_jaisal_zidhan_v3_T5_rawrecipe1440 (12-18) — BUILT + VALIDATED 0/0 (24/24 converted) + T949 OK — QUEUED (after A38 clean)
 - T3 recipe at PRODUCTION size 1440x2560 (author photo size; v3-v01 clean control ran at this size, so expected to hold). Only latent size (82), save prefixes, doc box, file id differ from T3.
 - Registry A39.
+
+## v3 photo SETTINGS SWEEP T6-T10 (12-18 ~14:4x) — BUILT + VALIDATED 0/0 x5 + T949 OK — QUEUED (author run)
+- Trigger: author T3 verdict = "still the same but some improvement... we can do something better if we really checked on it and now that we have the workflow from the post also, we can try achieve the best quality by doing adjustment on the settings" -> systematic single-variable sweep (each lane = T3 + exactly ONE change, so each run isolates one lever).
+- LADDER (registry A40-A44, run order = my labeled recommendation):
+  - T6 (A40) anti-plastic NEGATIVE (reference node 301 texture lines: plastic, waxy skin, airbrushed, smooth skin, AI look, rendered, CGI, 3d render, cartoon, illustration, duplicate character, multiple people, watermark, logo, deformed face, bad eyes, extra fingers; character-shape lines left to positives — Zidhan spec = muscular). T3 had EMPTY negative (ZeroOut 90 removed, 85 -> KSampler neg direct). 24 nodes/29 links, 23/23 converted.
+  - T7 (A41) char v3 @1.0 -> 0.7 (raw lane never below 1.0 before; T2 tested 0.6 on dead turbo lane).
+  - T8 (A42) ConditioningKrea2Rebalance [2.5, "1.0,1.0,1.0,1.0,1.0,1.0,1.0,2.5,5.0,1.1,4.0,1.0"] on positive (reference branch A; 840->997->530 slot1, 841->998->531 slot1; KSampler inputs[1].link retargeted 9/21 -> 995/996). 27 nodes/32 links, 26/26 converted.
+  - T9 (A43) steps 16 -> 30 (training config's own sample block: sample_steps 30).
+  - T10 (A44) scheduler bong_tangent -> beta57 (reference branch C; live-verified in enum).
+- BUILD BUGS (fixed, D291): (1) T7/T9/T10 lane() calls missing closing paren (SyntaxError — fixed); (2) T8 retargeted links 9/21 to Rebalance but kept to_slot=1 (KSampler slot) while Rebalance has 1 input slot -> to_slot out of range; fix = to_slot 0 on retarget. RULE extended: a retargeted link must update BOTH target node AND target slot to the new node's input layout.
+- VERDICT LOG: T6 = ____ T7 = ____ T8 = ____ T9 = ____ T10 = ____ (author fills on run; D493 window open till 18:00)
+- If a lane is CLEAN: that lever = the missing setting -> production photo lane = T3 + that lever (at 1440x2560 = T5 shape) -> photo pick -> M1.
+- If ALL 5 fail: char-LoRA interaction on raw base is the standing suspect (every noisy run has the v3 char LoRA; the only clean run has none) -> next = strength grid @0.4-0.8 on T6 base, or retrain on the exact recipe, author's call (D367).
