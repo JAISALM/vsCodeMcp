@@ -5274,3 +5274,13 @@
   | 5 | T10 (A44) | beta57 scheduler | reference branch C |
 - (Run order above = my labeled recommendation, D367 — author may reorder.)
 - NEXT: author runs the ladder (D493 window till 18:00) -> verdicts -> winner lever = production photo lane (T3+lever, 1440x2560 shape) -> photo pick -> M1 video. All 5 fail -> char-LoRA-on-raw-base standing suspect (every noisy run has it; only clean run has none) -> strength grid / retrain = author's call.
+
+## 2026-12-18 15:0x IST (SWEEP VERDICT: T6 = WINNER LANE · push lanes T11-T13 delivered)
+- AUTHOR: ran ladder in my specified order. "the first option did came out good" = **T6 (anti-plastic negative)** — clean pair = 00002 @14:40 (the smooth-skin, correct-identity images). Remaining lanes grainy; 00007 = author's double-run ("i think somewhere i ran twice").
+- **GAP FIXED (mine):** T6-T10 all saved under T3's SaveImage prefix → outputs in folder all named T3_rawrecipe_*. Now unique prefixes per lane (8/8 re-validated 0/0, T949 sha256 ✓). Number→lane map for this batch = inferred (timestamps + run order).
+- **DELIVERED push lanes (Workflows tab → movietest, registry A45-A47, all 0/0 + 0 warn + T949 ✓):**
+  - **A45 T11_winner1440** — T6 winner @ **1440×2560** (production size; v3-v01 clean control proved size on this stack) → **first to run**.
+  - **A46 T12_whitebalance** — T11 + white-balance negative ("yellow cast, orange color cast, warm color shift, oversaturated highlights") → answers his yellowish-cast question (clean 00002 = warm golden render + prompt's "warm TAN" wording).
+  - **A47 T13_realvae** — T11 + **krea2RealVae_v10** (Krea2-specific realism VAE, live-verified in server VAE list) → "push our limits" decode option.
+- **Standing finding (in EXPERIMENTS.md):** T3 7-run matrix = 1 clean / 6 grainy, same file + fixed seed = NON-DETERMINISTIC. GPU at 31.6/32.6 GB with Qwen Brain (llama-server, live GPU process) + 2× Brave + ComfyUI = VRAM contention is the standing suspect for grain re-appearance. Mitigation: free VRAM before photo runs (Brain stop/CPU-only during window = author's call, D500/D367) + re-queue until clean.
+- **NEXT (author runs, D192):** T11 → (yellow persists?) T12 → (want more?) T13 → photo pick → M1 video → M2 ReCa / M3 SeedVR2 upscalers.
