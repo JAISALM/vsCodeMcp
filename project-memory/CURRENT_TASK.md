@@ -5097,21 +5097,21 @@
 
 - **A9 = TESTED 43.61 s (8.44 fps) = the practical upscaler (author's verdict).** A8/A10 = PARKED as upscalers (author: "be practical ... no one runs upscaler for 2 hours on 5090 for 15 s video").
 - **Plasticity = inherited from source (author's hypothesis, agreed) → tomorrow = natural photo → video → upscale ("first movie test").**
-- **Lanes (all 0/0 + T949, prefix `20261218_firstmovietest`):** M1 photo→video (CINE C stack, D507 style @0.85, 6 steps, seed pinned) `movietest\MOVIE_TEST_M1__photo2video__v01` · M2 ReCaVSR 2K `MOVIE_TEST_M2__reca__2k__v01` · M3 SeedVR2 3B 2K (if plastic persists) `MOVIE_TEST_M3__seedvr2__3b__2k__v01`.
+- **Lanes (all 0/0 + T949, prefix `20261218_firstmovietest`):** M1 photo→video (CINE C stack, D507 style @0.85, 6 steps, seed pinned) `movietest\first_movie_test_video_minimax_h3_olympic_win_v01` · M2 ReCaVSR 2K `first_movie_test_upscale_reca_2k_v01` · M3 SeedVR2 3B 2K (if plastic persists) `first_movie_test_upscale_seedvr2_3b_2k_v01`.
 - **AUTHOR'S INPUTS (before tomorrow 06:00, D367):** (1) which natural photo (candidates listed in D511) · (2) scene one-liner (or keep the Olympic close-up default).
 - **Run order (author, D493):** M1 → M2 → (M3 if needed) → verdict D478 → upscaler LOCK → D499 face pipeline. M2/M3 need M1's output selected in their LoadVideo (node 18) — manual handoff.
 
 ## 06:1x (12-18) — MOVIE-TEST v2 BUILT (D512) — RUN NOW (in-window)
 
 - **Author's 3-point fixes applied:** (1) costume explicit in prompt + SINGLE reference (node 162 removed; 2 refs not needed — his question, confirmed) · (2) FAST action 3-cut + match-cut anchors (no slow-mo; his match cuts in the edit) · (3) **M0 natural-photo stage** (H3 Image 16MP pose-ref lane; identity `jaisal_face_frontal.png` + pose ref) → its output = M1's reference (red-cheek fix).
-- **Evidence:** M0 `MOVIE_TEST_M0__natural_photo__v01` = 0/0 (20/20) + T949 · M1 v2 = 0/0 (26/26) + T949 · M2/M3 unchanged (0/0, D511) · prefixes `20261218_firstmovietest_photo` / `_gen` / `_up_reca` / `_up_seedvr2`.
+- **Evidence:** M0 `first_movie_test_photo_h3image_pose_ref_v01` = 0/0 (20/20) + T949 · M1 v2 = 0/0 (26/26) + T949 · M2/M3 unchanged (0/0, D511) · prefixes `20261218_firstmovietest_photo` / `_gen` / `_up_reca` / `_up_seedvr2`.
 - **Author's calls (D367):** character = Jaisal default (Zidhan = one-word swap) · costume default = navy jersey + white shorts + gold medal (adjustable).
 - **RUN ORDER (author, in-window, D493):** M0 → M1 (select M0 output in node 149) → M2 → (M3 if plastic persists) → verdict (D478) → upscaler LOCK → D499 face pipeline.
 
 ## 06:4x (12-18) — M0 base CORRECTED (D513) — Krea2 + realism + v3 LoRas — RUN NOW (in-window)
 
 - **Author 06:40:** H3 Image M0 = plastic, wrong — use OUR krea2 realism + jaisal/zidhan LoRA v3 workflows ("i dont want any plastic photos") · lenovo lora = try as well for realism · H3 Image = not for future natural-photo references.
-- **M0-K `MOVIE_TEST_M0__krea2__realism_v3__v01` = 0/0 (22/22) + T949 ✓** (k2d base + jaisal_v3/zidhan_v3 @1.0 + triggers jaiv3/zidv3 + r3alism + LoRA chain ENABLED (was bypassed mode 4) + node-side link bookkeeping fixed) — DUAL output Jaisal + Zidhan, one run — author picks → M1 node 149.
+- **M0-K `first_movie_test_photo_krea2_jaisal_zidhan_v3_v01` = 0/0 (22/22) + T949 ✓** (k2d base + jaisal_v3/zidhan_v3 @1.0 + triggers jaiv3/zidv3 + r3alism + LoRA chain ENABLED (was bypassed mode 4) + node-side link bookkeeping fixed) — DUAL output Jaisal + Zidhan, one run — author picks → M1 node 149.
 - **M0L (lenovo) = BLOCKED** — `lenovo_krea2.safetensors` missing (not in 87 live LoRAs, not on disk, 3 trees) — author: place file / name path → re-validate same turn.
 - **RUN ORDER (author, in-window, D493):** M0-K → pick → M1 v2 → M2 → (M3 if plastic persists) → verdict → LOCK → D499.
 
@@ -5119,5 +5119,12 @@
 
 - **Author 06:5x:** the 11-01 outputs (ComfyUI_00001/00003) = “the most natural feel we got” — use that workflow; it was abandoned because the TOGGLE (Power Lora Loader) was not working in UI → find similar route.
 - **Recipe extracted (evidence):** krea2_raw + turbo @0.45 + jaisal_v2 @1.0 (jeskv) / zidhan_v2 @1.0 (dlor) + snofs @0.8 + LowRes-Slider @1.1 + 4:3 @ 2MP + 16 steps euler/bong_tangent cfg 2.5 + “low-res mobile photo / amateur candid” prompt + his neg. **Route fix:** PowerLora toggle → plain LoraLoaderModelOnly chain (works in UI).
-- **M0-N `MOVIE_TEST_M0N__krea2_natural__v01` = 0/0 (16/16) + T949 ✓** (Jaisal) · **M0-NZ `MOVIE_TEST_M0NZ__krea2_natural_zidhan__v01` = 0/0 (16/16) + T949 ✓** (Zidhan).
+- **M0-N `first_movie_test_photo_krea2_jaisal_candid_natural_v01` = 0/0 (16/16) + T949 ✓** (Jaisal) · **M0-NZ `first_movie_test_photo_krea2_zidhan_candid_natural_v01` = 0/0 (16/16) + T949 ✓** (Zidhan).
 - **M0 candidate set (author runs + picks):** M0-N / M0-NZ (natural) vs M0-K (v3 stack) — pick → M1 node 149 → M1 v2 → M2 → (M3) → verdict → LOCK → D499.
+
+## 07:1x (12-18) — NAMING DOCTRINE (D515) — all 8 movie-test lanes renamed to descriptive snake_case + re-validated 7 × 0/0 (lenovo 2-err, blocked as before)
+
+- **Author 07:1x:** “whats does M0 means? it has to be specific so that later on we are able to find out, we should use underscore and use descriptive names, like we name java class”
+- **Convention (D515):** `pipeline_stage_engine_character_look_vNN` · lowercase · single underscores · every segment meaningful · no bare codes.
+- **Active set (renamed):** `first_movie_test_photo_krea2_jaisal_candid_natural_v01` (Jaisal natural) · `first_movie_test_photo_krea2_zidhan_candid_natural_v01` (Zidhan natural) · `first_movie_test_photo_krea2_jaisal_zidhan_v3_v01` (v3 dual) · `first_movie_test_photo_krea2_jaisal_zidhan_lenovo_v01` (BLOCKED) · `first_movie_test_video_minimax_h3_olympic_win_v01` (video) · `first_movie_test_upscale_reca_2k_v01` · `first_movie_test_upscale_seedvr2_3b_2k_v01`.
+- **NEXT (author, in-window D493):** run the photo candidates → pick the most natural → video node 149 → `first_movie_test_video_minimax_h3_olympic_win_v01` → `first_movie_test_upscale_reca_2k_v01` → (seedvr2 if plasticity persists) → verdict → LOCK → D499. lenovo: drop `lenovo_krea2.safetensors` into `models\loras` (or name its path) → re-validate same turn.

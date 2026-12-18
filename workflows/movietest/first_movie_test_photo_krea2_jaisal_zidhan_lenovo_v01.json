@@ -2,7 +2,7 @@
   "id": "k2d-jaisal-zidhan-v3",
   "revision": 0,
   "last_node_id": 974,
-  "last_link_id": 28,
+  "last_link_id": 30,
   "nodes": [
     {
       "id": 55,
@@ -406,7 +406,7 @@
         {
           "name": "model",
           "type": "MODEL",
-          "link": 27
+          "link": 29
         },
         {
           "name": "clip",
@@ -681,7 +681,7 @@
         "Node name for S&R": "SaveImage"
       },
       "widgets_values": [
-        "20261218_firstmovietest_photo_jaisal"
+        "20261218_firstmovietest_photo_jaisal_lenovo"
       ]
     },
     {
@@ -792,7 +792,7 @@
         {
           "name": "model",
           "type": "MODEL",
-          "link": 28
+          "link": 30
         },
         {
           "name": "clip",
@@ -1067,7 +1067,7 @@
         "Node name for S&R": "SaveImage"
       },
       "widgets_values": [
-        "20261218_firstmovietest_photo_zidhan"
+        "20261218_firstmovietest_photo_zidhan_lenovo"
       ]
     },
     {
@@ -1180,7 +1180,97 @@
         "Node name for S&R": "MarkdownNote"
       },
       "widgets_values": [
-        "## MOVIE_TEST_M0 (v-KREA2) — natural cinematic photo, FIRST MOVIE TEST stage 0 (author 12-18 06:40: Krea2 + realism + our jaisal/zidhan LoRA v3 — the H3 Image base of v01 is REJECTED, plastic look)\nWHAT: Generate CLEAN natural (non-plastic, no cheek-redness) cinematic photos of Jaisal AND Zidhan on the Olympic track (dual chain, one run, author picks). Output → the single identity reference for M1 (author fix #3: current AI-refs make MiniMax add reddish cheeks).\nNODE MAP (base = author's special\\k2d_jaisal_zidhan_v3 lane, copied intact): MODEL: 55 UNETLoader krea2_turbo_fp8_scaled · CHAIN A (Jaisal): 950 krea2_turbo LoRA @0.7 → 960 Krea2-realism-V2 @0.8 → NEW 972 **krea2jaisal_v3 @1.0** (trigger jaiv3, lane krea2_jaisal2_cine) → 970 ApplyKrea2NegPiP · CHAIN B (Zidhan): 951 @0.7 → 961 realism-V2 @0.8 → NEW 973 **krea2zidhan_v3 @1.0** (trigger zidv3, jaiv3-pattern — author to correct if different) → 971 NegPiP · PROMPT: 840/841 = author's v3 character blocks VERBATIM + triggers + Olympic track scene (navy jersey/white shorts/gold medal) + realism/no-redness tail · SAMPLER: 530/531 KSampler [820/821, fixed, 12 steps, cfg 1, er_sde, simple] · LATENT: 82 EmptySD3LatentImage 1440×2560 (3:4, 3.7MP) · CLIP: 56 qwen3vl_4b_fp8_scaled/krea2 · VAE: 57 qwen_image_vae · NEG: 85 empty + 90/92 ConditioningZeroOut + NegPiP · OUTPUT: 290/291 SaveImage (dated prefixes)\nMODEL DETAILS: krea2_turbo_fp8_scaled + qwen3vl_4b_fp8_scaled + qwen_image_vae · LoRAs: krea2_turbo_lora_rank_64_bf16 @0.7 (author's) · Krea2-realism-V2 @0.8 (author's, on disk 1490MB) · krea2jaisal_v3 @1.0 · krea2zidhan_v3 @1.0 (both on disk 1490MB, main models tree)\nKEY PARAMS: 1440×2560 3:4 · 12 steps · cfg 1 · er_sde/simple · seeds 820/821 fixed (author's Krea2 lane values) · denoise 1.0 · prefixes 20261218_firstmovietest_photo_jaisal / _zidhan\nKNOWN GAPS: Zidhan trigger zidv3 = inferred from jaiv3 pattern (author to confirm) · costume = scene default (author may adjust) · pick one output → select in M1 node 149\nSTATUS: BUILT 12-18 06:4x (LoRA chain ENABLED — base lane was saved with LoRAs bypassed, mode 4; turbo @0.7 + realism-V2 @0.8 + jaisal_v3/zidhan_v3 @1.0 all ON) · VALIDATED 0/0 (22/22) · T949 ✓ · QUEUED — RUN NOW (in-window, D493)"
+        "## first_movie_test_photo_krea2_jaisal_zidhan_lenovo (Krea2 + realism + lenovo A/B) — natural cinematic photo, FIRST MOVIE TEST stage 0 (author 12-18 06:40: Krea2 + realism + our jaisal/zidhan LoRA v3 — the H3 Image base of v01 is REJECTED, plastic look)\nWHAT: Generate CLEAN natural (non-plastic, no cheek-redness) cinematic photos of Jaisal AND Zidhan on the Olympic track (dual chain, one run, author picks). Output → the single identity reference for M1 (author fix #3: current AI-refs make MiniMax add reddish cheeks).\nNODE MAP (base = author's special\\k2d_jaisal_zidhan_v3 lane, copied intact): MODEL: 55 UNETLoader krea2_turbo_fp8_scaled · CHAIN A (Jaisal): 950 krea2_turbo LoRA @0.7 → 960 Krea2-realism-V2 @0.8 → NEW 972 **krea2jaisal_v3 @1.0** (trigger jaiv3, lane krea2_jaisal2_cine) → 970 ApplyKrea2NegPiP · CHAIN B (Zidhan): 951 @0.7 → 961 realism-V2 @0.8 → NEW 973 **krea2zidhan_v3 @1.0** (trigger zidv3, jaiv3-pattern — author to correct if different) → 971 NegPiP · PROMPT: 840/841 = author's v3 character blocks VERBATIM + triggers + Olympic track scene (navy jersey/white shorts/gold medal) + realism/no-redness tail · SAMPLER: 530/531 KSampler [820/821, fixed, 12 steps, cfg 1, er_sde, simple] · LATENT: 82 EmptySD3LatentImage 1440×2560 (3:4, 3.7MP) · CLIP: 56 qwen3vl_4b_fp8_scaled/krea2 · VAE: 57 qwen_image_vae · NEG: 85 empty + 90/92 ConditioningZeroOut + NegPiP · OUTPUT: 290/291 SaveImage (dated prefixes)\nMODEL DETAILS: krea2_turbo_fp8_scaled + qwen3vl_4b_fp8_scaled + qwen_image_vae · LoRAs: krea2_turbo_lora_rank_64_bf16 @0.7 (author's) · Krea2-realism-V2 @0.8 (author's, on disk 1490MB) · krea2jaisal_v3 @1.0 · krea2zidhan_v3 @1.0 (both on disk 1490MB, main models tree)\nKEY PARAMS: 1440×2560 3:4 · 12 steps · cfg 1 · er_sde/simple · seeds 820/821 fixed (author's Krea2 lane values) · denoise 1.0 · prefixes 20261218_firstmovietest_photo_jaisal / _zidhan\nKNOWN GAPS: Zidhan trigger zidv3 = inferred from jaiv3 pattern (author to confirm) · costume = scene default (author may adjust) · pick one output → select in M1 node 149\nLENОВО VARIANT (author 12-18 06:40: \"we have lenovo lora also for krea2, we can try that one as well for realism\"): 975/976 lenovo_krea2 @1.0 (author’s proven ON-strength from Krea2_jaisal_v2_test PowerLora stack) after each character LoRA · prefixes ..._lenovo\nSTATUS: BUILT 12-18 06:4x · VALIDATION: 2 ERRORS (lenovo_krea2.safetensors NOT in the 87 live-server LoRAs — file missing on disk, 3 trees searched) · T949 ✓ · BLOCKED — AUTHOR: place lenovo_krea2.safetensors in models\\loras (or name its path) → re-validate same turn"
+      ]
+    },
+    {
+      "id": 975,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        1080,
+        40
+      ],
+      "size": [
+        288,
+        84
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 27
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            29
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "lenovo_krea2.safetensors",
+        1.0
+      ]
+    },
+    {
+      "id": 976,
+      "type": "LoraLoaderModelOnly",
+      "pos": [
+        1080,
+        490
+      ],
+      "size": [
+        288,
+        84
+      ],
+      "flags": {},
+      "order": 24,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "model",
+          "type": "MODEL",
+          "link": 28
+        }
+      ],
+      "outputs": [
+        {
+          "name": "MODEL",
+          "type": "MODEL",
+          "links": [
+            30
+          ]
+        }
+      ],
+      "properties": {
+        "cnr_id": "comfy-core",
+        "ver": "0.27.0",
+        "Node name for S&R": "LoraLoaderModelOnly",
+        "ue_properties": {
+          "widget_ue_connectable": {},
+          "input_ue_unconnectable": {},
+          "version": "7.8"
+        }
+      },
+      "widgets_values": [
+        "lenovo_krea2.safetensors",
+        1.0
       ]
     }
   ],
@@ -1397,13 +1487,29 @@
       27,
       972,
       0,
-      970,
+      975,
       0,
       "MODEL"
     ],
     [
       28,
       973,
+      0,
+      976,
+      0,
+      "MODEL"
+    ],
+    [
+      29,
+      975,
+      0,
+      970,
+      0,
+      "MODEL"
+    ],
+    [
+      30,
+      976,
       0,
       971,
       0,

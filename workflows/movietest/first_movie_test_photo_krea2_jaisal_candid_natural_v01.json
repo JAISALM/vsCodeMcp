@@ -121,7 +121,7 @@
         "ver": "0.25.0"
       },
       "widgets_values": [
-        "20261218_firstmovietest_photo_zidhan_natural"
+        "20261218_firstmovietest_photo_jaisal_natural"
       ],
       "widgets_values_named": {
         "filename_prefix": "ComfyUI"
@@ -796,7 +796,7 @@
         "ver": "0.25.0"
       },
       "widgets_values": [
-        "dlor, A low-resolution photo taken with an early mobile phone; the photo was taken in an amateur, candid manner. a medium shot photo of a man with a round face and fuller cheeks, broad wide nose, rounder wider-set eyes, fuller thicker lips, short neat black hair cropped close on the sides, full short dense trimmed beard, looking at the viewer. he is wearing a plain black t-shirt, standing in front of a white wall. motion blur, environmental photo, amateur photo, reddit. natural wide depth of field, candid realism, "
+        "jeskv, A low-resolution photo taken with an early mobile phone; the photo was taken in an amateur, candid manner. a medium shot photo of a man with medium wavy black hair falling to eyebrow length, slightly crooked naturally bent nose, dark brown almond eyes, thin lips, clean-shaven with faint stubble, looking at the viewer. he is wearing a plain black t-shirt, standing in front of a white wall. motion blur, environmental photo, amateur photo, reddit. natural wide depth of field, candid realism, "
       ],
       "widgets_values_named": {
         "text": "jeskv, A low-resolution photo taken with an early mobile phone; the photo was taken in an amateur, candid manner. a medium shot photo of a man with medium wavy black hair falling to eyebrow length, slightly crooked naturally bent nose, dark brown almond eyes, thin lips, clean-shaven with faint stubble, looking at the viewer. he is wearing a plain black t-shirt, standing in front of a white wall. motion blur, environmental photo, amateur photo, reddit. natural wide depth of field, candid realism, "
@@ -876,7 +876,7 @@
         "Node name for S&R": "LoraLoaderModelOnly"
       },
       "widgets_values": [
-        "krea2zidhan_v2.safetensors",
+        "krea2jaisal_v2.safetensors",
         1.0
       ]
     },
@@ -938,7 +938,7 @@
         "Node name for S&R": "MarkdownNote"
       },
       "widgets_values": [
-        "## MOVIE_TEST_M0-NZ (Krea2 NATURAL route — ZIDHAN) — most-natural-output lane (author 12-18 06:5x: the 11-01 outputs ComfyUI_00001/00003 = “the most natural feel we got”)\nWHAT: Zidhan natural candid photo via the AUTHOR'S PROVEN 11-01 / combo_B_raw recipe — the Power Lora Loader TOGGLE (broken in UI, why the lane was abandoned) is REPLACED by a plain LoraLoaderModelOnly chain (the “similar route” that works in UI).\nNODE MAP: MODEL: 1 UNETLoader krea2_raw_bf16 → CHAIN (working route): NEW 31 krea2_turbo @0.45 → NEW 32 **krea2zidhan_v2 @1.0** (trigger dlor) → NEW 33 **snofs_krea_v1_nostrip @0.8** → NEW 34 **PornMaster_Low_Resolution_Slider @1.1** (ON-set = the 11-01 lane's proven natural set) → 8 ModelSamplingAuraFlow [5, flow] → 7 KSampler · PROMPT: 5 = author's natural recipe VERBATIM (dlor + low-res mobile phone / amateur candid + Zidhan description + plain black t-shirt + white wall + motion blur / environmental / amateur / reddit / natural wide DOF / candid realism) · NEG: 6 = blurry background, bokeh, perfect symmetry, fake, drawing, illustration, anime · SAMPLER: 7 KSampler [119124096740433, randomize, 16, cfg 2.5, euler, bong_tangent] · LATENT: 17 SizePicker 832x1216 + 20 ResolutionSelector **4:3 @ 2MP** (overrides — the size of the author's natural outputs) · CLIP: 12 qwen3vl_4b_fp8_scaled/krea2 (now feeds 5/6 directly — PowerLora removed) · VAE: 21 wan_2.1_vae → 22 VAEDecode → 9 SaveImage\nMODEL DETAILS: krea2_raw_bf16 + qwen3vl_4b_fp8_scaled + wan_2.1_vae · LoRAs (all on disk): krea2_turbo_lora_rank_64_bf16 @0.45 · krea2jaisal_v2 @1.0 · snofs_krea_v1_nostrip @0.8 · PornMaster_Low_Resolution_Slider_Krea2_V1 @1.1\nKEY PARAMS: 4:3 @ 2MP (~1664x1248) · 16 steps · cfg 2.5 · euler/bong_tangent · seed 119124096740433 (author's, randomize) · denoise 1.0 · prefix 20261218_firstmovietest_photo_zidhan_natural\nKNOWN GAPS: none expected — every LoRA is from the author's own 11-01/combo lanes (live validation = the proof)\nSTATUS: BUILT 12-18 06:5x · VALIDATED 0/0 (16/16) · T949 ✓ · QUEUED — RUN NOW (in-window, D493) — the natural-route candidate for M0 (Zidhan twin of M0-N; author picks at selection)"
+        "## first_movie_test_photo_krea2_jaisal_candid_natural (11-01 most-natural route) — most-natural-output lane (author 12-18 06:5x: the 11-01 outputs ComfyUI_00001/00003 = “the most natural feel we got”)\nWHAT: Jaisal natural candid photo via the AUTHOR'S PROVEN 11-01 / combo_B_raw recipe — the Power Lora Loader TOGGLE (broken in UI, why the lane was abandoned) is REPLACED by a plain LoraLoaderModelOnly chain (the “similar route” that works in UI).\nNODE MAP: MODEL: 1 UNETLoader krea2_raw_bf16 → CHAIN (working route): NEW 31 krea2_turbo @0.45 → NEW 32 **krea2jaisal_v2 @1.0** (trigger jeskv) → NEW 33 **snofs_krea_v1_nostrip @0.8** → NEW 34 **PornMaster_Low_Resolution_Slider @1.1** (ON-set = the 11-01 lane's proven natural set) → 8 ModelSamplingAuraFlow [5, flow] → 7 KSampler · PROMPT: 5 = author's natural recipe VERBATIM (jeskv + low-res mobile phone / amateur candid + Jaisal description + plain black t-shirt + white wall + motion blur / environmental / amateur / reddit / natural wide DOF / candid realism) · NEG: 6 = blurry background, bokeh, perfect symmetry, fake, drawing, illustration, anime · SAMPLER: 7 KSampler [119124096740433, randomize, 16, cfg 2.5, euler, bong_tangent] · LATENT: 17 SizePicker 832x1216 + 20 ResolutionSelector **4:3 @ 2MP** (overrides — the size of the author's natural outputs) · CLIP: 12 qwen3vl_4b_fp8_scaled/krea2 (now feeds 5/6 directly — PowerLora removed) · VAE: 21 wan_2.1_vae → 22 VAEDecode → 9 SaveImage\nMODEL DETAILS: krea2_raw_bf16 + qwen3vl_4b_fp8_scaled + wan_2.1_vae · LoRAs (all on disk): krea2_turbo_lora_rank_64_bf16 @0.45 · krea2jaisal_v2 @1.0 · snofs_krea_v1_nostrip @0.8 · PornMaster_Low_Resolution_Slider_Krea2_V1 @1.1\nKEY PARAMS: 4:3 @ 2MP (~1664x1248) · 16 steps · cfg 2.5 · euler/bong_tangent · seed 119124096740433 (author's, randomize) · denoise 1.0 · prefix 20261218_firstmovietest_photo_jaisal_natural\nKNOWN GAPS: none expected — every LoRA is from the author's own 11-01/combo lanes (live validation = the proof)\nSTATUS: BUILT 12-18 06:5x (PowerLora toggle → plain LoRA chain, the working route) · VALIDATED 0/0 (16/16) · T949 ✓ · QUEUED — RUN NOW (in-window, D493) — the natural-route candidate for M0 (vs M0-K v3 stack)"
       ]
     },
     {
