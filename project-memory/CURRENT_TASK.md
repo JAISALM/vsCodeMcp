@@ -5166,3 +5166,7 @@
 - Author: "more, or add bigger question mark around the head round ??"
 - Added #d-qmark = big cream "?" (Cormorant 132px, rotate 14) arcing at the head's upper-right, fade-in at 3s + gentle wobble (+/-7deg), fades out at 24s with the figure. Kept the small head-wave. B4/light stays clean (? gone).
 - Presented 5/15. AWAITING author go for delivery render.
+## 2026-12-18 09:3x IST - CH1 v2 author feedback round 4 (3 ? cascade, clean head)
+- Author: "add 3 question marks coming one after another, lets remove the waves from inside the round, so that it will be clean".
+- Removed #d-mindwave (in-head waves) + its tween -> head is a clean ring. Replaced single #d-qmark with #d-qmarks = 3 staggered ? (#d-q1 132px @3s, #d-q2 96px @4.6s, #d-q3 68px @6.2s) trailing up-right big->small, each pop-in (opacity+y), group fade-out at 24s with the figure.
+- Presented 8/15. AWAITING author go for delivery render.
