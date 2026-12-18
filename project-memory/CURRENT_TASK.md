@@ -5305,3 +5305,8 @@
 - T15 verdict: Jaisal good / Zidhan beard painted + left-cheek smudge (image-inspected 16:4x, confirmed author read).
 - T18 (A52) = winner + REAL Lenovo @0.8 + cfg4 + skin fix @ 1600x2336 (3.74 MP, 2:3) — 0/0 + T949 ✓.
 - AUTHOR NEXT: run T18 → verdict → photo pick → M1 video → M2/M3.
+
+## 2026-12-18 17:1x IST (2-LORA PACKS STAGED — RESTART GATED ON T18)
+- AUTHOR: run T18 now (3.74 MP final hi-res); 2-LoRA-in-one-image = check Krea2-Regional + perfectgf's solution.
+- DONE: januspluto/ComfyUI-Krea2-Regional + perfectgf/ComfyUI-Krea2-Enhancer v1.4.2 CLONED into live custom_nodes; old ComfyUI-Krea2T-Enhancer (older perfectgf build) retired to custom_nodes_backup; paywall = LDS member tier (Patreon) — the node pack itself is free, nothing to bypass.
+- WAITING: T18 output (author) → restart → verify nodes → build 2-char test lane → validate/T949/registry → author runs.
