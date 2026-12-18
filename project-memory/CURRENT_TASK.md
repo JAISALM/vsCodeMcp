@@ -5170,3 +5170,7 @@
 - Author: "add 3 question marks coming one after another, lets remove the waves from inside the round, so that it will be clean".
 - Removed #d-mindwave (in-head waves) + its tween -> head is a clean ring. Replaced single #d-qmark with #d-qmarks = 3 staggered ? (#d-q1 132px @3s, #d-q2 96px @4.6s, #d-q3 68px @6.2s) trailing up-right big->small, each pop-in (opacity+y), group fade-out at 24s with the figure.
 - Presented 8/15. AWAITING author go for delivery render.
+## 2026-12-18 09:4x IST - CH1 v2 author feedback round 5 (? arc + pop)
+- Author: "keep the same size, do it in arc instead of stacking; head is round so 3 one right/center/left; popping the ? graphics is the animation target".
+- 3 SAME-SIZE ? (96px) in an arc over the head: left (432,1502 rot-14), center (540,1450), right (648,1502 rot+14), text-anchor middle. Pop = scale 0->1 back.out(2.5) staggered right(3s)->center(4.4s)->left(5.8s); group fade-out 24s with figure.
+- Presented 8/15. AWAITING author go for delivery render.
