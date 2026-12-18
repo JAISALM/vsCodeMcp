@@ -1,0 +1,2544 @@
+{
+ "id": "converted-exo2ego_chunk1_api",
+ "revision": 0,
+ "last_node_id": 91,
+ "last_link_id": 27,
+ "nodes": [
+  {
+   "id": "18",
+   "type": "PrimitiveInt",
+   "pos": [
+    0,
+    0
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 0,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "value",
+     "name": "value",
+     "type": "INT",
+     "widget": {
+      "name": "value"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "INT",
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      5,
+      6
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "PrimitiveInt"
+   },
+   "widgets_values": [
+    1280,
+    "fixed"
+   ],
+   "widgets_values_named": {
+    "value": 1280
+   }
+  },
+  {
+   "id": "29",
+   "type": "CLIPLoader",
+   "pos": [
+    420,
+    0
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 1,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "clip_name",
+     "name": "clip_name",
+     "type": [
+      "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+      "gemma4_e2b_it_bf16.safetensors",
+      "gemma4_e4b_it_fp8_scaled.safetensors",
+      "ming_image_0.2_ling_mini_2.0_layer_w4a8.safetensors",
+      "qwen3.5_9b_qwen_image_2.1_pe_i2i.int8_convrot.safetensors",
+      "qwen3.5_9b_w4a8_gptq.safetensors",
+      "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+      "qwen3vl_4b_fp8_scaled.safetensors",
+      "qwen3vl_8b_fp8_scaled.safetensors",
+      "qwen3vl_8b_int8_convrot.safetensors",
+      "qwen_2.5_vl_7b_fp8_scaled.safetensors",
+      "qwen_3_8b_fp8mixed.safetensors"
+     ],
+     "widget": {
+      "name": "clip_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "type",
+     "name": "type",
+     "type": [
+      "stable_diffusion",
+      "stable_cascade",
+      "sd3",
+      "stable_audio",
+      "mochi",
+      "ltxv",
+      "pixart",
+      "cosmos",
+      "lumina2",
+      "wan",
+      "hidream",
+      "chroma",
+      "ace",
+      "omnigen2",
+      "qwen_image",
+      "hunyuan_image",
+      "flux2",
+      "ovis",
+      "longcat_image",
+      "cogvideox",
+      "lens",
+      "pixeldit",
+      "ideogram4",
+      "boogu",
+      "krea2",
+      "joyimage",
+      "mage",
+      "minimax",
+      "yue2",
+      "flux3",
+      "moss_image",
+      "fibo2",
+      "pan2"
+     ],
+     "widget": {
+      "name": "type"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "device",
+     "name": "device",
+     "type": [
+      "default",
+      "cpu"
+     ],
+     "widget": {
+      "name": "device"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "CLIP",
+     "name": "CLIP",
+     "type": "CLIP",
+     "links": [
+      13
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "CLIPLoader"
+   },
+   "widgets_values": [
+    "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+    "minimax",
+    "default"
+   ],
+   "widgets_values_named": {
+    "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
+    "type": "minimax",
+    "device": "default"
+   }
+  },
+  {
+   "id": "3",
+   "type": "UNETLoader",
+   "pos": [
+    840,
+    0
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 2,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "unet_name",
+     "name": "unet_name",
+     "type": [
+      "fasth3_omniref_8step_pruned_int8_convrot.safetensors",
+      "fasth3_omniref_qad_nvfp4_comfy.safetensors",
+      "fastvideo_fasth3_8step_v2_pruned_int8_convrot.safetensors",
+      "flux-2-klein-9b-kv-fp8.safetensors",
+      "flux-2-klein-9b.safetensors",
+      "hyperflow\\minimax_h3_fl2va_hyperflow_flash_14b-int8_convrot.safetensors",
+      "hyperflow\\minimax_h3_ref2va_hyperflow_flash_14b-int8_convrot.safetensors",
+      "ideogram4_nvfp4_mixed.safetensors",
+      "ideogram_4.6_bf16.safetensors",
+      "krea2_raw_bf16.safetensors",
+      "krea2_turbo_bf16.safetensors",
+      "krea2_turbo_fp8_scaled.safetensors",
+      "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+      "ming_image_0.2_design_layer_int8_convrot.safetensors",
+      "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
+      "minimax_h3_image_pruned_int8_convrot.safetensors",
+      "minimax_h3_ref2va_pruned_fp8_scaled.safetensors",
+      "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+      "qwen_image_2.1_bf16.safetensors",
+      "rt_detr_v4-x-hgnet_fp16.safetensors",
+      "rt_detr_v4-x-hgnet_fp32.safetensors",
+      "seedvr2_ema_7b_sharp_fp16.safetensors",
+      "viggle_remake_edit_pruned_int8_convrot.safetensors",
+      "viggle_remake_swap_pruned_int8_convrot.safetensors"
+     ],
+     "widget": {
+      "name": "unet_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "weight_dtype",
+     "name": "weight_dtype",
+     "type": [
+      "default",
+      "fp8_e4m3fn",
+      "fp8_e4m3fn_fast",
+      "fp8_e5m2"
+     ],
+     "widget": {
+      "name": "weight_dtype"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "MODEL",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      1
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "UNETLoader"
+   },
+   "widgets_values": [
+    "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "default"
+   ],
+   "widgets_values_named": {
+    "unet_name": "minimax_h3_ref2va_pruned_int8_convrot.safetensors",
+    "weight_dtype": "default"
+   }
+  },
+  {
+   "id": "38",
+   "type": "LoadVideo",
+   "pos": [
+    1260,
+    0
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 3,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "file",
+     "name": "file",
+     "type": "COMBO",
+     "widget": {
+      "name": "file"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "choose file to upload",
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "VIDEO",
+     "name": "VIDEO",
+     "type": "VIDEO",
+     "links": [
+      3
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadVideo"
+   },
+   "widgets_values": [
+    "mbappe_2nd_goal_arsenal_konsa_official.mp4",
+    "image"
+   ],
+   "widgets_values_named": {
+    "file": "mbappe_2nd_goal_arsenal_konsa_official.mp4"
+   }
+  },
+  {
+   "id": "4",
+   "type": "VAELoader",
+   "pos": [
+    0,
+    320
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 4,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "vae_name",
+     "name": "vae_name",
+     "type": [
+      "ae.safetensors",
+      "fast_h3_vae_noncausal_24l.safetensors",
+      "flux2-vae.safetensors",
+      "krea2RealVae_v10.safetensors",
+      "ltx-2.5-audio-vae-bf16.safetensors",
+      "ltx-2.5-video-vae-bf16.safetensors",
+      "ming_image_vae_bf16.safetensors",
+      "minimax_h3_audio_vae_fp32.safetensors",
+      "minimax_h3_image_vae_fp16.safetensors",
+      "minimax_h3_sol_vae_fp16.safetensors",
+      "minimax_h3_t1_image_vae_step1597.safetensors",
+      "minimax_h3_video_vae_fp16.safetensors",
+      "minimax_h3_video_vae_int8_convrot.safetensors",
+      "qwen_image_2.1_vae_bf16.safetensors",
+      "qwen_image_vae.safetensors",
+      "seedvr2_ema_vae_fp16.safetensors",
+      "taeh3.safetensors",
+      "wan2.2_vae.safetensors",
+      "wan_2.1_vae.pth",
+      "taeh3.safetensors",
+      "taef1",
+      "taesd3",
+      "taesd",
+      "taesdxl",
+      "pixel_space"
+     ],
+     "widget": {
+      "name": "vae_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "VAE",
+     "name": "VAE",
+     "type": "VAE",
+     "links": [
+      10,
+      23
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAELoader"
+   },
+   "widgets_values": [
+    "minimax_h3_video_vae_int8_convrot.safetensors"
+   ],
+   "widgets_values_named": {
+    "vae_name": "minimax_h3_video_vae_int8_convrot.safetensors"
+   }
+  },
+  {
+   "id": "5",
+   "type": "RandomNoise",
+   "pos": [
+    420,
+    320
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 5,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "noise_seed",
+     "name": "noise_seed",
+     "type": "INT",
+     "widget": {
+      "name": "noise_seed"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "NOISE",
+     "name": "NOISE",
+     "type": "NOISE",
+     "links": [
+      17
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "RandomNoise"
+   },
+   "widgets_values": [
+    189,
+    "fixed"
+   ],
+   "widgets_values_named": {
+    "noise_seed": 189
+   }
+  },
+  {
+   "id": "60",
+   "type": "LoadImage",
+   "pos": [
+    840,
+    320
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 6,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "image",
+     "name": "image",
+     "type": [
+      "1.png",
+      "1base_starting_sunny.png",
+      "2 closeUp.png",
+      "2.png",
+      "20260518_171338.jpg",
+      "20260518_171625.jpg",
+      "20260518_172147.jpg",
+      "20260518_172737.jpg",
+      "20260518_174719.jpg",
+      "20260518_174737.jpg",
+      "3 running medium.png",
+      "3.png",
+      "3c44f3cd1855a8ae78fce76db5d30d85.jpg",
+      "3closeUp_drenched.png",
+      "3rd_shot_last)_frame.png",
+      "4.png",
+      "4Bridge_middle medium.png",
+      "5 Jump.png",
+      "5.png",
+      "51dbmrYX8GL.jpg",
+      "6UnderWater.png",
+      "A_J3_JAISAL_00004_.png",
+      "ChatGPT Image Apr 21, 2026, 11_48_23 PM.png",
+      "ChatGPT Image Apr 22, 2026, 12_07_31 AM.png",
+      "ComfyUI-low_angle_00004_.png",
+      "ComfyUI_00022_.png",
+      "ComfyUI_00122_.png",
+      "ComfyUI_00125_.png",
+      "ComfyUI_00141_.png",
+      "ComfyUI_00150_.png",
+      "ComfyUI_temp_vkpht_00004_.png",
+      "Customized Cap And Shirt With Machine Embroidery.jpg",
+      "DSC_0124 (2).JPG",
+      "DSC_0286.JPG",
+      "DSC_0416.JPG",
+      "DSC_0447.JPG",
+      "FACEFRONTAL2_ZIDANE_a_00007_.png",
+      "FACEFRONTAL2_ZIDANE_c_00003_.png",
+      "FACEFRONTAL2_ZIDANE_c_00012_.png",
+      "FACEFRONTAL_JAISAL_a_00001_.png",
+      "FACEFRONTAL_JAISAL_b_00001_.png",
+      "FACEFRONTAL_JAISAL_c_00001_.png",
+      "FINAL_TITLE_REFERENCE.png",
+      "FK_00010_.png",
+      "FK_00067_.png",
+      "FK_00070_.png",
+      "FK_00078_.png",
+      "FK_00079_.png",
+      "FK_00084_.png",
+      "FK_00085_.png",
+      "IMG-20260730-WA0035.jpg",
+      "IMG-20260730-WA0036.jpg",
+      "IMG_20260512_182802.jpg",
+      "IMG_7058.JPG",
+      "IMG_7069.JPG",
+      "IMG_7070.JPG",
+      "Image_00001_.png",
+      "Image_00002_.png",
+      "Image_00003_.png",
+      "Image_00004_.png",
+      "Image_00005_.png",
+      "Image_00006_.png",
+      "Image_00007_.png",
+      "Image_00008_.png",
+      "Image_00009_.png",
+      "Image_00010_.png",
+      "Image_00011_.png",
+      "Image_00012_.png",
+      "Image_00013_.png",
+      "Image_00014_.png",
+      "Image_00015_.png",
+      "Image_00016_.png",
+      "Image_00017_.png",
+      "Image_00018_.png",
+      "Image_00019_.png",
+      "Image_00020_.png",
+      "Inglourious Basterds.jpg",
+      "PP_finalized.png",
+      "QWEN21_JAISAL_00007.png",
+      "QWEN21_JAISAL_sheet.png",
+      "YVZDWHW5ZESDS1ZRT0K118D0R0.png",
+      "anime_karate_picture_1.jpg",
+      "anime_karate_picture_2.jpg",
+      "attitude_00004_.png",
+      "banner_canvas_1344x768.png",
+      "bat on bal2.png",
+      "bd4dc13a-fa90-447c-8fda-90a9862346e2.jpg",
+      "black_red.jpg",
+      "blank_black.png",
+      "boar_char1_identity.png",
+      "boar_char2_identity.png",
+      "brush_style_rt.jpg",
+      "char1_sheet.png",
+      "char2_sheet.png",
+      "character-ref.png",
+      "character_ref_Final.png",
+      "character_second_1_00031_.png",
+      "character_second_1_00066_.png",
+      "character_second_1_00079_.png",
+      "character_second_1_00082_.png",
+      "character_second_1_00086_.png",
+      "clipspace-mask-1788027842512.png",
+      "clipspace-mask-1788028181642.png",
+      "clipspace-mask-1789210414256.png",
+      "clipspace-mask-1789211779245.png",
+      "clipspace-mask-1789211859242.png",
+      "clipspace-mask-1789212056538.png",
+      "clipspace-mask-1789326900710.png",
+      "clipspace-mask-1789326979896.png",
+      "clipspace-mask-1789327033843.png",
+      "clipspace-mask-1789327053193.png",
+      "clipspace-mask-1790599672066.png",
+      "clipspace-mask-1790600217258.png",
+      "clipspace-mask-1790603027234.png",
+      "clipspace-mask-1790603266458.png",
+      "clipspace-mask-1790604188115.png",
+      "clipspace-mask-1790613842826.png",
+      "clipspace-mask-1790614825021.png",
+      "clipspace-paint-1788027842512.png",
+      "clipspace-paint-1788028181642.png",
+      "clipspace-paint-1789210414256.png",
+      "clipspace-paint-1789211779245.png",
+      "clipspace-paint-1789211859242.png",
+      "clipspace-paint-1789212056538.png",
+      "clipspace-paint-1789326900710.png",
+      "clipspace-paint-1789326979896.png",
+      "clipspace-paint-1789327033843.png",
+      "clipspace-paint-1789327053193.png",
+      "clipspace-paint-1790599672066.png",
+      "clipspace-paint-1790600217258.png",
+      "clipspace-paint-1790603027234.png",
+      "clipspace-paint-1790603266458.png",
+      "clipspace-paint-1790604188115.png",
+      "clipspace-paint-1790613842826.png",
+      "clipspace-paint-1790614825021.png",
+      "clipspace-painted-1788027842512.png",
+      "clipspace-painted-1788028181642.png",
+      "clipspace-painted-1789210414256.png",
+      "clipspace-painted-1789211779245.png",
+      "clipspace-painted-1789211859242.png",
+      "clipspace-painted-1789212056538.png",
+      "clipspace-painted-1789326900710.png",
+      "clipspace-painted-1789326979896.png",
+      "clipspace-painted-1789327033843.png",
+      "clipspace-painted-1789327053193.png",
+      "clipspace-painted-1790599672066.png",
+      "clipspace-painted-1790600217258.png",
+      "clipspace-painted-1790603027234.png",
+      "clipspace-painted-1790603266458.png",
+      "clipspace-painted-1790604188115.png",
+      "clipspace-painted-1790613842826.png",
+      "clipspace-painted-1790614825021.png",
+      "clipspace-painted-masked-1788027842512.png",
+      "clipspace-painted-masked-1788028181642.png",
+      "clipspace-painted-masked-1789210414256.png",
+      "clipspace-painted-masked-1789211779245.png",
+      "clipspace-painted-masked-1789211859242.png",
+      "clipspace-painted-masked-1789212056538.png",
+      "clipspace-painted-masked-1789326900710.png",
+      "clipspace-painted-masked-1789326979896.png",
+      "clipspace-painted-masked-1789327033843.png",
+      "clipspace-painted-masked-1789327053193.png",
+      "clipspace-painted-masked-1790599672066.png",
+      "clipspace-painted-masked-1790600217258.png",
+      "clipspace-painted-masked-1790603027234.png",
+      "clipspace-painted-masked-1790603266458.png",
+      "clipspace-painted-masked-1790604188115.png",
+      "clipspace-painted-masked-1790613842826.png",
+      "clipspace-painted-masked-1790614825021.png",
+      "clothing_light_blue_denim_shirt.png",
+      "dancer.png",
+      "dataset_left_1_00002_.png",
+      "dataset_left_1_00007_.png",
+      "dataset_left_1_00015_.png",
+      "desk_setup_1.jpg",
+      "desk_setup_2.jpg",
+      "desk_setup_3.jpg",
+      "desk_setup_4.jpg",
+      "desk_setup_5.jpg",
+      "desk_setup_6.jpg",
+      "distilled image.png",
+      "distracted_p2_face.png",
+      "distracted_p3_face.png",
+      "distracted_scene_retirees.png",
+      "doodle_ref_c05.png",
+      "doodle_ref_c48.png",
+      "download.jpg",
+      "draw.jpg",
+      "environment_ref.png",
+      "ep1_env_00037_.png",
+      "ep1_env_00071_.png",
+      "example.png",
+      "face.png",
+      "face_lock_scene.png",
+      "face_lock_scene_street.png",
+      "face_lock_scene_wide.png",
+      "face_lock_winner.png",
+      "file.png",
+      "fl_jaisal_base.png",
+      "fl_zidhan_base.png",
+      "front.png",
+      "fusion_test_precomp.png",
+      "h3_t2i_trigger.png",
+      "h3styl3_profile_00002_.png",
+      "h_style_ref.png",
+      "hibiscus_1.jpg",
+      "ideogram_4_6_image_edit_00003_.png",
+      "ideogram_4_6_image_edit_00005_.png",
+      "ideogram_4_6_image_edit_00010_.png",
+      "ideogram_4_6_image_edit_00025_.png",
+      "ideogram_4_6_image_edit_00028_.png",
+      "ideogram_4_6_image_edit_00031_.png",
+      "ideogram_4_6_image_edit_00041_.png",
+      "ideogram_4_6_image_edit_00044_.png",
+      "ideogram_4_6_image_edit_00049_.png",
+      "ideogram_4_6_image_edit_00050_.png",
+      "ideogram_4_6_image_edit_00060.png",
+      "image (1).png",
+      "intro_char_ref_bw.png",
+      "intro_char_ref_face.png",
+      "intro_scene_master.png",
+      "intro_scene_master_walled.bak.png",
+      "intro_shot3_00001_.png",
+      "jaialV3.png",
+      "jaisal_1_longshot.png",
+      "jaisal_2_closeup.png",
+      "jaisal_3_running.png",
+      "jaisal_4_middle.png",
+      "jaisal_5_jump.png",
+      "jaisal_6_underwater.png",
+      "jaisal_7_title.png",
+      "jaisal_base.png",
+      "jaisal_base_final.png",
+      "jaisal_crest_ref.png",
+      "jaisal_crest_ref_v1_colored.png",
+      "jaisal_face_A.png",
+      "jaisal_face_B.png",
+      "jaisal_face_frontal.png",
+      "jaisal_face_lock_00001_.png",
+      "jaisal_face_locked.png",
+      "jaisal_face_mono_closeup.png",
+      "jaisal_face_ref.png",
+      "jaisal_face_v2_A.png",
+      "jaisal_face_v2_B.png",
+      "jaisal_face_v3_A.png",
+      "jaisal_face_v3_B.png",
+      "jaisal_face_v4_A.png",
+      "jaisal_face_v4_B.png",
+      "jaisal_final_aerial_00001_.png",
+      "jaisal_final_ref.png",
+      "jaisal_gone_papers_alone+2k.png",
+      "jaisal_gone_papers_alone.png",
+      "jaisal_hand_under_the_table.png",
+      "jaisal_hd_ref.png",
+      "jaisal_hd_ref_sm.png",
+      "jaisal_head_180_dergree.png",
+      "jaisal_head_left_back_side.png",
+      "jaisal_kf2_manual_inpaint_00004_.png",
+      "jaisal_kit_ref.png",
+      "jaisal_krea2_2k_A.png",
+      "jaisal_krea2_2k_B.png",
+      "jaisal_krea2_2k_C.png",
+      "jaisal_krea2_2k_D.png",
+      "jaisal_krea2_base.png",
+      "jaisal_krea2_base_v2.png",
+      "jaisal_krea2_base_v3.png",
+      "jaisal_krea2_base_v4.png",
+      "jaisal_medium_00003.png",
+      "jaisal_medium_mid.png",
+      "jaisal_medium_mid2.png",
+      "jaisal_mm_final.png",
+      "jaisal_mm_long.png",
+      "jaisal_mm_start.png",
+      "jaisal_office_straight_face.jpg",
+      "jaisal_ooty.jpg",
+      "jaisal_portrait_00001_.png",
+      "jaisal_portrait_HD.png",
+      "jaisal_portrait_HD_34view.png",
+      "jaisal_ref.png",
+      "jaisal_scene_S1_paddy.png",
+      "jaisal_scene_S2_house.png",
+      "jaisal_scene_S3_interior.png",
+      "jaisal_scene_S4_bike.png",
+      "jaisal_scene_S5_7sfoot.png",
+      "jaisal_scene_S6_rural.png",
+      "jaisal_sheet_ref_3panel.png",
+      "jaisal_shot1.png",
+      "jaisal_shot2.png",
+      "jaisal_shot3.png",
+      "jaisal_sketch_shot1.png",
+      "jaisal_sketch_shot2.png",
+      "jaisal_sketch_shot3.png",
+      "jaisal_ss04.png",
+      "jaisal_ss04v2.png",
+      "jaisal_ss05.png",
+      "jaisal_ss05_tie_mask.png",
+      "jaisal_ss05v2.png",
+      "jaisal_ss05v3.png",
+      "jaisal_ss05v4.png",
+      "jaisal_ss06.png",
+      "jaisal_ss06v2.png",
+      "jaisal_ss08v4.png",
+      "jaisal_t2i_base_00001_.png",
+      "jaisal_title_final.png",
+      "jaisal_title_scene.png",
+      "jaisal_with_hand_on_table.png",
+      "k2d_jaisal_v3_00001_.png",
+      "k2f_jaisal_crookednose_00001_.png",
+      "kerala_map_ref.png",
+      "kerala_map_vertical.png",
+      "kerala_png.png",
+      "kf0_base_v4.png",
+      "kf1_empty_v4.png",
+      "kf1_scene_master_00001_.png",
+      "kf2_00004_ref.png",
+      "kf2_hands_table.png",
+      "kf2_seated_v4.png",
+      "kf2_seated_v7.png",
+      "kf2_seated_v7_00001_.png",
+      "kf2_seated_v7_nochair.png",
+      "kf3a_v4.png",
+      "kf3a_v7_back_ref.png",
+      "kf3b_head180_00010_.png",
+      "kf3c_head90.png",
+      "kf5_plants_alive.png",
+      "kf5_plants_alive_v9_00004_.png",
+      "kf5_v4.png",
+      "kf6_plants_dead_v9_00004_.png",
+      "kf7a_v4.png",
+      "kf7b_v4.png",
+      "krea2_char1_face_b_00001_.png",
+      "krea2_char1_face_c_00001_.png",
+      "krea2_char1_ref.png",
+      "krea2_char2_ref.png",
+      "krea2_ds_c1_ref_a.png",
+      "krea2_ds_c1_ref_b.png",
+      "krea2_ds_c1_ref_c.png",
+      "krea2_ds_c2_ref_a.png",
+      "krea2_ds_c2_ref_b.png",
+      "krea2_ds_c2_ref_c.png",
+      "krea2_identity_edit_00024_.png",
+      "krea2_test_ref.png",
+      "logo_1fist_mono.png",
+      "ltx-2-is-natively-supported-in-comfyui-on-day-0-v0-xt3kagkskwbg1.webp",
+      "malabar_style_ref.jpg",
+      "mask_1782630888673.png",
+      "mask_1782640860174.png",
+      "mask_1782640945060.png",
+      "mask_1782641025760.png",
+      "mask_1787737975250.png",
+      "mask_1787738042070.png",
+      "mask_1787738073942.png",
+      "mask_1787738142161.png",
+      "mask_1787738224829.png",
+      "mask_1787738293190.png",
+      "mask_1787738376395.png",
+      "mask_1787738424561.png",
+      "mask_1787738477289.png",
+      "mask_1787762086483.png",
+      "mbappe_ref1_sprint_18s28.png",
+      "mbappe_ref2_box_18s30.png",
+      "mic+paper.png",
+      "mic+paper_2k.png",
+      "mic+paper_2k_2.png",
+      "mic_mask.png",
+      "mic_small_id_00001_.png",
+      "mic_small_ref_v2_00003_.png",
+      "mic_without paper_final scene.png",
+      "neutral_placeholder.png",
+      "numbers_2.jpg",
+      "obj_cricket_bat_00002_.png",
+      "obj_paper_smiley_00002_.png",
+      "obj_soccer_ball_00002_.png",
+      "paint.jpg",
+      "palestine_fist_ref.jpg",
+      "palette_white_yellow.png",
+      "papaer_flying.png",
+      "papaer_flying_upscaled.png",
+      "paper+mic.png",
+      "paper+mic_upscaled.png",
+      "photo_2025-12-29_07-50-36.jpg",
+      "photo_2026-07-05_21-23-54.jpg",
+      "photo_2026-07-05_21-26-14.jpg",
+      "photo_2026-08-11_17-49-35.jpg",
+      "photo_2026-10-31_07-32-02.jpg",
+      "plants_Alive.png",
+      "plants_dead.png",
+      "portrait_model_denim.png",
+      "pose_dwpose_00024.png",
+      "poster_preview.png",
+      "pp_dp_final.png",
+      "pp_dp_final_clean.png",
+      "pp_dp_profile_clean.png",
+      "pradhaana_dhana_money_bag.png",
+      "pradhaana_pp_00018_.png",
+      "pradhaana_pp_final_poster_crop.png",
+      "pradhaana_pp_final_title_cream.png",
+      "pradhaana_pp_h3style_00001_.png",
+      "pradhaana_pp_h3style_00002_.png",
+      "pradhaana_pp_h3style_00003_.png",
+      "pradhaana_pp_h3style_00004_.png",
+      "pradhaana_pp_h3style_00005_.png",
+      "pradhaana_pp_h3style_00006_.png",
+      "pradhaana_pp_h3style_00007_.png",
+      "pradhaana_pp_h3style_00008_.png",
+      "pradhaana_pp_h3style_00009_.png",
+      "pradhaana_pp_master_A_full_himalaya.png",
+      "pradhaana_pp_master_A_full_leela.png",
+      "pradhaana_pp_master_A_full_nirmala.png",
+      "pradhaana_pp_master_A_full_sylfaen.png",
+      "pradhaana_pp_master_B_simplified_himalaya.png",
+      "pradhaana_pp_master_B_simplified_leela.png",
+      "pradhaana_pp_master_B_simplified_nirmala.png",
+      "pradhaana_pp_master_B_simplified_sylfaen.png",
+      "pradhaana_pp_square_master.png",
+      "pradhaana_prashnam_initial_design-idea (1).jpg",
+      "pradhaana_prashnam_initial_design-idea.jpg",
+      "profile_tagline_00001_.png",
+      "profile_tagline_00003.png",
+      "profile_tagline_00006.png",
+      "profile_tagline_00009.png",
+      "profile_v2.png",
+      "profilepic_learnhadith_kiarostami_text_00001_.png",
+      "red&white.jpg",
+      "red_line_barrier.png",
+      "ref_areal_night.png",
+      "ref_areal_top.png",
+      "ref_dugout.png",
+      "ref_gallery.png",
+      "ref_gallery_closeup.png",
+      "ref_ground_main.png",
+      "ref_ground_side.png",
+      "ref_ground_soil.png",
+      "ref_training_ground.png",
+      "reference1.jpg",
+      "refernce_final_bkp.png",
+      "refs_00005_.png",
+      "refs_00016_.png",
+      "refs_00017_.png",
+      "refs_00018_.png",
+      "refs_00024_.png",
+      "refs_00037_.png",
+      "refs_00039_.png",
+      "refs_00041_.png",
+      "refs_00044_.png",
+      "refs_00045_.png",
+      "refs_00046_.png",
+      "refs_00052_.png",
+      "refs_00054_.png",
+      "remake_edit_ref1.png",
+      "remake_edit_ref2.png",
+      "remake_swap_ref1.png",
+      "remake_swap_ref2.png",
+      "remove_mic_mask.png",
+      "seedvr2_2k_kf6_00005_base_.png",
+      "seedvr2_2k_kf6_00011_.png",
+      "shot_C_lastframe.png",
+      "side.png",
+      "sketch_00008_.png",
+      "sketch_1782630764219.png",
+      "sketch_1782630885554.png",
+      "sketch_1782635539408.png",
+      "sketch_1782635798297.png",
+      "sketch_1782635957956.png",
+      "sketch_1782636248289.png",
+      "sketch_1782640638277.png",
+      "sketch_1782640942062.png",
+      "sketch_1782640949445.png",
+      "squiggle_crop.png",
+      "storysheet_05_rain_closeup_gust_v4_00001_.png",
+      "storysheet_09_cut_title_scene_00001_.png",
+      "studio_portrait_young.png",
+      "systms_pose_bank_4uswvuog_000.png",
+      "table empty.png",
+      "team5_idref_1_rayyan.png",
+      "team5_idref_2_alan.png",
+      "team5_idref_3_govind.png",
+      "team5_idref_4_bilal.png",
+      "team5_ref_1_rayyan.png",
+      "team5_ref_2_alan.png",
+      "team5_ref_3_govind.png",
+      "team5_ref_4_bilal.png",
+      "team5_ref_5_rishi.png",
+      "title_color_paper.png",
+      "title_color_transparent.png",
+      "title_final_00015_.png",
+      "title_master_bw.png",
+      "title_moody_00001_.png",
+      "title_moody_00006_.png",
+      "vintage_yellow_taxi.png",
+      "vrgdg_placeholder_i2i.png",
+      "yellow_plane_ref.png",
+      "zidaneV3.png",
+      "zidane_crest_ref.png",
+      "zidane_face_frontal.png",
+      "zidane_kit_ref.png",
+      "zidane_portrait_00001_.png",
+      "zidane_portrait_HD.png",
+      "zidane_portrait_front.png",
+      "zidane_ref.png",
+      "zidane_sheet_ref_3panel.png",
+      "zidhan_face_ref.png",
+      "zidhan_final_ref.png",
+      "zidhan_hd_ref.png",
+      "zidhan_hd_ref_sm.png",
+      "zidhan_ref_beard.png"
+     ],
+     "widget": {
+      "name": "image"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "choose file to upload",
+     "name": "upload",
+     "type": "IMAGEUPLOAD",
+     "widget": {
+      "name": "upload"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": []
+    },
+    {
+     "localized_name": "MASK",
+     "name": "MASK",
+     "type": "MASK",
+     "links": [
+      11
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoadImage"
+   },
+   "widgets_values": [
+    "exo2ego_mask_frame0.png",
+    "image"
+   ],
+   "widgets_values_named": {
+    "image": "exo2ego_mask_frame0.png"
+   }
+  },
+  {
+   "id": "7",
+   "type": "KSamplerSelect",
+   "pos": [
+    1260,
+    320
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 7,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "sampler_name",
+     "name": "sampler_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "sampler_name"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "SAMPLER",
+     "name": "SAMPLER",
+     "type": "SAMPLER",
+     "links": [
+      19
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "KSamplerSelect"
+   },
+   "widgets_values": [
+    "euler"
+   ],
+   "widgets_values_named": {
+    "sampler_name": "euler"
+   }
+  },
+  {
+   "id": "12",
+   "type": "VHS_VideoCombine",
+   "pos": [
+    0,
+    640
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 8,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "images",
+     "name": "images",
+     "type": "IMAGE",
+     "link": 24
+    },
+    {
+     "localized_name": "frame_rate",
+     "name": "frame_rate",
+     "type": "FLOAT",
+     "widget": {
+      "name": "frame_rate"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "loop_count",
+     "name": "loop_count",
+     "type": "INT",
+     "widget": {
+      "name": "loop_count"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "filename_prefix",
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "format",
+     "name": "format",
+     "type": [
+      "image/gif",
+      "image/webp",
+      "video/16bit-png",
+      "video/8bit-png",
+      "video/av1-webm",
+      "video/ffmpeg-gif",
+      "video/ffv1-mkv",
+      "video/h264-mp4",
+      "video/h265-mp4",
+      "video/nvenc_av1-mp4",
+      "video/nvenc_h264-mp4",
+      "video/nvenc_hevc-mp4",
+      "video/ProRes",
+      "video/webm"
+     ],
+     "widget": {
+      "name": "format"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pingpong",
+     "name": "pingpong",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "pingpong"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "save_output",
+     "name": "save_output",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "save_output"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "VHS_FILENAMES",
+     "name": "VHS_FILENAMES",
+     "type": "VHS_FILENAMES",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VHS_VideoCombine"
+   },
+   "widgets_values": [
+    24,
+    0,
+    "EXO2EGO_protected_c1",
+    "video/h264-mp4",
+    false,
+    true
+   ],
+   "widgets_values_named": {
+    "frame_rate": 24,
+    "loop_count": 0,
+    "filename_prefix": "EXO2EGO_protected_c1",
+    "format": "video/h264-mp4",
+    "pingpong": false,
+    "save_output": true
+   }
+  },
+  {
+   "id": "21",
+   "type": "LoraLoaderModelOnly",
+   "pos": [
+    420,
+    640
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 9,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 2
+    },
+    {
+     "localized_name": "lora_name",
+     "name": "lora_name",
+     "type": [
+      "Cinema-MH3-V02_000010000.safetensors",
+      "CinematicMH3-V01.safetensors",
+      "Flux2-Klein-9B-consistency-V2.safetensors",
+      "H3-Person-Remover-V1.safetensors",
+      "H3电影感V2.0.safetensors",
+      "IG46_FUSION_v0.1.safetensors",
+      "Krea2-realism-V2.safetensors",
+      "Krea2_Anything2RealCharacters-V3.safetensors",
+      "Krea2_Cinematic_Artstyle.safetensors",
+      "MyRoom_Experiment_Refmod.safetensors",
+      "PornMaster_Low_Resolution_Slider_Krea2_V1.safetensors",
+      "QI2.1\\VNCCS\\VNCCS_QI2_PoseStudioV1.1.safetensors",
+      "QI2.1\\VNCCS\\VNCCS_QI2_PoseStudioV1.safetensors",
+      "QI2.1\\VNCCS\\VNCCS_QI2_PoseStudioV2.safetensors",
+      "Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors",
+      "RawGirlV3.safetensors",
+      "ReFrameVideo-H3-LoRA-v1.safetensors",
+      "Style_transfer_DS_step1080.safetensors",
+      "Style_transfer_v1.1_AIToolkit_step1600.safetensors",
+      "Typnosis_Krea2.safetensors",
+      "bfs_head_v1_flux-klein_9b_step3500_rank128.safetensors",
+      "chibirama_h3image_ep26.safetensors",
+      "codecopsd_minimax_h3_image.safetensors",
+      "codecopsd_minimax_h3_ref2va.safetensors",
+      "desi-realism-v1.safetensors",
+      "dr0nesh0t_aerial_flyover_000000500_H3.safetensors",
+      "dramatic_dark_lighting_krea2.safetensors",
+      "ego_adapter_comfy.safetensors",
+      "famegrid_spicy_3167060.safetensors",
+      "flux-2-klein-9B-360-erp-outpaint-lora_V1.safetensors",
+      "gemma-3-12b-it-abliterated_lora_rank64_bf16.safetensors",
+      "h3_character_swap_pro4500_1000.safetensors",
+      "h3_character_swap_v1.5.safetensors",
+      "h3_upscale_refiner_int8.safetensors",
+      "h3i_fusion_lineart_v0.1.safetensors",
+      "h3i_fusion_v0.1.safetensors",
+      "h3i_fusion_v0.2.safetensors",
+      "h3i_fusion_v0.3.safetensors",
+      "h3i_test_selfie_1112_ep7_0.3383.safetensors",
+      "hold_h3image_ep26.safetensors",
+      "ig_tiktok_aesthetic_h3_lora_v1_500.safetensors",
+      "isofi_h3image_ep14.safetensors",
+      "krea2_cinematic_photography.safetensors",
+      "krea2_darkbrush.safetensors",
+      "krea2_identity_edit_v1_2.safetensors",
+      "krea2_lineart_v1_fp16.safetensors",
+      "krea2_opencast_v1.safetensors",
+      "krea2_turbo_3step_rank_64_lora_comfyui.safetensors",
+      "krea2_turbo_lora_rank_64_bf16.safetensors",
+      "krea2fp_v2_ep64.safetensors",
+      "krea2jaisal_v2.safetensors",
+      "krea2jaisal_v3.safetensors",
+      "krea2zidane_v3.safetensors",
+      "krea2zidhan_v2.safetensors",
+      "krea2zidhan_v3.safetensors",
+      "lenovo_krea2.safetensors",
+      "lenovo_qwen.safetensors",
+      "ltx-2.3-22b-ic-lora-relight-1.0.safetensors",
+      "ltx-2.5-22b-ic-lora-clean-plate-1.0.safetensors",
+      "ltx-2.5-22b-ic-lora-day-to-night-0.9.safetensors",
+      "ltx-2.5-22b-ic-lora-refine-details-1.0.safetensors",
+      "ltx-2.5-22b-ic-lora-sdr-to-hdr-1.0.safetensors",
+      "ltx-2.5-22b-ic-lora-sdr-to-hdr-scene-emb.safetensors",
+      "minimax-h3-facial-realism-closeup-cp2000.safetensors",
+      "minimax\\minimax_h3_pdmd_4step_lora_avg_rank_57_bf16.safetensors",
+      "minimax\\minimax_h3_taomate_3step_lora_avg_rank_19_bf16.safetensors",
+      "minimax_h3_character_swap_v1.0_ref2va_r64_gl.safetensors",
+      "minimax_h3_character_swap_v1.1_ref2va_fro.safetensors",
+      "minimax_h3_cinematic_V1.0_official_full.safetensors",
+      "minimax_h3_cinematic_V1.0_official_no_tensor_errors.safetensors",
+      "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+      "minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors",
+      "minimax_h3_fl2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors",
+      "minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors",
+      "minimax_h3_hyperflow_8step_v1.0.safetensors",
+      "minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors",
+      "minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors",
+      "minimax_h3_ref2v_turbo_8step_v1.1_768p_comfyui_bf16.safetensors",
+      "minimax_h3_turbo_v4_step600_ema_pruned_comfyui.safetensors",
+      "minimaxloras\\turbo\\minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_resized_avg_rank_64_bf16.safetensors",
+      "mvmt_h3_lora_v1_500.safetensors",
+      "pi_h3_2step_dwd_adapter_int8_convrot.safetensors",
+      "pika_h3_flex\\pika_h3_flex_fl2va_v1_bf16.safetensors",
+      "pika_h3_flex\\pika_h3_flex_ref2va_v1_bf16.safetensors",
+      "pika_h3_flex_ref2va_comfy_bf16.safetensors",
+      "pika_h3_flex_turbo_4step_ref2va.safetensors",
+      "qwen-360-diffusion-2512-int8-bf16-v2.safetensors",
+      "qwen-cinema.safetensors",
+      "qwen-image-edit-2511-multiple-angles-lora.safetensors",
+      "qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors",
+      "snofs_krea_v1_nostrip.safetensors",
+      "splashpasto_h3image_ep14.safetensors"
+     ],
+     "widget": {
+      "name": "lora_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "strength_model",
+     "name": "strength_model",
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength_model"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "MODEL",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      26
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "LoraLoaderModelOnly"
+   },
+   "widgets_values": [
+    "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+    1
+   ],
+   "widgets_values_named": {
+    "lora_name": "minimax_h3_dmd_ref2va_8step_turbo_pruned.safetensors",
+    "strength_model": 1
+   }
+  },
+  {
+   "id": "27",
+   "type": "Exo2EgoCodecOPSDLoRA",
+   "pos": [
+    840,
+    640
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 10,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 1
+    },
+    {
+     "localized_name": "lora_name",
+     "name": "lora_name",
+     "type": "COMBO",
+     "widget": {
+      "name": "lora_name"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "strength",
+     "name": "strength",
+     "type": "FLOAT",
+     "widget": {
+      "name": "strength"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ego_lora",
+     "name": "ego_lora",
+     "type": "COMBO",
+     "widget": {
+      "name": "ego_lora"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ego_strength",
+     "name": "ego_strength",
+     "type": "FLOAT",
+     "widget": {
+      "name": "ego_strength"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "MODEL",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      2
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Exo2EgoCodecOPSDLoRA"
+   },
+   "widgets_values": [
+    "codecopsd_minimax_h3_ref2va.safetensors",
+    1,
+    "ego_adapter_comfy.safetensors",
+    1
+   ],
+   "widgets_values_named": {
+    "lora_name": "codecopsd_minimax_h3_ref2va.safetensors",
+    "strength": 1,
+    "ego_lora": "ego_adapter_comfy.safetensors",
+    "ego_strength": 1
+   }
+  },
+  {
+   "id": "39",
+   "type": "GetVideoComponents",
+   "pos": [
+    1260,
+    640
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 11,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "VIDEO",
+     "link": 3
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      4
+     ]
+    },
+    {
+     "localized_name": "AUDIO",
+     "name": "AUDIO",
+     "type": "AUDIO",
+     "links": []
+    },
+    {
+     "localized_name": "FLOAT",
+     "name": "FLOAT",
+     "type": "FLOAT",
+     "links": []
+    },
+    {
+     "localized_name": "COMBO",
+     "name": "COMBO",
+     "type": "COMBO",
+     "links": []
+    },
+    {
+     "localized_name": "COMBO",
+     "name": "COMBO",
+     "type": "COMBO",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "GetVideoComponents"
+   },
+   "widgets_values": [],
+   "widgets_values_named": {}
+  },
+  {
+   "id": "61",
+   "type": "Exo2EgoCodecOPSD",
+   "pos": [
+    0,
+    960
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 12,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "options",
+     "name": "options",
+     "type": "EXO2EGO_OPTIONS",
+     "link": 25
+    },
+    {
+     "localized_name": "codec_pruning",
+     "name": "codec_pruning",
+     "type": "COMBO",
+     "widget": {
+      "name": "codec_pruning"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "drop_rate",
+     "name": "drop_rate",
+     "type": "INT",
+     "widget": {
+      "name": "drop_rate"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "EXO2EGO_OPTIONS",
+     "name": "EXO2EGO_OPTIONS",
+     "type": "EXO2EGO_OPTIONS",
+     "links": [
+      12
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Exo2EgoCodecOPSD"
+   },
+   "widgets_values": [
+    "default",
+    66
+   ],
+   "widgets_values_named": {
+    "codec_pruning": "default",
+    "drop_rate": 66
+   }
+  },
+  {
+   "id": "62",
+   "type": "Exo2EgoAttentionMode",
+   "pos": [
+    420,
+    960
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 13,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 26
+    },
+    {
+     "localized_name": "attention",
+     "name": "attention",
+     "type": [
+      "sage",
+      "torch"
+     ],
+     "widget": {
+      "name": "attention"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "MODEL",
+     "name": "MODEL",
+     "type": "MODEL",
+     "links": [
+      14,
+      16
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Exo2EgoAttentionMode"
+   },
+   "widgets_values": [
+    "sage"
+   ],
+   "widgets_values_named": {
+    "attention": "sage"
+   }
+  },
+  {
+   "id": "8",
+   "type": "BasicScheduler",
+   "pos": [
+    840,
+    960
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 14,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 16
+    },
+    {
+     "localized_name": "scheduler",
+     "name": "scheduler",
+     "type": "COMBO",
+     "widget": {
+      "name": "scheduler"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "steps",
+     "name": "steps",
+     "type": "INT",
+     "widget": {
+      "name": "steps"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "denoise",
+     "name": "denoise",
+     "type": "FLOAT",
+     "widget": {
+      "name": "denoise"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "SIGMAS",
+     "name": "SIGMAS",
+     "type": "SIGMAS",
+     "links": [
+      20
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BasicScheduler"
+   },
+   "widgets_values": [
+    "simple",
+    8,
+    1
+   ],
+   "widgets_values_named": {
+    "scheduler": "simple",
+    "steps": 8,
+    "denoise": 1
+   }
+  },
+  {
+   "id": "90",
+   "type": "ExoSaveAVLatent",
+   "pos": [
+    1260,
+    960
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 15,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "latent",
+     "name": "latent",
+     "type": "LATENT",
+     "link": 27
+    },
+    {
+     "localized_name": "filename_prefix",
+     "name": "filename_prefix",
+     "type": "STRING",
+     "widget": {
+      "name": "filename_prefix"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "STRING",
+     "name": "STRING",
+     "type": "STRING",
+     "links": [
+      22
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ExoSaveAVLatent"
+   },
+   "widgets_values": [
+    "EXO2EGO_protected_c1"
+   ],
+   "widgets_values_named": {
+    "filename_prefix": "EXO2EGO_protected_c1"
+   }
+  },
+  {
+   "id": "10",
+   "type": "VAEDecode",
+   "pos": [
+    0,
+    1280
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 16,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "samples",
+     "name": "samples",
+     "type": "LATENT",
+     "link": 22
+    },
+    {
+     "localized_name": "vae",
+     "name": "vae",
+     "type": "VAE",
+     "link": 23
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      24
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "VAEDecode"
+   },
+   "widgets_values": [],
+   "widgets_values_named": {}
+  },
+  {
+   "id": "14",
+   "type": "BasicGuider",
+   "pos": [
+    420,
+    1280
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 17,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "model",
+     "name": "model",
+     "type": "MODEL",
+     "link": 14
+    },
+    {
+     "localized_name": "conditioning",
+     "name": "conditioning",
+     "type": "CONDITIONING",
+     "link": 15
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "GUIDER",
+     "name": "GUIDER",
+     "type": "GUIDER",
+     "links": [
+      18
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "BasicGuider"
+   },
+   "widgets_values": [],
+   "widgets_values_named": {}
+  },
+  {
+   "id": "49",
+   "type": "Exo2EgoEncode",
+   "pos": [
+    840,
+    1280
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 18,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "options",
+     "name": "options",
+     "type": "EXO2EGO_OPTIONS",
+     "link": 12
+    },
+    {
+     "localized_name": "clip",
+     "name": "clip",
+     "type": "CLIP",
+     "link": 13
+    },
+    {
+     "localized_name": "cpu_offload",
+     "name": "cpu_offload",
+     "type": "COMBO",
+     "widget": {
+      "name": "cpu_offload"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "latent_w_mult",
+     "name": "latent_w_mult",
+     "type": "FLOAT",
+     "widget": {
+      "name": "latent_w_mult"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "latent_h_mult",
+     "name": "latent_h_mult",
+     "type": "FLOAT",
+     "widget": {
+      "name": "latent_h_mult"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "prompt",
+     "name": "prompt",
+     "type": "STRING",
+     "widget": {
+      "name": "prompt"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "CONDITIONING",
+     "name": "CONDITIONING",
+     "type": "CONDITIONING",
+     "links": [
+      15
+     ]
+    },
+    {
+     "localized_name": "LATENT",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      21
+     ]
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Exo2EgoEncode"
+   },
+   "widgets_values": [
+    "default",
+    1.0,
+    1.0,
+    "crossview. First-person egocentric view."
+   ],
+   "widgets_values_named": {
+    "cpu_offload": "default",
+    "latent_w_mult": 1.0,
+    "latent_h_mult": 1.0,
+    "prompt": "crossview. First-person egocentric view."
+   }
+  },
+  {
+   "id": "40",
+   "type": "ImageResizeKJv2",
+   "pos": [
+    1260,
+    1280
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 19,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "image",
+     "name": "image",
+     "type": "IMAGE",
+     "link": 4
+    },
+    {
+     "localized_name": "width",
+     "name": "width",
+     "type": "INT",
+     "link": 5
+    },
+    {
+     "localized_name": "height",
+     "name": "height",
+     "type": "INT",
+     "link": 6
+    },
+    {
+     "localized_name": "upscale_method",
+     "name": "upscale_method",
+     "type": [
+      "nearest-exact",
+      "bilinear",
+      "area",
+      "bicubic",
+      "lanczos",
+      "bicubic_antialias",
+      "lanczos_antiring",
+      "ssim_downscale",
+      "nvidia_rtx_vsr"
+     ],
+     "widget": {
+      "name": "upscale_method"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "keep_proportion",
+     "name": "keep_proportion",
+     "type": [
+      "stretch",
+      "resize",
+      "pad",
+      "pad_edge",
+      "pad_edge_pixel",
+      "crop",
+      "pillarbox_blur",
+      "total_pixels"
+     ],
+     "widget": {
+      "name": "keep_proportion"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pad_color",
+     "name": "pad_color",
+     "type": "STRING",
+     "widget": {
+      "name": "pad_color"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "crop_position",
+     "name": "crop_position",
+     "type": [
+      "center",
+      "top",
+      "bottom",
+      "left",
+      "right"
+     ],
+     "widget": {
+      "name": "crop_position"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "divisible_by",
+     "name": "divisible_by",
+     "type": "INT",
+     "widget": {
+      "name": "divisible_by"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "device",
+     "name": "device",
+     "type": [
+      "cpu",
+      "gpu"
+     ],
+     "widget": {
+      "name": "device"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": [
+      7
+     ]
+    },
+    {
+     "localized_name": "INT",
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      8
+     ]
+    },
+    {
+     "localized_name": "INT",
+     "name": "INT",
+     "type": "INT",
+     "links": [
+      9
+     ]
+    },
+    {
+     "localized_name": "MASK",
+     "name": "MASK",
+     "type": "MASK",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "ImageResizeKJv2"
+   },
+   "widgets_values": [
+    1280,
+    1280,
+    "lanczos",
+    "resize",
+    "0, 0, 0",
+    "center",
+    64,
+    "cpu"
+   ]
+  },
+  {
+   "id": "32",
+   "type": "Exo2EgoPrepare",
+   "pos": [
+    0,
+    1600
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 20,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "video",
+     "name": "video",
+     "type": "IMAGE",
+     "link": 7
+    },
+    {
+     "localized_name": "width",
+     "name": "width",
+     "type": "INT",
+     "link": 8
+    },
+    {
+     "localized_name": "height",
+     "name": "height",
+     "type": "INT",
+     "link": 9
+    },
+    {
+     "localized_name": "vae",
+     "name": "vae",
+     "type": "VAE",
+     "link": 10
+    },
+    {
+     "localized_name": "person_mask",
+     "name": "person_mask",
+     "type": "MASK",
+     "link": 11
+    },
+    {
+     "localized_name": "person_id",
+     "name": "person_id",
+     "type": "INT",
+     "widget": {
+      "name": "person_id"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "start_frame",
+     "name": "start_frame",
+     "type": "INT",
+     "widget": {
+      "name": "start_frame"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "frames",
+     "name": "frames",
+     "type": "INT",
+     "widget": {
+      "name": "frames"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "ego_fov",
+     "name": "ego_fov",
+     "type": "FLOAT",
+     "widget": {
+      "name": "ego_fov"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "scale_down_mp",
+     "name": "scale_down_mp",
+     "type": "FLOAT",
+     "widget": {
+      "name": "scale_down_mp"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "scene_chunks",
+     "name": "scene_chunks",
+     "type": "INT",
+     "widget": {
+      "name": "scene_chunks"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "pi3x_mp",
+     "name": "pi3x_mp",
+     "type": "FLOAT",
+     "widget": {
+      "name": "pi3x_mp"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "data_root",
+     "name": "data_root",
+     "type": "STRING",
+     "widget": {
+      "name": "data_root"
+     },
+     "link": null
+    },
+    {
+     "localized_name": "estimate_fov",
+     "name": "estimate_fov",
+     "type": "BOOLEAN",
+     "widget": {
+      "name": "estimate_fov"
+     },
+     "link": null
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "EXO2EGO_OPTIONS",
+     "name": "EXO2EGO_OPTIONS",
+     "type": "EXO2EGO_OPTIONS",
+     "links": [
+      25
+     ]
+    },
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": []
+    },
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": []
+    },
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": []
+    },
+    {
+     "localized_name": "IMAGE",
+     "name": "IMAGE",
+     "type": "IMAGE",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "Exo2EgoPrepare"
+   },
+   "widgets_values": [
+    1,
+    0,
+    73,
+    1280,
+    1280,
+    100,
+    0,
+    1,
+    0.255,
+    "",
+    false
+   ]
+  },
+  {
+   "id": "9",
+   "type": "SamplerCustomAdvanced",
+   "pos": [
+    420,
+    1600
+   ],
+   "size": [
+    340,
+    180
+   ],
+   "flags": {},
+   "order": 21,
+   "mode": 0,
+   "inputs": [
+    {
+     "localized_name": "noise",
+     "name": "noise",
+     "type": "NOISE",
+     "link": 17
+    },
+    {
+     "localized_name": "guider",
+     "name": "guider",
+     "type": "GUIDER",
+     "link": 18
+    },
+    {
+     "localized_name": "sampler",
+     "name": "sampler",
+     "type": "SAMPLER",
+     "link": 19
+    },
+    {
+     "localized_name": "sigmas",
+     "name": "sigmas",
+     "type": "SIGMAS",
+     "link": 20
+    },
+    {
+     "localized_name": "latent_image",
+     "name": "latent_image",
+     "type": "LATENT",
+     "link": 21
+    }
+   ],
+   "outputs": [
+    {
+     "localized_name": "LATENT",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": [
+      27
+     ]
+    },
+    {
+     "localized_name": "LATENT",
+     "name": "LATENT",
+     "type": "LATENT",
+     "links": []
+    }
+   ],
+   "properties": {
+    "Node name for S&R": "SamplerCustomAdvanced"
+   },
+   "widgets_values": [],
+   "widgets_values_named": {}
+  },
+  {
+   "id": 91,
+   "type": "MarkdownNote",
+   "pos": [
+    3300,
+    40
+   ],
+   "size": [
+    460,
+    620
+   ],
+   "flags": {},
+   "order": 22,
+   "mode": 0,
+   "inputs": [],
+   "outputs": [],
+   "properties": {
+    "Node name for S&R": "MarkdownNote"
+   },
+   "widgets_values": [
+    "## EXO2EGO — 4090 recipe, PROTECTED-CHAIN CHUNK 1 of N (first chunk, no carry)\n\nWHAT: Third-person -> first-person (exo-to-ego) video via MiniMax H3 Ref2VA (siraxe Exo2Ego pack, 4090 handoff recipe):\ngeometry prepare (pi3x/SAM3/SAM3D/MoGe) -> Qwen3VL-32B conditioning -> 8-step DMD turbo sampling with CodecOPSD\ncodec pruning (drop 66) + ego-adapter token LoRA + SageAttention -> VAE decode -> MP4 (24 fps).\nRecipe source: E:\\minimax_workflow\\Exo2Ego_agent_handoff_EN (his measured 78-min/13-chunk 4090 run; same stack, his exact params).\n\nNODE MAP:\n MODEL STACK: UNETLoader (H3 ref2va int8-convrot) -> Exo2EgoCodecOPSDLoRA (CodecOPSD @1 + ego_adapter @1)\n              -> LoraLoaderModelOnly (DMD 8-step turbo @1) -> Exo2EgoAttentionMode (sage)\n PREPARE:     LoadVideo -> GetVideoComponents -> ImageResizeKJv2 (1280) -> Exo2EgoPrepare (73f, fov 100, pi3x 0.255)\n              + LoadImage (person mask: EXACTLY ONE person on the window's first frame) -> person_mask\n ENCODE:      Exo2EgoCodecOPSD (drop_rate 66) -> Exo2EgoEncode (Qwen: \"crossview. First-person egocentric view.\")\n SAMPLER:     RandomNoise (189 fixed) + BasicScheduler (simple, 8 steps, denoise 1) + euler + SamplerCustomAdvanced\n OUTPUT:      ExoSaveAVLatent (protected latent for the next chunk) -> VAEDecode -> VHS_VideoCombine (24 fps)\n\nKEY PARAMS: 1280x1280 generation (final assembly crops 1280x720) · 73 px frames/chunk · 8 steps · denoise 1 · seed 189 FIXED · sage attention\nKNOWN GAPS (author steps, in order):\n 1. LoadVideo: pick the clip + window (standing target: mbappe_2nd_goal_arsenal_konsa_official.mp4; window choice is yours).\n 2. LoadImage: paint EXACTLY ONE person on the window's FIRST frame (MaskEditor), connect as person_mask.\n 3. Queue this chunk. Then open the CHAIN file for chunk 2+ and enter the saved latent filename\n    (output/exo2ego_protected_latents/EXO2EGO_protected_c1_*.safetensors) in its Exo2Ego Load AV Latent node.\nSTATUS: BUILT 2026-12-18 · VALIDATED pending · T949 pending · QUEUED (run window 06:00-18:00 IST, D493)\n"
+   ]
+  }
+ ],
+ "links": [
+  [
+   1,
+   "3",
+   0,
+   "27",
+   0,
+   "MODEL"
+  ],
+  [
+   2,
+   "27",
+   0,
+   "21",
+   0,
+   "MODEL"
+  ],
+  [
+   3,
+   "38",
+   0,
+   "39",
+   0,
+   "VIDEO"
+  ],
+  [
+   4,
+   "39",
+   0,
+   "40",
+   0,
+   "IMAGE"
+  ],
+  [
+   5,
+   "18",
+   0,
+   "40",
+   1,
+   "INT"
+  ],
+  [
+   6,
+   "18",
+   0,
+   "40",
+   2,
+   "INT"
+  ],
+  [
+   7,
+   "40",
+   0,
+   "32",
+   0,
+   "IMAGE"
+  ],
+  [
+   8,
+   "40",
+   1,
+   "32",
+   1,
+   "INT"
+  ],
+  [
+   9,
+   "40",
+   2,
+   "32",
+   2,
+   "INT"
+  ],
+  [
+   10,
+   "4",
+   0,
+   "32",
+   3,
+   "VAE"
+  ],
+  [
+   11,
+   "60",
+   1,
+   "32",
+   4,
+   "MASK"
+  ],
+  [
+   12,
+   "61",
+   0,
+   "49",
+   0,
+   "EXO2EGO_OPTIONS"
+  ],
+  [
+   13,
+   "29",
+   0,
+   "49",
+   1,
+   "CLIP"
+  ],
+  [
+   14,
+   "62",
+   0,
+   "14",
+   0,
+   "MODEL"
+  ],
+  [
+   15,
+   "49",
+   0,
+   "14",
+   1,
+   "CONDITIONING"
+  ],
+  [
+   16,
+   "62",
+   0,
+   "8",
+   0,
+   "MODEL"
+  ],
+  [
+   17,
+   "5",
+   0,
+   "9",
+   0,
+   "NOISE"
+  ],
+  [
+   18,
+   "14",
+   0,
+   "9",
+   1,
+   "GUIDER"
+  ],
+  [
+   19,
+   "7",
+   0,
+   "9",
+   2,
+   "SAMPLER"
+  ],
+  [
+   20,
+   "8",
+   0,
+   "9",
+   3,
+   "SIGMAS"
+  ],
+  [
+   21,
+   "49",
+   1,
+   "9",
+   4,
+   "LATENT"
+  ],
+  [
+   22,
+   "90",
+   0,
+   "10",
+   0,
+   "STRING"
+  ],
+  [
+   23,
+   "4",
+   0,
+   "10",
+   1,
+   "VAE"
+  ],
+  [
+   24,
+   "10",
+   0,
+   "12",
+   0,
+   "IMAGE"
+  ],
+  [
+   25,
+   "32",
+   0,
+   "61",
+   0,
+   "EXO2EGO_OPTIONS"
+  ],
+  [
+   26,
+   "21",
+   0,
+   "62",
+   0,
+   "MODEL"
+  ],
+  [
+   27,
+   "9",
+   0,
+   "90",
+   0,
+   "LATENT"
+  ]
+ ],
+ "groups": [],
+ "config": {},
+ "extra": {},
+ "version": 0.4
+}

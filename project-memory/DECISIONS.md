@@ -4051,3 +4051,10 @@ Status: ACTIVE (download in progress, ~69.8% at retirement, ETA ~18-Dec 04:00-05
   - **D518-3 No silent escalation:** each tier (curl → ask → approved browser automation → user manual) is a decision point; stop at the first "ask" tier and wait. No batching multiple decision points into one unapproved run.
 - Reason: production-grade process control (D478–D481 lineage); the agent must be checkpoint-driven, not momentum-driven.
 - Current status: MANDATORY, workspace-wide, all sessions, effective immediately.
+
+
+## D519 — EXO2EGO 4090 HANDOFF RECIPE ADOPTED (2026-12-18 21:5x IST)
+- **Decision (author 20:50: "lets go wth his approach"):** the exo-to-ego lane now runs the 4090 handoff's MEASURED recipe verbatim (siraxe Exo2Ego stack): H3 ref2va int8-convrot base + qwen3vl-32b NVFP4-AWQ + int8-convrot VAE; DMD 8-step turbo @1 + CodecOPSD @1 (drop 66) + ego_adapter @1; SageAttention; 8 steps euler/simple denoise 1; seed 189 (his); 73 px frames/chunk, 51 px stride (22 px overlap); PROTECTED latent carry chain (7 latent frames boundary = his torch.equal-validated 7/22).
+- **Supersedes:** our 12-14 kit config (50 steps, eager torch attention, no CodecOPSD, no protected chain) — the 4 proven gaps from the 12-18 20:5x analysis are all closed by this stack.
+- **Local re-implementations (evidence in EXPERIMENTS 12-18 21:5x):** ExoProtectedBridge pack (5 nodes incl. ExoSave/LoadAVLatent (LATENT,STRING) passthrough contract) + Exo2EgoAttentionMode via core `set_model_optimized_attention` override; core patches from the pack applied (backups `*.bak_pre_exo2ego` — RE-APPLY after any ComfyUI update).
+- **Status:** BUILT + VALIDATED 0/0 (A56 22n / A57 25n) + T949 + QUEUED for author run 06:00-18:00 IST (D493). Verdict pending author's first run.
