@@ -4020,3 +4020,7 @@ Status: ACTIVE (download in progress, ~69.8% at retirement, ETA ~18-Dec 04:00-05
 - Canonical lane UNCHANGED: brain @8112 = this MXFP8 pack on basalt v0.7.3 (D:\basalt\basalt-v0.7.3-windows-x64\bin\basalt.exe) + --temperature 0.2 (start_basalt_8112.bat).
 - Base NVFP4 (Qwen4-35B-A3B-NVFP4.basalt, 46.18 GB) + start_basalt_8112_qwen4_old.bat KEPT until bench (250 t/s floor) + A/B confirm.
 - D498 (terminal-only tracking) served the full completion window as sole owner; DSH watch stayed retired; zero manual interventions.
+## D499 (2026-12-18 07:5x IST, author) - QWEN4 @8112 LAN NAMING = QUANT NAME
+- Convention (author): bats named after the QUANT, not "old/canonical". Qwen4 lane: **max** = MXFP8 8-bit experts (Qwen4-35B-A3B-MXFP8.basalt, 57.62 GiB, CANONICAL per D495) · **q4** = NVFP4 4-bit experts (Qwen4-35B-A3B-NVFP4.basalt, 46.18 GiB, A/B fallback). The Q6_K tensors in both packs are the dense/attn blocks (verified per-tensor), NOT the experts - the packs differ on the experts axis (8-bit vs 4-bit).
+- Files: D:\basalt\start_basalt_max_8112.bat (was start_basalt_8112.bat) · D:\basalt\start_basalt_q4_8112.bat (was start_basalt_8112_qwen4_old.bat) · shortcuts + bench hints + DSH profile (qwen4-basalt) updated same turn.
+- Status: ACTIVE. History entries naming the Swift pack stay as historical records (the Swift lane was the 12-12 canonical, deleted 12-17 00:0x per D495a).
