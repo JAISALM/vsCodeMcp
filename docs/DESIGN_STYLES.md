@@ -13,8 +13,14 @@
 | **heygen-com/hyperframes** | open-source HTML→deterministic-MP4 editor (the engine we ALREADY use) | web-tech motion graphics — any style expressible in HTML/SVG/GSAP; ~450-block catalog | **PRIMARY engine** for CH1 + CH2 2D/2.5D |
 | **gokayfem/shader-skills** | GLSL/Shadertoy procedural-shader skill (275 fns, 25 modules, bundler+checker, 43 studies) | procedural / shader art: raymarch, noise, water, atmosphere, SDF | atmosphere + abstract background layers (not character animation) |
 | **XiaoyeCodes/code-animation-prompts** | 341 style prompts + 196 reference stills + 10 series (particles, neon, ink-wash, paper-cut, comic, cinematic, Chinese, magazine, Oscar-film refs) + offline style-picker | a **STYLE CATALOG** (prompt library) — the "list down the design style" source | style reference feeding the build-agent's picker |
-| **remotion-dev/skills** | Remotion (React→video) agent skills | React-component video (alternative engine) | not our current lane; revisit only if we want React comps |
+| **remotion-dev/skills** | Remotion (React→video) agent skills | React-component video + `@remotion/three` 3D | **OUR football + Thames 3D-story lane** — `D:\models\shorts\remotion` (remotion 4.0.547 + @remotion/three + three + @react-three/fiber); Football2D / BarcaFull / Thames V1-V2 built here; finn-x-blender-mcp skill rides it |
 | **voyager-so/vork** | 3D/VFX/motion-graphics engine (code→scene→GPU render; path tracing, fluids, fire, terrain, 2D titles) | 3D / VFX hero shots; fast 2D exports | 3D/VFX hero shots (alt to Blender/ComfyUI) |
+
+## 1b. Engine map (two engines, both live)
+
+- **HyperFrames** (HTML→MP4) = CH1 doodle/dawn + CH2 2D/2.5D. Our primary 2D/2.5D engine.
+- **Remotion + Three.js** (React→MP4, `@react-three/fiber`) = football (Football2D / BarcaFull) + Thames 3D-story lane + finn-x-blender-mcp skill. Our 3D/story engine.
+- **Qwen-SVG** = generation reference (writes SVG + motion + audio as code); feeds either engine's SVG lane.
 
 ## 2. The design-style catalog (the list)
 

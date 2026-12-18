@@ -5215,3 +5215,8 @@
 - Repos surveyed (raw READMEs only, slow-net safe): Qwen-SVG (unified vision+lang+audio as SVG code, model lane) · hyperframes (our engine) · shader-skills (GLSL procedural atmosphere) · code-animation-prompts (341-style catalog + picker) · remotion-dev/skills (React engine, alt) · vork (3D/VFX engine).
 - BUILT docs/DESIGN_STYLES.md = style catalog (S1 ink/doodle, S2 dawn/2.5D, S3 flat-2D story cast [CH2], S4 shader atmosphere, S5 particle/neon/code-anim, S6 3D/VFX, S7 code-SVG) + build-agent ask-protocol (plot -> present 2-4 styles -> author picks -> build -> frame review -> render -> gates). Wired into CH1 + CH2 boards.
 - CH2 setup status: board LOCKED 12-12, spec S1-S7 done, ledger path set, voice lane (edge-tts Sobhana/Midhun) tested 8/8, PP done, refs deep-dived. Pending author gates: first script (his), listen verdict (his). Agent-pending: ML news source -> RAG (item 3).
+## 2026-12-18 10:0x IST - CORRECTION: Remotion IS a live lane (author caught my error)
+- Author: "we do have remotion also, check other channel details, i think the football one had remotion graphics." CONFIRMED.
+- Remotion lives at D:\models\shorts\remotion (remotion 4.0.547 + @remotion/cli + @remotion/three + three 0.187 + @react-three/fiber 9.8.2). Football graphics = Football2D + BarcaFull (Remotion). Thames V1/V2 3D story shorts = Remotion+Three.js (D384 bake-off, V2 won). finn-x-blender-mcp skill rides Remotion+Three.js.
+- Engine map (two engines): HyperFrames = CH1/CH2 2D/2.5D; Remotion+Three.js = football + Thames 3D-story + finn-x. Qwen-SVG = generation reference (SVG+motion+audio as code).
+- Corrected docs/DESIGN_STYLES.md (remotion row = live lane; added engine-map section).
