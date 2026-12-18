@@ -2479,3 +2479,14 @@ in `krea2_1click_dataset.json` (node 72) for the 20-image dataset.
 - Alternative (1 widget): scale 1.4 -> 1888x1072 (2.0 MP, closer to Claire's 1952x1088).
 - 2K/4K tier if 2MP insufficient: LTX-2.5 2x (Claire's 16GB workflow; our LTX25UltimateUpscale node; F:\ltx2.5 kit) - overnight tier (1yguu47: 45 min/3 s on 5060 Ti).
 - Optional polish: DLSS5 1x DLAA i80 (pack + runtime install pending author call).
+
+## first_movie_test_photo_krea2_jaisal_zidhan_v3_T1_rawbase (12-18) — BUILT + VALIDATED 0/0 (20/20 converted) + T949 OK — QUEUED (author run)
+- Purpose: v3 photo artifact root-cause test 1/2 (12-18 "pastel/damaged" outputs; clean control ff8144a1_000.png = same lane without char LoRA, so delta = v3 char LoRA; training data clean 41-80 author-verified; triggers MATCH jaiv3/zidv3 per executed config.yaml).
+- Structure: v3-v01 lane with UNET = krea2_raw_bf16 (the v3 LoRAs training base) + turbo LoRA 950/951 REMOVED (links 3/4/15/16 replaced by 991/992 UNET to realism direct) + KSampler 28 steps/cfg 3.5/euler-normal. char v3 @1.0 (972/973), realism @0.8, NegPiP, seeds 820/821 fixed, 1440x2560, prompts jaiv3/zidv3. 21 nodes/26 links, last_link_id 992.
+- Verdict target: CLEAN = raw to turbo transfer is ROOT CAUSE = retrain v3 on krea2_turbo_bf16 (25 GB on disk, main tree) or adopt raw lane. STILL BAD = run T2 (content/strength cause).
+- Registry A36. Doc box node 974 (D480 full).
+
+## first_movie_test_photo_krea2_jaisal_zidhan_v3_T2_char060 (12-18) — BUILT + VALIDATED 0/0 (22/22 converted) + T949 OK — QUEUED (author run)
+- Purpose: v3 photo artifact root-cause test 2/2 — v3-v01 byte-identical EXCEPT char LoRA strength 1.0 to 0.6 (nodes 972/973) + T2 save prefixes.
+- Verdict target: improved = strength amplification confirmed = 0.6-0.7 working band (zero retrain). SAME = strength ruled out = T1 is the answer.
+- Registry A37. Doc box node 974 (D480 full).
