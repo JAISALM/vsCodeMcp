@@ -5158,3 +5158,7 @@
 - Author on B1/B2: "colors are off ... go with different color [for sadness]" + "animations looks off" + "i see a doodle of fish too in first two".
 - Fixes: night #17132e(warm indigo) -> #2a3844 cold slate-blue (sadness tone); plates -> #22303c; REMOVED the whale outline (read as a fish) - solitude now lone figure + sea swells; kneeling-fig head dark disc -> cream outline ring; added breathing bob; call gesture +/-120 flail -> +/-105 smoother.
 - Re-snapshotted 5/15, presented. AWAITING author: confirm tone + name the specific animation still off (vague "looks off") before delivery render.
+## 2026-12-18 09:1x IST - CH1 v2 author feedback round 2 (the wave)
+- Author: "this is good, but whats the whole wave? we can put the wave inside his brain or near his head, or add a circle with question mark/asterisks/hash symbols".
+- Implemented option A: REMOVED full-width sea (#d-sea + its sway/fade tweens); added #d-mindwave = two small wavy strokes INSIDE the kneeling figure's head ring (the turmoil of the mind) with a subtle undulate tween. Full-width ocean gone; solitude reads clean.
+- Option B (thought-bubble circle with ?/*/#) offered to author as alternative; awaiting his pick + go for delivery render.
