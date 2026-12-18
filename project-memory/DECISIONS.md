@@ -4058,3 +4058,11 @@ Status: ACTIVE (download in progress, ~69.8% at retirement, ETA ~18-Dec 04:00-05
 - **Supersedes:** our 12-14 kit config (50 steps, eager torch attention, no CodecOPSD, no protected chain) — the 4 proven gaps from the 12-18 20:5x analysis are all closed by this stack.
 - **Local re-implementations (evidence in EXPERIMENTS 12-18 21:5x):** ExoProtectedBridge pack (5 nodes incl. ExoSave/LoadAVLatent (LATENT,STRING) passthrough contract) + Exo2EgoAttentionMode via core `set_model_optimized_attention` override; core patches from the pack applied (backups `*.bak_pre_exo2ego` — RE-APPLY after any ComfyUI update).
 - **Status:** BUILT + VALIDATED 0/0 (A56 22n / A57 25n) + T949 + QUEUED for author run 06:00-18:00 IST (D493). Verdict pending author's first run.
+
+### D520 - Exo2Ego lane = ONE-CLICK orchestrator (author "go", 2026-12-18 22:2x)
+- **Date:** 2026-12-18
+- **Decision:** the Exo2Ego lane runs as `utilities\exo2ego_run_full.py` (+ `.bat`) - his 4090 handoff orchestrator adapted 1:1 (auto chunking + protected chain + assembly + RIFE + audio mux). A56/A57 UI workflows retained as manual fallback only.
+- **Reason:** author's 40-min/20s basis = ONE orchestrated run with the 2x trick, not manual per-chunk UI stepping; one-click = fewer author decisions per iteration (trust constraint: evidence + minimal decisions).
+- **Evidence basis:** 6/6 local tests + validate 0/0 x2 live + mask convention closed from pack source + IFNet signature matched (all 12-18 22:0x-22:5x, same turn).
+- **Author inputs (D367 respected - his 3 steps, nothing else):** mask PNG (person white) - close Brain/Brave before run - run .bat in 06:00-18:00 IST (D493).
+- **Status:** QUEUED (A58), verdict pending the author's first in-window run.
