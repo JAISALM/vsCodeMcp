@@ -5252,3 +5252,12 @@
 - Both: validate 0/0 + 0 warn (20/20 + 22/22 converted, converted_from_ui true, no pruning) · T949 sha256-verified in `E:\comfyUi_latest\...\user\default\workflows\movietest\` · registry rows A36/A37 (D478) · D480 doc box in each file (node 974).
 - VERDICT CRITERIA (in doc boxes): T1 CLEAN = raw to turbo transfer is root cause = retrain on krea2_turbo_bf16 (on disk) or raw lane. T1 STILL BAD = content/strength = run T2. T2 improved = 0.6-0.7 band.
 - NEXT: author runs T1 then T2 if needed (D192; D493 window 06:00-18:00, in-window) = verdict = fix phase.
+
+## 2026-12-18 ~12:4x IST (T1/T2 VERDICTS + T3/T5 BUILT — configuration root cause traced, D291)
+- AUTHOR VERDICT (12:2x): T1 = "rawbase is good but we have noise, some issue still persists, its about the configuration only" · T2 = "both generations are bad" · "def not a lora issue, but some settings are really messing it up" · "trained this lora with the setup given by one user or a reddit post, lets get the proper details, and trace it down".
+- TRACE (evidence): session's proven RAW recipe = `workflows\movies\image\krea2_raw_recipe.json` (OP-faithful: r/StableDiffusion "I've trained 100+ Krea 2 character LoRAs" — 4 threads parsed 11-01). Core (branches A/B/C agree): raw bf16 + char @1.0 + [turbo @0.45] + ModelSamplingAuraFlow [5.0, 'flow'] + 16 steps/cfg 2.5/euler/bong_tangent (C: beta57) + wan_2.1_vae + 832x1216 + anti-plastic negative. T1 was missing ALL of: AuraFlow / cfg 2.5 / 16 steps / bong_tangent / wan VAE / turbo @0.45 = the noise.
+- DELIVERED (both 0/0 + 0 warn + 24/24 + T949 sha256 + live-verified: AuraFlow core node, bong_tangent in live scheduler enum, wan_2.1_vae in live vae list):
+  - T3 (A38): v3-v01 lane + proven RAW recipe @832x1216 (OP-verified size) — `..._v3_T3_rawrecipe.json`
+  - T5 (A39): T3 recipe @1440x2560 (production size) — `..._v3_T5_rawrecipe1440.json`
+- BUILD BUG (fixed): inserted AuraFlow without retargeting KSampler inputs[0].link (6/18 -> 993/994) = AuraFlow PRUNED (2 warnings). Fixed + re-validated clean. RULE: mid-chain model insertion must retarget downstream node's inputs[].link; validate pruning warnings = detection, never ignore.
+- NEXT: author runs T3 (Jaisal+Zidane in one file) -> if clean: T5 (size check) -> PRODUCTION PHOTO LANE = T3/T5 recipe -> M1 photo pick -> video. If T3 still noisy: Rebalance / anti-plastic negative / beta57 tier (all named in ref file).
