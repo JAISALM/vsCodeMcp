@@ -44,3 +44,4 @@
 - Full channel doc + stage contract: `docs/PRADHAANA_PRASHNAM.md`
 - Open items: `docs/OPEN_ITEMS.md` §2
 - Shared rules/tools: `docs/channels/SESSION_PROTOCOL.md`
+- Design styles + build-agent ask-protocol (common CH1+CH2): `docs/DESIGN_STYLES.md`

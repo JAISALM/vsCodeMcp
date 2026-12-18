@@ -48,3 +48,4 @@
 - Architecture v2 (Qwen-4 handover brief): `docs/ARCHITECTURE_CH1_LEARNHADITH.md`
 - Open items sheet: `docs/OPEN_ITEMS.md` §1
 - Shared rules/tools: `docs/channels/SESSION_PROTOCOL.md`
+- Design styles + build-agent ask-protocol (common CH1+CH2): `docs/DESIGN_STYLES.md`

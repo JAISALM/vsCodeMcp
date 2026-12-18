@@ -5210,3 +5210,8 @@
 - Author: "give me the path, im going to upload it soon on the channels, now we have 2 videos, we will start our upload on december 26th".
 - Upload paths: V1 6:42 = data\lesson\bakeoff\2026-12-08_6-42\d_visual_6_42.mp4 (locked style-1 dawn film; doodle alternate d_doodle_6_42.mp4). V2 21:87 = data\lesson\bakeoff\2026-12-18_21-87\21-87_doodle_v4.mp4 (final, complete dua).
 - UPLOAD START = 2026-12-26 (author's date). 8 accounts EN+ML x YT/IG/FB/X.
+## 2026-12-18 09:5x IST - CH2 setup + design-style catalog + build-agent (6 repos surveyed)
+- Author: work on CH2 (pradhaana_prashnam); check 6 repos (slow net 200kb/s); list design styles; agent should ASK which way to build per plot; common CH1+CH2; CH2 not doodle (uses animation per refs); construct CH2 setup completely today.
+- Repos surveyed (raw READMEs only, slow-net safe): Qwen-SVG (unified vision+lang+audio as SVG code, model lane) · hyperframes (our engine) · shader-skills (GLSL procedural atmosphere) · code-animation-prompts (341-style catalog + picker) · remotion-dev/skills (React engine, alt) · vork (3D/VFX engine).
+- BUILT docs/DESIGN_STYLES.md = style catalog (S1 ink/doodle, S2 dawn/2.5D, S3 flat-2D story cast [CH2], S4 shader atmosphere, S5 particle/neon/code-anim, S6 3D/VFX, S7 code-SVG) + build-agent ask-protocol (plot -> present 2-4 styles -> author picks -> build -> frame review -> render -> gates). Wired into CH1 + CH2 boards.
+- CH2 setup status: board LOCKED 12-12, spec S1-S7 done, ledger path set, voice lane (edge-tts Sobhana/Midhun) tested 8/8, PP done, refs deep-dived. Pending author gates: first script (his), listen verdict (his). Agent-pending: ML news source -> RAG (item 3).
