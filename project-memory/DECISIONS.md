@@ -4015,3 +4015,8 @@ Status: ACTIVE (download in progress, ~69.8% at retirement, ETA ~18-Dec 04:00-05
   - `MOVIE_TEST_M2__reca__2k__v01` → **`first_movie_test_upscale_reca_2k_v01`** (0/0 4/4)
   - `MOVIE_TEST_M3__seedvr2__3b__2k__v01` → **`first_movie_test_upscale_seedvr2_3b_2k_v01`** (0/0 9/9)
 - **SCOPE:** our lanes only — the author's own saved lanes (k2d / combo / duo / quad / v2 / v3 lanes) keep his names (they are his files).
+## D495 ADDENDUM (2026-12-18 07:25 IST) - MXFP8 pack DELIVERED + VERIFIED
+- Qwen4-35B-A3B-MXFP8.basalt completed 2026-12-18 ~07:1x IST after ~32.5 h (ISP quota throttle + one auto-recovered curl-56 cut). Byte-exact 61,871,688,510 + BASALTMF v2 header parse PASS (19 sections, 902 tensors, experts 33.2 GB = 8-bit).
+- Canonical lane UNCHANGED: brain @8112 = this MXFP8 pack on basalt v0.7.3 (D:\basalt\basalt-v0.7.3-windows-x64\bin\basalt.exe) + --temperature 0.2 (start_basalt_8112.bat).
+- Base NVFP4 (Qwen4-35B-A3B-NVFP4.basalt, 46.18 GB) + start_basalt_8112_qwen4_old.bat KEPT until bench (250 t/s floor) + A/B confirm.
+- D498 (terminal-only tracking) served the full completion window as sole owner; DSH watch stayed retired; zero manual interventions.

@@ -6387,3 +6387,29 @@ Window: last 2 day(s) (2026-12-15 .. 2026-12-16)
 
 NONE CAPTURED this window.
 
+## 2026-12-18 (auto - VsCodeMcp-BatchDaily)
+- community watch: reddit 50+: 0; hf trending: 0; hf downloads: 0; datasets: 0; civitai: 0; x: 0
+# Weekly watch — 2026-12-18
+Window: last 2 day(s) (n/a .. n/a)
+
+## Reddit — 0 posts with 50+ upvotes
+
+NONE CAPTURED in window — Reddit sources walled (see digest logs). Daily run retries automatically.
+
+## HuggingFace trending models — 0
+
+
+## HuggingFace top-download models — 0
+
+
+## HuggingFace trending datasets — 0
+
+
+## X accounts — 0
+
+NONE CAPTURED (HTTP 429 engine-blocked — best-effort source).
+
+## Civitai — 0 items (hot/newest/ComfyWorkflows/new LoRAs)
+
+NONE CAPTURED this window.
+
