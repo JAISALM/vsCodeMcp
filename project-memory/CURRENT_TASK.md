@@ -5188,3 +5188,8 @@
 - ffprobe gate D240 PASS (duration 40.000000, 1080x1920, 30/1, aac 2ch).
 - MANIFEST.md written (beats, audio, pending gates). Presented mp4 + manifest to author.
 - PENDING author gates: EN/ML captions wording (author approves ML) + author upload to 8 accounts.
+## 2026-12-18 09:1x IST - CH1 v2 message restructure (depth: hook + Quran-says + answer)
+- Author picked Variant A base but: "better lines, mention quran says, ask the question to the user first (pain/depressed) or they skip" + selected Emotional pacing + Deeper wording + Add a layer.
+- New message: B1 hook "Do you feel pain? Depression?" / "Stay - the Quran answers the dark." ; B2 "The Quran says: Yunus called -" / dua transliteration ; B3 verse two frames + cite ; B4 "He heard him. He hears you." / "No darkness is the last word." (reflection layer).
+- Pacing: flow per bumped (0.30-0.34 -> 0.36-0.40) for slower word-land.
+- Presented 4-beat contact sheet. AWAITING author go for re-render.
