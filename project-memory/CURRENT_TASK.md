@@ -5183,3 +5183,8 @@
 - Confirmed sequential pop-in (3/4.4/5.8s). Added pop SFX: synthesized assets/pop.wav (make_pop.py, stdlib wave, 120ms decaying sine sweep 900->300Hz) + 3 <audio> clips (pop1/2/3 track 3) at 3/4.4/5.8s. SFX not music -> D041 holds.
 - Staggered EXIT: q1 22s, q2 22.6s, q3 23.2s (one after another), replacing group fade.
 - check ok=True. AWAITING author go for delivery render.
+## 2026-12-18 08:57 IST - CH1 VIDEO 2 DELIVERED (21:87-88 doodle)
+- Author: "yeah m deliver the render". Rendered delivery: data\lesson\bakeoff\2026-12-18_21-87\21-87_doodle_v2.mp4 (40.0s, 1080x1920, 30fps, h264+AAC stereo, 4.0MB, -q delivery, 42.2s render).
+- ffprobe gate D240 PASS (duration 40.000000, 1080x1920, 30/1, aac 2ch).
+- MANIFEST.md written (beats, audio, pending gates). Presented mp4 + manifest to author.
+- PENDING author gates: EN/ML captions wording (author approves ML) + author upload to 8 accounts.
