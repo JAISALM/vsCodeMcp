@@ -5174,3 +5174,7 @@
 - Author: "keep the same size, do it in arc instead of stacking; head is round so 3 one right/center/left; popping the ? graphics is the animation target".
 - 3 SAME-SIZE ? (96px) in an arc over the head: left (432,1502 rot-14), center (540,1450), right (648,1502 rot+14), text-anchor middle. Pop = scale 0->1 back.out(2.5) staggered right(3s)->center(4.4s)->left(5.8s); group fade-out 24s with figure.
 - Presented 8/15. AWAITING author go for delivery render.
+## 2026-12-18 09:5x IST - CH1 v2 author feedback round 6 (? arc lowered)
+- Author: "a little bit lower, right above the head, not too close".
+- Lowered the ? arc: center y 1450->1486, left/right y 1502->1538 (rot origins + pop svgOrigins updated to match). Arc now hugs right above the round head with a small gap.
+- Presented 8/15. AWAITING author go for delivery render.
