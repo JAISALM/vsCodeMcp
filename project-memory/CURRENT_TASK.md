@@ -5114,3 +5114,10 @@
 - **M0-K `MOVIE_TEST_M0__krea2__realism_v3__v01` = 0/0 (22/22) + T949 ✓** (k2d base + jaisal_v3/zidhan_v3 @1.0 + triggers jaiv3/zidv3 + r3alism + LoRA chain ENABLED (was bypassed mode 4) + node-side link bookkeeping fixed) — DUAL output Jaisal + Zidhan, one run — author picks → M1 node 149.
 - **M0L (lenovo) = BLOCKED** — `lenovo_krea2.safetensors` missing (not in 87 live LoRAs, not on disk, 3 trees) — author: place file / name path → re-validate same turn.
 - **RUN ORDER (author, in-window, D493):** M0-K → pick → M1 v2 → M2 → (M3 if plastic persists) → verdict → LOCK → D499.
+
+## 06:5x (12-18) — MOST-NATURAL route recovered (D514) — M0-N/M0-NZ built 0/0 (16/16) — RUN NOW (in-window)
+
+- **Author 06:5x:** the 11-01 outputs (ComfyUI_00001/00003) = “the most natural feel we got” — use that workflow; it was abandoned because the TOGGLE (Power Lora Loader) was not working in UI → find similar route.
+- **Recipe extracted (evidence):** krea2_raw + turbo @0.45 + jaisal_v2 @1.0 (jeskv) / zidhan_v2 @1.0 (dlor) + snofs @0.8 + LowRes-Slider @1.1 + 4:3 @ 2MP + 16 steps euler/bong_tangent cfg 2.5 + “low-res mobile photo / amateur candid” prompt + his neg. **Route fix:** PowerLora toggle → plain LoraLoaderModelOnly chain (works in UI).
+- **M0-N `MOVIE_TEST_M0N__krea2_natural__v01` = 0/0 (16/16) + T949 ✓** (Jaisal) · **M0-NZ `MOVIE_TEST_M0NZ__krea2_natural_zidhan__v01` = 0/0 (16/16) + T949 ✓** (Zidhan).
+- **M0 candidate set (author runs + picks):** M0-N / M0-NZ (natural) vs M0-K (v3 stack) — pick → M1 node 149 → M1 v2 → M2 → (M3) → verdict → LOCK → D499.
