@@ -5295,3 +5295,8 @@
 - SKIN VERDICT (author): 832 lane = clean skin + Zidhan correct; 1440×2560 lanes = skin texture issue + Zidhan giant forehead (Jaisal good on both; Jaisal face proportion slightly off on the 832 lane).
 - T15 (A49) = winner + grain-line removal @832×1216 · T16 (A50) = same @1216×1792 (2:3, production-class). Both 0/0 + T949 ✓.
 - AUTHOR: "LETS FIX THAT ONE ALONE AND MOVE ONTO THE VIDEO / UPSCALER PART." NEXT: T15/T16 verdict → photo pick → M1 video (wire photo) → M2/M3 upscalers.
+
+## 2026-12-18 16:1x IST (REAL LENOVO KREA2 LIVE + T17 BUILT)
+- Lenovo = "Lenovo UltraReal" by Danrisi (Civitai 1662740). Local 45 MB file = the QWEN variant (hash A988CEEB = Civitai Qwen version) — why T14 ghosted. REAL Krea2 variant (109 MB, sha 6967840059E5 = published hash) downloaded + header-verified Krea2-native (28 blocks/6144 hidden) + live.
+- T17 (A51) = winner + Lenovo @0.8 + cfg 4.0 (author's own recipe) — 0/0, T949 ✓. T14 + M0L now point at the real file (re-run valid).
+- AUTHOR NEXT: run T17 (real Lenovo) + T15/T16 (skin fix) → pick → M1 video.
