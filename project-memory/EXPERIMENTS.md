@@ -3283,3 +3283,10 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - Staged as `lenovo_krea2.safetensors` (the name used by the M0L lane + the author's own Krea2_jaisal_v2_test PowerLora stack — keep the name lanes already reference, not the source filename). sha256 identical F:→live.
 - M0L lane (M0-K stack + lenovo @1.0) unblocked: 0/0 (24/24). T14 (winner stack + lenovo @1.0, after Krea2-realism-V2 @0.8): 0/0 (25/25). Both T949 sha256 ✓.
 - Open: lenovo trigger unknown (author's test lane prompt shows no lenovo-specific trigger) → if likeness shifts in T14, suspect lenovo/char interaction (strength 0.8 or slot-order swap = next option, author call).
+
+## 2026-12-18 — lenovo_krea2 = FLUX LoRA (incompatible with Krea2 raw) — proven, not suspected
+- Header parse of `lenovo_krea2.safetensors` (source `F:\models_bkp\loras\lenovo.safetensors`, 45 MB): 480 tensors, all `transformer.transformer_blocks.N.attn.{to_q,to_k,to_v,to_out}.N.lora.{down,up}` × 60 blocks, rank 16, hidden 3072. = FLUX-family architecture.
+- krea2_raw_bf16: 28 blocks, `diffusion_model.blocks.N.attn.wq` = 6144×1536 (from the server error: 9437184 el ÷ 6144 = 1536).
+- Server remap (to_q→wq, to_out→wo) failed on dims (3072 ≠ 1536) = the 56 ERROR lines in the T14 run log; k/v adapters had no compatible base. **0 of 240 lenovo adapters effective** → T14 = plain winner recipe (consistent with "270 patches attached" = the 4 Krea2-native LoRAs only).
+- RULE: before wiring any LoRA, parse its header (key naming + hidden dim) against the target base's dims (first block's wq/k/v/ffn). A LoRA with `transformer_blocks`/`to_q` keys = Flux family; `diffusion_model.blocks`/`wq` = Krea2/Qwen-Image family; `model.*` = SD/SDXL. Mismatch = ghost LoRA (silent no-op with optional remap errors) — never assume "it loaded because no hard error".
+- Author's lenovo origin: his Krea2_jaisal_v2_test PowerLora stack (on/off toggle, @1.0) — he believed it Krea2-compatible; the file itself says Flux. His call: find the Flux base it belongs to (flux2_klein_9b candidate from the inventory) or drop it.

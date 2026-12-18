@@ -5289,3 +5289,9 @@
 - LENOVO KREA2 REALISM LORA: found at `F:\models_bkp\loras\lenovo.safetensors` (45 MB) → staged as `lenovo_krea2.safetensors` in live loras (sha256 match) → live-verified. M0L lane UNBLOCKED (0/0, 24/24). T14 = winner + lenovo @1.0 built (A48, 0/0 25/25, T949 ✓).
 - AUTHOR ASKED (15:0x): what changed in T11-T13 vs the winner? → T11 = size only (1440×2560) · T12 = + white-balance negative (yellow) · T13 = + krea2RealVae_v10 (VAE realism) · **T14 = + lenovo_krea2 @1.0 (the realism LoRA he said he actually needs)**.
 - NEXT: author runs T14 (realism LoRA) + T11 (production size) → verdict → photo pick → M1 video.
+
+## 2026-12-18 15:5x IST (T14 LENOVO = GHOST + T15/T16 SKIN FIX BUILT)
+- T14 (lenovo) ran with 56 shape errors = lenovo is a FLUX-architecture LoRA (hidden 3072, 60 blocks, transformer_blocks naming) — NOT loadable on krea2_raw_bf16 (hidden 1536, 28 blocks, wq/wo naming). T14 output = plain winner. Lenovo = usable on Flux-family bases only.
+- SKIN VERDICT (author): 832 lane = clean skin + Zidhan correct; 1440×2560 lanes = skin texture issue + Zidhan giant forehead (Jaisal good on both; Jaisal face proportion slightly off on the 832 lane).
+- T15 (A49) = winner + grain-line removal @832×1216 · T16 (A50) = same @1216×1792 (2:3, production-class). Both 0/0 + T949 ✓.
+- AUTHOR: "LETS FIX THAT ONE ALONE AND MOVE ONTO THE VIDEO / UPSCALER PART." NEXT: T15/T16 verdict → photo pick → M1 video (wire photo) → M2/M3 upscalers.
