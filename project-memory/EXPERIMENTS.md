@@ -3349,3 +3349,9 @@ staged VRAM, graph breaks, output duration/res/audio, and visual quality per rou
 - **LIVE validation:** `validate_workflow` 0/0 errors + 0 warnings ×2 graphs against :8188 (all node classes resolve on the live server incl. the 5 local bridge nodes).
 - **RIFE:** `IFNet(arch_ver='4.0'|'4.7')` + `forward(img0,img1,timestep,scale_list,training,fastmode,ensemble,return_flow)` — his call `model(a,b,alpha,[8,4,2,1],False,True,False)` matches our local `rife_arch.py` exactly; rife49.pth 20MB present.
 - **Conclusion:** all non-GPU stages proven; only remaining variables = GPU VRAM (preflight ≥24 GB gate) + the author's mask. Resume-safe via status.json.
+## A58 - Exo2Ego Mbappe: his SAM3 tracking pipeline + torch-first DLL fix (12-19 07:2x)
+- **Goal:** author's "copy his method" directive - use his tracking-mask pipeline instead of hand-painted masks, incl. the person-picker flexibility.
+- **Config:** his EgoX body4d track() AUTO mode (SAM3 person, up to 3 by area, person_score 0.35, min_area 0.002) on mbappe 2x clip (120 f @1280x720). Weights: models\exo2ego\ (sam3.pt 3,290 MB + body4d.yaml ckpt_root match, verified on disk).
+- **Results:** 3/3 people tracked, 120 f @ ~10.5 it/s (44.5 s), masks.npz + selection.json + seed panel. Person 1 = MBAPPE (nameplate overlay evidence, f39 22,626 px). Per-chunk masks in his prepare format: c01 seed f0 = 3,481 px, c02 seed f51 = 19,898 px. step_masks -> pack masks verified. **6/6 local tests RE-PASSED with real masks** (T3 made position-independent).
+- **DLL blocker (root-caused by measurement):** torch-first import order = fix (3/3). Missing deps: pycocotools + smplx 0.1.28 installed (decord 0.6.0 already).
+- **Conclusion:** his mask pipeline is fully operational on our tree; mask decision for Mbappe clip = person index 0 (auto, verified by nameplate). If author wants another person (flexibility axis), re-run masks with a different person_index or a manual seed_box (track() supports both).

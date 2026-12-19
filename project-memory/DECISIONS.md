@@ -4066,3 +4066,9 @@ Status: ACTIVE (download in progress, ~69.8% at retirement, ETA ~18-Dec 04:00-05
 - **Evidence basis:** 6/6 local tests + validate 0/0 x2 live + mask convention closed from pack source + IFNet signature matched (all 12-18 22:0x-22:5x, same turn).
 - **Author inputs (D367 respected - his 3 steps, nothing else):** mask PNG (person white) - close Brain/Brave before run - run .bat in 06:00-18:00 IST (D493).
 - **Status:** QUEUED (A58), verdict pending the author's first in-window run.
+
+## D521 (2026-12-19, Exo2Ego mask pipeline + torch-first fix)
+- **Decision:** Exo2Ego Mbappe mask source = his SAM3 tracking pipeline (EgoX datasets davis body4d, AUTO person selection, largest-CC extraction in his prepare format) - per author directive "copy the methods he has done". Replaces hand-painted EXO2EGO_mask.png as the primary source (hand PNG stays supported as fallback: per-chunk EXO2EGO_mask_cNN.png wins, else single).
+- **Person pick:** person index 0 = MBAPPE (evidence: f39 mask overlay tints the "MBAPPE" #10 nameplate player, 22,626 px; red #15 opponent excluded). Other persons available on request (masks.npz carries all 3 - the picker flexibility axis).
+- **Technical rule (measured):** in standalone scripts using this pack, IMPORT TORCH BEFORE decord/casual_exo2ego.common to avoid c10.dll WinError 1114 (DLL DllMain conflict). Embedded python deps now include decord 0.6.0, pycocotools, smplx 0.1.28.
+- **Status:** A58 ready for author run (2 steps: close Brain/Brave, run .bat in D493 window).
