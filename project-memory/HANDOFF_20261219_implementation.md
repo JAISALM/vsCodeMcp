@@ -19,7 +19,7 @@ Session: DSH, model RVN-Q4_K_M-mtp.gguf. Author GO: "lets implement things … a
 | Repo | HEAD (tonight) | Tags | Remote |
 |---|---|---|---|
 | kernel (vsCodeMcp) | 274d10f + handoff commit (+ D524 memory append, uncommitted → **commit as last step of session**) | pre-workbook-20261219 | — |
-| 01-ch1-learnhadith | 043cc67-adjacent: 6e1489f (+ skills commit pending? NO — CH1 has no active skill) → actual: **6e1489f** | pre-workbook-20261219 · ch1-v1 | JAISALM/learnhadith- |
+| 01-ch1-learnhadith | **6e1489f** (no active skill — lesson-short PLANNED) | pre-workbook-20261219 · ch1-v1 | JAISALM/learnhadith- |
 | 02-ch2-pradhaana | 043cc67 | pre-workbook-20261219 · ch2-v1 | JAISALM/pradhaana_prashnam |
 | ch3-film (03-ch3-jaisal-cut) | 32b2020 | pre-workbook-20261219 · ch3-v1 | none (local service) |
 | the-jaisal-cut (kernel) | f9da3d6 | pre-workbook-20261219 | JAISALM/the-jaisal-cut |
