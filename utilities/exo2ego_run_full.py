@@ -188,13 +188,19 @@ def step_masks(total):
             raise RuntimeError(f'Mask unreadable or too small: {src.name}')
         if img.ndim == 3 and img.shape[2] == 4:
             a = img[:, :, 3].astype(np.float32) / 255.0
-            person = (a < 0.5)  # transparent = person (already his convention)
+            person = (a < 0.5)  # transparent = person (author's photo-cutout with alpha)
         else:
             bgr = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY) if (img.ndim == 3 and img.shape[2] == 3) else img
-            person = bgr > 127  # white = person (standard author convention)
+            person = bgr > 32  # ANY non-black region = person — white-on-black canvas, photo cutout +
+                               # black fill (dark red jersey ~66 gray), fill noise stays <32
         if not person.any():
-            raise RuntimeError(f'Mask {src.name}: no person pixels found (paint the person WHITE)')
-        person = cv2.resize((person * 255).astype(np.uint8), (W, HPAD), interpolation=cv2.INTER_NEAREST) > 127
+            raise RuntimeError(f'Mask {src.name}: no person region found (keep the person visible, fill the rest BLACK)')
+        person = cv2.resize((person * 255).astype(np.uint8), (W, HPAD), interpolation=cv2.INTER_NEAREST) > 32
+        # Largest connected component (his prepare's own logic: masks.npz -> largest CC) — kills stray noise
+        n_cc, labels, stats, _ = cv2.connectedComponentsWithStats(person.astype(np.uint8), 8)
+        if n_cc > 2:
+            largest = 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))
+            person = labels == largest
         content = person[PADTOP:HPAD - PADTOP, :]   # the 720-row content band (rows 24..744)
         if not content.any():
             raise RuntimeError(f'Mask {src.name}: person lies outside the 24..744 content band — paint it inside the frame body')
