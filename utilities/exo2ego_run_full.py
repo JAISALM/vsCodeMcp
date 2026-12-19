@@ -281,8 +281,18 @@ def step_chunks(total, masks, acc_nb):
             return old
         if old.get('prompt_id'):
             raise RuntimeError('Previous run has an unresolved prompt; inspect queue/history before resuming.')
-        state = old
+        # MERGE onto the fresh defaults, never replace: a stale/old-schema status file
+        # (e.g. state=failed with no 'parts' key) must not drop required keys (measured 12-19:
+        # stale file -> state=old -> KeyError 'parts' on the first chunk).
+        known = {k: v for k, v in old.items() if k in state}
+        if 'total' in known and known['total'] != total:
+            log(f'WARN: stale status total={known["total"]} != {total} — ignoring its parts (schema/clip changed)')
+            known.pop('total')
+        state.update(known)
         state['state'] = 'running'
+        state['parts'] = [p for p in (old.get('parts') or []) if isinstance(p, dict) and p.get('video') and p.get('latent')]
+        if state['parts']:
+            log(f'RESUME: reusing {len(state["parts"])}/{total} verified part(s) from previous status')
     template = json.loads(TEMPLATE.read_text(encoding='utf-8'))
     prev = None
     lat_dir = COMFY / 'output' / 'exo2ego_protected_latents'
