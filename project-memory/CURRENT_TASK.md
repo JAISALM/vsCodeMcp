@@ -1,5 +1,70 @@
 ## POINTER: per-channel boards = docs/channels/ (CH1_LEARNHADITH Â· CH2_PRADHANA Â· CH3_JAISALCUT Â· FOOTBALL_FROZEN Â· SESSION_PROTOCOL) â€” master index = docs/PENDING_TASKS.md (D448) Â· EXO2EGO kit = docs/EXO2EGO_KIT.md (author: do not forget in long context)
 
+
+## 2026-12-19 13:4x IST — CHANNEL REPOS SETUP + T18 PORTRAIT LOCKED (author: "lets do that, i should 3 repo in github")
+
+**STATUS: 3 channel repos created + pushed. T18 LOCKED as portrait recipe.**
+
+**Channel repos (all pushed to GitHub):**
+1. `JAISALM/learnhadith-` — CH1 (daily content) — https://github.com/JAISALM/learnhadith-.git
+2. `JAISALM/pradhaana_prashnam` — CH2 (revenue) — https://github.com/JAISALM/pradhaana_prashnam.git
+3. `JAISALM/the-jaisal-cut` — CH3 (film/cinematic) — https://github.com/JAISALM/the-jaisal-cut.git
+
+**Local structure:** `D:\models\vsCodeMcp\channels\<channel-name>\`
+- Each repo has: `workflows/` `docs/` `prompts/` `outputs/` (gitignored) + README.md + .gitignore
+
+**T18 PORTRAIT WORKFLOW — LOCKED (2026-12-19):**
+- File: `the-jaisal-cut/workflows/T18_final_portrait.json`
+- Characters: Jaisal (jaiv3) + Zidhan (zidv3) @1.0
+- LoRAs: Krea2-realism-V2 @0.8, lenovo_krea2 @0.8, krea2_turbo @0.45
+- Settings: 16 steps, cfg 4.0, euler/bong_tangent, seed 820/821 fixed
+- Resolution: 1600x2336 high-res lane
+- Status: LOCKED as portrait recipe
+- Skin pattern issue (D522): noted, acceptable as-is
+
+**Full-body test workflow (ready to run):**
+- File: `the-jaisal-cut/workflows/T18_fullbody_test.json`
+- Prompts: full figure, smiling (Jaisal) / confident hands-in-pockets (Zidhan)
+- Validated 0/0 errors
+- Next: author to run in ComfyUI (06:00-18:00 IST window per D493)
+
+**Author action needed:**
+- Make all 3 repos PRIVATE via GitHub settings (Settings → General → Danger Zone → Change visibility → Make private)
+- Run full-body test workflow when ready
+
+**vsCodeMcp repo:** continues as rough working copy; actual channel work goes to channel-specific repos from now on.
+
+
+## 2026-12-19 12:1x IST — EXO2EGO SESSION: STOPPED, REVISIT LATER (author: "5 hours man, we spend 5 hours .. if its not working we will stop it here")
+
+**STATUS: STOPPED — two blockers found, not resolved.**
+
+**What was tried:**
+1. **Mbappe clip (original input):** SAM3 tracker drifted deterministically — mask exploded to 686k px (61% of frame) then vanished. Error: `ValueError: No usable head alignment in this clip` at node 32 (Exo2EgoPrepare). Re-run confirmed deterministic drift.
+2. **Parava clip (movie scene 27:26-27:41):** Cut from `F:\Movies_Edits\Parava.mkv`, copied to input as `parava_middle_guy.mp4`. Created rough rectangular masks for the middle boy. Runner script updated (SOURCE + PREFIX). **New error:** `ModuleNotFoundError: No module named 'pytorch3d'` at render stage (stages.py:183 → cameras.py:159 → colored_smplx.py:9).
+
+**Blockers for revisit:**
+1. **Mbappe clip:** Tracker drift is deterministic — the person is not a stable trackable sliver in that content. Need a different clip or tighter seed_box.
+2. **Parava clip:** `pytorch3d` module missing from the ComfyUI environment. **No pre-built wheels exist for PyTorch 2.12 + CUDA 13.0 on Windows.** Source compilation attempted (pip install from GitHub) — ran 3+ minutes with no output, killed. Windows + CUDA 13.0 + pytorch3d = known pain point. Options: (a) WSL setup, (b) downgrade PyTorch (risky), (c) wait for community wheel.
+3. **Masks:** Rough rectangular masks created for Parava (x=550-1050, y=80-750 in 1920x808 frame). Not precise silhouettes — may need manual refinement.
+4. **Scene content:** Parava scene is mostly static (boys leaning on fence, talking). Exo2Ego pipeline is designed for **action content** (running, sports, physical movement). Static scenes may not generate meaningful ego views.
+
+**Files modified:**
+- `D:\models\vsCodeMcp\utilities\exo2ego_run_full.py` — SOURCE changed to `parava_middle_guy.mp4`, PREFIX to `EXO2EGO_parava_protected`, JOB to `exo2ego_parava_job`
+- `E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI\input\parava_middle_guy.mp4` — copied from `D:\models\vsCodeMcp\session_tmp\parava_2726_2741.mp4`
+- `E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI\input\EXO2EGO_mask_c01.png` + `c02.png` — rough masks for middle boy
+
+**Next steps for revisit:**
+1. Install `pytorch3d` in the ComfyUI environment (or find alternative renderer)
+2. Find a more action-oriented clip (running, sports, physical movement)
+3. Create precise masks (manual painting or better segmentation)
+4. Test with a clip where the person is clearly trackable throughout
+
+**Author's pending tasks (from this session):**
+- Krea2 realism test
+- MiniMax workflow test
+- Upscaler tests
+
 ## 2026-12-18 19:2x IST - Q6 WRITER :8107 DIAGNOSTIC (D412 continuation, author: "it didnt worked ... add logs ... i will run it")
 
 - Author ran `run-gemma-31b-base-q6.bat` twice -> server died at startup, window reached final `pause` ("Press any key to continue").
@@ -5384,3 +5449,47 @@
 - **VERIFIED (fresh process, embedded python, brain model untouched, NO ComfyUI run - D192):** module imports OK; `camera_first_valid()` -> 9 (npz valid (1,73) bool, 31/73, ego_c2w[0,0] NaN confirmed); `_head_trim` reuse branch returns the trimmed clip early (12f throwaway) WITHOUT touching camera_first_valid/chunk cuts, then cleaned up; `ast.parse` syntax OK.
 - **AUTHOR ACTION (one step, D493 in-window):** re-run `exo2ego_run_full.bat`. Expect `HEAD-TRIM: dropped first 9 degenerate frames ... = 111 f @24fps` then `WINDOWS: 2`. After trim every chunk window opens on a trackable frame -> render gate satisfied.
 - **Same-turn (D478-D481):** SETUP_LOG item 21 (self-contained for the 5090 handoff); this entry; git commit 462bb59 (parent c4379a3).
+
+## 2026-12-19 11:33 IST - EXO2EGO camera-stage failure ROOT-CAUSED: item-22 packmask polarity was BACKWARDS (LoadImage MASK = 1.0 - alpha)
+
+- Author re-ran `exo2ego_run_full.bat` after item-22's fix → died at the CAMERA stage AGAIN (`ValueError: No usable head alignment in this clip; inspect masks, head size and depth quality`); the 11:09 run's seed_box was FULL-FRAME `[0,0,1,1]` (slug `m0-0-1000-1000`, output `exo2ego_5634993090ac6d25`).
+- **DECISIVE ROOT CAUSE (proven this session):** core `LoadImage` MASK output is `1.0 - alpha` (ComfyUI nodes.py L1772), NOT the alpha channel. `Exo2EgoPrepare` seeds its tracker from `torch.where(mask>0.5)` (nodes.py L220) → selects where `alpha < 0.5` = the TRANSPARENT region. ⇒ For `mask>0.5` to select the PERSON, person must be alpha=0 (transparent). Item 22 set person=alpha-255 → MASK=0 for person → `mask>0.5` selected the BACKGROUND → full-frame seed_box.
+- **FIXED + VERIFIED:** `step_masks` L374-376 now writes `rgba[:,:,3]=255` (bg+pad opaque) + `np.where(content,0,255)` (person transparent alpha-0). Regenerated packmasks: c01 person=alpha-0 (3481 px) / bg+pad=alpha-255 (979559); c02 person=alpha-0 (19898) / bg+pad=alpha-255 (963142). Docstrings L335-338 + L368-373 updated.
+- **pytorch3d measured:** NOT installed in embedded python (torch 2.12.0+cu130, cuda True), but NOT on the critical path — body stage D291 optional patch (`body4d/inference.py` L237-252), camera stage (`ego_camera/run.py`) never imports it. No install needed for the camera failure (a head-support ValueError, not a pytorch3d import error).
+- **OPEN RISK:** the 10:42 person-box run (correct polarity) ALSO failed camera verify with a tiny 3481-px sliver box; the older `da28da4ce6a6ce8e` run succeeded with the same box (31/73 valid). So the polarity fix may be necessary but not sufficient; the sliver head-support gate may still need `min_head_points`/`confidence`/frame-skip tuning. Whether the polarity fix alone clears camera verify is UNCONFIRMED.
+- **AUTHOR ACTION (D192, D493 in-window):** re-run `exo2ego_run_full.bat`. Watch for the slug no longer being `m0-0-1000-1000` (seed_box now person-only) AND camera `verify` passing. If camera still fails → next root-cause = sliver head-support gate (`ego_camera/run.py` `fit_tracks`/`verify`) + the `camera_first_valid()` staleness bug.
+- **Same-turn (D478-D481):** SETUP_LOG item 23; this entry.
+
+
+## 2026-12-19 14:2x IST — CH3 Cinematic Full-Body Workflow Built (8-Stage Loop)
+
+**Task:** Build cinematic full-body workflow for Jaisal + Zidhan characters.
+
+**Process:** Followed CH3 8-stage loop (CH3_FILM_AGENT_ARCHITECTURE.md):
+1. **Intake:** Brief with problem + success criteria
+2. **Derived requirements:** 10 measurable requirements (R1-R10)
+3. **Capability sheet:** Model limits + node inventory
+4. **Build:** Modified T18 locked recipe, added cinematic prompts
+5. **Static validator:** 0/0 errors, 25 nodes
+6. **Critic:** All 10 requirements PASS
+7. **Run + judge:** Author runs it (D192)
+8. **Librarian:** Record lessons (this entry)
+
+**Key fixes from author feedback:**
+- Resolution: 1920x1080 (cinematic 16:9, not portrait)
+- Character count: "ONLY ONE character, no other people, no duplicates" rule
+- Skin tone: "medium-fair skin (half white, NOT brown)"
+- Prompt structure: Ideogram cinematic structure adapted for Krea2
+- Script scenes: Scene 1 (gallery), Scene 6 (touchline)
+- Character descriptions: From LoRA training data + script (not generic)
+
+**File:** ``krea2_cinematic_fullbody_jaisal_zidhan_v01.json``
+**Status:** BUILT → VALIDATED (0/0) → QUEUED for author test
+**Queue:** A60 added to WORKFLOW_QUEUE.md
+
+**Lessons learned:**
+1. "Cinematic" means using Ideogram cinematic prompt structure, not generic "candid moment" language
+2. Must look at script scenes (EPISODE1_CHAR_SCENE_MAP.md) for actual scene descriptions
+3. Must use character descriptions from LoRA training data, not generic descriptions
+4. Must add "ONLY ONE character" rule to prevent duplicate generation
+5. Must follow CH3 8-stage loop from the start, not skip stages

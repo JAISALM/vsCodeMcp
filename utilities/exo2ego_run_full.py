@@ -9,11 +9,13 @@ Adapted 1:1 from the 4090 handoff's production chain:
   reference_scripts/finalize.py                          (queue check + /free + original audio mux + verify)
 
 You (author) provide:
-  1. The clip is already in input\ (mbappe_2nd_goal_arsenal_konsa_official.mp4)
+  1. The clip is already in input\ (parava_middle_guy.mp4)
   2. ONE mask PNG in input\ :  EXO2EGO_mask.png
      - paint the PERSON WHITE (standard), everything else black/transparent
-     - any resolution is fine (script resizes to 1280x768 and converts to the
-       pack's alpha convention: person = transparent)
+     - any resolution is fine (script resizes to 1280x768 and writes the pack's
+       alpha convention: person = TRANSPARENT alpha-0 — LoadImage exports
+       MASK = 1.0 - alpha (nodes.py L1772) and Exo2EgoPrepare seeds its tracker
+       from torch.where(mask>0.5), so the person must be the transparent region)
      - optional per-chunk overrides: EXO2EGO_mask_c01.png / c02 / c03
   3. Run the .bat ONCE in the 06:00-18:00 IST window. Walk away.
 
@@ -35,8 +37,8 @@ import requests
 # ============================ CONFIG ============================
 COMFY    = Path(r'E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI')
 URL      = 'http://127.0.0.1:8188'
-SOURCE   = COMFY / 'input' / 'mbappe_2nd_goal_arsenal_konsa_official.mp4'
-PREFIX   = 'EXO2EGO_mbappe_protected'
+SOURCE   = COMFY / 'input' / 'parava_middle_guy.mp4'
+PREFIX   = 'EXO2EGO_parava_protected'
 
 SPEED    = 2          # 2x trick: generate at 2x speed, RIFE restores (his: "speed up before, slow down after")
 CHUNK    = 73         # frames per window (his recipe)
@@ -45,7 +47,7 @@ W, HPAD, PADTOP = 1280, 768, 24    # his pad geometry (output 1280x768, crop 720
 FINAL_W, FINAL_H = 1280, 720
 
 TEMPLATE = Path(r'D:\models\vsCodeMcp\session_tmp\exo2ego_chunk1_api.json.api.bak')
-JOB      = Path(r'D:\models\vsCodeMcp\session_tmp\exo2ego_mbappe_job')
+JOB      = Path(r'D:\models\vsCodeMcp\session_tmp\exo2ego_parava_job')
 STATUS   = JOB / 'status.json'
 
 FFMPEG  = r'D:\ffmpeg\ffmpeg-2025-08-25-git-1b62f9d3ae-full_build\bin\ffmpeg.exe'
@@ -53,7 +55,7 @@ FFPROBE = r'D:\ffmpeg\ffmpeg-2025-08-25-git-1b62f9d3ae-full_build\bin\ffprobe.ex
 RIFE_CKPT = COMFY / 'custom_nodes' / 'ComfyUI-Frame-Interpolation' / 'ckpts' / 'rife' / 'rife49.pth'
 RIFE_ARCH = COMFY / 'custom_nodes' / 'ComfyUI-Frame-Interpolation' / 'vfi_models' / 'rife' / 'rife_arch.py'
 
-CLIENT_ID = 'exo2ego-mbappe-protected-1'
+CLIENT_ID = 'exo2ego-parava-protected-1'
 CHUNK_TIMEOUT_S = 60 * 60     # hard cap per chunk (his 4090 pace ~350-600s/chunk)
 REQUIRED_FREE_VRAM_BYTES = 24 * 1024**3   # his proven environment (24GB 4090) — do not start under this
 FORCE = '--force' in sys.argv
@@ -330,8 +332,10 @@ def mask_for(i, total):
 
 
 def step_masks(total):
-    """Convert author's white-person mask(s) to the pack's alpha convention (person = transparent,
-    inside the 24..744 content region) — reproduces the handoff's prepare output exactly."""
+    """Convert author's white-person mask(s) to the pack's alpha convention. LoadImage exports
+    MASK = 1.0 - alpha (nodes.py L1772) and Exo2EgoPrepare seeds its tracker from torch.where(
+    mask>0.5) -> selects alpha < 0.5, so the PERSON must be the TRANSPARENT (alpha-0) region
+    inside the 24..744 content band; background + padding stay OPAQUE (alpha-255)."""
     inp = COMFY / 'input'
     outnames = {}
     for i in range(1, total + 1):
@@ -361,9 +365,15 @@ def step_masks(total):
         content = person[PADTOP:HPAD - PADTOP, :]   # the 720-row content band (rows 24..744)
         if not content.any():
             raise RuntimeError(f'Mask {src.name}: person lies outside the 24..744 content band — paint it inside the frame body')
+        # person_mask polarity (CORRECTED 12-19, root-caused): LoadImage (nodes.py L1772) exports
+        # MASK = 1.0 - alpha (the INVERSE of alpha), and Exo2EgoPrepare seeds its tracker from
+        # torch.where(mask>0.5) -> that selects where alpha < 0.5, i.e. the TRANSPARENT region.
+        # So the PERSON must be the TRANSPARENT (alpha-0) region; background + padding stay OPAQUE
+        # (alpha-255 -> MASK=0 -> never selected). The earlier "person=alpha-255" polarity made
+        # mask>0.5 select the BACKGROUND -> full-frame seed_box -> camera verify failure.
         rgba = np.zeros((HPAD, W, 4), dtype=np.uint8)
-        rgba[:, :, 3] = 255
-        rgba[PADTOP:HPAD - PADTOP, :, 3] = np.where(content, 0, 255).astype(np.uint8)
+        rgba[:, :, 3] = 255  # background + padding opaque (MASK=0, not selected)
+        rgba[PADTOP:HPAD - PADTOP, :, 3] = np.where(content, 0, 255).astype(np.uint8)  # person transparent (MASK=1, selected)
         out = inp / f'EXO2EGO_packmask_c{i:02d}.png'
         if not cv2.imwrite(str(out), rgba):
             raise RuntimeError('Mask write failed')
