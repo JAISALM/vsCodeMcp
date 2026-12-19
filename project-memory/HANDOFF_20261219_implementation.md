@@ -1,0 +1,56 @@
+# HANDOFF 2026-12-19 (tonight) — Jaisals Workbook IMPLEMENTATION (for author + Claude cross-check 20 Dec 04:00–06:00 IST)
+
+Session: DSH, model RVN-Q4_K_M-mtp.gguf. Author GO: "lets implement things … after implementation we will cross confirm with claude tomorrow morning (4AM-6AM)". Strictly sequential, every step verified before the next.
+
+## 1. What was implemented (phases + evidence)
+
+| Phase | What | Evidence (all pasted in session) |
+|---|---|---|
+| 0 Safety net | All 5 repos committed clean; tag `pre-workbook-20261219` on ALL 5; credential scan (`git log --all`) CLEAN; backup zip `D:\models\backups\workbook_migration_20261219\` (3 MB, 142 non-empty entries, spot-checked: learnhadith README 377 B, ch3-film kernel.lock 278 B) | git log/tag/zip checks |
+| 1 Parent | `D:\models\jaisals_workbook\` — `00-kernel` + `03-ch3-jaisal-cut` = **junctions** (both resolve, contents listed) · `01-ch1` `02-ch2` = real folders copied WITH `.git` (remotes + HEAD + tag verified) · `04-personal` plain · parent `README.md` (map + rollback) | junction listing, per-repo verify |
+| 2 CH1 | AGENTS.md (2,670 B ≤ 6 KB; 7 rules + CH1 spec + caps + canary) · LEDGER.md (8 bakeoff videos as FACT rows, 2 PICK-PENDING, 25 Dec release) · SHIP.md · paths.yaml · story-inbox (READY-gated) + board (work orders) · 2 kernel docs pulled **hash-verified** | caps check, hash OK, commit 6fa846a + fix 6e87bfd + Part B 6e1489f, tag ch1-v1, status clean |
+| 3 CH2 | Same skeleton (AGENTS.md 2,729 B) + style-skills protocol · SHIP.md (script 22 Dec → video 23 Dec → publish 25 Dec) · LEDGER (1 INBOX row) · **6** kernel docs pulled hash-verified | commit 1c64120 + Part B 50e595d + skills 043cc67, tag ch2-v1, clean |
+| 4 CH3 | ch3-film recon: v4 service + **ch3-pack** (G1–G8 + C0–C2 gates, stdlib) + `workflows\LEDGER.md` + `kernel.lock` (pin 89e2bbd) + **drift90 fixture gate RAN TONIGHT: `validate.py` PASS — 0 errors** (G1-G8, C0-C2 all OK) · AGENTS.md (Qwen3.8 27B routing, ≤12 KB, step cap 150, episode-pack + pack protocols, canary) · SHIP.md (P2 drift90 / scene4 / voice state) · REPO_PAIRING.md (ch3-film ↔ the-jaisal-cut = different repos, different histories, pairing rule) · `episodes/ep01/input/` = 5 templates + `EPISODE.md` NOT-READY + 4-line lint (until `wb episode-lint` exists) · board · Part B | gate output, commit 203fe84 + skills 32b2020, tag ch3-v1, clean |
+| 4b Skills | `05-skills-library` git repo: AGENTS.md (8 curation rules) · `registry/SKILLS.md` (6 author-named sources + 10 derived rows + channel mapping + promotion rule) · `templates/SKILL_TEMPLATE.md` · `derived/` = style-doodle (full, from D312 staged loop) + 5 CH3 role skills (episode-intake · scene-planner · workflow-builder · critic · delivery) · 6 sources shallow-cloned to `acquired/` (D518: destination stated pre-clone) — **clone run in progress at handoff time, pins fill in registry when verified** · generation into channels: CH2 = style-doodle, CH3 = 5 roles — **6/6 hash-checked** · library commit 96188a7 + tag skills-v1 (acquired/ vendored via .gitignore, pins live in registry) | hash lines, commits |
+| 5 Personal | `04-personal/` PLAN.md (25 Dec outcomes + floors: faith/sleep/hard stop + 5 open author items) · INBOX.md · focus.json | files on disk |
+| Kernel memory | D524 appended to `project-memory/DECISIONS.md` (verified clean UTF-8 by re-read) + task state in `CURRENT_TASK.md` | read-back |
+
+## 2. Final repo states (all clean)
+| Repo | HEAD (tonight) | Tags | Remote |
+|---|---|---|---|
+| kernel (vsCodeMcp) | 274d10f + handoff commit (+ D524 memory append, uncommitted → **commit as last step of session**) | pre-workbook-20261219 | — |
+| 01-ch1-learnhadith | 043cc67-adjacent: 6e1489f (+ skills commit pending? NO — CH1 has no active skill) → actual: **6e1489f** | pre-workbook-20261219 · ch1-v1 | JAISALM/learnhadith- |
+| 02-ch2-pradhaana | 043cc67 | pre-workbook-20261219 · ch2-v1 | JAISALM/pradhaana_prashnam |
+| ch3-film (03-ch3-jaisal-cut) | 32b2020 | pre-workbook-20261219 · ch3-v1 | none (local service) |
+| the-jaisal-cut (kernel) | f9da3d6 | pre-workbook-20261219 | JAISALM/the-jaisal-cut |
+| 05-skills-library | 96188a7 | skills-v1 | none (yet) |
+
+## 3. Critical-bug guardrail — the 6 mechanical gates (author: "no critical bug like the UI-folder/hash one")
+1. **UI folder** (`user\default\workflows`) written only via a deliver step that Test-Path-verifies in the same reply — T949, in every AGENTS.md + delivery skill + D478-D481.
+2. **Junction write-through** — kernel `git status` must be clean after any phase (verified; `channels/` + `screenplay/` untracked by design).
+3. **Episode inputs read-only** — `episodes/*/input/` = author files; agent never edits (AGENTS.md rule 4 + B3 + episode-intake skill).
+4. **Generated copies hash-checked** — skills into channels + docs from kernel + Part B: every copy hash-verified, evidence pasted.
+5. **Credentials** — `git log --all` scan clean in all 5 repos (Phase 0).
+6. **Rollback** — `pre-workbook-20261219` in all 5 repos + backup zip + junctions removable without touching targets. Nothing irreversible was done.
+
+## 4. Open items for the Claude cross-check (author decides 20 Dec)
+1. **CH1 release picks** — 2 PICK-PENDING rows in CH1 LEDGER.md (`d_visual_6_42.mp4` 12.4 MB + `21-87_doodle_v4.mp4` 6.6 MB = latest-per-lesson FACT candidates) — author confirms/swaps before 22 Dec verify.
+2. **vork** (`voyager-so/vork`) = NEEDS-REVIEW — unknown repo; read README before any use (library rule 5).
+3. **Junction vs real-folder** for CH3 — Claude's v3.1 had CH3 as a real folder `04-ch3`; we kept the author-confirmed junction (CH1/CH2 real, CH3 = junction to ch3-film). Confirm the split is what Claude wants (kernel keeps `channels/` shells until the post-cross-check switch).
+4. **DSH skill-surface test** — in a FRESH CH2 session: does DSH list `style-doodle` from `.agents/skills/` (local provider rank 100/200, project root = nearest `.git`) and load only when named? If the surface misbehaves, fallback = flat `SKILL.md` bundle form.
+5. **`wb` tool** (start/verify/deliver/advance/close/episode-lint) — post-release build, one command per session (plan §9). Until then: work orders = `board\WO-*.md` files; verify commands are explicit per work order (already the case in all 3 AGENTS.md).
+6. **kernel.lock** (ch3, pin 89e2bbd 12-14): kernel moved past it 12-19 (docs + exo2ego util only, no ch3 engine code) — re-run ch3 fixtures post-25 Dec, bump only on PASS.
+7. **Repo visibility:** 3 channel repos → PRIVATE (author's GitHub, his timing).
+8. **CH2 style skills** beyond doodle (style-svg-motion / style-shader / style-remotion) = PLANNED — build post-release from the acquired sources once reviewed.
+
+## 5. Next steps (order, none blocked on us)
+1. **20 Dec 04:00–06:00** — Claude cross-check of THIS doc + plan v3.1; author decisions on §4.
+2. **20–21 Dec** — CH2 script (author) · CH1 picks (author) · fresh-session skill-surface test (item 4).
+3. **22 Dec** — CH2 story READY in `02-ch2-pradhaana\story-inbox\` · `wb verify release`-equivalent on both CH1 videos (ffprobe 1080x1920/60fps/loudness + attribution check).
+4. **23 Dec** — CH2 video COMPLETE (build → review → author render in D493 window).
+5. **25 Dec** — publish CH1 (2) + CH2 (1) — author action; LEDGER rows → PUBLISHED.
+6. **Post 25 Dec** — CH3 ep01: author fills `episodes/ep01/input/` (5 files ≤ 12 KB) → EPISODE.md READY → Qwen3.8 intake (B3) → scene-planner → workflow-builder (pack gates) → critic (new session) → delivery.
+7. **Deferred (post cross-check):** delete old CH1/CH2 shells in kernel `channels/` (after author confirms the switch) · DSH workspace root → `jaisals_workbook` · `wb` tool build.
+
+## 6. Rollback (if cross-check finds a structural problem)
+Per repo: `git reset --hard pre-workbook-20261219` → remove junctions (`Remove-Item` link only) → restore files from the backup zip if needed. Parent folder itself is plain (README + 04-personal + library) — no git state to unwind.
