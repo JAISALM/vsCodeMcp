@@ -88,6 +88,34 @@ def has_audio(path):
     return 'audio' in z.stdout
 
 
+def camera_first_valid():
+    """Ground-truth trackability signal: the camera stage's own valid[] array.
+    Returns the first frame index where valid is True, or None if no camera output exists yet.
+
+    Measured 12-19 (failed run, output/exo2ego/exo2ego_da28da4ce6a6ce8e/.../camera/ego_cameras.npz):
+    the Mbappe clip's opening frames are a tiny bottom-left sliver -> head fitting gets 0 samples ->
+    ego_c2w[0,0] is NaN -> valid[0]=False -> render stage raises at stages.py:155
+    ('The first selected frame needs a valid camera for the lattice anchor'). The ONLY reliable
+    'is this frame trackable' signal is the camera stage's valid[] (saved stages.py:129, loaded
+    stages.py:152). The output folder name is a CONTENT HASH (nodes.py _video_name =
+    'exo2ego_'+sha256(frames+shape)[:16]), so it cannot be derived from the chunk filename — glob
+    the most recent camera output instead. Measured on the failed run: valid shape (1,73),
+    first_valid=9, 31/73 valid, ego_c2w[0,0] NaN."""
+    import glob as _glob
+    cands = _glob.glob(str(COMFY / 'output' / 'exo2ego' / '*' / '*' / 'camera' / 'ego_cameras.npz'))
+    if not cands:
+        return None
+    latest = max(cands, key=os.path.getmtime)
+    try:
+        d = np.load(latest)
+        v = d['valid']
+        row = v[0] if v.ndim == 2 else v
+        idx = np.where(row)[0]
+        return int(idx[0]) if len(idx) else None
+    except Exception:
+        return None
+
+
 def server_up():
     try:
         r = requests.get(URL + '/system_stats', timeout=10)
@@ -213,6 +241,51 @@ def preflight():
     log('PREFLIGHT OK (server up, queue empty, VRAM ok, template intact, RIFE assets present, pack assets complete)')
 
 
+def _head_trim(acc, stem, nb):
+    """Head-trim gate: the camera stage's valid[] is the ONLY ground-truth 'is this frame trackable'
+    signal. If the first valid frame is > 0, the clip's opening is degenerate (tiny sliver -> head
+    fitting gets 0 samples -> ego_c2w NaN -> render stage raises at stages.py:155 'The first selected
+    frame needs a valid camera for the lattice anchor'). Re-cut the accelerated clip dropping frames
+    0..SKIP-1 into a SEPARATE trimmed file. Delete stale chunk cuts + reset status.json so the changed
+    content re-chunks cleanly. Measured 12-19: SKIP=9 (camera valid[] first_valid=9, 31/73 valid,
+    ego_c2w[0,0] NaN).
+
+    IDEMPOTENCY (re-run safety): the trimmed clip is checked FIRST, by deterministic name, BEFORE
+    camera_first_valid() is consulted. On a re-run the camera npz on disk is from the ALREADY-TRIMMED
+    chunk video, so camera_first_valid() would read 0 and wrongly hand back the UNTRIMMED clip —
+    desyncing acc_nb from the chunk cuts (which were made from the trimmed clip) and corrupting the
+    assembly trims. Reusing the existing trimmed file by name avoids that entirely."""
+    trimmed = COMFY / 'input' / f'{stem}_2x_24fps_ht.mp4'
+    if trimmed.exists():
+        info = probe(trimmed)
+        if (info.get('width') == W and info.get('height') == 720 and info.get('r_frame_rate') == '24/1'):
+            log(f'HEAD-TRIM reuse: {trimmed.name} ({info.get("nb_frames")} f, head-trimmed)')
+            return trimmed, int(info['nb_frames'])
+    skip = camera_first_valid()
+    if skip is None or skip <= 0:
+        return acc, nb
+    # Re-cut: drop frames 0..skip-1, retime to start at 0. Same codec params as the accelerate step.
+    vf = f"trim=start_frame={skip},setpts=PTS-STARTPTS"
+    r = subprocess.run([FFMPEG, '-hide_banner', '-loglevel', 'error', '-y', '-i', str(acc),
+                        '-vf', vf,
+                        '-c:v', 'libx264', '-preset', 'medium', '-crf', '18',
+                        '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', str(trimmed)],
+                       capture_output=True, text=True)
+    if r.returncode != 0:
+        raise RuntimeError('Head-trim failed: ' + (r.stderr or r.stdout)[-2000:])
+    info = probe(trimmed)
+    new_nb = int(info['nb_frames'])
+    log(f'HEAD-TRIM: dropped first {skip} degenerate frames (camera valid[] first_valid={skip}) -> {trimmed.name} = {new_nb} f @24fps')
+    # Delete stale chunk cuts + reset status.json (the accelerated clip changed).
+    # Chunk cuts live in COMFY/input as {PREFIX}_cNN.mp4 (step_chunks_cuts L368-370) and are NOT
+    # re-cut while they exist (L371-372 reuse guard), so they MUST be deleted here.
+    for c in (COMFY / 'input').glob(f'{PREFIX}_c*.mp4'):
+        c.unlink()
+    if STATUS.exists():
+        STATUS.unlink()
+    return trimmed, new_nb
+
+
 def step_accelerate():
     """2x speed-up of the source (his prepare): select every 2nd frame, retime to 24fps, audio atempo=2."""
     stem = SOURCE.stem
@@ -224,7 +297,7 @@ def step_accelerate():
         if (info.get('width') == W and info.get('height') == 720 and info.get('r_frame_rate') == '24/1'
                 and int(info.get('nb_frames', 0)) == expected_nb):
             log(f'ACCELERATE reuse: {acc.name} ({info.get("nb_frames")} f @24fps)')
-            return acc, int(info['nb_frames'])
+            return _head_trim(acc, stem, int(info['nb_frames']))
         log('Existing accelerated file is stale (wrong fps or frame count) — regenerating.')
         acc.unlink()
     # Exact 2x: fps=24 (250->240 exact resample, pts = k/24 s) + settb=1/24 (timebase represents 1/24s)
@@ -245,7 +318,7 @@ def step_accelerate():
         raise RuntimeError(f'Accelerated video is not 24fps: {info}')
     nb = int(info['nb_frames'])
     log(f'ACCELERATE done: {acc.name} = {nb} f @24fps ({nb/24:.2f}s), 1280x720 (source was {int(SOURCE.stat().st_size)/1024**2:.1f} MB, 250 f @25fps)')
-    return acc, nb
+    return _head_trim(acc, stem, nb)
 
 
 def mask_for(i, total):
