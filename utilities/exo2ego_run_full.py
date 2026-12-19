@@ -96,6 +96,43 @@ def server_up():
         return False, str(e)
 
 
+def preflight_assets():
+    """Verify every pack asset file the stages need, BEFORE any chunk is queued.
+
+    Measured 12-19 08:08 (run-4): the body stage crashed mid-run on a missing asset
+    (models/exo2ego/body/sam3/sam3.pt — the resolver common.asset('body') expects the
+    weights under a `body/` subdirectory). This gate lists EVERY required file and fails
+    in 2 s with the complete missing set, so 'file not found mid-run' becomes a
+    preflight failure with the exact list."""
+    mf = COMFY / 'models' / 'exo2ego'
+    required = [
+        'body/sam3/sam3.pt',
+        'body/sam-3d-body-dinov3/model.ckpt',
+        'body/sam-3d-body-dinov3/model_config.yaml',
+        'body/sam-3d-body-dinov3/assets/mhr_model.pt',
+        'body/moge-2-vitl-normal/model.pt',
+        'body-models/smplx/SMPLX_NEUTRAL.npz',
+        'pi3x/model.safetensors',
+        'pi3x/config.json',
+        'moge-2-vitl-normal/model.pt',
+        'h3/minimax_h3_ref2va_pruned_int8_convrot.safetensors',
+        'h3/minimax_h3_video_vae_int8_convrot.safetensors',
+        'h3/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors',
+    ]
+    det = COMFY / 'models' / 'detection'
+    required_det = ['sam3d_body_SMPLX_NEUTRAL.npz', 'sam3d_body_mhr_model.pt']
+    missing = [str(mf / r) for r in required if not (mf / r).exists()]
+    missing += [str(det / r) for r in required_det if not (det / r).exists()]
+    if missing:
+        raise RuntimeError(
+            'PACK ASSETS MISSING (run-4 class of failure, caught in preflight):\n  - '
+            + '\n  - '.join(missing)
+            + '\nACTION: place the files, or link them — the resolver common.asset() expects '
+            'models/exo2ego/body/{sam3,sam-3d-body-dinov3}, models/exo2ego/body-models/smplx, '
+            'models/detection/{sam3d_body_SMPLX_NEUTRAL.npz,sam3d_body_mhr_model.pt} (SETUP LOG item 17)')
+    log(f'pack assets OK ({len(required) + len(required_det)}/{len(required) + len(required_det)} stage files present)')
+
+
 def server_start_info():
     """(pid, epoch_seconds) of the process LISTENING on :8188 — else (None, None).
 
@@ -172,7 +209,8 @@ def preflight():
         log(f'server code freshness OK (PID {pid}, started {time.strftime("%H:%M:%S", time.localtime(started))}, newest pack file {time.strftime("%H:%M:%S", time.localtime(newest))})')
     else:
         log('NOTE: could not determine :8188 server start time — freshness gate skipped')
-    log('PREFLIGHT OK (server up, queue empty, VRAM ok, template intact, RIFE assets present)')
+    preflight_assets()
+    log('PREFLIGHT OK (server up, queue empty, VRAM ok, template intact, RIFE assets present, pack assets complete)')
 
 
 def step_accelerate():

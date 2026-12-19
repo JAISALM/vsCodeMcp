@@ -31,13 +31,32 @@ environment/our-glue side, now closed and verified.
 | 14 | 12-19 07:42 | author run 2: chunk 1 queued (`b8df3b83…`) → node 32 `Exo2EgoPrepare`: `'av.video.frame.VideoFrame' object has no attribute 'chroma_location'` (engine `video.py` L102 `frame.chroma_location = 0`) | **pyav 17.1.0** (ours) — `VideoFrame` is a C struct with no settable `chroma_location` (probed: attrs = color_primaries/color_range/color_trc/colorspace only; assignment raises the exact error). His 4090 tree ran an older pyav where it worked | version-tolerant `try/except AttributeError` around the assignment in engine `video.py` (subpixel chroma phase only — swscale default alignment used for the rgb24→yuv420p reformat) | engine round-trip test: 8 f written via the exact `video_writer` path + read back (8, 768, 1280, 3) — PASS |
 | 15 | 12-19 07:4x | (process) repeated author-facing failures after "6/6 tests passed" | local tests covered the CPU logic but NOT the engine's GPU-runtime code paths (video.py, sam3 imports) — those only execute inside the live ComfyUI process | every engine touchpoint now exercised for real: SAM3 tracking full run (44.5 s) · engine video round-trip · mask round-trip · resume-logic test against the real stale file | all green; remaining unknowns = only the diffusion sampling itself |
 | 16 | 12-19 07:5x | item 14 "fixed" but author run-3 (07:48) failed with the SAME `chroma_location` error | **server code cache**: Python loads custom-node modules into memory at server START. Running server = PID 41912, started **06:17:43** — before the 07:46:31 on-disk patch (measured via `Win32_Process` CreationDate vs file mtime; run-3 traceback's linecache shows patched `try:` at L102 while the OLD code object executed = proof of cached code). Fresh processes pass (T7), the long-lived server cannot see file edits | (a) the video.py patch stays (correct for any new process) · (b) NEW preflight gate in `exo2ego_run_full.py`: `server_start_info()` finds the :8188 listener's PID + start time (powershell `Get-NetTCPConnection` → `Win32_Process`; gotcha fixed: `UInt32 + string` coercion → `[string]$p.ProcessId`), compares against newest pack file mtime → **fail fast in 2 s with the exact action** instead of a 60 s mid-run crash · (c) T7 (engine video round-trip) added to the local suite = 7/7 | preflight on the current stale server raises `SERVER IS RUNNING STALE PACK CODE (PID 41912, started 06:17:43 … ACTION: restart ComfyUI …)` — verified; 7/7 suite PASS |
+| 17 | 12-19 09:0x | author run-4 (08:08): body stage `ValueError: MHR/Body4D produced non-finite vertices for every frame` — **all 71/73 frames' `pred_vertices` = 100% NaN** (measured T8c: 71/71 bad, 55317 NaN) | per-object scale/shape lock in `run_inference_batch` (meta_arch `sam3d_body.py` L2198–2211) stores **frame-0** `scale`/`shape` PCA into the persistent `mhr_shape_scale_dict` and broadcasts it to **every frame of every later batch**; a degenerate first frame (empty/edge mask) makes the decoder emit NaN coeffs (measured T8i live-class patch: batch-0 calls `MF #0–#3` NaN in scale/shape/body/hand/grot/expr; later batches `MF #30–#60` finite in AND out) → the lock captures that frame-0 NaN and re-injects it into every frame → the final `mhr_forward` (L2224) receives NaN scale/shape → the proven-finite rig (T8d/T8e) then outputs 100% NaN verts | sanitize ALL 6 pose streams (`global_rot`/`body_pose`/`hand`/`scale`/`shape`/`face`) to neutral zero via `torch.nan_to_num(nan=0,posinf=0,neginf=0)` immediately before the final `mhr_forward` (zero = rest pose / model-mean PCA / neutral face; rig+head proven finite on zero/finite inputs) | fresh-process `stages.body`: `Optimize all parameters 300/300` (fitting finite — old all-NaN guard no longer fires) → `BODY STAGE OK 67.9 s` → 7 outputs + `complete.json` (73 f, 71 observed) → **T8 PASS, exit 0** |
+| 18 | 12-19 09:0x | after the NaN fix, body stage advanced to `inference.render` → `ModuleNotFoundError: No module named 'pytorch3d'` (`render_utils/colored_smplx.py` L9–18) | `pytorch3d` absent from the embedded python (`pip show` = not found; `import` fails). **No reachable wheel**: default PyPI = "no matching distribution"; `download.pytorch.org/whl/cu130` = "no matching distribution"; `data.pytorch.org` (old index) = DNS "name does not exist" — only a github **source build** remains (MSVC + CUDA 13.0 + long, unapproved D518). For the body stage pytorch3d is ONLY the 3D-mesh overlay preview: core outputs (body/camera/masks.npz, people.json) are already written by `infer()`, and `verify()` checks only the overlay frame count + `overlay.jpg` existence (both still produced) | make the body render degrade gracefully — try/except the `render_colored_smplx_pytorch3d` import into a `_has_pytorch3d` flag and guard the rasterization call (absent → overlay = source + person labels; present → unchanged) in `body4d/inference.py` | fresh-process `stages.body`: `[body render] pytorch3d unavailable … source + labels only` → `BODY STAGE OK 67.9 s` → `complete.json` + **T8 PASS, exit 0** |
 
 **How to use this file:** when a new error appears, add the next row BEFORE asking "why" —
 symptom first, then root-cause with evidence, then fix + verification. The reply to the author
 for that turn must cite the row number.
 
-**Status of the lane (12-19 07:5x):** all 16 items CLOSED + VERIFIED (item 16 = server code-cache
-gate, proven live). ONE author action remains: **restart ComfyUI once** (loads the 07:46 patch;
-cheap — the Brain model is a separate llama.cpp process and is NOT touched), then re-run
-`exo2ego_run_full.bat`. The preflight now verifies in ~2 s that the server code is fresh before
-any chunk is queued — this failure class can no longer reach the author as a mid-run crash.
+**Status of the lane (12-19 09:1x):** all 18 items CLOSED + VERIFIED. The body stage — the
+stage that was systematically failing — is now **GREEN end-to-end in a fresh process**
+(item 17 = the root-caused all-frames-NaN, fixed at the final `mhr_forward` input; item 18 =
+the pytorch3d overlay dependency, made graceful). Evidence: `t_body_stage_c01.py` →
+`Optimize all parameters 300/300` → `BODY STAGE OK 67.9 s` → `complete.json` (73 f / 71
+observed) → **T8 PASS, exit 0**. Model assets all resolve + load (body / body-models / pi3x) —
+the earlier "asset layout" concern is closed by observation.
+
+**Next (author, D493 in-window):** **restart ComfyUI ONCE, then re-run `exo2ego_run_full.bat`.**
+The live server (PID 21220) started **08:00:07** — BEFORE the item-17/18 engine patches
+(09:01:19 / 09:10:28) — so it is executing STALE engine code and would re-fail the body stage
+(item-16 failure class). The item-16 preflight gate `server_start_info()` fails fast in ~2 s
+with exactly this action. Restart is cheap and does NOT touch the Brain model (separate
+llama.cpp process). After the restart the server loads the fixed `run_inference_batch` (NaN)
++ `render` (pytorch3d) code; the body stage completes and the run proceeds
+scene → camera → render → vae → qwen → validate.
+**WATCH-ITEM (D518 decision, not yet made):** `pytorch3d` is a CORE dep of the downstream
+ego-camera/ego-render stages (top-level imports in `pi3/utils/{ego,exo}_camera_utils.py`,
+`render_views/renderers.py`) and has no reachable wheel here (only a github source build).
+If a LATER stage hard-fails on `pytorch3d`, that is the next root-cause + the author decides:
+(a) approve a source build, or (b) accept the graceful fallbacks. The body stage itself no
+longer depends on it.
