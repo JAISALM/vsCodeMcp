@@ -22,8 +22,8 @@ $repos = @(
     @{name="ch1-learnhadith"; path="D:\models\jaisals_workbook\01-ch1-learnhadith"; tags=@("pre-workbook-20261219","ch1-v1")},
     @{name="ch2-pradhaana"; path="D:\models\jaisals_workbook\02-ch2-pradhaana"; tags=@("pre-workbook-20261219","ch2-v1")},
     @{name="ch3 (ch3-film)"; path="D:\models\ch3-film"; tags=@("pre-workbook-20261219","ch3-v1")},
-    @{name="the-jaisal-cut"; path="D:\models\the-jaisal-cut"; tags=@("pre-workbook-20261219")},
-    @{name="05-skills-library"; path="D:\models\jaisals_workbook\05-skills-library"; tags=@("pre-workbook-20261219","skills-v1")}
+    @{name="the-jaisal-cut (Jaisal-intro)"; path="D:\models\vsCodeMcp\Jaisal-intro"; tags=@("pre-workbook-20261219")},
+    @{name="05-skills-library (NEW repo, no pre-workbook state by definition)"; path="D:\models\jaisals_workbook\05-skills-library"; tags=@("skills-v1","skills-v2")}
 )
 foreach ($r in $repos) {
     $st = git -C $r.path status --porcelain 2>&1

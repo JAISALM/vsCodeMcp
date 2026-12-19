@@ -25,7 +25,7 @@ Design: **work order = the contract** (board/WO-*.md) → **skill = the procedur
 
 ## 4. Jaisal's calls (author decides — NOT for Claude to pick)
 1. **CH1 release picks:** 2 PICK-PENDING rows in CH1 LEDGER.md (candidates: `d_visual_6_42.mp4` 12.4 MB + `21-87_doodle_v4.mp4` 6.6 MB — latest-per-lesson facts). Confirm or swap before 22 Dec verify.
-2. **vork** (`voyager-so/vork`): NEEDS-REVIEW — read its README, then keep or drop from the 6 sources.
+2. **vork** (`voyager-so/vork`): **identity RESOLVED 12-19 night** — downloaded + read: Voyager's 3D/VFX/motion-graphics engine for AI agents (Rust; code-rendered, benchmarked vs Blender EEVEE / Remotion / HyperFrames; npm `@voyager-so/vork` + PyPI `vork`; bundles a 5.8 KB `skills/vork/SKILL.md` + 4 references). Remaining author call: adopt it as a CH2/CH3 style lane (post-release) or keep it parked.
 3. **Repo privacy:** 3 channel repos → PRIVATE (his GitHub, his timing).
 4. **kernel.lock** (ch3, pin 89e2bbd): bump only after ch3 fixtures re-pass post-25 Dec.
 5. **Post-release CH2 styles** (style-svg-motion / style-shader / style-remotion): build order from the acquired sources.
