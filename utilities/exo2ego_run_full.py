@@ -96,6 +96,31 @@ def server_up():
         return False, str(e)
 
 
+def server_start_info():
+    """(pid, epoch_seconds) of the process LISTENING on :8188 — else (None, None).
+
+    Measured 12-19 07:48: Python holds custom-node code IN MEMORY from server start;
+    patching pack/engine files on disk does NOT affect an already-running server (the
+    run-2 traceback proved it: file line 102 = 'try:' while the OLD unpatched line executed).
+    This gate turns that class of failure from a 60 s mid-run crash into a 2 s preflight
+    with the exact action to take."""
+    ps = (
+        "$c = Get-NetTCPConnection -LocalPort 8188 -State Listen -ErrorAction SilentlyContinue | Select-Object -First 1; "
+        "if ($c) { $p = Get-CimInstance Win32_Process -Filter ('ProcessId=' + $c.OwningProcess); "
+        "Write-Output ([string]$p.ProcessId + '|' + $p.CreationDate.ToString('o')) }"
+    )
+    try:
+        r = subprocess.run(['powershell', '-NoProfile', '-Command', ps], capture_output=True, text=True, timeout=25)
+        line = next((l.strip() for l in r.stdout.splitlines() if '|' in l), None)
+        if not line:
+            return None, None
+        pid_s, created = line.split('|', 1)
+        import datetime as _dt
+        return int(pid_s), _dt.datetime.fromisoformat(created).timestamp()
+    except Exception:
+        return None, None
+
+
 def preflight():
     ok, info = server_up()
     if not ok:
@@ -126,6 +151,27 @@ def preflight():
         raise RuntimeError(f'Node 32 person_mask not wired to LoadImage MASK: {t["32"]["inputs"].get("person_mask")}')
     if not RIFE_CKPT.exists() or not RIFE_ARCH.exists():
         raise RuntimeError('RIFE assets missing (rife49.pth / rife_arch.py)')
+    # SERVER CODE FRESHNESS (measured 12-19 07:48: run-2 crashed on code the SERVER had in memory
+    # from BEFORE the on-disk patch — Python keeps custom-node code until the server restarts).
+    pid, started = server_start_info()
+    if pid:
+        pack_files = [
+            COMFY / 'custom_nodes/ComfyUI-Exo2Ego/nodes.py',
+            COMFY / 'custom_nodes/ComfyUI-Exo2Ego/third_party/engine/EgoX/datasets/davis/video.py',
+            COMFY / 'custom_nodes/ComfyUI-Exo2Ego/src/casual_exo2ego/common.py',
+        ]
+        newest = max(p.stat().st_mtime for p in pack_files if p.exists())
+        if newest > started + 60:
+            raise RuntimeError(
+                'SERVER IS RUNNING STALE PACK CODE: the ComfyUI server (PID '
+                f'{pid}, started {time.strftime("%H:%M:%S", time.localtime(started))}) predates an on-disk '
+                f'pack/engine patch (newest pack file changed {time.strftime("%H:%M:%S", time.localtime(newest))}). '
+                'Python keeps custom-node code in memory from server start — patching files alone does NOT '
+                'apply to an already-running server. ACTION: restart ComfyUI (close + relaunch the app), '
+                'then re-run this .bat. Nothing else needs to change.')
+        log(f'server code freshness OK (PID {pid}, started {time.strftime("%H:%M:%S", time.localtime(started))}, newest pack file {time.strftime("%H:%M:%S", time.localtime(newest))})')
+    else:
+        log('NOTE: could not determine :8188 server start time — freshness gate skipped')
     log('PREFLIGHT OK (server up, queue empty, VRAM ok, template intact, RIFE assets present)')
 
 
