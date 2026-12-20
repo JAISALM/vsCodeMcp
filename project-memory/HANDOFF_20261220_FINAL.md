@@ -72,7 +72,7 @@ Parent `D:\models\jaisals_workbook\`:
 - **LoRA:** `E:\ComfyUI_windows_portable\ComfyUI\models` — untouched; `docs\LORA_LOOKUP.md` intact.
 - **Workflows:** kernel `workflows/` + ch3-film lanes + UI dir `E:\comfyUi_latest\...\user\default\workflows\` — all unchanged; T949 rule (copy to UI dir same turn, Test-Path) active.
 - **MD files:** all carried (kernel docs + channel docs + Part B + 35.5 MB Qwen SVG report + vork).
-- **Watchers:** `VsCodeMcp-RagDaily` Disabled (CORRECT — D497 pause 12-17→12-24, resume 12-25 08:00) · `VsCodeMcp-BatchDaily` enabled — **last run 12-19 06:17 result 2147946720 (non-zero, PRE-EXISTING — inspect in the morning routine)** · RagEvening removed (D494).
+- **Watchers:** `VsCodeMcp-RagDaily` Disabled (CORRECT — D497 pause 12-17→12-24, resume 12-25 08:00) · `VsCodeMcp-BatchDaily` — **12-20 06:00:01 run = 0x0 SUCCESS (the 12-19 non-zero flag CLEARED, verified in morning check 08:1x)** · RagEvening removed (D494).
 - **Credentials:** clean in `git log --all` (verified) · kernel untracked leftovers = empty placeholders only.
 - **No agent-run GPU workflows (D192)** · ComfyUI 06:00–18:00 IST (D493) · no silent rule-bypass (D518).
 
