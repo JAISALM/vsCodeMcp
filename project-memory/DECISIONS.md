@@ -36,6 +36,16 @@
 - **Open items (author / Claude cross-check 20 Dec 04:00-06:00 IST):** CH1 release picks (2 PICK-PENDING rows) · vork NEEDS-REVIEW · 3 channel repos → private (author) · DSH skill-surface test in a fresh CH2 session · `wb` tool (start/verify/deliver/advance/close/episode-lint) = post-release build, one command per session · kernel.lock (ch3, pin 89e2bbd) re-check after 25 Dec (fixtures re-pass → bump).
 - **Status:** IMPLEMENTED 2026-12-19 (this session) — fully reversible: tags + zip + junction removal; no moves out, no deletions, no workspace switch, no UI-dir writes.
 
+## D526 (2026-12-20 ~07:0x IST, author) — CH2 schedule author-owned + content plan + CH3 is author's focus
+- **Date:** 2026-12-20
+- **Author (verbatim):** "cha2 delay and deliverables -> its on me, i will write scripts today and probably wrap it up… so that tomorrow afternoon we can work on cha2 content… one long format where we do the animation like the youtube channel we referenced, and we will make shorts of the same content as parts as well, then i will write one short form content on my own… hopefully if we are able to complete the video by 25 we will release both the videos on time, i think its achievable… im more worried on the ch3 content, thats where im stuck but with the new structure i hope everything resolved quickly"
+- **Decision:**
+  1. **CH2 schedule = author-owned (his words "its on me"):** scripts TONIGHT 20 Dec · build work 21 Dec afternoon · **video complete by 25 Dec → publish 25 Dec with CH1** (accepts cross-checked plan §13 "CH2 starts as its script allows" with a concrete 25-Dec target; Claude's de-schedule risk is on the author, not a plan change).
+  2. **CH2 content (author's plan — D367, not agent-decided):** (a) Story A = long-format, animation in the style of the referenced YouTube channels; (b) shorts cut from Story A as parts; (c) Story B = own short-format. All 3 scripts by the author tonight.
+  3. **CH3 = author's stated worry ("thats where im stuck")** — content is his (D367); the agent's job is to keep the intake path unambiguously ready (5 templates + EPISODE.md NOT-READY + source `screenplay\episode1\` 40 files) and state the unblock list exactly (see `HANDOFF_20261220_FINAL.md` §6): decide what ep01 is → fill 5 input files ≤12 KB → author sets READY.
+- **Evidence:** CH2 AGENTS.md release line updated (author's schedule + `board\PLAN_20261220.md` pointer) · plan file in CH2 `board\` (author's words, 3 stories/shorts, flow, roster, caps) · handoff doc `project-memory\HANDOFF_20261220_FINAL.md` §5/§6/§10.
+- **Status:** ACTIVE — CH2 is now author-driven to 25 Dec; CH3 path verified ready, content decision = author.
+
 ## D525 (2026-12-20 06:38 IST, author) — CH2 model routing re-confirmed + style roster + per-episode style flow
 - **Date:** 2026-12-20
 - **Author (verbatim):** "35B-A3B will be used for animation and other stuff, as u know we are doing animation with code right? three js is code? and its comparatively better than qwen 3/8… so by that we need qwen 4 there, so our setup should suffice the qwen 4 means, when we work on one type of style it must obey that skills along with the script and beats"
