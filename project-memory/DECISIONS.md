@@ -145,3 +145,9 @@
   - Out: `D:\models\Writing\Meta\Muse-Glimmer-1.5-30B-NVFP4.gguf` · **ExpectedBytes = 16,358,746,144 (15.24 GB, exact from HF API)** · proxy :8888 not listening → skipped.
 - **180+ tok/s serving config READY**: `D:\models\Writing\Meta\Run-Muse-Glimmer-1.5-NVFP4.bat` — `D:\llama\llama-server.exe` (build 12977, NVFP4-capable) on **:8105**, `-ngl 99` (zero offload), `--flash-attn on`, q8 unified KV, `-b 512 -ub 512`, `--jinja`, ctx 32K to start (all-VRAM; scale to 131K/262K after VRAM headroom check).
 - **Post-download steps (queued, same day it completes):** (1) byte-exact confirm (smart_download does it) + safetensors-style GGUF sanity (llama --version load test or `llama-cli` one-token) · (2) swap `start_muse_dsh.bat` model path 1.0-heretic → 1.5-NVFP4 = writing profile promoted · (3) memory + commit · (4) optional author-GO add-ons: mmproj BF16 3.67GB (vision) · dflash drafter 1.80GB (speculative, extra speed) · NemoChonk Q4_K_XL 53.38GB (second brain, later).
+
+## D541 addendum (2026-12-20 22:5x IST) — Download handoff to author's terminal
+- Author: "give me the command and stop the job from here … i can keep this open in a terminal so that i can see and keep the pc awake" — agent job pwsh-40 STOPPED + orphan curl killed (single-writer hygiene).
+- Resume point at handoff: see byte count in terminal output (file = state; his run continues via `curl -C -` from that exact byte; smart_download also self-protects against stale curls).
+- Author's run command (his own pattern, pinned): `powershell -NoProfile -ExecutionPolicy Bypass -File D:\models\vsCodeMcp\utilities\smart_download.ps1 -Url "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF/resolve/main/Muse-Glimmer-1.5-30B-NVFP4.gguf" -Out "D:\models\Writing\Meta\Muse-Glimmer-1.5-30B-NVFP4.gguf" -ExpectedBytes 16358746144`
+- Post-completion steps unchanged (load test → start_muse_dsh.bat swap → optional mmproj/dflash GOs).
