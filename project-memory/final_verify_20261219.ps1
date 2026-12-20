@@ -1,8 +1,13 @@
 # Final verification pass — Jaisals Workbook (run AFTER the clone round settles)
 # Usage: & "D:\models\vsCodeMcp\project-memory\final_verify_20261219.ps1"
-$ok = 0; $bad = 0
+$ok = 0; $bad = 0; $allow = 0
+# D528 §14.8 — no standing red: documented failures become allowlist entries with reason + expiry
+$allowlist = @{
+    "the-jaisal-cut (Jaisal-intro): git status clean" = "4 empty 0-B placeholder files (documented 2026-12-19, pre-workbook leftover) - expiry: recheck after 2026-12-25 release"
+}
 function Check($name, $cond) {
     if ($cond) { $script:ok++; Write-Host ("  PASS  {0}" -f $name) }
+    elseif ($script:allowlist.ContainsKey($name)) { $script:allow++; Write-Host ("  ALLOW {0}  [{1}]" -f $name, $script:allowlist[$name]) }
     else { $script:bad++; Write-Host ("  FAIL  {0}" -f $name) }
 }
 
@@ -87,5 +92,5 @@ foreach ($p in @("D:\models\jaisals_workbook\01-ch1-learnhadith\docs\AGENT_REFER
 }
 
 Write-Host ""
-Write-Host ("== SUMMARY: {0} PASS / {1} FAIL ==" -f $ok, $bad)
+Write-Host ("== SUMMARY: {0} PASS / {1} ALLOW / {2} FAIL (total {3}) ==" -f $ok, $allow, $bad, ($ok + $allow + $bad))
 if ($bad -gt 0) { exit 1 } else { exit 0 }

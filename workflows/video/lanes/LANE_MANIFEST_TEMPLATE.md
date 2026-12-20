@@ -1,0 +1,12 @@
+﻿# LANE MANIFEST — <lane_id>
+- lane: T2V | I2V | R2V | CONT | VFX
+- source: <origin file (E:\minimax_workflow catalogue path or other)>
+- staged_from: ch3-film\staging\community\<folder>\ (scout card)
+- sha256: <hash of the RELEASED file in this folder>
+- models_needed: []
+- custom_nodes: [name @ repo@commit]
+- spend: none | <paid API + per-run cap> (D518 quote-first)
+- validated: 0/0 on <date> (ComfyUI build at the time)
+- run_judged: author test run <date> — result
+- released: <date> (author approval)
+- status: STAGED | VALIDATED | RUN-JUDGED | RELEASED
