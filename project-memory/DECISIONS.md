@@ -112,3 +112,8 @@
 - **TRIGGERS (leading, trailing comma+space):** `Anim2D, ` · `AnimateDiff, `. Base = local `minimax_h3_fl2va_pruned_int8_convrot` (20 GB) ✓.
 - **KNOWN GAP (D518, author GO pending):** `ComfyUI-MiniMaxH3-Experiments` pack (v0.3.0+) NOT installed — nodes `H3ExperimentsBypassLoRA` / `H3ExperimentsCustomSigmas` / `H3ExperimentsStyleAnchor` / `H3ExperimentsGeminiFLFBatch`. Install + `restart_comfyui` after GO.
 - D479: LORA_LOOKUP cards ✓ (2 rows) · WORKFLOW_QUEUE A61 row ✓ (QUEUED, pack GO pending).
+
+## D539 addendum (2026-12-20 22:1x IST) — AnimateDiff V2 hash question RESOLVED (functionally)
+- `H3_AnimateDiff_V2_768.safetensors` (90.3 MB, full size) **validated functional** via ComfyUI's own safetensors stack (`session_tmp\validate_animatediff_lora.py`): opens clean · **200 tensors · 23.65M params · blocks 0-49 (n=50) · rank-12 shapes (lora_A [12,7168] / lora_B [5376,12]) · floating dtypes** = EXACT match to the README spec (attention-only, 50 blocks, r=12). It will load and run.
+- Hash provenance: file sha256 `36da9fe9...` (full file) != the API `lfs.oid` `b78a360e...58027` for this file, AND the author's own two repos disagree on the oid for the same filename/size (Motion-LoRAs `...5f7273d4158027`-tail vs AnimateDiff-LoRAs `...5f2fa668...8802`-tail) — at least one repo's API oid is stale metadata. Contrast: `H3_Anim2D_Motion_V1_768` sha256 == API oid (fully confirmed provenance).
+- Cross-check RUNNING (background job pwsh-31): same filename from `MiniMax-H3-AnimateDiff-LoRAs` (the original repo) → if byte-identical to our copy = confirmed the author's intended V2, stale-API-oid explanation stands; if different = divergence to report. Result lands in memory; does NOT block usage (file is verified functional).
