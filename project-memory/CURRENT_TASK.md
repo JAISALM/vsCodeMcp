@@ -5521,3 +5521,8 @@
 - **APPLIED (same turn):** 01_CAST_2026.md (5 edits) - 02_CAST_1950.md (tone rule) - SCREENPLAY_BACKGROUNDS_DETAIL.md (AUTHOR CORRECTIONS block) - 9 refs ingested to assets\references\pitch_kerala_7s\ + assets.yaml rows (APPROVED, full sha256) - paths.yaml (+tracker, +references).
 - **NEW: EP01_TRACKER.md** (ch3-film root) - author tracker ask = YES; pickup-from-middle anchor: status table, D-log, change log, P1-P5 pending author calls, next actions, quality gate, 3-step pickup protocol.
 - **NEXT:** author picks dry-run lane (P4: krea2_i2i_ref_plate proven vs ideogram4.6_cinematic unproven) -> agent builds soil-ground plate (D531 soil + D533 cinematic) + workflow, validates 0/0 + T949 -> author runs 06:00-18:00 (D493) -> verdict -> pin -> P1-P5 calls.
+
+## 2026-12-20 (20:5x IST) - Author pivot: architecture + CH1/CH2 production-ready (CH3 not his concern now)
+- **D536:** ideogram 4.6 = editing model; ideogram 4 base = cinematic (community). Local: 4.6 bf16 17.3 GB (full) + magic LoRA 1.6 GB (4.6) + ideogram4_nvfp4 35 MB (UNVERIFIED completeness - check before an ideogram-4 lane; D518 ask-first).
+- **D537:** CH1 = 2 videos PICK-PENDING (author PICK -> ffprobe verify -> release folder -> publish 25 Dec). CH2 = author scripts tonight (his plan) -> smoke test TRIGGERED (stop-loss met) -> build 21 Dec pm (Qwen4-A35) -> publish 25 Dec.
+- **AUTHOR CALLS (awaiting):** (1) CH1: PICK the 2 videos (d_visual 12.4 MB + doodle_v4 6.6 MB) or swap candidates. (2) CH2: smoke test GO + style pair (style-doodle + [explainer3d-reel PAID ~$2.60/min | finn-vox-maps LOCAL]) - or skip smoke, start Story A when script lands. (3) Architecture: scope = author to name.
