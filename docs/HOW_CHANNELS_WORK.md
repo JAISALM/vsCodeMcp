@@ -5,6 +5,10 @@
 > separates agents and skills."*
 > Every fact below is verified against the files on 2026-12-20. If a channel board ever disagrees,
 > the board wins — update this doc the same turn.
+>
+> **NEW TO DSH / COMING FROM GITHUB COPILOT?** Start with `docs\CHEATSHEET.md` (same folder) —
+> the operational card: ghcp→DSH mapping table, "I want X → I say Y" triggers, web-MCP facts,
+> RAG one-glance. This doc is the *why* behind it.
 
 ---
 
