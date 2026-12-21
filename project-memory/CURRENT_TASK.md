@@ -5562,3 +5562,5 @@
 ## 2026-12-21 12:5x IST — D547: Gemma 4 thinking = real, boolean (not a ladder). Bats now --reasoning on (default ON = best results); DSH dropdowns offer OFF/ON per session. Author: start the Gemma bat, new session, write.
 
 ## 2026-12-21 13:1x IST — D548: Gemma truncation root-caused (prompt 34.3K > 32.8K window → 1-token budget) + fixed: ctx 131K (bats + patches, parity with other models). Author: restart Gemma bat, continue the ch2 chat.
+
+## 2026-12-21 20:1x IST — D549: Muse Glimmer 1.5 30B NVFP4 byte-exact (16,358,746,144 B) + registered both profiles (:8105, 262K ctx, xhigh default, low/med/high/xhigh ladder) + writing default. Gemma reasoningEfforts schema fixed (author's high->'on' form) in both profiles. AUTHOR: run D:\models\Writing\Meta\Run-Muse-Glimmer-1.5-NVFP4.bat, new session in writing GUI, test Muse 1.5 (dropdown default = Muse; thinking = xhigh).
