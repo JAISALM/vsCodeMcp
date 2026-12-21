@@ -3,6 +3,10 @@
 > Self-contained. Any session (any model) resuming the writing work should read THIS first.
 > Built 2026-10-08 (D114). Active project = the AI MOVIE (D115; Jaisal archived).
 > Last verified: 2026-10-08.
+> **2026-12-21 (D545):** the model list changed — Gemma4-QAT + Ortenzya left the disk; the
+> writing-lane survivors are the base Gemma-4-31B-it **Q5_K_M (:8106, default)** + **Q6_K (:8107)**
+> at `D:\models\Gemma` (bats `run-gemma-q5-8106.bat` / `run-gemma-q6-8107.bat`). Live registry:
+> `C:\Users\user\.dsh\DSH_SETUP.md` §4.
 
 ## What exists
 A second DSH profile (`writing`) running the same DSH web GUI in parallel with the main
