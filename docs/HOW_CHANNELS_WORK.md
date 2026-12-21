@@ -337,7 +337,7 @@ those its only demands:
 | Multi-step failure | one tool action per exchange (no chains); session state = the highest-numbered draft → a fresh chat resumes exactly there |
 | Write failure = loss? | no — **chat is the source of truth**; the contract says a failed write with the text left in chat is a success |
 | Free talk + structured output | every writing exchange ends with a fixed block: `## DRAFT` / `## BEATS` / `## TONE CHECK` / `## OPEN` |
-| Per-channel style | `channels\chN\STYLE.md`, distilled from the channel's canonical docs (CH1 SHIP · CH2 SHIP + bakeoff lanes · CH3 AGENTS.md) + `[AUTHOR: ...]` gaps (voice/audience/length/language) the author fills |
+| Per-channel style | `channels\chN\STYLE.md` — **AUTHOR-WRITTEN rules (D543, 2026-12-21)**: CH1 verse-anchored (Quran verse OR hadith → beats → LIFE → return; future = bigger stories post-~10 uploads) · CH2 **pradhaana-prashnam** identity (the mid-story dialogue that reveals the root question; single narrator, quoted-dialogue-with-attribution; shorts 25–35 s daily / long 3–7 min sweet spot, max 10) · CH3 feature screenplay (shot creation + cinematic features first-class, no time limit) — each written against the channel's canonical docs (CH1 SHIP · CH2 `PRADHAANA_PRASHNAM.md` + southtoons reference · CH3 AGENTS.md) + the few remaining `[AUTHOR: ...]` gaps |
 | Creative decisions | D367 intact: options + data, author picks; no invented hadith text (CH1 attribution gate); NO music (D041) |
 | Final placement | out of scope — refined final scripts → the channel's script folders, after the author's frontier-tier pass (author's 2026-12-21 note) |
 

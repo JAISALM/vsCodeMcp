@@ -5550,3 +5550,5 @@
 - Author: today = stories (CH1 + CH2) · tomorrow (12-22) = CH2 video creation · 25 Dec target intact.
 - D542: Gemma writing workspace BUILT (`D:\models\gemma_writing\` — AGENTS.md contract + 3 channel STYLE.md with [AUTHOR:] gaps + drafts\ folders) + captured in BOTH how-to docs (CHEATSHEET §2A · HOW_CHANNELS_WORK §12).
 - Still pending author: 3 [AUTHOR:] style gaps per channel · H3Experiments pack GO · NemoChonk decision · Muse Glimmer 1.5 NVFP4 download (author's terminal, from 23.5 MB at handoff) · CH1 PICK of 2 videos (after today's stories).
+
+## 2026-12-21 11:2x IST — D543: author wrote the 3 channel style rules (CH1 verse-anchored + future mode · CH2 pradhaana-prashnam identity + long band 3-10 min + single-narrator dialogue · CH3 feature screenplay no time limit + thinking pass). STYLE.md files finalized in D:\models\gemma_writing (git-init + commit). Both how-to docs synced. Author writing stories today; CH2 build 12-22; 25 Dec publish intact.
