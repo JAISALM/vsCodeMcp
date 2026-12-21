@@ -5560,3 +5560,5 @@
 ## 2026-12-21 12:3x IST — D546: fleet finalized to the author's hope list (Qwen 3.8 / Qwen 4 / Gemma 4 / Muse 1.5 / NemoChonk). 96.1 GB freed (Dolphin, Muse-1.0, Qwen3-VL ×2, Qwen3-32B — config + disk). Dropdown now: 5 real entries + Muse 1.5 pending. Author in Gemma writing.
 
 ## 2026-12-21 12:5x IST — D547: Gemma 4 thinking = real, boolean (not a ladder). Bats now --reasoning on (default ON = best results); DSH dropdowns offer OFF/ON per session. Author: start the Gemma bat, new session, write.
+
+## 2026-12-21 13:1x IST — D548: Gemma truncation root-caused (prompt 34.3K > 32.8K window → 1-token budget) + fixed: ctx 131K (bats + patches, parity with other models). Author: restart Gemma bat, continue the ch2 chat.
