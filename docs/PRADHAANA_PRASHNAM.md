@@ -24,7 +24,7 @@ decisions without author) · D041 (no music, ever).
 | Tone | satire · political · sometimes cinematic · simple-yet-effective humor (OPEN_ITEMS tone line) |
 | Language | **Malayalam, final** (D254) |
 | Format | **2.5D / 3D animated STORY SHORTS** with dialogue — author-scripted (today's spec; upgrades D247's "explainer" into story form) |
-| Cadence | shorts only · **compilation video after every 5 uploads** · NO long-form (author) |
+| Cadence | shorts 25–35 s = the daily pace engine + **compilation after every 5 uploads** · **LONG now allowed (author 2026-12-21, D543 — supersedes the 12-09 "shorts only" line): 3–7 min sweet spot, HARD MAX 10 min** — "we must conclude things within 10 min … then only we can generate more stories and keep daily uploads" |
 | Handle spelling | **FINAL: `pradhaana_prashnam`** (author 12-09: "exact meaning of malayalam" — OPEN_ITEMS 2.3 closed, D413) |
 
 ## 2. Episode anatomy (the format contract)
@@ -39,8 +39,11 @@ One idea → one issue → one keyword punchline. Every episode:
 | 22–28 s | **PRADHAANA PRASHNAM** | the keyword punchline lands — the *main* question nobody asked (author's example: "but pradhaana prashnan ithonnum alla — eda +2 pass aavande") |
 | 28–32 s | TAG | handle card, 1 s hold, loop-friendly last frame |
 
-- Target length **25–35 s** (shorts; the 643K-view South Toons flagship is 8:32 long-form — we are
-  NOT copying long-form, author: "that's it" = shorts + compilation).
+- Target length **25–35 s** (shorts — the daily pace engine; compilation after 5).
+- **LONG band (D543, author 2026-12-21): 3–7 min sweet spot · hard max 10 min** — the long form
+  carries the full story + the **mid-story PRADHAANA PRASHNAM dialogue** (the required identity
+  moment — the other side of the story, the root question) + the reframe punchline. Single
+  narrator throughout (dialogue = quoted with attribution). See `D:\models\gemma_writing\channels\ch2_pradhaana\STYLE.md` (the writing contract).
 - **Muted-first:** every line burned in as Malayalam caption (many viewers watch muted — vertical
   contract); picture carries the hook without sound.
 - **Pacing:** shots 1–2 s, a new beat every 2–4 s, payoff before the swipe (vertical contract).
