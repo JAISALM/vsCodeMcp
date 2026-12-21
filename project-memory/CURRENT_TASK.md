@@ -5564,3 +5564,5 @@
 ## 2026-12-21 13:1x IST — D548: Gemma truncation root-caused (prompt 34.3K > 32.8K window → 1-token budget) + fixed: ctx 131K (bats + patches, parity with other models). Author: restart Gemma bat, continue the ch2 chat.
 
 ## 2026-12-21 20:1x IST — D549: Muse Glimmer 1.5 30B NVFP4 byte-exact (16,358,746,144 B) + registered both profiles (:8105, 262K ctx, xhigh default, low/med/high/xhigh ladder) + writing default. Gemma reasoningEfforts schema fixed (author's high->'on' form) in both profiles. AUTHOR: run D:\models\Writing\Meta\Run-Muse-Glimmer-1.5-NVFP4.bat, new session in writing GUI, test Muse 1.5 (dropdown default = Muse; thinking = xhigh).
+
+## 2026-12-21 20:4x IST — D550: Muse 1.5 = xhigh default (author) + vision mmproj BF16 (3.67 GB) downloading (job pwsh-7, ETA ~10 h at 155 KB/s). ON COMPLETION: byte-exact → --mmproj in bat → input [text, image] both patches → author tests. dflash drafter = optional (author's call).
