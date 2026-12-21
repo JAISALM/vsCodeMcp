@@ -5552,3 +5552,5 @@
 - Still pending author: 3 [AUTHOR:] style gaps per channel · H3Experiments pack GO · NemoChonk decision · Muse Glimmer 1.5 NVFP4 download (author's terminal, from 23.5 MB at handoff) · CH1 PICK of 2 videos (after today's stories).
 
 ## 2026-12-21 11:2x IST — D543: author wrote the 3 channel style rules (CH1 verse-anchored + future mode · CH2 pradhaana-prashnam identity + long band 3-10 min + single-narrator dialogue · CH3 feature screenplay no time limit + thinking pass). STYLE.md files finalized in D:\models\gemma_writing (git-init + commit). Both how-to docs synced. Author writing stories today; CH2 build 12-22; 25 Dec publish intact.
+
+## 2026-12-21 11:4x IST — D544: DSH harness at 0.2.1-alpha.1 (10-03, ~2 months old; behind-count fetch still running). Pull recommendation: after 25 Dec publish (author call). His DSH config docs FOUND (WRITING_SETUP.md + DSH_MODEL_REGISTRY.md) + consolidated DSH_SETUP.md written to C:\Users\user\.dsh\ (next to the config). Docs→respective-places mapping presented; moves pending author GO. Author is in the Gemma chat writing stories.
