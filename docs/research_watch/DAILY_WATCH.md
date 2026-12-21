@@ -6439,3 +6439,145 @@ NONE CAPTURED (HTTP 429 engine-blocked — best-effort source).
 
 NONE CAPTURED this window.
 
+## 2026-12-21 (auto - VsCodeMcp-BatchDaily)
+- community watch: reddit 50+: 0; hf trending: 0; hf downloads: 0; datasets: 0; civitai: 0; x: 0
+- lab watch: written D:\models\vsCodeMcp\utilities\..\rag\news\lab_watch_2026-12-21.md (fresh items: 40)
+# Weekly watch — 2026-12-21
+Window: last 2 day(s) (n/a .. n/a)
+
+## Reddit — 0 posts with 50+ upvotes
+
+NONE CAPTURED in window — Reddit sources walled (see digest logs). Daily run retries automatically.
+
+## HuggingFace trending models — 0
+
+
+## HuggingFace top-download models — 0
+
+
+## HuggingFace trending datasets — 0
+
+
+## X accounts — 0
+
+NONE CAPTURED (HTTP 429 engine-blocked — best-effort source).
+
+## Civitai — 0 items (hot/newest/ComfyWorkflows/new LoRAs)
+
+NONE CAPTURED this window.
+
+weekly lab diff — cutoff 2026-12-14
+
+======================================================================
+[Qwen] top by lastModified:
+         Qwen/Qwen4-35B-A3B-FP8  dl=449286  2026-12-08
+         Qwen/Qwen4-35B-A3B  dl=439362  2026-12-08
+         Qwen/Qwen2-VL-2B-Instruct  dl=888458  2026-11-20
+         Qwen/Qwen3.6-27B  dl=1274524  2026-11-20
+         Qwen/Qwen3.5-27B  dl=1394626  2026-11-20
+======================================================================
+[MiniMaxAI] top by lastModified:
+         MiniMaxAI/MiniMax-H3  dl=6872977  2026-11-24
+         MiniMaxAI/MiniMax-M2  dl=93141  2026-11-19
+         MiniMaxAI/MiniMax-M2.1  dl=12086  2026-11-19
+         MiniMaxAI/MiniMax-M2.5  dl=116878  2026-11-19
+         MiniMaxAI/MiniMax-M3  dl=361207  2026-11-19
+======================================================================
+[black-forest-labs] top by lastModified:
+         black-forest-labs/flung-8b  dl=8579  2026-12-04
+         black-forest-labs/FLUX.1-schnell  dl=279000  2026-11-19
+         black-forest-labs/FLUX.1-schnell-onnx  dl=0  2026-11-19
+         black-forest-labs/FLUX.1-dev  dl=287349  2026-11-19
+         black-forest-labs/FLUX.1-Fill-dev  dl=39177  2026-11-19
+======================================================================
+[meta-llama] top by lastModified:
+         meta-llama/Prompt-Guard-86M  dl=41981  2025-11-12
+         meta-llama/Meta-Llama-3-8B-Instruct  dl=538479  2025-06-18
+         meta-llama/Meta-Llama-3-70B-Instruct  dl=29849  2025-06-18
+         meta-llama/Llama-4-Maverick-17B-128E-Instruct  dl=19720  2025-05-22
+         meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8  dl=5576  2025-05-22
+======================================================================
+[stabilityai] top by lastModified:
+         stabilityai/stable-diffusion-3-medium-diffusers  dl=12310  2026-12-10
+         stabilityai/stable-diffusion-3-medium  dl=2467  2026-12-10
+         stabilityai/stable-diffusion-3.5-medium  dl=123945  2026-12-10
+         stabilityai/stable-diffusion-3.5-large-turbo  dl=2013  2026-12-10
+         stabilityai/stable-diffusion-3.5-large  dl=33555  2026-12-10
+======================================================================
+[mistralai] top by lastModified: <<< FRESH
+   *NEW* mistralai/NemoChonk-Flash-422B-A24B-Preview  dl=5548  2026-12-18
+   *NEW* mistralai/NemoChonk-Nano-95B-A7B-Preview  dl=20465  2026-12-18
+   *NEW* mistralai/Voxtral-Mini-4B-Realtime-2602  dl=1444327  2026-12-16
+         mistralai/Mistral-Multimodal-Embed-1B  dl=27087  2026-12-01
+         mistralai/Voxtral-Mini-4B-Realtime-Arabic  dl=3851  2026-12-01
+======================================================================
+[deepseek-ai] top by lastModified: <<< FRESH
+   *NEW* deepseek-ai/DeepSeek-V4.1-Flash-1214  dl=121760  2026-12-14
+         deepseek-ai/DeepSeek-V4.1-Flash-1017  dl=461305  2026-11-10
+         deepseek-ai/DeepSeek-V4.1-Flash  dl=439187  2026-10-16
+         deepseek-ai/DeepSeek-V4-Flash-Vision-Exp  dl=30369  2026-09-01
+         deepseek-ai/DeepSeek-V4-Pro-0813  dl=37832  2026-08-13
+======================================================================
+[facebook] top by lastModified: <<< FRESH
+   *NEW* facebook/gslm2-6.5b  dl=16  2026-12-18
+   *NEW* facebook/gslm2-1.2b  dl=13  2026-12-18
+   *NEW* facebook/spidr-2.0  dl=33  2026-12-18
+   *NEW* facebook/gslm2-90m  dl=12  2026-12-18
+   *NEW* facebook/gslm2-300m  dl=11  2026-12-18
+======================================================================
+[fishaudio] top by lastModified: <<< FRESH
+   *NEW* fishaudio/realtime1-mini-atd  dl=2176  2026-12-16
+   *NEW* fishaudio/realtime1-mini-thinker  dl=2030  2026-12-14
+         fishaudio/drama-3  dl=169659  2026-10-29
+         fishaudio/drama-3-int4  dl=13260  2026-10-14
+         fishaudio/s2-pro  dl=67466  2026-03-11
+======================================================================
+[Comfy-Org] top by lastModified: <<< FRESH
+   *NEW* Comfy-Org/Comfy-Tatami  dl=417898  2026-12-17
+   *NEW* Comfy-Org/SenseNova-U1  dl=361112  2026-12-15
+         Comfy-Org/Direct3D-v3  dl=75293  2026-12-12
+         Comfy-Org/ACE-Music-V1-Flash  dl=140420  2026-12-11
+         Comfy-Org/SenseNova-Realita  dl=8113  2026-12-10
+======================================================================
+[Lightricks] top by lastModified:
+         Lightricks/LTX-2.5-Diffusers  dl=51194  2026-11-30
+         Lightricks/LTX-2.5-Pre-Trained  dl=238  2026-11-26
+         Lightricks/LTX-2.3-22b-IC-LoRA-Deblur  dl=2053  2026-11-26
+         Lightricks/LTX-2.5-22b-IC-LoRA-Colorization  dl=159319  2026-11-26
+         Lightricks/LTX-2.3-22b-IC-LoRA-Clean-Plate  dl=5438  2026-11-26
+======================================================================
+[meituan-longcat] top by lastModified: <<< FRESH
+   *NEW* meituan-longcat/LongCat-AudioDiT2-AR-2.5B  dl=0  2026-12-14
+   *NEW* meituan-longcat/LongCat-AudioDiT2-NAR-3.5B  dl=0  2026-12-14
+         meituan-longcat/VGR-Searcher-9B  dl=147  2026-12-08
+         meituan-longcat/VGR-Searcher-9B-SFT  dl=162  2026-12-08
+         meituan-longcat/LongCat-Video-Avatar-1.6  dl=12323  2026-11-13
+======================================================================
+[Wan-AI] top by lastModified:
+         Wan-AI/Wan2.2-Animate-2-14B-Diffusers  dl=30448  2026-08-13
+         Wan-AI/Wan2.2-Animate-2-14B-Distilled-Diffusers  dl=16628  2026-08-13
+         Wan-AI/Wan2.2-Animate-2-14B  dl=0  2026-08-09
+         Wan-AI/Wan-Dancer-14B  dl=11687  2026-07-17
+         Wan-AI/Wan2.2-Animate-14B-Diffusers  dl=3127  2025-11-13
+======================================================================
+[google] top by lastModified: <<< FRESH
+   *NEW* google/embeddinggemma-biomed  dl=1393  2026-12-17
+   *NEW* google/glr-v4  dl=16989  2026-12-16
+   *NEW* google/gmr-v4  dl=23814  2026-12-16
+   *NEW* google/gnm-expression-mapper-v4  dl=1719  2026-12-16
+   *NEW* google/gnm-v4  dl=0  2026-12-15
+======================================================================
+[tencent] top by lastModified: <<< FRESH
+   *NEW* tencent/WeMM-Decision-27B  dl=35  2026-12-20
+   *NEW* tencent/Qwen4-35B-A3B-DSpine2-b8  dl=3696  2026-12-18
+   *NEW* tencent/LIVoice-Simul-4B  dl=211  2026-12-17
+   *NEW* tencent/Qwen3-8B-DSpine-b16  dl=1066  2026-12-17
+   *NEW* tencent/Qwen3.8-27B-DSpine-b16  dl=8918  2026-12-17
+======================================================================
+[nvidia] top by lastModified: <<< FRESH
+   *NEW* nvidia/scenefields  dl=0  2026-12-20
+   *NEW* nvidia/Nemotron-Labs-Cascade-3-30B-A3B  dl=4868  2026-12-19
+   *NEW* nvidia/Cosmos3-H-Dreams  dl=14320  2026-12-18
+   *NEW* nvidia/Alpamayo2-Edge-Robotics  dl=3994  2026-12-18
+   *NEW* nvidia/Qwen4-35B-A3B-NVFP4  dl=10551  2026-12-17
+
