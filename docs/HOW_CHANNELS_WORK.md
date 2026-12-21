@@ -22,6 +22,7 @@
 | New chat + found a HF LoRA repo / Reddit / X thread — same flow? | **Yes, in any chat** — tiered fetch ladder (§5) + save to the RAG store + D479/D518 recording. |
 | CH1 new session: how do I work? trigger skills? ask for topics? | §6 playbook. Topic = drop a file in `story-inbox/` (or dictate it in chat). Skill = name it in chat, or the work order names it. |
 | What's the code underlying it ("java code")? | No Java. §9 stack: DSH (TypeScript harness) -> agent (a local LLM — Qwen4-A35 in channel sessions) -> skill (a MARKDOWN recipe) -> toolchain code (python / TS CLI / ComfyUI JSON) -> GPU. |
+| Write stories with Gemma (all 3 channels)? | §12 — dedicated workspace `D:\models\gemma_writing` (D542): per-channel STYLE.md + structured output blocks; you give the tone, Gemma drafts the next beat; finals = your frontier-tier pass. |
 | Skills vs agents — what separates them? | §7 table + chef analogy. Short: **agent = the worker, skill = the recipe, tool = the appliance.** |
 
 ---
@@ -106,6 +107,7 @@ The workspace does not gate MCP — it gates CONTEXT (rules, memory, paths, skil
 | RAG engine + store | `D:\models\vsCodeMcp\rag\` (store: `rag\news\` = 95 files) |
 | DSH harness checkout | `D:\dsh` (TypeScript — read-only reference for us) |
 | Verify script (37 checks) | `D:\models\vsCodeMcp\project-memory\final_verify_20261219.ps1` — last run **36 PASS / 1 ALLOW / 0 FAIL** |
+| Gemma writing workspace (D542) | `D:\models\gemma_writing` (contract `AGENTS.md` + `channels\chN\{STYLE.md, drafts\}`) |
 
 ---
 
@@ -311,7 +313,41 @@ verify baseline = **36 PASS / 1 ALLOW / 0 FAIL** · no subagents in the CH3 sess
 | What's new (tools/LoRAs) | "what did RAG find this week?" (store + digest) |
 | CH3 status | "read ch3-film\EP01_TRACKER.md and report" |
 | Is everything still healthy? | "run final_verify" (expect 36 PASS / 1 ALLOW / 0 FAIL) |
+| Write a story with Gemma | new chat, workspace `gemma_writing` — "ch3: scene 4 of EP01, tone = ..." (contract + STYLE.md load; §12) |
 
 ---
 
-*Doc: `D:\models\vsCodeMcp\docs\HOW_CHANNELS_WORK.md` · kernel repo · 2026-12-20 20:5x.*
+---
+
+## 12. The Gemma writing workspace (added 2026-12-21, D542)
+
+**Author's need:** write the channel stories with Gemma (writing lane, D412), but Gemma is weak
+at tool calling / file juggling → a separate workspace where each of the 3 channels keeps its
+own style instructions, chat stays free while output is structured, writing is collaborative
+(author gives the tone, the model drafts the next beat), and final placement is the
+frontier-tier's job.
+
+**Why it works — the one design condition:** a model with weak tool calling still does three
+things reliably — *read one file, write one file, hold a conversation*. The workspace makes
+those its only demands:
+
+| Concern | Design |
+|---|---|
+| Tool-chain fragility | zero file creation at runtime — all folders/files pre-built (2026-12-21); the model only ever writes to a KNOWN path (`drafts\NNN_item.md`) |
+| Multi-step failure | one tool action per exchange (no chains); session state = the highest-numbered draft → a fresh chat resumes exactly there |
+| Write failure = loss? | no — **chat is the source of truth**; the contract says a failed write with the text left in chat is a success |
+| Free talk + structured output | every writing exchange ends with a fixed block: `## DRAFT` / `## BEATS` / `## TONE CHECK` / `## OPEN` |
+| Per-channel style | `channels\chN\STYLE.md`, distilled from the channel's canonical docs (CH1 SHIP · CH2 SHIP + bakeoff lanes · CH3 AGENTS.md) + `[AUTHOR: ...]` gaps (voice/audience/length/language) the author fills |
+| Creative decisions | D367 intact: options + data, author picks; no invented hadith text (CH1 attribution gate); NO music (D041) |
+| Final placement | out of scope — refined final scripts → the channel's script folders, after the author's frontier-tier pass (author's 2026-12-21 note) |
+
+**Layout:** `D:\models\gemma_writing\AGENTS.md` (contract) +
+`channels\{ch1_learnhadith, ch2_pradhaana, ch3_jaisal_cut}\{STYLE.md, drafts\}`.
+**To use:** new DSH chat, working dir = `D:\models\gemma_writing`, model = your Gemma
+writing-lane brain → say the channel + the item.
+**Pairs with** `docs\CHEATSHEET.md` §2A (the one-glance card).
+
+---
+
+*Doc: `D:\models\vsCodeMcp\docs\HOW_CHANNELS_WORK.md` · kernel repo · 2026-12-20 20:5x
+(updated 2026-12-21 10:2x — §12 Gemma writing workspace added, D542).*

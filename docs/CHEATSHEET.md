@@ -31,9 +31,26 @@ and the agent picks the right named capability and tells you which one it loaded
 | Work on CH2 | New chat, working dir = `02-ch2-pradhaana`, first line: **"where are we on CH2?"** |
 | Architecture / cross-channel / kernel | A chat in `D:\models\vsCodeMcp` (like this one) |
 | Creative writing with the big models | The **writing profile** GUI (:3081) |
+| Write stories with Gemma (all 3 channels) | New DSH chat, working dir = `D:\models\gemma_writing` (the Gemma writing workspace — §2A) |
 
 Why: the workspace decides which `AGENTS.md` + boards + memory the agent loads at start.
 MCP (websearch etc.) is NOT gated by the workspace — that's profile/harness level.
+
+---
+
+## 2A. The Gemma writing workspace — write stories with Gemma (D542)
+
+| Item | Value |
+|---|---|
+| Workspace | `D:\models\gemma_writing` — new DSH chat with that working dir, model = your Gemma (writing lane, D412) |
+| Why separate | Gemma is weak at tool calls / file juggling → the workspace is designed so that's never load-bearing: everything is pre-created, one file operation per exchange, **chat is the source of truth** (a failed write leaves the text in chat = success) |
+| Structure | `AGENTS.md` = the contract (loads every session) · `channels\ch1_learnhadith\` · `ch2_pradhaana\` · `ch3_jaisal_cut\` — each with `STYLE.md` (that channel's writing style) + `drafts\` (numbered drafts `001_*.md`) |
+| Per-channel style | CH1 = lesson structure (hook → hadith VERBATIM + attribution → meaning → life → close) · CH2 = beat sheet + draw test (every beat must be drawable) · CH3 = screenplay format + camera-test + continuity (Jaisal/Zidhan) |
+| Session shape | Say channel + item → talk freely (you give tone + direction, Gemma drafts the next beat) → every writing exchange ends with a structured block: `## DRAFT / ## BEATS / ## TONE CHECK / ## OPEN` |
+| "save" | = writes that draft to the next free numbered file in the channel's `drafts\` (one file, ≤ 4 KB) |
+| Resuming | new chat, same workspace → say channel + item → agent reads the highest-numbered draft = exactly where you left off |
+| Finals | NOT Gemma's job — refined final scripts go to the channel's script folder after your frontier-tier pass |
+| Gaps | each `STYLE.md` has `[AUTHOR: ...]` lines (audience/voice/length/language) — answer when ready; the model asks once, then obeys |
 
 ---
 
