@@ -5558,3 +5558,5 @@
 ## 2026-12-21 12:0x IST — D545: DSH config cleaned to on-disk weights only. Gemma Q5 (:8106 default) + Q6 (:8107) now in BOTH profile dropdowns (were missing — registered files had been deleted from disk). Dead entries removed (inkling :8104 → H3 specialist, qwen4-uncensored :8110 vacant, QAT/Ortenzya repointed to surviving base files). Patches YAML-validated, backups .bak-2026-12-21, new Gemma bats in D:\models\Gemma. Author: restart the writing GUI window + start the Gemma bat, then switch to writing.
 
 ## 2026-12-21 12:3x IST — D546: fleet finalized to the author's hope list (Qwen 3.8 / Qwen 4 / Gemma 4 / Muse 1.5 / NemoChonk). 96.1 GB freed (Dolphin, Muse-1.0, Qwen3-VL ×2, Qwen3-32B — config + disk). Dropdown now: 5 real entries + Muse 1.5 pending. Author in Gemma writing.
+
+## 2026-12-21 12:5x IST — D547: Gemma 4 thinking = real, boolean (not a ladder). Bats now --reasoning on (default ON = best results); DSH dropdowns offer OFF/ON per session. Author: start the Gemma bat, new session, write.
