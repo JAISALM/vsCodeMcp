@@ -82,6 +82,7 @@ Write-Host ("                out  = {0}" -f $Out)
 Write-Host ("                goal = {0} bytes ({1:N2} GB)" -f $ExpectedBytes, ($ExpectedBytes/1GB))
 
 $lastSeen   = Get-FileSize $Out
+$lastTickSize = $lastSeen
 $lastGrowth = Get-Date
 $lastReport = [datetime]::MinValue
 $firstPass  = $true
@@ -122,9 +123,35 @@ while ($true) {
     Start-Sleep -Seconds 3
   }
 
-  if ((Get-Date) - $lastReport -gt (New-TimeSpan -Seconds 60)) {
+  # LIVE progress (every poll): % + KB/s + ETA - ONE command, keeps refreshing
+  # until byte-exact completion (2026-12-21, author: "live progress, not static").
+  # NOTE: `[type]::Method(...)` in parameter-argument position is a PS 5.1
+  # parse quirk (it arrives as the string "[Math]::Max") - compute first, bind second.
+  $liveSecs = $PollSeconds
+  if ($liveSecs -lt 3) { $liveSecs = 3 }
+  if ((Get-Date) - $lastReport -gt (New-TimeSpan -Seconds $liveSecs)) {
+    # GOTCHA (proven 2026-12-21): (Get-Date - $x) mis-binds in PS 5.1
+    # ("-Date parameter"); the working form is ((Get-Date) - $x), like L120.
+    # First tick: $lastReport is [datetime]::MinValue -> cap the window (Int32 overflow).
+    $dtSec = [Math]::Round(((Get-Date) - $lastReport).TotalSeconds, 0)
+    if ($dtSec -lt 1) { $dtSec = 1 }
+    if ($dtSec -gt 3600) { $dtSec = 3600 }
+    $spdKB = 0
+    if ($cur -gt $lastTickSize -and $dtSec -le 120) { $spdKB = [Math]::Floor(($cur - $lastTickSize) / $dtSec / 1KB) }
+    $pct = [Math]::Min(1, $cur / [double]$ExpectedBytes)
+    if ($spdKB -gt 0 -and $cur -lt $ExpectedBytes) {
+      $etaMin = [Math]::Ceiling(($ExpectedBytes - $cur) / ($spdKB * 1KB) / 60)
+      # PS gotcha (proven 2026-12-21): number + "string" = addition, not
+      # concatenation - use string interpolation for the ETA text.
+      $etaH = [int][Math]::Floor($etaMin/60)
+      $etaM = [int]($etaMin % 60)
+      $etaStr = "$etaH h $etaM min"
+      Write-Host ("  [live] {0,8:N2} / {1,8:N2} GB  {2,6:P1}   {3,6:N0} KB/s   ETA {4}" -f ($cur/1GB), ($ExpectedBytes/1GB), $pct, $spdKB, $etaStr)
+    } else {
+      Write-Host ("  [live] {0,8:N2} / {1,8:N2} GB  {2,6:P1}   (no growth in last window - curl retrying?)" -f ($cur/1GB), ($ExpectedBytes/1GB), $pct)
+    }
+    $lastTickSize = $cur
     $lastReport = Get-Date
-    Write-Host ("  [tick] {0:N2} / {1:N2} GB  ({2:P1})" -f ($cur/1GB), ($ExpectedBytes/1GB), ($cur/$ExpectedBytes))
   }
 
   Start-Sleep -Seconds $PollSeconds
