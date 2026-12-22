@@ -58,6 +58,27 @@ Write-Host ("                goal = {0} bytes" -f $ExpectedBytes)
 $have = Get-FileSize $Out
 if ($have -gt 0) { Write-Host ("                resume from byte {0}" -f $have) }
 
+# --- ONE-WRITER LOCK (D551: on 12-21/22 three concurrent writers interleaved
+#     7.3 GB of bytes onto the mmproj file - the file is the state, but only
+#     ONE process may write it. A second instance now REFUSES instead of
+#     interleaving; a stale lock (dead pid) is taken over.) ---
+$lock = $Out + ".lock"
+$holdPid = 0
+if (Test-Path -LiteralPath $lock) {
+  $holdLine = (Get-Content -LiteralPath $lock -TotalCount 1)
+  if ($holdLine) { $holdPid = [int]$holdLine }
+}
+if ($holdPid -gt 0 -and $holdPid -ne $PID) {
+  $holder = Get-Process -Id $holdPid -ErrorAction SilentlyContinue
+  if ($holder) {
+    Write-Host ("REFUSED: another download already owns this file (pid {0}, {1}). One writer per file - let it finish or stop it, then re-run." -f $holdPid, $holder.ProcessName)
+    exit 2
+  }
+  Write-Host ("  stale lock (pid {0} not running) - taking over" -f $holdPid)
+}
+Set-Content -LiteralPath $lock -Value "$PID" -Encoding ascii
+
+try {
 $attempts = 0
 while ($true) {
   $cur = Get-FileSize $Out
@@ -87,4 +108,7 @@ while ($true) {
     Write-Host ("  curl exited {0} - file on disk is the truth; resuming from its exact byte in 3 s..." -f $code)
   }
   Start-Sleep -Seconds 3
+}
+} finally {
+  Remove-Item -LiteralPath $lock -ErrorAction SilentlyContinue
 }
