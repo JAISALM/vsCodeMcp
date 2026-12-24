@@ -203,3 +203,12 @@
 - `docs/LoRA_INVENTORY.md` (author, 12-15) — deep per-file analysis of the main tree (62 files).
 - `docs/LoRA_DOWNLOADS_2026-12-15.md` (author, 12-16) — the 3-file H3 cinematic batch, Civitai-verified (triggers, strengths, SHA-256).
 - Raw reverse-check data: `session_tmp/lora_reverse_check2.json` + `session_tmp/lora_metadata_dump.txt` (this session).
+
+## Qwen4-35B-A3B-Ear.basalt (Streaming Ear adapter pack)
+- Location: D:\models\qwen\qwen4\Qwen4-35B-A3B-Ear.basalt
+- Size: 4,758,446,288 B (4.43 GiB) - BYTE-EXACT PASS via utilities\smart_download.ps1 (resumed from byte 142802944), downloaded 2026-12-24
+- Base: Qwen4-35B-A3B (Qwen3-Omni-30B-A3B-Instruct audio encoder + first 5 thinker layers + trained adapter); HF babybirdprd/Qwen4-35B-A3B-Streaming-Ear, Apache-2.0
+- Purpose: makes Qwen4 HEAR audio (audio-text-to-text, transcribe/Q&A) via basalt fork branch qwen4-lora-speech, flag --audio; ~5 GB VRAM, dynamic load/unload. NOT speech generation.
+- Trigger/strength: n/a (engine adapter pack, not a LoRA)
+- Licence: Apache-2.0
+- Status: DOWNLOADED 2026-12-24 (D578). NOT YET TESTED - needs fork build in D:\basalt-audio on port 8113; Malayalam hearing UNMEASURED (docs: English-trained). Gate: transcribe test_S01_L01_clone_0539.wav.

@@ -12,7 +12,7 @@
 |---|---|---|---|
 | 1 | **Muse Glimmer 1.5 NVFP4** | `http://127.0.0.1:8105/v1` | `D:\models\museglimmer\Run-Muse-Glimmer-1.5-NVFP4.bat` |
 | 2 | **NemoChonk** | `http://127.0.0.1:8110/v1` | `D:\models\nemo\start_nemo_8110.bat` (256K ctx) |
-| 3 | **Qwen4 (basalt)** | `http://127.0.0.1:8112/v1` | the Qwen4 bat for :8112 |
+| 3 | **Qwen4 (basalt)** | `http://127.0.0.1:8112/v1` | **`D:\basalt\start_basalt_max_8112.bat`** (CANONICAL, D495 — engine `D:\basalt\basalt-v0.7.3-windows-x64`, model `D:\models\qwen\qwen4\Qwen4-35B-A3B-MXFP8.basalt` 57.62 GB, `--kv int8 --max-context 262144 --vision dynamic --reasoning-effort high --temperature 0.2`; desktop shortcut `start_basalt_8112` — 12-24 06:3x dedup: the duplicate `D:\models\qwen\start_qwen4_8112.bat` (built this turn) + dangling `start_basalt_q4_8112.lnk` shortcuts (fallback variant bat lost in C→D move; config documented in canonical's header) REMOVED) |
 
 **HARD RULE (D554/D436): ONE MODEL AT A TIME** — single 5090, shared KV pool. Stop the previous server before starting the next. Never two brain-servers up.
 

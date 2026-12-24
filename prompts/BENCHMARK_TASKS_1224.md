@@ -8,7 +8,7 @@
 
 ## T1 — `style-sampling` (the episode task, scaled)
 
-> Use the **style-sampling** skill. Produce a **60–90 second test episode** in the **[STYLE: ______ — author fills, e.g. "Animated Science Explainer"]** style, on this exact topic: **[TOPIC: ______ — author fills from the first-episode plan, identical for all 3 models]**.
+> Use the **style-sampling** skill. Produce a **60–90 second test episode** in the **[STYLE: ______ — author picks ONE per run from the armoury: style-doodle (CH2 locked lane) / Collage Explainer / Finance Explainer / Animated Science Explainer / 3D Brand Explainer / 3D True Crime]** style, on this exact topic (**pre-filled — real Ep1 content, identical for all 3 models and all styles**): **SHUNYAN Ep1, Scene 1 "The Infinite Loop" — a grey, silent man (Shunyan) on the same red bus every day; the world vibrates around him in saturated colour while he stays a grey silhouette; the same tea shop, same coconut tree, same grey desk; the punchline he realizes on the bus: "the main problem isn't any of this — it's why I am living at all." READ THE SOURCE FIRST (Malayalam narration, ~484-word episode, Scene 1 = lines 8–22): `D:\models\gemma_writing\channels\ch2_pradhaana\drafts\001_thiriyuna_vandi.md`. Reuse its Scene 1 narration verbatim as the voiceover.**
 >
 > Constraints:
 > - Language: **Malayalam** narration (this is for channel `pradhaana_prashnam` — Kerala social-issue shorts; punchline FIRST per the formula: problem people think about → assumed simple solution → why practice makes it hard).
