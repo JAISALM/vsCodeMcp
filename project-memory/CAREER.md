@@ -73,6 +73,29 @@ this lens before acting:
 - **Consistency:** the "1 month on, 6 months off" pattern is the disease; the
   one-line daily check-in is the cure (the floor).
 
+## CURRENT STATE — updated 2026-12-25 (deep-check day)
+
+- **DEEP CHECK DONE (`docs/CAREER_ASSESSMENT_1225.md`, 12-25):** arsenal scored
+  on money-fast / job-transfer / soul. Strongest income lever = **product-ads
+  service** (H3 product replacement + Product Text Restore v1.2.0 verified
+  12-25: CPU-only, MIT, 76 KB zip, SHA-256 published, queue F1 PARKED — demo
+  reel = only gap). Strongest job asset = **RAG pipeline** (needs one clean
+  public demo repo). LeetCode floor recommendation: **start 1/day NOW in
+  parallel** (March 2027 deadline — DSA cannot wait for channels to "feel
+  done"); Angular guide-UI sequenced after CH2 Ep1 (12-27). Ear fork PARKED;
+  benchmark FROZEN; movie Jan 5 re-scoped to trailer/short. Author's chosen
+  sequence otherwise kept.
+- **RAG 12-25:** morning pass (pwsh-5) stalled silently in first tier
+  (fetch_reddit, 5 CPU-s in 2 h, 32-byte log) — killed, restarted unbuffered
+  (pwsh-14). Timeout wrap on first tier = pending fix, interviewable.
+- **MOVIE DATE: Jan 5 -> Jan 10 proposed (author 12-25, UNCONFIRMED).** Guide
+  written: `docs/MOVIE_PRODUCTION_GUIDE.md` (8 stages, one tool per stage).
+  Verified: CH2 scripts ready, movie 6 scenes defined, LoRAs v3 LOCKED, H3
+  EN audio-ref technique found live (`ref_audios` + `<Audio j>` — UNTESTED),
+  TTS Suite = consistency fallback. NOT verified: movie `episode1/` script
+  state, screenplay/design spec beyond CH2 Scene 1, A13 360 unrun. Gates:
+  Ep1 ship 12-27, audio+360 gates 12-30, Jan 10 = trailer/short.
+
 ## CURRENT STATE — updated 2026-12-08 (00:3x)
 
 - **CHANNEL ① ENGINE — JAVA DELIVERED (D393 + D394, 12-08 00:3x):** selection contract (TOP-5 → he picks 1) + ledger (his columns, git-versioned) + interval program now exist in **BOTH** languages: `utilities\lesson_ledger.py` (agent CLI, selftest 8/8) **and** `services\lesson-api\` — **Spring Boot 4.2.0 + JDK 25 LTS** (author: "why cant u do it in java itself?" — Java is his interview stack; the service is portfolio-grade and his to own). `mvn test` 6/6 PASS (incl. his overlap case), REST smoke test GREEN, TOP-5 parity with the Python CLI proven. **Workstation rule (author, standing design principle):** PC = always-on workstation controlled from phone/laptop — **Tailscale = deployment layer** (install in progress; worst case his 30 s click tomorrow) — "lets always think from that angle". Tomorrow (12-08 day): **he picks 1 from the live TOP-5 → STYLE BAKE-OFF (Template B / hyperframes / Blender 3D) → his pick locks the base → first ① upload (0→1).**
