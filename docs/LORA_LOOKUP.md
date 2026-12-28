@@ -212,3 +212,19 @@
 - Trigger/strength: n/a (engine adapter pack, not a LoRA)
 - Licence: Apache-2.0
 - Status: DOWNLOADED 2026-12-24 (D578). NOT YET TESTED - needs fork build in D:\basalt-audio on port 8113; Malayalam hearing UNMEASURED (docs: English-trained). Gate: transcribe test_S01_L01_clone_0539.wav.
+
+## VNCCS_QI2_PoseStudioV1.safetensors
+- Location: E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI\models\loras\QI2.1\VNCCS\VNCCS_QI2_PoseStudioV1.safetensors (copied byte-exact sha256-verified from E:\ComfyUI_windows_portable 12-28; also V1.1/V2 on disk)
+- Size: 159,436,408 B (152 MB) - sha256 7273dfd6fe1d41b0...
+- Base: Qwen Image 2.1 (bf16 UNET); trigger: pose/character sheet generation; strength 1.0 (used in CH2_GATE1_q21_pose_test / _one / CH2_P1_plate)
+- Purpose: CH2 character + plate generation; VNCCS_PoseStudio_QI2.1_REFERENCE.json is pose-transfer i2i (LoadImage ref + pose, 25 steps cfg 1)
+- Licence: as published by VNCCS (check repo before redistribution)
+- Status: TESTED 12-28 - all 5 poses + 9 assets + 5 plates good
+
+## qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors
+- Location: E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI\models\loras\ (copied byte-exact sha256-verified from E:\ComfyUI_windows_portable 12-28)
+- Size: 1.6 GB - sha256 8F2C818030415C91556623EC55762F31DE6D1B7DD6EEE73B65D1E008FE2C68B9
+- Base: Ideogram 4.6 (ideogram_4.6_bf16.safetensors 17.29 GB, sha256 33EFA1039530CD9E1545FD8D169E11C2D68DCAC6988F447B2F4BE53CF7B30D29)
+- Purpose: Ideogram46MagicPrompt node for multi-reference image edit (CH2_SH01_ideogram_edit)
+- Licence: as published (check repo before redistribution)
+- Status: TESTED 12-28 - insert route REJECTED (D585), stack kept for occasional use only

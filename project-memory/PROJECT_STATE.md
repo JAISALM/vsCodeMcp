@@ -1,3 +1,10 @@
+# CURRENT REALITY — 2026-12-28 (supersedes everything below until updated)
+- **CH2 direction (author 12-28): ALL-CARTOON** — flat characters + flat backgrounds (D582). Flat-on-photoreal retired. Grey hero vs saturated flat worlds.
+- **Proportions blocker:** image models drift on proportions/identity every generation. Fix direction = code-drawn character (Thames toon.ts Pen API, D583): proportions are numbers, identical every frame. CH2 toon.ts kid rework never done — open decision.
+- **Image engine: Qwen Image 2.1** (bf16 + qwen3vl_8b int8 + VAE bf16 + VNCCS PoseStudio V1 @1.0, live tree). Krea2 REJECTED for CH2 (D584). Ideogram 4.6 insert route REJECTED, per-frame supervision (D585).
+- **Brain (12-28):** Muse-Glimmer-1.5-30B-NVFP4 @ http://localhost:8105 (no -np flag). ComfyUI http://127.0.0.1:8188, RTX 5090 34.2 GB, live tree E:\comfyUi_latest\ComfyUI_windows_portable\.
+- **No publishable CH2 video exists.** 4 episodes scripted. Audio chain proven (VoiceStudio cloning, D581). Fresh-session handoff: D:\models\vsCodeMcp\SESSION_HANDOFF_1228.md.
+---
 # Project State
 
 ## AI Stack (The Engine)

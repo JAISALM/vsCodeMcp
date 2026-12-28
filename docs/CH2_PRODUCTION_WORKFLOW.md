@@ -78,3 +78,13 @@ The author picks; the agent wires only what is named.
 3. nano-code2video: load as discipline layer on top of the chosen skill
    (recommended by its own design: "always-on rules"), or keep the skill
    alone for the first run?
+
+
+## ADDENDUM 2026-12-28 - all-cartoon approved; Option A (toon.ts rework) now favoured
+Author approved ALL-CARTOON (flat characters + flat backgrounds, D582) and named proportions
+as the biggest blocker. Thames investigation (SESSION_HANDOFF_1228.md): characters are
+code-drawn via src\bridge\toon.ts (909-line Canvas2D Pen API) as billboards - proportions
+are numbers, identical every frame. Option A above (toon.ts/cast.ts rework toward South
+Toons humanoid kids) is now the favoured route: the unproven step is one design pass, not
+per-frame AI supervision. Alternatives: flat Qwen 2.1 sprites + compose.py batch (identity
+drifts per pose); Ideogram insert route REJECTED (D585). Author picks (D367).
