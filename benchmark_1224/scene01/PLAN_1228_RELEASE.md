@@ -41,6 +41,13 @@ at that rate; do not assume.)
 Then: adapt VNCCS workflow to Shunyan bean-head prompts + seed 261662374822964,
 validate 0/0, run 1 pose, judge. Both Krea2 + Qwen fail = H3 pivot (author call).
 
+## Gate 1 CLOSE-OUT (2026-12-29, agent)
+- v5 `CH2_GATE1_shunyan_sheet.json`: validate_workflow 0 errors / 0 warnings
+  (12 nodes converted) against live ComfyUI :8188. **Krea2 route CLOSED.**
+- Engine = Qwen 2.1 (bf16, on disk). Sprite set accepted by author 12-28;
+  14 sprites cut into `assets\sprites\` (5 Shunyan poses + bus_side +
+  5 NPCs + extras). Gate 1 = DONE. P1 plate generated 12-28.
+
 ## Remaining release checklist (in order)
 1. **Sprites (Gate 1)** — decision above. Then agent cuts poses (rembg, same
    scale) -> `D:\models\vsCodeMcp\benchmark_1224\scene01\assets\sprites\`

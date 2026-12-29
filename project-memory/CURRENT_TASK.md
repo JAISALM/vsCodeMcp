@@ -1,4 +1,124 @@
-## 2026-12-28 18:5x - BENCHMARK COMPLETE: Nemochonk wins (56/60 vs Qwen 51/60); Section 3 WO ready for 12-29
+## 2026-12-29 21:5x — gemma_writing files copied into CH2 (hash-verified); single final prompt written following plan v3.1 §6.2/§7 chunking
+- Copied (SHA256 match): D:\models\gemma_writing\channels\ch2_pradhaana\STYLE.md -> D:\models\jaisals_workbook\02-ch2-pradhaana\docs\STYLE.md (A05468A0...); D:\models\gemma_writing\channels\ch2_pradhaana\drafts\001_thiriyuna_vandi.md -> D:\models\jaisals_workbook\02-ch2-pradhaana\story-inbox\001_thiriyuna_vandi.md (6DE2E26C..., 14439 B). EP2-4 drafts left in gemma_writing (known defects).
+- Architecture checked: plan v3.1 §6.2/§7 + B3 — Qwen4-A35 (35B total, 3B active) = one file at a time, reads <= 8 KB, digests <= 2 KB, step cap 40, no multi-file coordination, unclear -> questions.md, never guess. Gemma = tool-less drafts only.
+- Single final prompt: D:\models\jaisals_workbook\02-ch2-pradhaana\board\FINAL_PROMPT_S1S7.md (paste block: goal + chunking discipline + read order with digests + step 0 FIX 4/5 still + Scene 1 bus shots + Scene 7 + batch video + T0-T4 results).
+- NEXT: author starts Qwen4 @8112 (D:\basalt\start_basalt_max_8112.bat), new CH2 session, pastes FINAL_PROMPT_S1S7.md block. Dec 30 09:00 CH1 day 1.
+## 2026-12-29 21:4x — FIX 2 verified (blue bench + driver seated, rows eased); FIX 4/5 edited at 21:44 but UNTESTED (no still since 21:40); bus batch S1+7 prepped as the pause/continue test
+- FIX 2 verified: D:\models\shorts\remotion\out\buscabin_qwen4_seated2_f150.png — blue bench across back wall PASS, driver on bench PASS, row occlusion eased PASS (heads clear seat tops); residual: kid (height 1.0) still hidden.
+- cabin_qwen4.ts edited 21:44 (FIX 4: seated billboards IN FRONT of seat backs, z +0.3; FIX 5: driver in front of bench z=-4.25) — NO still rendered, untested.
+- Full-episode video NOT built (only 1 of 5 sets exists; author_recordings empty; 4 sets unproven). Bus batch prepped instead: D:\models\jaisals_workbook\02-ch2-pradhaana\board\WO-20261229-bus-batch-s1s7.md + BUS_BATCH_S1S7_PASTE.md (step 0 = render FIX 4/5 still first; Scene 1 bus shots + Scene 7 mist/reflection/title; placeholder timing; timed T0-T4; results D:\models\jaisals_workbook\02-ch2-pradhaana\board\BUS_BATCH_S1S7_RESULTS.md). NOT started.
+- NEXT: author runs bus batch (Qwen4 @8112, new CH2 session). Dec 30 09:00 CH1 day 1.
+## 2026-12-29 21:4x — Seating fix #1 done (driver grounded, rows over-occluded); FIX 2 prepped: blue back bench + far character seated on it
+- Fix #1 verified: D:\models\shorts\remotion\out\buscabin_qwen4_seated_f150.png (21:27) + FIX_seating_RESULTS.md. Driver PASS (stands on floor, legs visible); seated four PARTIAL (SEAT_Y-0.55 / z-0.22 over-occludes: heads at seat-top line, kid hidden).
+- Author direction: far character sits on a LONG seat; the long seat must be visible in a DIFFERENT color, character on top of it.
+- FIX 2 prepped: D:\models\jaisals_workbook\02-ch2-pradhaana\board\benchmark-threejs3\qwen4\FIX2_bench_prompt.md (grounded: ZF=-4.88, row seats x=+-0.86, back top ~1.03, red #c0392b/green #2e7d32). Rows eased to SEAT_Y-0.30 / z-0.12; new P.bench #2f6fd0 long seat x -1.1..1.1 at z=-4.55; driver -> mode seat on bench, BENCH_Y-0.30; still to NEW buscabin_qwen4_seated2_f150.png. NOT started.
+- NEXT: author runs FIX 2 (Qwen4 @8112); Dec 30 09:00 CH1 day 1.
+## 2026-12-29 21:1x — Qwen4 Section 3 VERIFIED: 3 min 20 s (T0 20:48:09 -> T4 20:51:29), 30/35, 0 failed renders; seating defect diagnosed in code; fix prompt + EP1 structure written
+- Artifacts: D:\models\shorts\remotion\src\videos\shunyan\cabin_qwen4.ts (457 lines, SHA F57FC411...), D:\models\shorts\remotion\out\buscabin_qwen4_10s.mp4 (20,934,347 B), buscabin_qwen4_f150.png. Nothing existing overwritten. Nemochonk: 33.5 min for same proof.
+- My view of buscabin_qwen4_f150.png: cleaner ceiling/straps/seats than Nemochonk, but occupants NOT sitting — full-height planes rise out of seats (makeBillboard centre = anchorY + height*0.475, SEAT_Y=0.45, FLOOR_Y=0.02), far figure floats, trees faint (2/5). Author: "somewhat better... not good enough to show character is sitting".
+- Fix prompt written: D:\models\jaisals_workbook\02-ch2-pradhaana\board\benchmark-threejs3\qwen4\FIX_seating_prompt.md (seat anchor SEAT_Y-0.55, z -0.22 behind seat back, driver -> stand at FLOOR_Y, still to NEW buscabin_qwen4_seated_f150.png, no video).
+- Episode structure: D:\models\jaisals_workbook\02-ch2-pradhaana\board\EP1_STRUCTURE_1229.md (5 sets, 7 scenes, SFX IDs, caption pools, session plan: seating fix -> Scenes 1+7 bus batch timed -> Scenes 2-6 one session each). NOT one giant session (KV/context risk).
+- NEXT: author runs seating fix (Qwen4 @8112, new CH2 session, paste FIX_seating_prompt.md); Dec 30 09:00 CH1 day 1.
+## 2026-12-29 20:3x — Author decision: one more Qwen4 try (ISOLATED), Nemochonk too slow/expensive; no shared character path
+- Author: 33.5 min for 10 s (Nemochonk) is absurd, not automatable, electricity cost. Qwen4 result weaker historically (27/30 S1, 24/30 S2) but ~5.5x faster + lighter. Decision: one more Qwen4 try, must not break/fail anything midway.
+- Prepped (NOT started): D:\models\jaisals_workbook\02-ch2-pradhaana\board\WO-20261229-threejs3-qwen4.md + board\benchmark-threejs3\qwen4\PROMPT_TO_PASTE.md + board\GOAL_SECTION3_QWEN4_PASTE.md. Isolation: new cabin_qwen4.ts, new composition BusCabin10s-qwen4s3, new outputs buscabin_qwen4_10s.mp4 / buscabin_qwen4_f150.png; cabin.ts + frozen files + existing outputs read-only; stop on tsc fail, never patch cabin.ts.
+- Qwen4 start verified: D:\basalt\start_basalt_max_8112.bat (Qwen4-35B-A3B MXFP8, 57.62 GB, :8112, 262144 ctx). Scene 2 WO (Nemochonk-based) on hold pending engine verdict.
+- NEXT: author stops 8105+8110, starts D:\basalt\start_basalt_max_8112.bat, new CH2 session (Qwen4), paste GOAL_SECTION3_QWEN4_PASTE.md block.
+## 2026-12-29 20:1x — Section 3 COMPLETE (T0 19:34 -> T4 20:07, 33.5 min); examined honestly: technical PASS, visual weak; Basalt cache fix applied; Scene 2 prepped
+- Artifacts verified: D:\models\shorts\remotion\src\videos\shunyan\cabin.ts (599 lines, 8 exports, seed 261662374822964, frozen hashes unchanged) + D:\models\shorts\remotion\out\buscabin_10s.mp4 (1080x1920, 30/1 fps, 300 frames, 10.000000 s, 17,742,927 B — ffprobe re-verified). RESULTS.md self-score 31/35 (generous). First still attempt failed (trees invisible) -> author-authorized visibility patch, second still passed.
+- My view of D:\models\shorts\remotion\out\buscabin10s_f150.png + D:\models\shorts\remotion\out\buscabin_10s_contact.jpg: reads as a bus (warm light, red/green seats, rings, rain streaks) BUT giant heads dominate frame (proportions = biggest issue), floating figure at back center, oversized rings, trees = green blocks, contact sheet frames near-identical (nearly static camera, billboard clipping at right edge in f299). Author: "not that good either" — fair.
+- KV failure during run (pool had no room) -> D:\models\nemo\start_nemo_8110.bat updated 12-29: kept --max-context 262144 (author 12-22 rule) + added --max-running 1 --conversation-cache-mib 8192 --conversation-cache-disk-mib 16384 --conversation-cache-dir D:\basalt-conversations --conversation-idle-seconds 300 + mkdir guard. NOT yet re-run (next start proves it).
+- Scene 2 prepped: D:\models\jaisals_workbook\02-ch2-pradhaana\board\WO-20261229-scene2-permit.md (medical_shop.ts + road_camera.ts, 4 stills, author gates: proportion fix, voice). NOT started.
+- NEXT: author decides proportion fix + starts Scene 2 session (Nemochonk @8110, new CH2 session); Dec 30 09:00 CH1 day 1.
+## 2026-12-29 19:1x — ALL 4 Kenney City kits extracted (212 GLBs, PASS); lantern/cart/stall do not exist in the City series
+- Industrial (D:\kenney_city-kit-industrial_2.0.zip) extracted via D:\models\shorts\remotion\tools\extract_kenney_citykit.py: 212 GLBs in D:\models\shorts\remotion\public\bridge\kenney\ (factories/chimneys/containers/solar/windmills). lantern/cart/stall verified absent from roads, suburban, commercial AND industrial — not Kenney City-series props. Exteriors use buildings/roads/trees/parasols from what is installed. Section 3 unaffected (13 nature GLBs only).
+- Duplicate copies removed from D:\models\shorts\remotion\kenney_zips\ (empty again); originals kept on D:\ root. GLB count verified 212 after removal.
+- NEXT: Dec 30 09:00 CH1 day 1; Section 3 when author calls it.
+## 2026-12-29 19:1x — Kenney commercial extracted (189 GLBs, PASS); duplicate zips removed; Industrial is the last City kit
+- D:\kenney_city-kit-commercial_2.1.zip extracted via D:\models\shorts\remotion\tools\extract_kenney_citykit.py: 189 GLBs in D:\models\shorts\remotion\public\bridge\kenney\ (buildings/awnings/parasols only). lantern/cart/stall are in NONE of roads/suburban/commercial (zip contents verified) — likely City Kit (Industrial) https://kenney.nl/assets/city-kit-industrial, or not Kenney props at all; not needed for Section 3 (13 nature GLBs only).
+- Duplicate copies removed from D:\models\shorts\remotion\kenney_zips\ (folder now empty); originals kept on D:\ root as archive. GLB count verified 189 after removal.
+- NEXT: Dec 30 09:00 CH1 day 1; Section 3 when author calls it; Industrial download optional.
+## 2026-12-29 19:0x — Kenney city-kit roads+suburban EXTRACTED (PASS, 148 GLBs); commercial kit still needed; Section 3 deferred (author)
+- Zips found on D:\ root (kenney_city-kit-roads.zip, kenney_city-kit-suburban_20.zip, nature-kit, animated-characters). Copied to kenney_zips\, extracted: 148 GLBs in public\bridge\kenney\. lantern/cart/stall are NOT in roads/suburban (verified in zip contents) — they are in city-kit-commercial: https://kenney.nl/assets/city-kit-commercial. Extractor fixed (roads/suburban PASS criteria; commercial reported separately).
+- Author: Section 3 NOT Saturday — decide after today. WEEKEND_PLAN_JAN2_4.md updated.
+- Measured timings for Scene 1 estimate: Nemochonk generation 115.68 s (Section 1, 365 lines), 130 s (Section 2); Qwen4 21-29 s; Qwen 2.1 ~18 s/image; compositor ~2.4 s/video-s. Remotion render s/video-s UNKNOWN until Section 3 runs (first number the proof measures).
+- NEXT: Dec 30 09:00 CH1 day 1; Section 3 when author calls it; commercial kit download.
+## 2026-12-29 18:0x — North star recorded (D599): storytelling differentiator, CH2 automation enabler
+- Author: do not rush. If CH2 pipeline (script -> set module -> shot data -> render -> captions -> voice -> compose) automates, stories ship. Saturday Jan 2 Section 3 proof = automation proof (one set module + shot-as-data), not just look test. Kill criteria unchanged: fail -> CH3 immediately.
+- Automated today: caption cards (Scenes 1-7, 803 PNGs), compose.py camera moves, Remotion stills (frozen benchmark). Unproven: cabin.ts, set modules, shot data files, animated 3D video.
+- NEXT: Dec 30 09:00 CH1 day 1; Sat Jan 2 Section 3 automation proof.
+## 2026-12-29 17:5x — Claude EP1 plan received + replied (no action taken); Ramadan 2027 = 8 Feb-8 Mar
+- 09_EP1_PLAN.md saved to board\09_EP1_PLAN_from_Claude_1229.md. Reply written: board\CLAUDE_REPLY_EP1_1229.md (agree: CH1 first, approval-before-volume, bus Short first, kill criteria -> CH3 immediately, CabinParams after proof, sets-as-code). Corrections: cabin merge = Nemochonk not Qwen4 (D589); D554/D192; caption cards already built 803 PNGs; voice D581; flaw fixes first; 1080x1920 master question; record 1+7 after voice check + proof (recommendation).
+- Ramadan 2027: 8 Feb (eve of 7th) - 8 Mar, Eid 9 Mar (1448 AH, calculated, moon-sighting dependent; sources hijri.habibur.com / islamic-relief.org.uk). 75-day lock-in ends ~14 Mar 2027; Ramadan inside it. Routine changes only in Ramadan (lighter afternoons). No full re-plan (author instruction: act daily, return to plan).
+- NEXT: Dec 30 09:00 CH1 day 1; Sat Jan 2 Section 3 attempt (proof = CH2 viability test).
+## 2026-12-29 17:0x — GOAL round 11: CH1 fix tool built+tested; next lesson is author-supplied
+- LEDGER.md: next lesson comes from author dropping NN_<slug>.md in story-inbox/ (READY gate) — no next lesson identified yet.
+- tools\ch1_fix_candidate.py: --loudness (two-pass loudnorm -16 LUFS) and/or --fps60 (frame duplication). Tested on copy of 21-87: 1080x1920 @ 60/1 confirmed; test output deleted. Author runs after picking; originals untouched.
+- No author progress. Next gate: Dec 30 09:00 CH1 day 1 (reminder set). Goal stays active (appointment, not block).
+## 2026-12-29 17:0x — GOAL round 10: all 10 reminders verified scheduled; next gate Dec 30 09:00
+- schedule_list verified: 6 daily (08:15 RAG, 09:00 Section 3, 10:00 Neetcode, 16:00 Arabic, 17:45 ComfyUI close) + 4 one-time (Dec 30 09:00 CH1 day 1, Jan 2 08:00 weekend, Jan 3 + Jan 4 09:00 marriage mornings, Jan 10 confirm). All Asia/Calcutta, state scheduled.
+- No author progress. Goal stays active: next appointment is Dec 30 09:00, not a block.
+- NEXT: Dec 30 09:00 CH1 day 1 (author pick + publish); Sat Jan 2 Section 3 attempt.
+## 2026-12-29 17:0x — GOAL round 9: CH3 routing v0 decision summary recorded; nothing else agent-side remains
+- routing.yaml verified: 31 scenes (24 CORE + 7 EXT), I2V 17 / R2V 12 / T2V 2, all approved:false, lane_id null (no released lanes — G9). First risk test: s06 recommended vs s04. Summary added to CHANNEL3_CURRENT_STATE_1229.md; routing.yaml untouched (author-only approval).
+- No author progress: no cabin.ts, no Kenney zips, CH1 day 1 tomorrow (Dec 30 09:00, reminder set). Ports 8105+8188 up.
+- NEXT: Dec 30 09:00 CH1 day 1; Sat Jan 2 Section 3 attempt; CH3 P1/P2 decision when author acts.
+## 2026-12-29 17:0x — Delivery-first weekend Jan 2-4 set (D598); goal resumed (revision 6)
+- WEEKEND_PLAN_JAN2_4.md: Sat Jan 2 build day (Section 3 MUST attempt 06:00-09:00, CH1 upload 09:00, Neetcode x2, Kenney/Arabic TRY); Sun Jan 3 + Mon Jan 4 marriages (morning only: CH1 upload + Neetcode x1, phone down after 12:00). Minimum viable day = one delivery. Reminders set for all three mornings.
+- Author context recorded: last working day Nov 6 (52 days, no delivery) — plan is delivery-first, phone down in morning blocks.
+- NEXT: Dec 30 09:00 CH1 day 1 (author pick + publish); Sat Jan 2 Section 3 attempt.
+## 2026-12-29 16:5x — GOAL round 7: BACKEND_PLAN.md written; skills scaffolding complete
+- 04-personal\BACKEND_PLAN.md: HTTP -> REST -> SQL/indexes -> caching -> auth/JWT -> Spring Security -> Kafka, one topic/week, demo per topic.
+- Skills scaffolding complete: ROUTINE.md + SKILLS_TRACKER.md + NEETCODE_150_PLAN.md + BACKEND_PLAN.md. All tracks NOT STARTED (first work Dec 30).
+- No author progress (rounds 5-7): no cabin.ts, no Kenney zips, no CH1 pick (day 1 is Dec 30 09:00). Ports 8105+8188 up.
+- NEXT: Dec 30 09:00 CH1 day 1; Section 3 / Claude plan when author acts.
+## 2026-12-29 16:5x — GOAL round 6: Neetcode 150 execution order written; no author progress
+- 04-personal\NEETCODE_150_PLAN.md: pattern phases 1-12, 1-2/day in 09:30-11:30 block, ~100 days, solve-before-editorial rule, interleave with backend rotation. SKILLS_TRACKER remains the log.
+- Still: no cabin.ts, no Kenney zips, no CH1 pick (Dec 30 reminder pending). Ports 8105+8188 up.
+- NEXT: Dec 30 09:00 CH1 day 1 (author pick + publish); Section 3 / Claude plan when author acts.
+## 2026-12-29 17:1x — GOAL round 5: CH1 day 1 pre-staged (WO + release prep tool, both candidates verified)
+- WO-20261230-ch1-day1-upload.md written (CH1 rule 1). tools\ch1_release_prep.py: ffprobe + loudnorm, per-dimension PASS/FAIL, manifest.json, copies video.
+- Pre-staged release\2026-12-30\{6-42,21-87}\: 21-87 passes 4/5 (fps only fails); 6-42 fails fps+loudness+filename. Author picks Dec 30; 30 vs 60 fps call open. Arabic playlist title still unverified (embed bare; web search provider down).
+- No author progress: no cabin.ts, no Kenney zips. Ports 8105+8188 up.
+- NEXT: Dec 30 09:00 CH1 day 1 (author pick + publish); Section 3 run / Claude plan when author acts.
+## 2026-12-29 16:5x — UMBRELLA PLAN set (D597): CH1 daily uploads from Dec 30; career + Arabic tracks; ROUTINE.md created
+- Goal resumed + widened (revision 4, single slot). CH1: day 1 upload Dec 30 (author picks; 30 vs 60 fps call open — CH1 AGENTS.md spec is 60 fps), new video in parallel. CH2 Section 3 still author-blocked. CH3 tests pending.
+- New: 04-personal\ROUTINE.md (PRIMARY block/day, skills 09:30-11:30 + backend rotation, Arabic 16:00-17:00, GPU wrap 18:00, 21:00 review) + SKILLS_TRACKER.md (Neetcode 0/150, all tracks NOT STARTED, Arabic playlist title unverified).
+- Reminders: Dec 30 09:00 CH1 day 1 · daily 10:00 Neetcode · daily 16:00 Arabic (plus existing 08:15/09:00/17:45/Jan 10).
+- NEXT: tomorrow 09:00 CH1 day 1; fill sleep/prayer times into ROUTINE.md once; confirm Arabic playlist title once.
+## 2026-12-29 17:0x — GOAL round 4: caption pool audited complete; SFX plan draft Scenes 2-7
+- Caption pool audit: 692 PNGs = 173 final cards x 4 variants (split _a/_b halves expected; initial audit flag was the checker's, not the pool's). Scripts py_compile OK.
+- board\SFX_PLAN_SCENES2_7_DRAFT.md written (IDs only, no music, author approval pending).
+- No author progress: no cabin.ts, no Kenney zips, no Claude EP1 plan (rounds 1-4).
+- NEXT (author only): Section 3 Nemochonk run; Kenney city-kit download; Claude EP1 plan return; voice recordings; CH1 picks; CH3 P1-P5. No agent-side work remains that does not violate D367/D554/D192.
+## 2026-12-29 16:5x — GOAL round 3: Section 3 lane fully verified end-to-end (no drift)
+- Frozen hashes re-verified (45B4FBA6 / 847367CA). Prompt export list matches frozen files exactly (buildExterior = export async function L201; initial grep missed it). WO vs PROMPT_TO_PASTE consistent; added --concurrency=4 to WO verify step 3. tsc.cmd + remotion.cmd present in remotion\node_modules\.bin. Lane ready for author run.
+- No author progress yet: no cabin.ts, no Kenney city-kit zips, no Claude EP1 plan. Ports 8105+8188 up.
+- NEXT (author): Section 3 run (Nemochonk @8110) or Claude plan return.
+## 2026-12-29 16:4x — GOAL round 2: CH1 candidates pre-verified (both fail 60fps spec); Section 3 prompt re-checked OK
+- CH1 ffprobe+loudnorm: d_visual_6_42.mp4 1080x1920/30fps/-20.05 LUFS (fail fps+loudness); 21-87_doodle_v4.mp4 1080x1920/30fps/-16.53 LUFS (fail fps only). Recorded in CHANNEL1_CURRENT_STATE_1229.md. Author call: 30 vs 60 fps + 6-42 normalization.
+- Section 3 PROMPT_TO_PASTE re-read: correct (8 exports, frozen files, Pen inherit, seed, 13 GLBs, 3 flaw fixes, still f150 first, --concurrency=4, RESULTS.md). No changes needed.
+- Still author-blocked: cabin.ts (no Nemochonk run), Kenney zips (only _nature), Claude EP1 plan not returned. Ports: 8105+8188 up, 8110/8112 down.
+- NEXT (author): Section 3 run or Claude plan return.
+## 2026-12-29 16:3x — GOAL round 1: caption cards Scenes 2-7 DONE; Kenney extractor prepped; Section 3 lane verified
+- Caption cards: 173 cards / 692 PNGs in D:\models\jaisals_workbook\02-ch2-pradhaana\assets\ml_text\ (verbatim extraction from story_ep1_full_draft.md, tools\build_ml_text_scenes2_7.py; shaping spot-checked s07_08 + s02_06_a). Card->shot mapping still author decision.
+- Kenney: tools\extract_kenney_citykit.py ready (zips -> public\bridge\kenney, verifies lantern/cart/stall); waits on author download.
+- Section 3 lane re-verified: start_nemo_8110.bat exists, remotion render script, Root.tsx has CabinTest + both BusCabin10s variants, no cabin.ts yet (correct).
+- Session-start standard restored (D596): root AGENTS.md + 4 *_CURRENT_STATE_1229.md docs; goal + 4 reminders set.
+- NEXT (author): Section 3 run (Nemochonk @8110) or Claude EP1 plan return; then Scenes 2-6 screenplays per Claude plan.
+## 2026-12-29 16:0x — Missing items fixed; Scene 1 compositor pass SUPERSEDED (D593); Channel 2 state consolidated
+- Author correction: compositor Scene 1 was not the agreed route (brief §10 bans AI plates + hand-paste). WO-20261229-scene1-complete marked SUPERSEDED; scene1\ kept as data. Architecture answer: Remotion+Three.js+Pen billboards renders STILLS only so far; first animated proof = Section 3 cabin.ts (not started).
+- Fixed: Gate 1 close-out (v5 validate 0/0, both copies 629C50D1..., Krea2 CLOSED, Qwen 2.1 engine, PLAN_1228_RELEASE.md patched); RAG 12-29 fallback END 09:32:38 confirmed; Section 3 lane re-verified (4 files + WO, frozen hashes 45B4FBA6/847367CA/3D421DCE match); D592-D595 persisted; shiomi-pier/three-js-asset patterns + pass-1 measurements persisted to EXPERIMENTS.
+- New authoritative state: board\CHANNEL2_CURRENT_STATE_1229.md.
+- NEXT (author): Section 3 — stop Glimmer @8105, start nemochonk @8110, paste board\benchmark-threejs3\nemochonk\PROMPT_TO_PASTE.md. Author-blocked list in CHANNEL2_CURRENT_STATE_1229.md.
+## 2026-12-29 11:4x — COMPACT_RECORD written; wrong inventory deleted; RAG 12-29 collected
+
+- Author rejected FULL_PROJECT_INVENTORY_1229.md (interpretation, not record). Faithful transcription of the pasted compact written to D:\models\vsCodeMcp\COMPACT_RECORD_1229.md (186,125 B, sections 1-8 + ADDENDUM for post-compact work: F:\midhun_audio diagnosis, voice clone-check script, Section-3 lane verified, RAG fix). Inventory deleted (Test-Path False).
+- RAG manual fallback 12-29: START 08:56:24 pid 36100 -> END 09:32:38. 14,446 items, 376 newly indexed, store 14,614. Digest D:\models\vsCodeMcp\rag\news\digest_2026-12-29.md written. X tier hit 900s budget twice (deferred handles/terms). Reddit r/StableDiffusion 403 + mirrors failed (D202 next tier = browser head / CDP). DEEP-DIVE candidates 1-8 presented to author, awaiting pick. Natural-trigger proof: RagDaily 12/30 06:00.
+- NEXT: Section 3 — author stops Glimmer @8105, starts nemochonk @8110, pastes board\benchmark-threejs3\nemochonk\PROMPT_TO_PASTE.md.
+
+## 2026-12-29 09:42 - D591: RagDaily 06:00, BatchDaily DISABLED (downloads done+sha-verified, watch duplicated digest)## 2026-12-29 09:08 - RAG TASKS FIXED (D590): re-registered, demand-start proof 0x0; doctor ALL GREEN (Glimmer @8105 up)
+- RagDaily + BatchDaily both failed 0x800710E0 since the 12-17 pause edits (BatchDaily also Disabled). Re-registered from utilities\tasks\*.xml (RagDaily 08:00, BatchDaily 06:00, WakeToRun, no catch-up). Proof: demand start 09:08:02 -> LastTaskResult 0x0 + audited SKIPPED in skips.log. Manual fallback run (pid 36100) still in flight from 08:56 - collect digest/counts when audit END lands. session_doctor.py: 8105 added, launchers named; ALL GREEN.## 2026-12-28 18:5x - BENCHMARK COMPLETE: Nemochonk wins (56/60 vs Qwen 51/60); Section 3 WO ready for 12-29
 - Sections 1+2 done, all 6 stills viewed. Qwen completed only after author-authorized 1-char patch ("sRGB"->"srgb", cabin_occupants_qwen4.ts:189) + composition useFrame-gate rewrite (deadlock) - disclosed in benchmark-threejs2\qwen4\RESULTS.md addendum + STATUS.md. Qwen's real flaw: rebuilt Pen engine (drawFigure), passengers all blue fallback. Nemochonk flaw: oversized foreground strap ring, pale faces.
 - DECISIONS D589. Section 3: board\WO-20261229-threejs3-nemochonk.md + board\benchmark-threejs3\nemochonk\ (BRIEF, PROMPT_TO_PASTE, RESULTS template) - merge Nemochonk's two files into cabin.ts (8 exports), fix strap/rain/trees, BusCabin10s + still f150 first, then 10s video. Animation decided: static billboards + lookAt + vibration bob; limb/blink = v2 stretch. Renders start 12-29. Claude Section 1 verdict still pending (paused until 7:10 PM 12-28).## 2026-12-28 17:5x - CORRECTION: cabin benchmark grammar scores invalid on characters
 - Test asked for cabin geometry only (6 exports); characters belong in BusCabin10s composition (brief §9). Qwen4 grey occupant blobs = EXTRA work beyond brief, not a miss. Nemochonk had no occupants yet scored grammar 4/5 vs Qwen4 3/5 - inconsistent. VERDICT_DOSSIER_1228.md corrected (CORRECTION header + §6/§7/§9). Do not rank on 29 vs 27 until re-scored on geometry only. Both done: nemochonk 365 lines/115.68s, qwen4 357 lines/20.9s, both tsc exit 0, stills in out\cabin_test_*.## 2026-12-28 17:2x - Qwen4/DSH boot issue: engine version, not audio (D588)
