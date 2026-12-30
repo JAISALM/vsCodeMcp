@@ -1,3 +1,87 @@
+## 2026-12-30 22:0x — CH3 prompt files rebuilt from source of truth (author correction)
+- Char: 41 lines/model extracted verbatim from D:\models\ch3-film\screenplay\episode1\07_ASSEMBLED_PROMPTS_ALL_CHARACTERS.md FACE ANCHOR prompts (all 8 facial categories, run order Rayyan..Fishwife; 42nd character Bose silhouette has no face anchor). krea2 suffix ONLY ONE character; h3i suffix 21:9; qwen21 verbatim. Previous generic 4- and 8-line files REPLACED.
+- Env: 33 lines/model from D:\models\ch3-film\screenplay\episode1\ep1_major_prompts_paste.txt (34, D601 banner/scoreboard/speaker/flag clauses struck, standalone scoreboard close-up dropped). Previous invented 11-line files REPLACED.
+## 2026-12-30 17:5x — CH3 test workflows + per-model prompts done (D602)
+- 6 workflows VALIDATED (pack 0/0) + T949: krea2/h3i/qwen21 env batches (prompts EMPTIED per author rule) + test_char_krea2 / test_char_h3i / test_char_qwen21 (settings aligned to documented recipes).
+- Prompt files: D:\models\ch3-film\episodes\ep01\env-prompts\env_prompts_{krea2,h3i,qwen21}.txt (6 each) + char_prompts_{krea2,h3i,qwen21}.txt (4 each). Author pastes, runs, verdicts -> critic skill.
+- Author proposal D602: character sheet -> background -> Blender blocking -> GNM motion. Pending test verdicts.
+## 2026-12-30 16:0x — CH1 day 1 published + 3 subscribers; skills deferred to tomorrow
+- Author: 21-87 uploaded, **3 subscribers** on day 1. Next CH1 video prep = tomorrow early morning (author). Personal skills tracker starts tomorrow (author decision, not today).
+- CH3 env batch workflows ready for author runs (see 15:4x entry). Soil ref staged for krea2 batch: E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI\input\ref_ground_main.png (sha BD025994... = assets.yaml ref_pitch_soil).
+## 2026-12-30 15:4x — CH3 env batch workflows built (workflow-builder skill)
+- Skill tool could not load workflow-builder from workbook root (no .git) — read SKILL.md directly from D:\models\ch3-film\.agents\skills\workflow-builder\ and followed it.
+- WO-20261230-env-batch-workflows.md. All 3 pack PASS 0/0 + T949 UI copies byte-identical:
+  krea2_env_batch (15 nodes, ep1_env_krea2), h3image_env_batch (39 nodes, h3i_env_v2),
+  qwen21_env_batch (11 nodes, qwen21_env) — PixaromaPromptEach 11 prompts each, seed 261662374822964.
+- Author runs next (Glimmer down for H3; krea2/Qwen 2.1 need their models loaded by author). Verdicts -> critic skill.
+## 2026-12-30 15:3x — CH3 env review + prompt batches v2 (D601)
+- Structure answered: screenplay\episode1 = full source (36 files, v4 60 KB); episodes\ep01\input = chunked intake (02_screenplay_a..f exist, 03/04/05 stubs, EPISODE.md NOT-READY). Junction 03-ch3-jaisal-cut -> D:\models\ch3-film.
+- Env audit: ep1_env_00001 (old/poor room), 00010 (1950s stadium), 00030 (European harbour) all wrong; h3i 00002 ground GOOD, 00005 house structure OK but weathered; 00001 amphitheatre, 00003 junk ship, 00004 beach coir wrong. Sample 8/81.
+- Areca refs moved to assets\references\areca_palm_jumping\ (3 files, sha verified) + DRAFT rows in assets.yaml.
+- Prompt batches v2 written: env-prompts\krea2_env_batch_v2.txt + h3image_env_batch_v2.txt (11 each, clean-ground/house/global rules, seed 261662374822964). Author runs batch; Glimmer down for H3 runs.
+- P1 routing approval still pending (approve as-is vs send back). P4 dry-run WO prepped (WO-20261230-p4-soil-ground-dryrun.md) awaiting ref pick (recommend ref_pitch_aerial_full).
+## 2026-12-30 10:2x — CH1 profile picture 4K upscale SET UP (author queues, D192)
+- Derived from proven pp_dp_upscale chain (D432): D:\models\vsCodeMcp\workflows\pp_upscale\ch1_pp_4k_upscale.json
+  (LoadImage ch1_pp_ideogram_00047.png -> 4x-UltraSharp -> ImageScale lanczos 4096x4096 -> SaveImage ch1_pp_4k).
+  validate_workflow: valid, 0 errors, 0 warnings, 5 nodes. UI copy byte-identical (sha 90CD878905D7D2DE).
+- Input staged byte-identical: E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI\input\ch1_pp_ideogram_00047.png
+  (source output\ideogram_4_6_image_edit_00047_.png, sha 514EE71D31962CA3).
+- WO: D:\models\jaisals_workbook\01-ch1-learnhadith\board\WO-20261230-ch1-profile-pic-4k.md.
+  Awaiting author queue -> output\ch1_pp_4k_00001_.png (4096x4096).
+## 2026-12-30 10:0x — CH1 DAY 1: author picked 21-87, RELEASE PREP PASS
+- ch1_fix_candidate.py --fps60 -> rename -> ch1_release_prep.py --lesson 21-87: all 5 checks PASS (1080x1920 @ 60/1, -16.53 LUFS, TP -2.03). Release folder D:\models\jaisals_workbook\01-ch1-learnhadith\release\2026-12-30\21-87\ (fixed video + manifest.json). Awaiting author title/desc/tags/thumbnail + publish (publish log append after author confirms).
+- Unpicked 6-42 KEPT: only copy on disk is the release prep copy (LEDGER path 2026-12-08_6-42\ not found) — do not delete until author confirms original location.
+- Next lesson in parallel BLOCKED: no NN_<slug>.md in story-inbox. Goal still blocked on CH3 P1 + 2 fix WOs + ep01 inputs.
+## 2026-12-29 23:5x — Round 26: CH1 fix chain proven end-to-end on scratch copy
+- --fps60 on 21-87 copy: 1080x1920 @ 60/1, loudness -16.53 PASS, audio PASS; only filename_pattern FAILs (tool writes *_fixed.mp4). Pick sheet updated: rename fixed output to clean pattern before re-running release_prep. Test artifacts (stray release\2026-12-30\ch1_day1_test\ manifest + TEMP dir) removed; release folders verified back to original 2 candidates.
+- NEXT: Dec 30 09:00 CH1 pick; author P1 + 2 fix-WO approvals + ep01 input distillation.
+## 2026-12-29 23:5x — Round 25: Arabic title confirmed; CH3 intake confirmed BLOCKED (NOT-READY templates)
+- Arabic playlist = "Learn How To Read The Quran | For Total Beginners" (alphabet foundation). Updated SKILLS_TRACKER.md + ROUTINE.md.
+- D:\models\ch3-film\episodes\ep01\input\EPISODE.md = NOT-READY; 5 inputs are TEMPLATE stubs. Author distills from screenplay\episode1\ v4 (60 KB), sets READY + SHA-256. No intake until then. CH3 state doc updated.
+- NEXT: author P1 + 2 fix-WO approvals + ep01 input distillation; Dec 30 09:00 CH1 pick.
+## 2026-12-29 23:5x — Round 24: P4(a) lane gate-ready; Neetcode Phase 1 made concrete
+- P4(a) soil-ground plate: D:\models\ch3-film\workflows\assets\character-sheets\krea2_i2i_ref_plate.json pack PASS 0 errors, UI copy present. Author lane pick remains (krea2 proven vs ideogram4.6 unproven, EP01_TRACKER NEXT-1/NEXT-2). P4(b) Jaisal sheet via Qwen lane — author.
+- NEETCODE_150_PLAN.md: Phase 1 starter list added (9 published Neetcode 150 Arrays & Hashing problems, in order; start #1 Contains Duplicate on 2026-12-30).
+- NEXT: author P1 + 2 fix-WO approvals + P4 lane pick; Dec 30 09:00 CH1 pick.
+## 2026-12-29 23:5x — Round 23: P3 CodecOPSD sheet prepped; personal state doc de-staled
+- P3: flex6 pack PASS + T949 identical (LEDGER GOOD fixture); staged codecopsd_ref2v_v1.json pack PASS 0 errors (verified 12-29). Sheet: D:\models\ch3-film\board\P3_CODECOPSd_RUN_JUDGE_1229.md (90-min cap, same clip/ref, judge quality/speed/fidelity).
+- D:\models\jaisals_workbook\04-personal\PERSONAL_CURRENT_STATE_1229.md refreshed: CH2 paused D600 / CH3 active, weekend Sat = CH3 P1 primary, open items corrected.
+- NEXT: author P1 + 2 fix-WO approvals + P3 run; Dec 30 09:00 CH1 pick.
+## 2026-12-29 23:5x — Round 22: T949 audit — all 15 lane files byte-identical repo <-> UI
+SHA256 compared D:\models\ch3-film\workflows\video\lanes\**\*.json vs E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI\user\default\workflows\ (all subfolders): 15/15 IDENTICAL. Author can test the 7 pack-PASS files as-is; fix-WO edits must re-copy to UI same turn (already in both WOs).
+NEXT: author P1 + 2 fix-WO approvals; Dec 30 09:00 CH1 pick.
+## 2026-12-29 23:5x — Round 21: fix WOs made self-contained with verbatim G8 standard
+- Extracted from PASSING D:\models\ch3-film\workflows\video\lanes\test_h3_race_15s_olympic_v3_floral.json: 6 headers (subject_definitions, summary, retention_analysis, detailed_description, overall_soundscape, non_diegetic_music) + D041 clause verbatim. Appended as appendix to both fix WOs.
+- LEDGER check: 6 other FAILs = MOVED (P1b) audit-pending test files (h3i/camref visually GOOD 17:5x) — author fix-or-retire call, not silent fixes. Motion-context has no LEDGER row. Logged to D:\models\ch3-film\board\STATUS.md.
+- NEXT: author P1 + 2 fix-WO approvals; Dec 30 09:00 CH1 pick.
+## 2026-12-29 23:5x — Round 20: full pack-gate sweep 7/15 PASS; reminders fixed; motion-context fix WO prepped
+- pack\validate.py on all 15 lane JSONs: PASS 7 (CodecOPSD, 3 race tests, GNM character_swap/mfm__01/mfm__03); FAIL 8 — systemic G8 (6-section markers + D041 clause) gap + behavior-test broken links (G4). Motion Context (action list #4) FAILs pack gate (G8 + G5) despite WO's "comfy valid" claim.
+- Fix WOs prepped, not started: D:\models\ch3-film\board\WO-20261229-motion-context-pack-fix.md + WO-20261229-gnm-face-motion-prompt-fix.md. Gate table logged to D:\models\ch3-film\board\STATUS.md; CH3 state doc corrected.
+- Reminders: deleted stale daily "CH2 Section 3 check"; updated Jan 2 weekend + Dec 30 CH1 day-1 prompts to current facts (CH3 P1 / pick sheet).
+- NEXT: author P1 routing approval + fix-WO approvals; Dec 30 09:00 CH1 pick.
+## 2026-12-29 23:5x — Round 19: GNM pack-gate re-verification found 1 FAIL (face_motion_mesh_guide)
+- pack\validate.py: character_swap_v1.1, mfm__01, mfm__03 PASS (0 errors, G6/G7 warnings); gnm__h3__face_motion_mesh_guide_v1.0.json FAIL — G8 node 400 missing 6-section markers + D041 clause; C1 length 107 off 17-grid (124..362). Prior "validated" was ComfyUI validate_workflow only.
+- Logged to D:\models\ch3-film\board\STATUS.md (file did not exist; created). Fix prepped: D:\models\ch3-film\board\WO-20261229-gnm-face-motion-prompt-fix.md (prompt markers + clause only, length 107->124, T949 copy) — awaiting author approval. File NOT edited.
+- CH1 tools py_compile OK. NEXT: author P1 + GNM fix WO approval; Dec 30 09:00 CH1 pick.
+## 2026-12-29 23:5x — Round 18: CH1 day-1 pick sheet + CH3 P2 scene comparison prepped
+- D:\models\jaisals_workbook\01-ch1-learnhadith\board\CH1_DAY1_DECISION_1229.md — 21-87 (4/5, only fps fails, -16.53 LUFS, RECOMMENDED) vs 6-42 (2/5, fps+loudness -20.05+filename). Both 40.0 s.
+- D:\models\ch3-film\board\P2_SCENE_COMPARISON_s06_vs_s04.md — s06 Tournament 3:30 R2V riskiest (RECOMMENDED, §14.2) vs s04 Conversation of Dreams 3:45 I2V dialogue shot/reverse-shot. P1 approval first.
+- NEXT: author decides P1 + Dec 30 09:00 CH1 pick. Goal remains active (author actions pending).
+## 2026-12-29 23:5x — Round 17 verification: routing v0 packet verified on disk; CH1 day-1 candidates re-verified; weekend plan refreshed
+- routing.yaml verified: 31 scenes (s01-s23, s25; no s24), 24 CORE + 7 EXT, I2V 17/R2V 12/T2V 2, approved:true = 0, all shots:[] empty, first_risk_test [s06, s04] rec s06. State doc corrected (lane_id is shot-schema only). P1 approval still author-only (D367).
+- CH1 pre-staged re-verified: release\2026-12-30\21-87\21-87_doodle_v4.mp4 (6.87 MB, 1080x1920/30fps) + manifest; release\2026-12-30\6-42\d_visual_6_42.mp4 (12.96 MB, 1080x1920/30fps) + manifest. Both fail 60fps spec; 6-42 also loudness+filename.
+- D:\models\jaisals_workbook\04-personal\WEEKEND_PLAN_JAN2_4.md refreshed (Section 3 done, CH2 paused D600, all 4 Kenney kits 212 GLBs, CH3 P1 Saturday primary).
+- NEXT: author P1 routing v0 decision; Dec 30 09:00 CH1 day 1 pick+publish.
+## 2026-12-29 23:5x — CH2 PAUSED (D600, author): go CH3. Routing v0 approval (P1) is the next author decision
+- Bus batch verdict: pipeline works (9 min 25 s) but seated-figure read fails (FIX 4 wrong direction; FIX 6 prepped, not run). CH2 paused; cabin_qwen4.ts + bus_batch_s1s7.mp4 preserved as evidence.
+- CH3 state (verified 12-29): EP01 paused, script v4 DONE, routing v0 DRAFT (31 scenes, all approved:false, lane_id:null), pinned assets 0, voice PARKED. Research lane: GNM workflows + 10-item action list validated, author tests pending.
+- NEXT: author decides P1 routing v0 approval (then P2 blockout GO + first scene s06 vs s04). No CH3 work order started until then. Dec 30 09:00 CH1 day 1.
+## 2026-12-29 23:5x — Bus batch COMPLETE in 9 min 25 s (chunking held) but visual verdict: seated figures unreadable; cause named in STATUS.md; FIX 6 prepped
+- Batch: D:\models\shorts\remotion\out\bus_batch_s1s7.mp4 (1080x1920, 30fps, 1892 frames, 63.07 s, 94.1 MB, tsc clean, 5 digests written). STEP 0 gate FAILED (seated figures), author overrode "this is fine, proceed".
+- My view of bus_batch_check_f100/f1300/f1800: cabin+bench+driver read; seated passengers = ghosts (disembodied head+arm+foot); foreground standing-door dominates right third; mist = desaturation wash; title card clean; Scene 7 caption OK. Scene 1 NO captions: agent used D:\models\jaisals_workbook\02-ch2-pradhaana\assets\ml_text\ (Scenes 2-7) — Scene 1 cards are in D:\models\jaisals_workbook\02-ch2-pradhaana\scene1\assets\ml_text\ (130 cards).
+- Cause (STATUS.md 22:03): camera z=4.25 -> next-row seat backs occlude FIX 4 (+0.3) figures; FIX 2 direction (behind own back, z-0.12, anchor -0.30) was correct. FIX 6 prepped: D:\models\jaisals_workbook\02-ch2-pradhaana\board\benchmark-threejs3\qwen4\FIX6_seated_read_prompt.md (rows z-0.12/anchor -0.30, kid anchor -0.12, driver unchanged, standing-door z 1.6/height 1.45, still-first). NOT started.
+- Decision pending: one FIX 6 pass + batch re-render (Scene 1 captions from scene1\assets\ml_text) vs pause CH2 -> CH3.
+- NEXT: author decides; Dec 30 09:00 CH1 day 1.
 ## 2026-12-29 21:5x — gemma_writing files copied into CH2 (hash-verified); single final prompt written following plan v3.1 §6.2/§7 chunking
 - Copied (SHA256 match): D:\models\gemma_writing\channels\ch2_pradhaana\STYLE.md -> D:\models\jaisals_workbook\02-ch2-pradhaana\docs\STYLE.md (A05468A0...); D:\models\gemma_writing\channels\ch2_pradhaana\drafts\001_thiriyuna_vandi.md -> D:\models\jaisals_workbook\02-ch2-pradhaana\story-inbox\001_thiriyuna_vandi.md (6DE2E26C..., 14439 B). EP2-4 drafts left in gemma_writing (known defects).
 - Architecture checked: plan v3.1 §6.2/§7 + B3 — Qwen4-A35 (35B total, 3B active) = one file at a time, reads <= 8 KB, digests <= 2 KB, step cap 40, no multi-file coordination, unclear -> questions.md, never guess. Gemma = tool-less drafts only.

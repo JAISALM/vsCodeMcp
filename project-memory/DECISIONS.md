@@ -433,3 +433,26 @@ Author: CH1 daily uploads from 2026-12-30 (first video Dec 30, new video in para
 Root D:\models\jaisals_workbook\AGENTS.md created (mandatory read order, capture-same-turn rule, hard rules); harness loads it on session start (verified). Four current-state docs dated 2026-12-29: 01-ch1-learnhadith\CHANNEL1_CURRENT_STATE_1229.md, 02-ch2-pradhaana\board\CHANNEL2_CURRENT_STATE_1229.md, 03-ch3-jaisal-cut\CHANNEL3_CURRENT_STATE_1229.md, 04-personal\PERSONAL_CURRENT_STATE_1229.md. Big session archived raw at D:\models\vsCodeMcp\session97\ (TRANSCRIPT.md 1606 user + 1549 finals, Oct 17-Dec 29 13:13; COMPACTIONS.md; MODELS.md) — GUI session never reopened. Goal + daily reminders set in-session. Rule: if a fact isn't written in the workspace, it doesn't exist.
 ## D595 - 2026-12-29 - F:\midhun_audio RVC attempt = DEAD for Malayalam (D581 stands)
 Diagnosis (12-29, from compact ADDENDUM): data primary (refs unsuitable), pipeline compounded, HuBERT English bias — RVC abandoned for Malayalam. Clone-check script written (voice\RECORDING_SCRIPT.md + STATUS.md) but DEFERRED by author ("this we will do later"). VoiceStudio still :3900 down.
+## D600 - 2026-12-29 - CH2 PAUSED (author, 23:5x): bus-batch verdict = pipeline works, seated-figure read fails; go CH3
+Bus batch (WO-20261229-bus-batch-s1s7, Qwen4 @8112, chunked per §6.2) completed in 9 min 25 s: bus_batch_s1s7.mp4 1080x1920/30fps/1892 frames/63.07 s, tsc clean, 5 digests. STEP 0 gate failed (seated figures unreadable from aisle camera — FIX 4 +0.3 put figures in front of own seat back but behind next-row backs); author overrode once, batch built. Visual verdict: seated passengers = ghosts, foreground standing figure dominates, mist = desaturation wash; Scene 1 no captions (agent used assets\ml_text Scenes 2-7 pool; Scene 1 cards live in scene1\assets\ml_text). FIX 6 (revert to FIX 2 direction) prepped but NOT run — author chose PAUSE CH2, go CH3. Kill criteria (D599/Claude reply) invoked. cabin_qwen4.ts + bus_batch_s1s7.mp4 preserved as evidence. CH3 next: routing v0 approval (P1) pending.
+
+## D601 - 2026-12-30 - CH3 environment reality spec (author): moderate, clean, present-day Kerala
+Author rejected ep1_env_00001-00076 / h3i_env_00001-00005 batch: too old/nostalgic,
+wrong places (1950s stadium, Chinese junk, European harbour, concrete amphitheatre).
+Reality spec: Jaisal house = moderate ~1200 sq ft single-storey, tiled roof, veranda,
+clean whitewashed walls, brown shutters, on 3 acres of greenery (coconut + areca palms,
+laterite compound wall) — wild-boar backstory. Ground = clean laterite + chalk only:
+NO banners, sponsor boards, flags, scoreboards, hand logo, loudspeaker. Empty plates,
+no people. h3i_env_00002 ground = the good model (drop banner/speaker).
+Areca palm jumping refs (3) moved to D:\models\ch3-film\assets\references\areca_palm_jumping\,
+registered DRAFT in episodes\ep01\assets.yaml. Updated batches:
+D:\models\ch3-film\episodes\ep01\env-prompts\krea2_env_batch_v2.txt +
+h3image_env_batch_v2.txt (11 prompts each). CH2 P2/P4/P7 plates = good Kerala urban
+reference (author verdict). P1 routing approval still pending.
+
+## D602 (2026-12-30) — CH3 asset-separation direction + prompt-structure research (author proposal, pending test verdicts)
+- Author idea: character sheet (krea2 + LoRA) -> backgrounds (any model) -> blocking in Blender -> motion fed to MiniMax via GNM (face-motion mesh guide) for expression/realism. Separate assets = finer control; no cinematic frames with characters generated directly. PROPOSAL, not locked — verdict after env/char test batches.
+- Jaisal/Zidhan LoRAs trained on krea2 => their identity generations = krea2 ONLY. H3/Qwen 2.1 char tests use generic subjects.
+- Accidental run (12-30 17:01): h3image_env_batch produced 42 photorealistic face portraits (pilot caption-expansion chain, not env prompts) — author: H3 character generation better than krea2's. Evidence: D:\models\ch3-film\workflows\assets\image\test_char_h3i.json derived from that chain.
+- Prompt-structure research (subagent + local docs): H3 Image = detailed whole-image description / PE expansion, 6 steps, CFG 1, NO negative prompt, native 16 MP. Krea 2 = long natural language; RAW 52/CFG 3.5, Turbo 8/CFG 1; realism LoRA 0.6-0.8, do NOT stack style LoRA on realism LoRA (krea2_env_batch plate stacks Krea2_Cinematic_Artstyle @1.0 on realism @1.0 — flagged, plate left untouched as fixture); negatives dead at Turbo CFG 1. Qwen 2.1 = frame-walking natural paragraphs, 20 steps/CFG 3 baseline, native 2K (40-step recipe = 1.x inheritance, verify by sweep).
+- Env/char workflows ship with EMPTY Pixaroma prompts; prompts live in D:\models\ch3-film\episodes\ep01\env-prompts\ (id | prompt per line, 6 files).
