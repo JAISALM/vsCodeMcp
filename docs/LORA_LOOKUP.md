@@ -221,6 +221,11 @@
 - Licence: as published by VNCCS (check repo before redistribution)
 - Status: TESTED 12-28 - all 5 poses + 9 assets + 5 plates good
 
+## Watch list — not yet landed (2026-12-31, D603)
+
+- **kentskooking audio-locked lip-sync LoRA — UNRELEASED.** X post 2138320995257643134 (30 Dec 2026): LoRA trained on people singing/speaking with audio locked; arbitrary audio syncs lip movement/facial expression of any gen. Author: "Will release it soon." No file, base, trigger or strength yet — do not use, watch for release. Distinct from the released Motion-Pure V5 AnimateDiff V2 (rows above). If it lands: check base (MiniMax H3?), loader (Bypass?), Malayalam speech fit before any movie use.
+- **Ideogram Deforum (node pack, not a LoRA)** — PurzBeats `ComfyUI-Ideogram_Deforum` wrapping SyntaxDiffusion `ideogram-deforum` on Ideogram 4.6. QUEUE row **A63** (PENDING-BUILD, D603). No LoRA file; the "motion" comes from the Deforum flight loop itself. Dreamy/flashback flights only.
+
 ## qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors
 - Location: E:\comfyUi_latest\ComfyUI_windows_portable\ComfyUI\models\loras\ (copied byte-exact sha256-verified from E:\ComfyUI_windows_portable 12-28)
 - Size: 1.6 GB - sha256 8F2C818030415C91556623EC55762F31DE6D1B7DD6EEE73B65D1E008FE2C68B9

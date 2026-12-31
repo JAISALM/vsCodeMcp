@@ -1,3 +1,85 @@
+## 2026-12-31 22:1x - CH1 6-42: 4-platform titles/descriptions + clean thumbnail + daily runbook (agent)
+- Author: titles for facebook/twitter/instagram/youtube, simple, keep mystery, clean thumbnail, proper description. Next video author constructs tonight; wants couple videos built to streamline daily as a job.
+- Clean thumbnail: B1_settled_6s (hook text complete, no verse/cite) copied SHA-verified to D:\models\jaisals_workbook\01-ch1-learnhadith\release\2026-12-31\6-42\thumbnail_clean.png. Alt B4_settled_37s reveals cite. Pack: D:\models\jaisals_workbook\01-ch1-learnhadith\release\2026-12-31\6-42\UPLOAD_ALL_PLATFORMS_6-42.md (YT/FB/IG/X titles+descriptions; verse only from verbatim SRT cues 5-6; X <=280 mystery, no verse quote). Only handle on record: @learnhadithAndQuranDaily - confirm per-platform. Attribution gate still open (no translator).
+- Streamline: D:\models\jaisals_workbook\01-ch1-learnhadith\story-inbox\TEMPLATE_NN_slug.md (author copies+READies tonight) + D:\models\jaisals_workbook\01-ch1-learnhadith\board\CH1_DAILY_RUNBOOK_1231.md (author night / agent morning fix chain / author upload, 2-3 checks).
+- NEXT (author): publish 6-42 x4; drop next NN_<slug>.md marked READY.
+
+## 2026-12-31 21:5x - CH1 Day 2 (6-42) upload prep DONE: RELEASE PREP PASS (agent)
+- Author missed 31 Dec CH1 upload. Day 1 (21-87) was published 30 Dec; only remaining candidate = 6-42 (FAIL: 30fps, -20.05 LUFS, bad filename).
+- Fixed: fps=60 then loudnorm via -af (I=-16, measured -20.05/-7.96/11.30/-30.60) -> landed -14.40 LUFS, TP -1.50. NOTE: ch1_fix_candidate.py puts loudnorm in -vf (broken for loudness) - do not use for loudness. Release: D:\models\jaisals_workbook\01-ch1-learnhadith\release\2026-12-31\6-42\6-42_visual_v1.mp4 + manifest.json, CH1 RELEASE PREP: PASS (all 5). Original untouched.
+- Thumbnails: 9 frame-extract candidates in D:\models\jaisals_workbook\01-ch1-learnhadith\release\2026-12-31\6-42\thumbnail_candidates\ (all viewed; clean: B1_weight_4s, B2_relief_15s, B3_verse_28s, B4_breathe_35s). Captions_en/ml.srt copied verbatim (SHA-verified) + UPLOAD_TEXT_6-42.md (3 title options, description quotes only SRT cues 5-6). ATTRIBUTION GATE OPEN: no translator named anywhere, script.md missing. WO: D:\models\jaisals_workbook\01-ch1-learnhadith\board\WO-20261231-ch1-day2-6-42.md; results: D:\models\jaisals_workbook\01-ch1-learnhadith\board\CH1_DAY2_1231_RESULTS.md.
+- NEXT (author): publish 6-42, pick thumbnail/title, confirm translator. NEXT VIDEO BLOCKED: D:\models\jaisals_workbook\01-ch1-learnhadith\story-inbox\ empty - only 2 lessons on disk total; author drops NN_<slug>.md + READY.
+
+## 2026-12-31 19:2x - Malayalam dialogue refined v2 locked (agent reconciled Gemma pass)
+- Gemma pass applied: Muslim/Mappila/Malabar tone, respect levels, football terms (209 defence), Valyuppa consistent. New file: D:\\models\\ch3-film\\screenplay\\episode1\\episode1_dialogue_malayalam_v2.md (989 lines, 178 ML lines; v1 kept).
+- Reconciliation fixes: added 6 lines Gemma draft missed in my v1 (234 Naayle, 236 semi-final ground, 439 husk/soft, 571 Exactly, 648 painters/accountants, 692 It works); kept my fuller faithful 666 (Gemma truncated it); 0 Appooppa left, 8 Valyuppa. v4 untouched.
+- NEXT: author approval of v2, then plate-vs-script cross-check + return to env review (B/C/D/E/F pending).
+
+## 2026-12-31 18:3x - Malayalam dubbing version drafted (separate file; v4 untouched)
+- Author decision: keep v4 as pipeline source of truth; separate Malayalam version for dubbing/understanding. Agent drafts, author refines with Gemma, agent reconciles + locks v2.
+- New file: D:\\models\\ch3-film\\screenplay\\episode1\\episode1_dialogue_malayalam_v1.md (984 lines; v4 803 lines unchanged). 173 ML lines (166 speaker-led + 7 embedded in action blocks), English lines preserved exactly, scene headings 31/31.
+- NEXT: author takes v1 to Gemma (original v4 + this draft) for Malayalam refinement; then agent reconciles and locks v2; then plate-vs-script cross-check (washbasin F6, Sc 1 plastic chair, stopped clock).
+
+## 2026-12-31 17:58 - H3 env review started; stadium consistency verdict (A0 anchor)
+- Author ran H3 env batch: 34 outputs 2026-12-31 15:10 -> E:\\comfyUi_latest\\ComfyUI_windows_portable\\ComfyUI\\output\\h3i_env_v2_00076_.png .. h3i_env_v2_00109_.png (block 1=A0 -> 00076). Best results so far, improvements wanted.
+- Review structure built: D:\\models\\ch3-film\\board\\ENV_REVIEW_H3_1231.md (735 lines, 34 sections: Scenes/Era/Light + USE FOR shots + STORY JOB/MUST-SEE + prompt used + generated file + STATUS + AUTHOR COMMENT fields). Script of truth: D:\\models\\ch3-film\\screenplay\\episode1\\episode1_full_script_FINAL_v4.md.
+- Stadium group viewed (previews scale=1600): A0 (00076) STRONG - huge open-rim bowl, dry laterite, white goals - CANDIDATE CANONICAL. A1 (00077) good image, WRONG stadium (6 tunnel openings vs A0 bands, head-on). A2 (00078) tunnel good, pitch beyond pale grass-like. A3 (00079) bench not rail, A1-style tiers. RULE: one ANCHOR per location, other angles by i2i from anchor, never fresh T2I (A/B/C/F groups).
+- NEXT: author comments per group (B/C/D/E/F not yet viewed - STATUS PENDING in review file). Author to confirm A0 as anchor or pick another.
+
+## 2026-12-31 14:1x - All 34 prompts rewritten FROM the reference assets; unnecessary details stripped
+- Author: strip unnecessary details; check assets (there for a reason) and mimic them; areca must be named + reference = the shot (characters climbing/jumping like it); same for others.
+- Asset inventory (only 12 files): D:\\models\\ch3-film\\assets\\references\\pitch_kerala_7s\\ (9: ground_soil, 5's_ground1, closeUp_in front of gallery, full_ground_areal, ground_areal, ground_side, grpound+gallery, 5's_dugout, zidhane_t_shirt_color) + D:\\models\\ch3-film\\assets\\references\\areca_palm_jumping\\ (3). No house/ship/stadium refs - text spec only.
+- Viewed all 12. Pitch truth: dry golden-brown matte laterite, white chalk, white timber goal frames + rope nets, gallery = tiered seats behind wire mesh + horizontal wooden rail (refs are floodlit night; ground+structure transfer, light stays script). Areca truth: thin pale grey-brown ringed trunks ~1m apart, feathery fronds at top corners, pale overcast sky, low angle, man jumping trunk-to-trunk.
+- D:\\models\\ch3-film\\screenplay\\episode1\\ep1_major_prompts_paste.txt rewritten (34): ground plates mimic pitch refs; E3 explicit arecanut palm (Areca catechu) + spacing for trunk-to-trunk jumps; banners/scoreboard(C3 kept - shot subject)/speaker/flags/plastic chairs/rain stains stripped; F1 black plastic tank on a stand. Test files regenerated (env_prompts_{krea2,h3i,qwen21}.txt, 34 blocks, blank-line). Banned scan: 1 hit = C3 scoreboard (deliberate).
+- EP1_ENVIRONMENT_DETAILS_1231.md regenerated from new source (641 lines, 34 sections/prompts). NEXT (author): run the 34-block files on all 3 models.
+
+## 2026-12-31 14:05 - ALL 34 env prompts RESTORED (author correction; trim rejected)
+- Author rejected 21-block trim: 'i want all those 34 prompts we had'. The 34 = every id in D:\\models\\ch3-film\\screenplay\\episode1\\ep1_major_prompts_paste.txt (A0-A3, B1-B3, C1-C5, D1,D1a,D1b,D2,D2a,D2b,D2c,D2d,D3,D4, E1-E5, F1-F7) - verified 34 on disk incl. B2/C3/D2d/D4.
+- D:\\models\\ch3-film\\episodes\\ep01\\env-prompts\\env_prompts_{krea2,h3i,qwen21}.txt rebuilt VERBATIM from adherence-patched source, no drops/reframes; only embeds: 35mm lens + no text/logos (+F1 compound wall). Blank-line format. krea2==qwen21 byte-identical; h3i + 21:9 suffix. _v4 (21) and *_batch_v2.txt files DELETED - single env set on disk. Char files unchanged (41 each).
+- Full details doc generated from disk: D:\\models\\ch3-film\\board\\EP1_ENVIRONMENT_DETAILS_1231.md (635 lines: script paths, ground truth, all 34 plates with Scenes/Era/Light + STORY JOB/MUST-SEE/USE FOR + verbatim prompts, gaps, model map, open issues). Verified 34 sections/prompts/USE FOR.
+- Honest flag (doc section 6): source still contains story props (banners, scoreboards, speaker, paper flags, gallery plastic chairs, B2 rain stain) - restored verbatim per author; strip only on request.
+
+## 2026-12-31 13:6x - v4 FINAL env prompts: trimmed 34 -> 21 (author: no scatter)
+- Author: why 34? No slipper shots, no unnecessary items, resource scatter = failures. Audit vs D:\\models\\ch3-film\\screenplay\\episode1\\13_SHOT_PLATE_MAP.md: every script id is shot-mapped, but most are same-location variants. v4 = one anchor per distinct location.
+- D:\\models\\ch3-film\\episodes\\ep01\\env-prompts\\env_prompts_{krea2,h3i,qwen21}_v4.txt: 21 blocks each (A0,A1,B1,C1,D1,D1b,D2,D2a,D2b,D2c,E1-E5,F1-F5,F7), blank-line separated, v2 rules embedded (35mm lens, no text/logos, F1 compound wall). krea2_v4 == qwen21_v4 byte-identical; h3i + 21:9. Banned-token scan 0 hits (C1 plastic-chair detail also removed).
+- DROPPED 13: inserts B2/C3/D2d/F6; variants A2/A3/B3/C2/C4/C5/D1a/D3/D4 (derive later by i2i from kept anchor); v2 extras village road/compound gate/living room. _v3 files DELETED (superseded). D4 exists in paste file (Rio quay) - dropped, Sc 20 covered by D2a.
+- NEXT (author): paste _v4 files into Pixaroma node 200 and run all 3 models. Char prompts unchanged (41 blocks).
+
+## 2026-12-31 13:5x - v3 env prompts built (v1 + v2 embedded), final for testing
+- Author asked: was v2 embedded into v1 to produce v3? No - previous regen was v1-source only. Fixed now.
+- D:\\models\\ch3-film\\episodes\\ep01\\env-prompts\\env_prompts_{krea2,h3i,qwen21}_v3.txt: 34 blocks each, blank-line separated. Base = 31 adherence-patched v1 script blocks; v2 GLOBAL RULES embedded in-prompt: 35mm lens in every block, no text/no logos in every empty-scene clause, F1 laterite compound wall + 3-acre homestead. Appended blocks 32-34 = v2-only locations corrected: village road, compound gate, living room (painted soft-cream, wooden bench, stopped wall clock kept, no plastic chair). NOT carried from v2: whitewashed walls, plastic chair, morning mist, blanket no-1950s ban.
+- krea2_v3 == qwen21_v3 byte-identical; h3i_v3 + 21:9 suffix. Banned-token scan clean except intentional village gallery plastic chairs (C1/C4/C5). Non-_v3 files kept as previous build. README updated.
+- NEXT (author): paste _v3 files into Pixaroma (node 200) and run all 3 models; char prompts unchanged (char_prompts_*.txt, 41 blocks).
+
+## 2026-12-31 13:4x - CH3 adherence sweep + prompt FORMAT fix + krea2 sizing (continuation session)
+- FORMAT (author): v2 prompt files were wrong format. All 6 files in D:\\models\\ch3-film\\episodes\\ep01\\env-prompts\\ now = one prompt block per prompt separated by a BLANK LINE (Enter), no headers/ids/pipes. Pixaroma split:line + skipEmpty:true keeps block order = output order. test_char_krea2 Pixaroma converted array->JSON-string shape so paste works there too; gate PASS + T949. krea2_t2i_char1 (author live workflow) left array-shape.
+- SOURCES patched (both D:\\models\\ch3-film\\screenplay\\episode1\\ep1_major_prompts_paste.txt and D:\\models\\ch3-film\\screenplay\\episode1\\11_MAJOR_LOCATION_PLATES_RICH.md): E3 areca = perfectly vertical straight trunks, never bending/crossing, crowns cut off at top corners, pale overcast sky upper half (refs viewed: D:\\models\\ch3-film\\assets\\references\\areca_palm_jumping\\ = JPEG bytes in .png names). A0 dry pale-grey concrete (rain removed), A2 dry brick/no puddles, A3 dry/no mist, C1 dry harvested paddy, D2c anti-steamship (plain wood, no iron/smokestack), F5 steel bucket, F7 painted soft-cream wall. 11-file E3 header/MUST-SEE/AVOID fixed (no golden hour, no X-crossing). House F1-F7 already painted soft-cream (09:1x) - verified, kept.
+- ENV REGEN: 31 blocks each (drop B2/C3/D2d, reframe A2/A3/B3/C2/C4/D1b/D2b/D3/F6 eye-level, strip banner/scoreboard/speaker/flagpole/paper-flags). Banned-token scan: 0 hits except intentional village gallery plastic chairs (C1/C4/C5 story seating).
+- KREA2 SIZING: krea2_t2i_env.json latent 1536x864 -> 2048x1152, Turbo 10->8 steps CFG 1, Pixaroma -> JSON-string shape; gate PASS + T949 (sha 27C2919B...). krea2_env_batch.json LoadImage -> ref_ground_2048x1152.png staged at E:\\comfyUi_latest\\ComfyUI_windows_portable\\ComfyUI\\input\\ref_ground_2048x1152.png (ffprobe 2048x1152); gate PASS + T949 (sha 6C4D63A3...). Char portrait 896x1120 UNCHANGED (faces).
+- FRONTIER FALLBACK (author: if local quality fails, get frontier help with proper details): D:\\models\\ch3-film\\board\\FRONTIER_HELP_BRIEF_1231.md (ground truth, per-model state/settings, failure modes, sizes).
+- NEXT (author): re-run regenerated 31-block env files on all 3 models; H3 clean re-run with branch-stripped h3image_env_batch. Env quality still UNPROVEN (deep check: failures were prompt-driven). README updated (31 blocks, blank-line format).
+
+## 2026-12-31 10:0x — DEEP CHECK: all 222 outputs viewed (report: D:\models\ch3-film\board\DEEP_CHECK_1231.md)
+- Runs used PRE-PATCH 33-line env files + 41-line char files (laterite/house/areca rewrites not yet run).
+- ENV: all 3 models fail IDENTICALLY on A0/A1/A2/A3/B2/C1 (green/muddy ground), D-night (European steamship), F1/F7 (whitewashed old-age house). Pass identically on B1/B3/boats/beach/E/F2-F6. Ground failure = prompt-driven, not model-driven. Best dry ground: H3 h3i_env_v2_00047_, Krea2 krea2_char1_face_00095_, Qwen shunyan_sheet_00016_.
+- CHAR: H3 STRONGEST (kids differentiated: shaved/curly/mohawk/side-part; adults photorealistic; issues: 00027 European face, 00035 tilak, 21:9 face small). Krea2 GOOD (subtler kid differentiation; 896x1120 portrait best framing; Jaisal/Zidhan LoRA krea2-only). Qwen FAIL ON KIDS: shunyan_sheet_00049-00063 = 15 near-identical boys (identity collapse); adults OK.
+- Verdict: H3 chars + Krea2 identity; env unproven — re-run regenerated 31-line env files on all three, then judge.
+## 2026-12-31 09:1x — Areca + house paint + krea2 sizing fixes
+- ARECA (author: take the reference): D:\models\ch3-film\assets\references\areca_palm_jumping\ (3 refs, JPEG bytes in .png names) = tall straight thin grey-brown trunks in rows, low angle looking up to pale overcast sky. E3 rewritten in ep1_major_prompts_paste.txt + 11_MAJOR_LOCATION_PLATES_RICH.md + env test files (no more X-crossing/golden hour).
+- HOUSE PAINT (author: old-age/broke feel): F1 -> moderate 1200 sq ft, freshly painted soft cream + white trim, dark green painted door, veranda bench + potted plants, overhead tank, clothesline. F2/F4/F6 whitewash -> painted soft cream/cream. Plastic chair/bucket -> wooden stool/steel bucket. Applied to both source files + regenerated env test files (31 lines, verified).
+- KREA2 SIZING: krea2_t2i_char1 latent 896x1120 portrait = the "2 format" (author used it for envs). NEW D:\models\ch3-film\workflows\assets\environments\krea2_t2i_env.json (1536x864 landscape, Turbo, realism only, env negative, Pixaroma empty, seed fixed) gate PASS + T949 repo==UI. krea2_env_batch (i2i from ground_soil 3838x1651) already landscape.
+- SPOT-CHECKS: test_char_krea2_00007 (K07 VIHAAN) and test_char_h3i_00024 (P01 ANTAPPAN) adhere to anchors. shunyan_sheet 00001-00033 env, 00034-00074 char (env-first ordering).
+## 2026-12-31 08:5x — MUD abolished in script + prompts (author: "already told this")
+- Author correction was already written: D:\models\ch3-film\screenplay\episode1\01_CAST_2026.md L13 + SCREENPLAY_BACKGROUNDS_DETAIL.md L18 ("abolish mud completely, dry soil/laterite pitch") — other files never applied it.
+- PATCHED (97 changes, exact-string, git-recoverable): episode1_full_script_FINAL_v4.md (Scene 2/22 visuals, Maracana swamp, dialogue, titles Muddy Field/Mud -> Laterite, jersey stains), episode1_first_half.md, 03_LOCATIONS.md, 06_SCENE_CONTINUITY_MAP.md, 07_ASSEMBLED_PROMPTS_ALL_CHARACTERS.md (team shots, T4), 00_INDEX_AND_RULES.md (T4), 12_STORY_LAYER_AND_REFERENCES.md, ep1_major_prompts_paste.txt, 11/10_MAJOR_LOCATIONS_RICH.md, 09_ENVIRONMENT_PROMPTS.md, 09_CINEMATIC_STYLE_AND_LOCATIONS.md, SCREENPLAY_BACKGROUNDS_DETAIL.md. House F1/F2/F5: algae/moss/damp -> fresh whitewash, good-repair roof, swept yard, green homestead.
+- ENV TEST FILES REGENERATED from patched ep1_major_prompts_paste.txt: D:\models\ch3-film\episodes\ep01\env-prompts\env_prompts_{krea2,h3i,qwen21}.txt = 31 lines each, rich detail kept, D601 extras stripped (banner/scoreboard/speaker/flag), slider/low/close dropped (B2 sandal close, C3 scoreboard close, D2d mast straight up), A2/A3/B3/C2/C4/D1b/D2b/D3/F6 reframed eye level. Verified 0 banned tokens.
+## 2026-12-31 08:4x — CH3 test review + env rewrite (author ran all 3 models)
+- REVIEW: author ran krea2 (via krea2_t2i_char1, 33 files), Qwen 2.1 (via shunyan_sheet workflow, 74 files = 41 char + 33 env), H3 (env 33 + char 41). Agent earlier misread prefixes — corrected. H3 env batch = faces (switch toggled on in session, not saved). FIXED structurally: caption-expansion branch stripped from D:\models\ch3-film\workflows\assets\image\h3image_env_batch.json + test_char_h3i.json (Pixaroma->node 30 link 27 STRING), gate PASS + T949.
+- ISSUES: wet glossy mud pitches (source prompts), abandoned/old house (weathered/algae language), slider/low/close shots (ankle, rail, close detail, from above). Char faces: GOOD (krea2 00001, H3 00001).
+- ENV REWRITE: D:\models\ch3-film\episodes\ep01\env-prompts\env_prompts_{krea2,h3i,qwen21}.txt = 31 lines each, photography template (shot type->subject->setting->light->eye level->24/35mm f/8), dry laterite per D:\models\ch3-film\assets\references\pitch_kerala_7s\ground_soil.png, lived-in green homestead (fresh whitewash, clothesline, 3 acres), no slider/low/close shots. Internet ref: promptifex/Google Gemini camera template.
+﻿## 2026-12-31 — Deforum + motion LoRAs added to movie path (D603)
+- Author GO: both tools for **dreamy / flashback sequences only**. Motion LoRAs already RUN-READY (D539, pack v0.4.0). Ideogram Deforum = QUEUE **A63** PENDING-BUILD (clone pack + Ideogram 4.6 licence gate). kentskooking audio-locked lip-sync LoRA = unreleased watch item.
+- Research + transcripts + screenshots: D:\models\jaisals_workbook\research-deep-dive-2026-12-31\comfyui-deforum-and-motion-lora\README.md. Registries updated: DECISIONS D603 · WORKFLOW_QUEUE A63 · LORA_LOOKUP watch list.
 ## 2026-12-30 22:0x — CH3 prompt files rebuilt from source of truth (author correction)
 - Char: 41 lines/model extracted verbatim from D:\models\ch3-film\screenplay\episode1\07_ASSEMBLED_PROMPTS_ALL_CHARACTERS.md FACE ANCHOR prompts (all 8 facial categories, run order Rayyan..Fishwife; 42nd character Bose silhouette has no face anchor). krea2 suffix ONLY ONE character; h3i suffix 21:9; qwen21 verbatim. Previous generic 4- and 8-line files REPLACED.
 - Env: 33 lines/model from D:\models\ch3-film\screenplay\episode1\ep1_major_prompts_paste.txt (34, D601 banner/scoreboard/speaker/flag clauses struck, standalone scoreboard close-up dropped). Previous invented 11-line files REPLACED.
@@ -523,13 +605,13 @@ NEXT: author P1 + 2 fix-WO approvals; Dec 30 09:00 CH1 pick.
 - MOVIE_PRODUCTION_GUIDE.md + CAREER_ASSESSMENT_1225.md written; Jan 10 proposed (unconfirmed).
 - RAG: pwsh-5 killed (first-tier stall, fetch_reddit); restarted unbuffered pwsh-14 -> rag\news\logs\manual_2026-12-25.log.
 - Next: author records 2 ref clips after Juma -> profile IDs -> gen_scene1.py calibrate.
-## 2026-12-24 20:42 - REST (Claude free limit till 9:20)
-- DONE today: VoiceStudio 0.6.3 installed by author; narration proven via backend /generate (S01_L01). Best take = plain text, clone b510bf57, speed 0.85 (1.80 w/s, 0 gaps; speed 1.0 = 2.03 w/s too fast). jaisal_calm rejected (noisy ref + tag cuts); default voice drifts mid-take. South Toons audio downloaded (kdXZbdip-dw, kev5Kdp-HaI) + measured: 1.48-1.68 w/s, mean -16.6..-18.4 dB, continuous bed (never below -40dB).
-- REPLY_TO_CLAUDE_NARRATION.md written (delivery spec + bed plan + different-voice questions) - NOT pasted yet; Claude free limit till 9:20.
-- Qwen4 Streaming Ear DOWNLOADED byte-exact: D:\models\qwen\qwen4\Qwen4-35B-A3B-Ear.basalt (4,758,446,288 B) via smart_download.ps1; D578 + LORA_LOOKUP card. Next (author-side): build fork qwen4-lora-speech in D:\basalt-audio, serve 8113 with MXFP8 + --audio, Malayalam transcribe smoke test. 8112 untouched.
-- VoiceStudio MCP registered in DSH cordis.patch.yml (mcp-voicestudio :3900, client dsh-agent) - needs DSH restart to load.
-- Next Step: after 9:20, paste REPLY_TO_CLAUDE_NARRATION.md to Claude; then generate S01_L02-L05 (plain, clone b510bf57, speed 0.8-0.85, author listen-approves each). Ep1 target 12-27.
-
+## 2026-12-24 20:42 - REST (Claude free limit till 9:20)
+- DONE today: VoiceStudio 0.6.3 installed by author; narration proven via backend /generate (S01_L01). Best take = plain text, clone b510bf57, speed 0.85 (1.80 w/s, 0 gaps; speed 1.0 = 2.03 w/s too fast). jaisal_calm rejected (noisy ref + tag cuts); default voice drifts mid-take. South Toons audio downloaded (kdXZbdip-dw, kev5Kdp-HaI) + measured: 1.48-1.68 w/s, mean -16.6..-18.4 dB, continuous bed (never below -40dB).
+- REPLY_TO_CLAUDE_NARRATION.md written (delivery spec + bed plan + different-voice questions) - NOT pasted yet; Claude free limit till 9:20.
+- Qwen4 Streaming Ear DOWNLOADED byte-exact: D:\models\qwen\qwen4\Qwen4-35B-A3B-Ear.basalt (4,758,446,288 B) via smart_download.ps1; D578 + LORA_LOOKUP card. Next (author-side): build fork qwen4-lora-speech in D:\basalt-audio, serve 8113 with MXFP8 + --audio, Malayalam transcribe smoke test. 8112 untouched.
+- VoiceStudio MCP registered in DSH cordis.patch.yml (mcp-voicestudio :3900, client dsh-agent) - needs DSH restart to load.
+- Next Step: after 9:20, paste REPLY_TO_CLAUDE_NARRATION.md to Claude; then generate S01_L02-L05 (plain, clone b510bf57, speed 0.8-0.85, author listen-approves each). Ep1 target 12-27.
+
 ## 2026-12-24 13:0x IST â€” CH2 style pick pending (author baffled by T1 results)
 - BLOCK 1 (T1 three.js low-poly) ran on ALL 3 models (Muse 10:06 2h run + Nemo + Qwen4) â€” author: 'all of them are garbage... not the skill we need to match the aesthetics of southtoons'.
 - Diagnosis (data): low-poly is the wrong target â€” channel DNA (style_pick contact sheets, verified 12:5x): South Toons = flat-2D sticker characters over SOFT 3D/painted worlds; BoXMan = flat-2D + dark PAINTERLY worlds. Neither is low-poly.
@@ -6178,36 +6260,36 @@ NEXT: author P1 + 2 fix-WO approvals; Dec 30 09:00 CH1 pick.
 
 ## 2026-12-22 07:1x IST â€” D552 REVISED (author: "why normal one when we can use basalt? â€¦ we should compare, right?"): FINAL LANE = **jesdga OFFICIAL `Mistral-5-Nano-Preview-MXFP4.basalt` (59,214,119,810 B, SHA-256 `a4112e81â€¦fcc200` in README) + upstream basalt v0.10.0 windows-x64 PREBUILT (98,286,673 B, downloading to D:\basalt\v0.10.0\ via bg job pwsh-40)** â€” zero build, self-contained (vision+MTP in), experts = release's own MXFP4 bits, **measured on RTX 5090: 204-283 tok/s decode (MTP), 11.6k prompt-read**, quality KLD 0.00601 / top-1 97.32% / PPL 1.00529 vs Mistral's own vLLM (thinking on). Supersedes: rapidraid V2 + fork-build lane (B) Â· unsloth UD-Q4_K_XL + llama.cpp (C, ~5-15 tok/s est). Laptop list = pack A + Muse-mmproj bonus (3,852,786,720) â€” SHA256-verified on laptop. AWAITING AUTHOR GO on the basalt lane (data table delivered 07:1x). AUTHOR DOWNLOADS ON HIS LAPTOP (wifi away from home â€” 200 kb/s line = 7 days) via paste-block curl commands (resume-safe, byte-exact verdict, oversized self-heal) â€” incl. OPTIONAL mmproj-BF16 3,375,479,264 + MTP 3,530,492,736 + BONUS Muse mmproj 3,852,786,720 on the same trip. On return: D:\models\nemo\ â†’ :8110 bat (--n-cpu-moe, ctx 8-32K, -fa on, one-brain swap) â†’ A/B vs Muse H3-prompt lane.
 
-## 2026-12-22 19:5x IST ï¿½ LAN cable file transfer LANED + verified BOTH directions (laptop 192.168.0.2 <-> PC 192.168.0.1). PC account 'user' now has a password (was blank = SMB logon refused). Full recipe + root causes = D553. Use for big model moves (200 kb/s internet vs 1 Gbps cable).
-
-## 2026-12-22 21:59 IST - Muse Glimmer 1.5 TEST (author: 'testing muse glimmer on my rtx 5090 with dsh, show me pecealian driving test')
-- LIVE VERIFIED: :8105 pid 9604, health ok, b13604 (eab7ba7ff), bat flags = -ngl 99, flash-attn, q8 KV unified, ctx 262144, --mmproj BF16 + --spec-type draft-dflash + draft model (all byte-exact sizes re-checked). VRAM 23617/32607 MiB used at probe.
-- GOTCHA MEASURED: default reasoning burns budget - max_tokens 120 and 300 both returned EMPTY content, all tokens in reasoning_content (300-token run: reasoning already drafting answer at cut-off). Use max_tokens >= 2000 (or reasoning_effort low + generous budget) for usable answers.
-- MEASURED SPEED: Kerala LMV mock-test generation (reasoning_effort low, temp 1.0/top_p 0.95/top_k 64, max_tokens 2000): 1007 completion tokens in 6.86 s = 146.8 tok/s incl. dflash. Output = 8 MCQs + answer key, coherent.
-- 'pecealian' UNRESOLVED: literal web search returned only Italian driving-test results (alian suffix?) - delivered Kerala/India version as local default; author to confirm if Italian Patente B version was meant.
-
-## 2026-12-22 22:07 IST - THAMES ANIMATION TEST by Muse Glimmer (author: 'take the thames script and prepare a video')
-- Built FRESH in HyperFrames ink/doodle (1080x1920@30, 67.5 s) - NOT a re-render of Thames V2 Remotion+Three.js (Qwen4 bake-off winner D384). Same SCRIPT.md V2 prose (17 sentences). Project: session_tmp\hf_thames_muse (8 scenes + verbatim captions from edge-tts SentenceBoundaries).
-- Voice-first: en-GB-RyanNeural +20%, 66.46 s, 17 boundaries exact. Ambient = synthesised wind/water + thud/click only, NO music (D041).
-- Gates: check ok:true 0 errors. Stills caught GSAP SVG transform-attr bug (boat/yacht jumped to origin) - fixed with absolute fromTo + moon/cloud collisions. Re-snapshot clean.
-- RENDERED: renders\hf_thames_muse_2026-12-22_22-07-24.mp4, 7.8 MB, 67.5 s, rendered in 58.6 s on RTX 5090. Awaiting author verdict vs Thames V2.
-
-## 2026-12-22 22:27 IST - THAMES MUSE (claude-animated-shorts loop, Muse build)
-- Author corrected doodle HyperFrames test: wanted the forked skill D:\models\shorts\claude-animated-shorts (JAISALM fork of mromidev, SKILL.md cartoon-3d-short) vs Qwen4 Thames V2. Doodle HyperFrames video stands as a rejected-lane artifact.
-- Built NEW comp src\thames_muse from templates\bridge (Qwen4 thames_v2 untouched): own story.ts (beats/SENTENCES from edge-tts SentenceBoundaries, 11 shots, gateU/tide/yacht state machines, camAt/dofAt/XFADES/DIPS/KICKS), own world.ts (plain-Lambert estuary: 10 piers, 5 lift gates, skyline, yacht, boat, clouds + kitchen with Pen-drawn engineer card, NOINK), own Bridge.tsx RawPost D315 pattern, lights +storm/night. tsc 0.
-- Voice reused (Ryan +20%, 66.46 s) + ambient synth, mixed public\thames_muse\thames_muse_audio.wav (67.97 s, NO music D041). Captions ON D316.
-- Stills gate caught: kitchen framed from estuary coords (fixed to kitchen coords), yacht off-frame (cam now tracks yachtX), golden el7 backlit kitchen (day side-light).
-- RENDERED: out\thames_muse_1x.mp4 (2039f, 67.97 s, 25.8 MB, aac) + out\thames_muse_2k.mp4 (1440x2560 lanczos, 37.2 MB). short_qa.py: 0 unplanned black/white/frozen, pops only at boundaries, I:-28 LUFS peak -13.1.
-- Honest flaws for author eval: flat Lambert water, gates read as dark slabs, kitchen model panel small. Awaiting verdict vs Thames V2.
-
-[2026-12-22 NemoChonk build] Created isolated src/thames_nemochonk from the bridge template; copied the existing audio and generated captions/beat QA metadata from the supplied JSON. Added the procedural 11-beat world, Pen engineer card, raw post chain, and Root registration. Gate 1 npx.cmd tsc --noEmit: 0 errors. Stills, render, QA, and 2K export are pending.
-
-[2026-12-22 NemoChonk still review] First eight stills rendered successfully; tsc remained 0 errors after fixes. Fixed yacht tracking, lowered skyline, changed water to translucent deforming mesh with fewer sinusoidal crest lines and a surge face, widened/day-lit the kitchen, and moved the explanation door into frame. Second still pass pwsh-110 is running.
-
-[2026-12-22 NemoChonk render] Second eight-frame still pass (pwsh-110) completed and every still was reviewed; no blank frames. TypeScript gate remains 0 errors. Full 1x render started as pwsh-113: src/thames_nemochonk -> out/thames_nemochonk_1x.mp4, H264 CRF16, 1080x1920, 30fps, 2039 frames. QA and 2K export pending.
-
-[2026-12-22 NemoChonk QA iteration] First full 1x render (pwsh-113) completed: 2039 frames, 67.968s, 47MB. Standard QA: no black frames, no frozen spans >=12f, no unplanned white frames. Planned-aware QA initially flagged caption cuts at 3,159,1087,1352,1577. Replaced hard cuts with sequential single-card four-frame fades (overlap crossfade was rejected after still review). TypeScript 0 errors; caption transition stills caption2_3/159/1087/1352/1577/1993 reviewed, no garbled text. Re-rendering final 1x next.
-
+## 2026-12-22 19:5x IST ï¿½ LAN cable file transfer LANED + verified BOTH directions (laptop 192.168.0.2 <-> PC 192.168.0.1). PC account 'user' now has a password (was blank = SMB logon refused). Full recipe + root causes = D553. Use for big model moves (200 kb/s internet vs 1 Gbps cable).
+
+## 2026-12-22 21:59 IST - Muse Glimmer 1.5 TEST (author: 'testing muse glimmer on my rtx 5090 with dsh, show me pecealian driving test')
+- LIVE VERIFIED: :8105 pid 9604, health ok, b13604 (eab7ba7ff), bat flags = -ngl 99, flash-attn, q8 KV unified, ctx 262144, --mmproj BF16 + --spec-type draft-dflash + draft model (all byte-exact sizes re-checked). VRAM 23617/32607 MiB used at probe.
+- GOTCHA MEASURED: default reasoning burns budget - max_tokens 120 and 300 both returned EMPTY content, all tokens in reasoning_content (300-token run: reasoning already drafting answer at cut-off). Use max_tokens >= 2000 (or reasoning_effort low + generous budget) for usable answers.
+- MEASURED SPEED: Kerala LMV mock-test generation (reasoning_effort low, temp 1.0/top_p 0.95/top_k 64, max_tokens 2000): 1007 completion tokens in 6.86 s = 146.8 tok/s incl. dflash. Output = 8 MCQs + answer key, coherent.
+- 'pecealian' UNRESOLVED: literal web search returned only Italian driving-test results (alian suffix?) - delivered Kerala/India version as local default; author to confirm if Italian Patente B version was meant.
+
+## 2026-12-22 22:07 IST - THAMES ANIMATION TEST by Muse Glimmer (author: 'take the thames script and prepare a video')
+- Built FRESH in HyperFrames ink/doodle (1080x1920@30, 67.5 s) - NOT a re-render of Thames V2 Remotion+Three.js (Qwen4 bake-off winner D384). Same SCRIPT.md V2 prose (17 sentences). Project: session_tmp\hf_thames_muse (8 scenes + verbatim captions from edge-tts SentenceBoundaries).
+- Voice-first: en-GB-RyanNeural +20%, 66.46 s, 17 boundaries exact. Ambient = synthesised wind/water + thud/click only, NO music (D041).
+- Gates: check ok:true 0 errors. Stills caught GSAP SVG transform-attr bug (boat/yacht jumped to origin) - fixed with absolute fromTo + moon/cloud collisions. Re-snapshot clean.
+- RENDERED: renders\hf_thames_muse_2026-12-22_22-07-24.mp4, 7.8 MB, 67.5 s, rendered in 58.6 s on RTX 5090. Awaiting author verdict vs Thames V2.
+
+## 2026-12-22 22:27 IST - THAMES MUSE (claude-animated-shorts loop, Muse build)
+- Author corrected doodle HyperFrames test: wanted the forked skill D:\models\shorts\claude-animated-shorts (JAISALM fork of mromidev, SKILL.md cartoon-3d-short) vs Qwen4 Thames V2. Doodle HyperFrames video stands as a rejected-lane artifact.
+- Built NEW comp src\thames_muse from templates\bridge (Qwen4 thames_v2 untouched): own story.ts (beats/SENTENCES from edge-tts SentenceBoundaries, 11 shots, gateU/tide/yacht state machines, camAt/dofAt/XFADES/DIPS/KICKS), own world.ts (plain-Lambert estuary: 10 piers, 5 lift gates, skyline, yacht, boat, clouds + kitchen with Pen-drawn engineer card, NOINK), own Bridge.tsx RawPost D315 pattern, lights +storm/night. tsc 0.
+- Voice reused (Ryan +20%, 66.46 s) + ambient synth, mixed public\thames_muse\thames_muse_audio.wav (67.97 s, NO music D041). Captions ON D316.
+- Stills gate caught: kitchen framed from estuary coords (fixed to kitchen coords), yacht off-frame (cam now tracks yachtX), golden el7 backlit kitchen (day side-light).
+- RENDERED: out\thames_muse_1x.mp4 (2039f, 67.97 s, 25.8 MB, aac) + out\thames_muse_2k.mp4 (1440x2560 lanczos, 37.2 MB). short_qa.py: 0 unplanned black/white/frozen, pops only at boundaries, I:-28 LUFS peak -13.1.
+- Honest flaws for author eval: flat Lambert water, gates read as dark slabs, kitchen model panel small. Awaiting verdict vs Thames V2.
+
+[2026-12-22 NemoChonk build] Created isolated src/thames_nemochonk from the bridge template; copied the existing audio and generated captions/beat QA metadata from the supplied JSON. Added the procedural 11-beat world, Pen engineer card, raw post chain, and Root registration. Gate 1 npx.cmd tsc --noEmit: 0 errors. Stills, render, QA, and 2K export are pending.
+
+[2026-12-22 NemoChonk still review] First eight stills rendered successfully; tsc remained 0 errors after fixes. Fixed yacht tracking, lowered skyline, changed water to translucent deforming mesh with fewer sinusoidal crest lines and a surge face, widened/day-lit the kitchen, and moved the explanation door into frame. Second still pass pwsh-110 is running.
+
+[2026-12-22 NemoChonk render] Second eight-frame still pass (pwsh-110) completed and every still was reviewed; no blank frames. TypeScript gate remains 0 errors. Full 1x render started as pwsh-113: src/thames_nemochonk -> out/thames_nemochonk_1x.mp4, H264 CRF16, 1080x1920, 30fps, 2039 frames. QA and 2K export pending.
+
+[2026-12-22 NemoChonk QA iteration] First full 1x render (pwsh-113) completed: 2039 frames, 67.968s, 47MB. Standard QA: no black frames, no frozen spans >=12f, no unplanned white frames. Planned-aware QA initially flagged caption cuts at 3,159,1087,1352,1577. Replaced hard cuts with sequential single-card four-frame fades (overlap crossfade was rejected after still review). TypeScript 0 errors; caption transition stills caption2_3/159/1087/1352/1577/1993 reviewed, no garbled text. Re-rendering final 1x next.
+
 [2026-12-22 22:53 IST NemoChonk FINAL] Model Mistral-5-Nano-Preview MXFP4 via NemoChonk :8110; :8105 was unavailable. Comp src/thames_nemochonk (existing thames_v2 and thames_muse untouched). Final 1x render pwsh-122 exit 0, approx 5 min: out/thames_nemochonk_1x.mp4, 1080x1920, 30fps, 2039 frames, 67.968s, 47,619,200 bytes. TypeScript 0 errors; eight second-pass stills and six caption-transition stills reviewed. Final planned QA (out/thames_nemochonk_qa_final_planned and out/thames_nemochonk_2k_qa): no black frames, no unplanned white frames, no frozen spans >=12f, no unplanned pops. 2K export pwsh-125 exit 0 in 13.38s: out/thames_nemochonk_2k.mp4, 1440x2560 Lanczos, 2039 frames, 72,566,950 bytes; AAC copy verified MD5 041ce8223f86b101c4954389799c312d identical to 1x. Implementation choices: 8-frame scene crossfades at beat boundaries; 4-frame sequential single-card caption fades, exact generated sentence text; no music.
 
 
@@ -6218,5 +6300,5 @@ NEXT: author P1 + 2 fix-WO approvals; Dec 30 09:00 CH1 pick.
 3. **Claude starts WO-A** (zero decision dependency) - author relays the 6 decisions + the proposed-beat approvals when ready.
 4. **Ep1 build:** 26th WO-A..D (walking-skeleton gate in the winning style) -> 27th WO-E..K + publish (or +1 day if the gate slips).
 5. **Agent:** P.6 G8 H3 base license fetch + P.1 G1 refiner decision support + 12-25 upload-day prep (RAG re-enable 08:00, CH1 x2).
-
-
+
+
